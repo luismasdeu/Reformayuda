@@ -305,8 +305,32 @@ def esperar_url(url):
     raise RuntimeError(f"La imagen no está disponible: {url}")
 
 
-def publicar_instagram(token, ig, urls, texto):
-    hijos = [graph("POST", f"{ig}/media", token, image_url=u, is_carousel_item="true")["id"] for u in urls]
+def textos_alternativos(spec):
+    """Descripción de cada imagen del carrusel (accesibilidad y para que Instagram entienda de qué va)."""
+    limpio = lambda s: re.sub(r"\s+", " ", str(s or "").replace("**", "")).strip()
+    out = []
+    for s in spec.get("slides", []):
+        partes = [limpio(s.get("ceja")), limpio(s.get("titulo")), limpio(s.get("cifra")), limpio(s.get("sub")),
+                  limpio(s.get("texto")), "; ".join(limpio(p) for p in s.get("puntos", []))]
+        if s.get("tipo") == "cta":
+            partes.append("Busca las ayudas de tu zona en obrayuda.es")
+        texto = ". ".join(x for x in partes if x)
+        out.append(("Imagen de Obrayuda con el texto: " + texto)[:990])
+    return out
+
+
+def crear_hijo(token, ig, url, alt):
+    try:
+        return graph("POST", f"{ig}/media", token, image_url=url, is_carousel_item="true", alt_text=alt)["id"]
+    except RuntimeError as ex:  # si la API no acepta el texto alternativo, sin él
+        print("Sin texto alternativo:", str(ex)[:150])
+        return graph("POST", f"{ig}/media", token, image_url=url, is_carousel_item="true")["id"]
+
+
+def publicar_instagram(token, ig, urls, texto, alts=None):
+    alts = alts or [""] * len(urls)
+    hijos = [crear_hijo(token, ig, u, a) if a else graph("POST", f"{ig}/media", token, image_url=u, is_carousel_item="true")["id"]
+             for u, a in zip(urls, alts)]
     contenedor = graph("POST", f"{ig}/media", token, media_type="CAROUSEL", children=",".join(hijos),
                        caption=texto)["id"]
     for _ in range(30):
@@ -330,9 +354,18 @@ def esperar_contenedor(token, contenedor, intentos=60, pausa=10):
     raise RuntimeError("Instagram tarda demasiado en procesar el vídeo")
 
 
-def publicar_reel_instagram(token, ig, video, texto):
-    datos = graph("POST", f"{ig}/media", token, media_type="REELS", upload_type="resumable",
-                  caption=texto, share_to_feed="true", thumb_offset="300")
+def publicar_reel_instagram(token, ig, video, texto, prueba=False):
+    base = dict(media_type="REELS", upload_type="resumable", caption=texto, share_to_feed="true", thumb_offset="300")
+    datos = None
+    if prueba:
+        # Reel de prueba: Instagram lo enseña primero solo a quien no te sigue y, si funciona, lo pasa al perfil solo
+        try:
+            datos = graph("POST", f"{ig}/media", token, **base, trial_params=json.dumps({"graduation_strategy": "SS_PERFORMANCE"}))
+            print("Reel de prueba (primero a quien no sigue la cuenta)")
+        except RuntimeError as ex:
+            print("No se pudo hacer como reel de prueba, se publica normal:", str(ex)[:150])
+    if datos is None:
+        datos = graph("POST", f"{ig}/media", token, **base)
     cuerpo = video.read_bytes()
     req = urllib.request.Request(datos["uri"], data=cuerpo, method="POST", headers={
         "Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(cuerpo))})
@@ -362,8 +395,14 @@ def publicar_video_facebook(token, pagina, video, texto):
         raise RuntimeError(f"vídeo de Facebook: {ex.code} {ex.read().decode('utf-8', 'replace')[:300]}") from None
 
 
-def publicar_facebook(token, pagina, urls, texto):
-    fotos = [graph("POST", f"{pagina}/photos", token, url=u, published="false")["id"] for u in urls]
+def publicar_facebook(token, pagina, urls, texto, alts=None):
+    alts = alts or [""] * len(urls)
+    fotos = []
+    for u, a in zip(urls, alts):
+        try:
+            fotos.append(graph("POST", f"{pagina}/photos", token, url=u, published="false", **({"alt_text_custom": a} if a else {}))["id"])
+        except RuntimeError:
+            fotos.append(graph("POST", f"{pagina}/photos", token, url=u, published="false")["id"])
     datos = {f"attached_media[{i}]": json.dumps({"media_fbid": f}) for i, f in enumerate(fotos)}
     return graph("POST", f"{pagina}/feed", token, message=texto, **datos)["id"]
 
@@ -394,8 +433,14 @@ def publicar(carpeta):
     errores = []
     if ig:
         try:
-            entrada["instagram"] = (publicar_reel_instagram(token, ig, video, spec["texto"]) if es_reel
-                                    else publicar_instagram(token, ig, urls, spec["texto"]))
+            if es_reel:
+                # Reels de prueba en uno de cada dos reels, para que el perfil siga mostrando reels normales
+                n = len([p for p in leer_registro()["publicadas"] if p.get("formato") == "reel" and p.get("instagram")])
+                prueba = os.environ.get("REELS_PRUEBA", "alternos") == "todos" or (os.environ.get("REELS_PRUEBA", "alternos") == "alternos" and n % 2 == 1)
+                entrada["instagram"] = publicar_reel_instagram(token, ig, video, spec["texto"], prueba)
+                entrada["prueba"] = prueba
+            else:
+                entrada["instagram"] = publicar_instagram(token, ig, urls, spec["texto"], textos_alternativos(spec))
             print("Publicado en Instagram:", entrada["instagram"])
         except RuntimeError as ex:
             errores.append(f"Instagram: {ex}")
@@ -403,7 +448,7 @@ def publicar(carpeta):
         errores.append("Instagram: la página no tiene una cuenta de Instagram vinculada")
     try:
         entrada["facebook"] = (publicar_video_facebook(token, pagina, video, spec["texto"]) if es_reel
-                               else publicar_facebook(token, pagina, urls, spec["texto"]))
+                               else publicar_facebook(token, pagina, urls, spec["texto"], textos_alternativos(spec)))
         print("Publicado en Facebook:", entrada["facebook"])
     except RuntimeError as ex:
         errores.append(f"Facebook: {ex}")
