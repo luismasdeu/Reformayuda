@@ -1,4 +1,264 @@
 {
- "propuestas": [],
+ "propuestas": [
+  {
+   "id": "2026-11-29-r-sabias-que-ayuda-ventanas",
+   "formato": "reel",
+   "nombre": "sabias-que-ayuda-ventanas",
+   "estado": "pendiente",
+   "fecha": "2026-11-29",
+   "origen": "vidIQ semanal",
+   "contenido": {
+    "voz": "es-ES-XimenaNeural",
+    "estilo": "lista",
+    "escenas": [
+     {
+      "tipo": "pregunta",
+      "texto": "¿Sabías qué ayuda pedir para cambiar las **ventanas**?",
+      "voz": "¿Sabías qué ayuda pedir para cambiar las ventanas de casa?"
+     },
+     {
+      "tipo": "golpe",
+      "texto": "Hay **3 vías** y casi nadie las mira todas",
+      "voz": "Hay tres vías, y casi nadie las mira todas."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "🧾",
+      "texto": "La **deducción del IRPF** por eficiencia energética",
+      "voz": "Tres. La deducción del IRPF por eficiencia energética, si la obra mejora el certificado.",
+      "n": 3
+     },
+     {
+      "tipo": "punto",
+      "emoji": "🏛️",
+      "texto": "Las ayudas de **tu comunidad** cuando hay convocatoria",
+      "voz": "Dos. Las ayudas de tu comunidad autónoma, cuando hay convocatoria abierta.",
+      "n": 2
+     },
+     {
+      "tipo": "punto",
+      "emoji": "📝",
+      "texto": "La **bonificación del ICIO** de tu ayuntamiento",
+      "voz": "Y uno. La bonificación del ICIO de tu ayuntamiento, al pedir la licencia.",
+      "n": 1
+     },
+     {
+      "tipo": "cta",
+      "texto": "Comenta **VENTANAS** y te digo las de tu zona",
+      "voz": "Comenta ventanas, y te digo las de tu zona.",
+      "palabra": "VENTANAS"
+     }
+    ],
+    "texto": "¿Sabías qué ayuda pedir para cambiar las ventanas? 🪟\n\n• Deducción del IRPF por eficiencia energética (con certificado antes y después)\n• Ayudas de tu comunidad autónoma cuando hay convocatoria\n• Bonificación del ICIO de tu ayuntamiento\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta VENTANAS y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#ventanas #deduccionirpf #ayudasvivienda #eficienciaenergetica #reformas"
+   }
+  },
+  {
+   "id": "2026-11-29-r-calefaccion-y-sigue-fria",
+   "formato": "reel",
+   "nombre": "calefaccion-y-sigue-fria",
+   "estado": "pendiente",
+   "fecha": "2026-11-29",
+   "origen": "vidIQ semanal",
+   "contenido": {
+    "voz": "es-ES-XimenaNeural",
+    "estilo": "subtitulos",
+    "escenas": [
+     {
+      "tipo": "pregunta",
+      "texto": "¿Pones la calefacción y tu casa **sigue fría**?",
+      "voz": "¿Pones la calefacción, y tu casa sigue fría?"
+     },
+     {
+      "tipo": "golpe",
+      "texto": "Es muy probable que **se te escape el calor**",
+      "voz": "Es muy probable que se te escape el calor."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "🏠",
+      "texto": "Por las **ventanas**, el tejado o las paredes sin aislar",
+      "voz": "Por las ventanas, por el tejado, o por paredes sin aislar."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "🌡️",
+      "texto": "Aislar suele ahorrar más que **subir el termostato**",
+      "voz": "Aislar suele ahorrar más que subir el termostato."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "💶",
+      "texto": "Y esas obras pueden tener **deducción en la renta**",
+      "voz": "Y esas obras pueden tener deducción en la renta, si mejoran el certificado energético."
+     },
+     {
+      "tipo": "cta",
+      "texto": "Comenta **AISLAR** y te digo qué ayudas hay en tu zona",
+      "voz": "Comenta aislar, y te digo qué ayudas hay en tu zona.",
+      "palabra": "AISLAR"
+     }
+    ],
+    "texto": "¿Pones la calefacción y tu casa sigue fría? 🥶\n\n• El calor se escapa por ventanas, tejado o paredes sin aislar\n• Aislar suele ahorrar más que subir el termostato\n• Esas obras pueden tener deducción del IRPF si mejoran el certificado energético\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta AISLAR y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#aislamiento #calefaccion #ahorroenergetico #ayudasvivienda #reformas"
+   }
+  },
+  {
+   "id": "2026-11-29-r-viviendas-vacias-pueblo",
+   "formato": "reel",
+   "nombre": "viviendas-vacias-pueblo",
+   "estado": "pendiente",
+   "fecha": "2026-11-29",
+   "origen": "vidIQ semanal",
+   "contenido": {
+    "voz": "es-ES-XimenaNeural",
+    "estilo": "noticia",
+    "escenas": [
+     {
+      "tipo": "pregunta",
+      "texto": "¿Tienes una casa en el pueblo **cerrada**?",
+      "voz": "¿Tienes una casa en el pueblo cerrada y sin arreglar?",
+      "banner": "📊 DATO"
+     },
+     {
+      "tipo": "golpe",
+      "texto": "No eres el único: hay **millones** en España",
+      "voz": "No eres el único. En España hay millones de viviendas vacías."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "📊",
+      "texto": "Más de **3 millones** de viviendas vacías, según el censo del INE",
+      "voz": "Según el último censo del INE, hay más de tres millones de viviendas vacías."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "🛠️",
+      "texto": "Algunas comunidades ayudan a **rehabilitarlas**",
+      "voz": "Algunas comunidades y ayuntamientos tienen ayudas para rehabilitarlas."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "🔑",
+      "texto": "Sobre todo si vas a **vivir en ella** o alquilarla",
+      "voz": "Sobre todo si vas a vivir en ella, o a ponerla en alquiler."
+     },
+     {
+      "tipo": "cta",
+      "texto": "Comenta **PUEBLO** y te digo si hay ayudas en tu zona",
+      "voz": "Comenta pueblo, y te digo si hay ayudas en tu zona.",
+      "palabra": "PUEBLO"
+     }
+    ],
+    "texto": "¿Tienes una casa en el pueblo cerrada? 🏚️\n\n• En España hay más de 3 millones de viviendas vacías (Censo INE 2021)\n• Algunas comunidades y ayuntamientos ayudan a rehabilitarlas\n• Suelen pedir que sea vivienda habitual o que se ponga en alquiler\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta PUEBLO y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#casadepueblo #rehabilitacion #viviendavacia #ayudasvivienda #mundorural"
+   }
+  },
+  {
+   "id": "2026-11-29-r-presupuesto-bien-hecho",
+   "formato": "reel",
+   "nombre": "presupuesto-bien-hecho",
+   "estado": "pendiente",
+   "fecha": "2026-11-29",
+   "origen": "vidIQ semanal",
+   "contenido": {
+    "voz": "es-ES-XimenaNeural",
+    "estilo": "error",
+    "escenas": [
+     {
+      "tipo": "pregunta",
+      "texto": "¿Crees que tu **presupuesto de obra** está bien hecho?",
+      "voz": "¿Crees que tu presupuesto de obra está bien hecho?"
+     },
+     {
+      "tipo": "golpe",
+      "texto": "Si no está desglosado, **puede costarte la ayuda**",
+      "voz": "Si no está desglosado, puede costarte la ayuda."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "",
+      "texto": "«**Todo incluido**» en una sola línea",
+      "voz": "Así no: todo incluido, en una sola línea.",
+      "marca": "mal"
+     },
+     {
+      "tipo": "punto",
+      "emoji": "",
+      "texto": "Partidas separadas: **material, mano de obra e IVA**",
+      "voz": "Así sí: partidas separadas, con material, mano de obra e IVA.",
+      "marca": "bien"
+     },
+     {
+      "tipo": "punto",
+      "emoji": "",
+      "texto": "Sin tu **nombre** ni fecha",
+      "voz": "Así no: sin tu nombre, ni fecha.",
+      "marca": "mal"
+     },
+     {
+      "tipo": "punto",
+      "emoji": "",
+      "texto": "A tu nombre y **con fecha**",
+      "voz": "Así sí: a tu nombre y con fecha. Igual que las facturas.",
+      "marca": "bien"
+     },
+     {
+      "tipo": "cta",
+      "texto": "Comenta **AYUDA** y te digo cuáles hay en tu zona",
+      "voz": "Comenta ayuda, y te digo cuáles hay en tu zona.",
+      "palabra": "AYUDA"
+     }
+    ],
+    "texto": "¿Crees que tu presupuesto de obra está bien hecho? 📋\n\n• Así no: «todo incluido» en una línea\n• Así sí: partidas separadas (material, mano de obra, IVA)\n• Así sí: a tu nombre y con fecha, igual que las facturas\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta AYUDA y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#presupuesto #reformas #subvenciones #ayudasvivienda #consejos"
+   }
+  },
+  {
+   "id": "2026-11-29-r-este-papel-ahorra",
+   "formato": "reel",
+   "nombre": "este-papel-ahorra",
+   "estado": "pendiente",
+   "fecha": "2026-11-29",
+   "origen": "vidIQ semanal",
+   "contenido": {
+    "voz": "es-ES-XimenaNeural",
+    "estilo": "subtitulos",
+    "escenas": [
+     {
+      "tipo": "pregunta",
+      "texto": "¿Vas a hacer obra para **ahorrar energía**?",
+      "voz": "¿Vas a hacer obra en casa para ahorrar energía?"
+     },
+     {
+      "tipo": "golpe",
+      "texto": "Este papel decide si **Hacienda te devuelve dinero**",
+      "voz": "Este papel decide si Hacienda te devuelve dinero."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "📄",
+      "texto": "El **certificado energético** de antes de la obra",
+      "voz": "Es el certificado energético. Y tiene que ser de antes de empezar."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "📈",
+      "texto": "Y otro **después**, para demostrar la mejora",
+      "voz": "Luego necesitas otro después, para demostrar que la casa mejora."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "🚫",
+      "texto": "Sin los dos, **no hay deducción** en la renta",
+      "voz": "Sin los dos, no hay deducción en la renta."
+     },
+     {
+      "tipo": "cta",
+      "texto": "Comenta **AYUDA** y te digo qué más hay en tu zona",
+      "voz": "Comenta ayuda, y te digo qué más hay en tu zona.",
+      "palabra": "AYUDA"
+     }
+    ],
+    "texto": "Este papel decide si Hacienda te devuelve dinero por tu obra 📄\n\n• El certificado energético de antes de la obra\n• Otro certificado después, para demostrar la mejora\n• Sin los dos no hay deducción del IRPF por eficiencia energética\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta AYUDA y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#certificadoenergetico #deduccionirpf #ahorroenergetico #ayudasvivienda #reformas"
+   }
+  }
+ ],
  "descartadas": 11
 }
