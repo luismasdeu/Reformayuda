@@ -23,6 +23,16 @@
    "tipo": "consejo",
    "instagram": "18084771347341968",
    "facebook": "1378134662059664_122101018071563035"
+  },
+  {
+   "fecha": "2026-11-29",
+   "formato": "reel",
+   "nombre": "bdns-935567",
+   "tipo": "ayuda",
+   "ayuda": "bdns-935567",
+   "instagram": "18101609042435417",
+   "prueba": true,
+   "facebook": "2592164007947864"
   }
  ],
  "borradas_por_error": [
