@@ -1,6 +1,6 @@
 {
  "_leeme": "Ayudas detectadas automáticamente en los boletines. Revísalas: pon \"estado\": \"aprobada\" o \"descartada\". Mira README.md.",
- "ultima_busqueda": "2026-11-28T14:15",
+ "ultima_busqueda": "2026-11-29T05:30",
  "candidatas": [
   {
    "id": "bdns-938584",
@@ -495,11 +495,11 @@
    "imp": "Consulta la convocatoria",
    "abre": "2026-11-25",
    "cierra": null,
-   "plazo": "Según la BDNS, el plazo empieza el día siguiente a la publicación en el BOP y dura 20 días hábiles. No he visto esa publicación, así que no se conoce la fecha exacta.",
+   "plazo": "20 días hábiles desde el día siguiente a la publicación de la convocatoria en el BOP de Las Palmas. Esa publicación aún no consta.",
    "irpf": false,
    "fuente": "BDNS nº 944688",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/944688",
-   "resumen": "El Ayuntamiento de Valsequillo de Gran Canaria convoca ayudas para rehabilitar viviendas de titularidad privada en el municipio. Se concede por concurrencia competitiva. El presupuesto total es de 154.421,02 €. No he podido leer las bases, así que faltan la cuantía por vivienda y los requisitos.",
+   "resumen": "El Ayuntamiento de Valsequillo convoca ayudas para rehabilitar viviendas de propiedad privada en el municipio. Forman parte del Programa para Combatir la Despoblación en el Medio Rural. El presupuesto total es de 154.421,02 €. No hemos podido leer las bases, así que faltan importes, requisitos y trámites.",
    "req": [
     "Consulta los requisitos en la convocatoria oficial"
    ],
@@ -518,21 +518,23 @@
     "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "ia": {
-     "fecha": "2026-11-26",
-     "documento": "no se pudo descargar (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>)",
+     "fecha": "2026-11-29",
+     "documento": "no se pudo descargar (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>) (extracto; bases en Bases en el portal de transparencia de la sede electrónica del Ayuntamiento de Valsequillo; convocatoria pendiente de publicar en el BOP de Las Palmas.)",
      "recomendacion": "publicar",
-     "motivo": "Paga obras de rehabilitación de viviendas privadas en Valsequillo, dentro del Programa para Combatir la Despoblación en el Medio Rural, pero no he podido leer las bases de esta convocatoria."
+     "motivo": "Subvención abierta a particulares para rehabilitar viviendas privadas en Valsequillo de Gran Canaria."
     },
     "confirmar": [
-     "No se han podido leer las bases ni el decreto de convocatoria. Hay que comprobar el importe por vivienda, el porcentaje y el máximo.",
-     "Hay que comprobar los requisitos, los documentos y la fecha de publicación en el BOP, de la que dependen la apertura y el cierre del plazo.",
-     "Las únicas fuentes que encontré fueron prensa y webs sobre convocatorias anteriores (2024), que no he usado."
+     "No se han podido leer las bases ni el decreto de convocatoria: faltan importe por vivienda, porcentaje, requisitos y documentos.",
+     "Comprueba la fecha de publicación en el BOP de Las Palmas, de la que depende el plazo de 20 días hábiles.",
+     "Comprueba si hay límites de edad, de ingresos o de personas en la vivienda.",
+     "La búsqueda solo ha dado prensa local. No se ha usado ningún dato de ella."
     ],
     "espera": {
      "desde": "2026-11-26",
-     "intentos": 1,
-     "proxima": "2026-11-29"
-    }
+     "intentos": 2,
+     "proxima": "2026-12-04"
+    },
+    "referencia_bases": "Bases en el portal de transparencia de la sede electrónica del Ayuntamiento de Valsequillo; convocatoria pendiente de publicar en el BOP de Las Palmas."
    },
    "prov": "Las Palmas",
    "muni": "Valsequillo De Gran Canaria",
