@@ -1,16 +1,9 @@
 {
- "fecha": "2026-11-29T05:30",
+ "fecha": "2026-11-29T14:17",
  "modelo": "claude-sonnet-5-5",
- "procesadas": [
-  {
-   "id": "bdns-944688",
-   "documento": "no se pudo descargar (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>) (extracto; bases en Bases en el portal de transparencia de la sede electrónica del Ayuntamiento de Valsequillo; convocatoria pendiente de publicar en el BOP de Las Palmas.)",
-   "coste_usd": 0.3148,
-   "recomendacion": "publicar"
-  }
- ],
+ "procesadas": [],
  "errores": [],
- "coste_usd": 0.315,
+ "coste_usd": 0.0,
  "pendientes_por_tope": 0,
  "gasto_mes_usd": 19.291,
  "limite_mes_usd": 20.0
