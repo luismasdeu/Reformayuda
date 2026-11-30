@@ -1,6 +1,6 @@
 {
  "_leeme": "Ayudas detectadas automáticamente en los boletines. Revísalas: pon \"estado\": \"aprobada\" o \"descartada\". Mira README.md.",
- "ultima_busqueda": "2026-11-29T14:17",
+ "ultima_busqueda": "2026-11-30T05:18",
  "candidatas": [
   {
    "id": "bdns-938584",
@@ -82,29 +82,29 @@
    "imp": "Importe pendiente de publicar en las bases oficiales",
    "abre": "2026-11-04",
    "cierra": null,
-   "plazo": "Según la BDNS, empieza el día siguiente a publicarse la convocatoria en el BOP de Las Palmas y dura 2 meses desde esa publicación. No he visto la publicación ni su fecha.",
+   "plazo": "Según la BDNS, empieza el día siguiente a la publicación de la convocatoria en el BOP de Las Palmas. Termina 2 meses después de esa publicación. No hemos visto esa publicación, así que no sabemos las fechas exactas.",
    "irpf": false,
    "fuente": "BDNS nº 939709",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/939709",
-   "resumen": "El Ayuntamiento de San Bartolomé da subvenciones a particulares para rehabilitar su vivienda. La financia el Gobierno de Canarias a través del Instituto Canario de la Vivienda. El presupuesto total es de 323.793,18 €. No he podido leer las bases ni la convocatoria, así que faltan los detalles.",
+   "resumen": "El Ayuntamiento de San Bartolomé convoca ayudas para rehabilitar viviendas privadas del municipio. Las pueden pedir personas físicas que no tienen actividad económica. Hay 323.793,18 € en total y se reparten por concurrencia competitiva, es decir, se comparan las solicitudes entre sí. No hemos podido leer las bases oficiales de esta convocatoria, así que faltan los detalles.",
    "req": [
     "Ser persona física sin actividad económica.",
-    "Tener una vivienda en el municipio de San Bartolomé (Lanzarote).",
-    "Los demás requisitos, como ingresos o antigüedad de la vivienda, constan en las bases, que no he podido leer."
+    "La vivienda debe estar en el municipio de San Bartolomé.",
+    "Los demás requisitos (propiedad, empadronamiento, antigüedad de la vivienda) hay que comprobarlos en las bases."
    ],
    "docs": [
-    "Solicitud (Anexo I).",
-    "Declaración responsable (Anexo 2).",
-    "Memoria explicativa de la intervención (Anexo 3).",
-    "Alta o modificación de datos de terceros (Anexo 4).",
-    "Autorización para consultar ingresos (Anexo 5)."
+    "Anexo 1: solicitud.",
+    "Anexo 2: declaración responsable.",
+    "Anexo 3: memoria explicativa de la obra.",
+    "Anexo 4: alta o modificación de datos de terceros.",
+    "Anexo 5: autorización para consultar ingresos."
    ],
    "pasos": [
-    "Espera a que se publique la convocatoria en el BOP de Las Palmas y comprueba la fecha.",
-    "Rellena la solicitud y los anexos.",
-    "Preséntalos en la sede electrónica del Ayuntamiento dentro del plazo.",
-    "Si te la conceden, acepta la subvención (Anexo 6).",
-    "Haz la obra y justifícala con la cuenta justificativa (Anexo 7)."
+    "Espera a que se publique la convocatoria en el BOP de Las Palmas y mira la fecha exacta del plazo.",
+    "Rellena los anexos 1 a 5 que ofrece el Ayuntamiento.",
+    "Presenta la solicitud en la sede electrónica del Ayuntamiento de San Bartolomé.",
+    "Si te la conceden, firma el anexo 6 de aceptación.",
+    "Haz la obra y justifica el gasto con la cuenta justificativa (anexo 7)."
    ],
    "_revisar": {
     "presupuesto_total": 323793.18,
@@ -113,23 +113,22 @@
     "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "bases_no_corresponden": true,
-    "referencia_bases": "Bases reguladoras de las subvenciones para rehabilitación de viviendas privadas en San Bartolomé 2024-25, publicadas en el BOP de Las Palmas (número y fecha sin confirmar).",
+    "referencia_bases": "Bases reguladoras de las subvenciones para el fomento de la rehabilitación de viviendas privadas en San Bartolomé, ejercicios 2024-25, publicadas en el BOP de Las Palmas (nº y fecha sin confirmar).",
     "ia": {
-     "fecha": "2026-11-20",
-     "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (extracto; bases en Bases reguladoras de las subvenciones para rehabilitación de viviendas privadas en San Bartolomé 2024-25, publicadas en el BOP de Las Palmas (número y fecha sin confirmar).)",
+     "fecha": "2026-11-30",
+     "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (extracto; bases en Bases reguladoras de las subvenciones para el fomento de la rehabilitación de viviendas privadas en San Bartolomé, ejercicios 2024-25, publicadas en el BOP de Las Palmas (nº y fecha sin confirmar).)",
      "recomendacion": "publicar",
-     "motivo": "Son subvenciones del Ayuntamiento de San Bartolomé para rehabilitar viviendas privadas, dirigidas a personas físicas."
+     "motivo": "Subvenciona la rehabilitación de viviendas privadas de particulares en San Bartolomé (Lanzarote)."
     },
     "confirmar": [
-     "No he podido leer las bases ni la convocatoria oficial. Faltan el importe por vivienda, el porcentaje, los requisitos y las obras subvencionables.",
-     "Hay que confirmar en el BOP de Las Palmas la fecha de publicación de la convocatoria, que marca la apertura y el cierre (2 meses).",
-     "Una noticia de prensa (no oficial) da cifras de importe y fechas. No las he usado y hay que contrastarlas con las bases.",
-     "Faltan el número y la fecha del BOP de las bases 2024-25."
+     "No hemos podido leer las bases ni el anuncio de 2026. Comprueba el importe máximo por vivienda, el porcentaje de ayuda y qué obras se pagan.",
+     "Comprueba los requisitos (empadronamiento, propiedad, antigüedad de la vivienda, ingresos) y la fecha de publicación en el BOP.",
+     "El importe por vivienda que aparece en prensa no es oficial y no se ha usado."
     ],
     "espera": {
      "desde": "2026-11-05",
-     "intentos": 4,
-     "proxima": "2026-11-30"
+     "intentos": 5,
+     "proxima": "2026-12-14"
     },
     "datos_no_oficiales": true
    },

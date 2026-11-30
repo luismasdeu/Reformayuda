@@ -1,10 +1,17 @@
 {
- "fecha": "2026-11-29T14:17",
+ "fecha": "2026-11-30T05:18",
  "modelo": "claude-sonnet-5-5",
- "procesadas": [],
+ "procesadas": [
+  {
+   "id": "bdns-939709",
+   "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (extracto; bases en Bases reguladoras de las subvenciones para el fomento de la rehabilitación de viviendas privadas en San Bartolomé, ejercicios 2024-25, publicadas en el BOP de Las Palmas (nº y fecha sin confirmar).)",
+   "coste_usd": 0.559,
+   "recomendacion": "publicar"
+  }
+ ],
  "errores": [],
- "coste_usd": 0.0,
- "pendientes_por_tope": 0,
- "gasto_mes_usd": 19.291,
+ "coste_usd": 0.559,
+ "pendientes_por_tope": 3,
+ "gasto_mes_usd": 19.85,
  "limite_mes_usd": 20.0
 }
