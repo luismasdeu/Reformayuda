@@ -80,7 +80,9 @@
   "bdns-944969",
   "bdns-945201",
   "bdns-945307",
-  "bdns-945392"
+  "bdns-945392",
+  "bdns-945694",
+  "bdns-945856"
  ],
  "ia": [
   {
@@ -2433,6 +2435,109 @@
     "confirmar": []
    },
    "prov": "Barcelona"
+  },
+  {
+   "id": "bdns-945856",
+   "estado": "descartada",
+   "title": "Convocatoria para la concesión de subvenciones destinadas a actuaciones de Conservación, Consolidación, Rehabilitación o Restauración en Edificios del Patrimoni",
+   "org": "SEVILLA · GERENCIA DE URBANISMO",
+   "scope": "municipal",
+   "ccaa": "Andalucía",
+   "tipo": [
+    "rehabilitacion"
+   ],
+   "dest": [
+    "edificio"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-12-01",
+   "cierra": null,
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 945856",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/945856",
+   "resumen": "Convocatoria para la concesión de subvenciones destinadas a actuaciones de Conservación, Consolidación, Rehabilitación o Restauración en Edificios del Patrimonio Histórico de la Ciudad de Sevilla, en régimen de concurrencia competitiva.",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 1204315.66,
+    "bases_reguladoras": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1781132550390-final-42640bf1.pdf",
+    "abierta_segun_bdns": true,
+    "beneficiarios": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "ia": {
+     "fecha": "2026-12-01",
+     "documento": "PDF de 28 páginas (texto)",
+     "recomendacion": "descartar",
+     "motivo": "Subvenciona obras en edificios singulares del patrimonio histórico (BIC o protección A/B) y solo pueden pedirla entidades sin ánimo de lucro propietarias; no es una ayuda abierta a particulares ni a comunidades de propietarios de viviendas."
+    },
+    "confirmar": [
+     "El documento son las bases, no la convocatoria: faltan plazo de solicitud, importe máximo y créditos.",
+     "Comprobar la fecha de apertura y cierre en el extracto de la convocatoria.",
+     "No se indica la sede electrónica concreta del trámite."
+    ]
+   },
+   "prov": "Sevilla"
+  },
+  {
+   "id": "bdns-945694",
+   "estado": "descartada",
+   "title": "SUBVENCIÓN DE CONCESIÓN DIRECTA AL AYTO. ABANILLA PARA ADECUACIONES DE ACCESIBILIDAD Y ACONDICIONAMIENTO DEL YACIMIENTO PALEONTOLÓGICO DE QUIBAS, FASE II",
+   "org": "REGIÓN DE MURCIA · CONSEJERÍA DE TURISMO, CULTURA Y DEPORTES",
+   "scope": "autonomica",
+   "ccaa": "Región de Murcia",
+   "tipo": [
+    "accesibilidad"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-12-01",
+   "cierra": null,
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 945694",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/945694",
+   "resumen": "SUBVENCIÓN DE CONCESIÓN DIRECTA AL AYTO. ABANILLA PARA ADECUACIONES DE ACCESIBILIDAD Y ACONDICIONAMIENTO DEL YACIMIENTO PALEONTOLÓGICO DE QUIBAS, FASE II",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 25000,
+    "bases_reguladoras": "https://www.borm.es/services/anuncio/ano/2026/numero/5946/pdf?id=846628",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "ia": {
+     "fecha": "2026-12-01",
+     "documento": "PDF de 8 páginas (texto)",
+     "recomendacion": "descartar",
+     "motivo": "Es una subvención de concesión directa a un ayuntamiento concreto para adecuar un yacimiento paleontológico, no una vivienda ni un edificio de viviendas, y no está abierta al público."
+    },
+    "confirmar": [
+     "No es una ayuda abierta a particulares: el único beneficiario es el Ayuntamiento de Abanilla."
+    ]
+   }
   }
  ]
 }
