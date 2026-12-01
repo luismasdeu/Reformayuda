@@ -1,6 +1,6 @@
 {
  "_leeme": "Ayudas detectadas automáticamente en los boletines. Revísalas: pon \"estado\": \"aprobada\" o \"descartada\". Mira README.md.",
- "ultima_busqueda": "2026-11-30T16:57",
+ "ultima_busqueda": "2026-12-01T05:23",
  "candidatas": [
   {
    "id": "bdns-938584",
@@ -153,11 +153,11 @@
    "imp": "Un porcentaje del presupuesto protegible según tus ingresos (en 2023, el 50 % si ingresas menos de 21.000 € al año). Máximo por vivienda sin confirmar.",
    "abre": "2026-11-04",
    "cierra": null,
-   "plazo": "Tres meses desde la publicación de la convocatoria en el BOB. No he visto esa publicación, así que no se sabe la fecha exacta de apertura ni de cierre.",
+   "plazo": "Según la BDNS, el plazo es de tres meses desde la publicación de la convocatoria en el Boletín Oficial de Bizkaia (BOB). No hemos visto esa publicación ni su fecha.",
    "irpf": false,
    "fuente": "BDNS nº 939915",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/939915",
-   "resumen": "El Ayuntamiento de Barakaldo da subvenciones a comunidades de propietarios para rehabilitar edificios de viviendas. La convocatoria 2026 tiene un presupuesto total de 227.652 €. El plazo es de tres meses desde que se publique la convocatoria en el Boletín Oficial de Bizkaia (BOB). No he podido leer las bases, así que faltan el importe por vivienda, los requisitos y los documentos.",
+   "resumen": "El Ayuntamiento de Barakaldo convoca para 2026 subvenciones para rehabilitar edificios de viviendas. El presupuesto total es de 227.652 €. No hemos podido leer las bases, así que faltan los importes por vivienda, los requisitos y los documentos. Consulta la sede electrónica del Ayuntamiento antes de pedirla.",
    "req": [
     "Ser persona física y haber promovido obras de rehabilitación en un edificio residencial de Barakaldo.",
     "Tus ingresos anuales determinan el porcentaje de ayuda (tramos según el salario mínimo).",
@@ -185,26 +185,26 @@
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "bases_no_corresponden": true,
     "ia": {
-     "fecha": "2026-11-20",
+     "fecha": "2026-12-01",
      "documento": "página web (no eran las bases de esta ayuda: buscada en internet)",
      "recomendacion": "publicar",
-     "motivo": "Subvenciona obras de rehabilitación en edificios de viviendas (comunidades de propietarios) de Barakaldo, pero no he podido leer las bases ni la convocatoria oficial."
+     "motivo": "Son subvenciones del Ayuntamiento de Barakaldo para rehabilitar edificios de viviendas, es decir, para obras en comunidades de propietarios."
     },
     "confirmar": [
-     "No se han podido leer las bases (el PDF del BOB de 2018 pide un captcha) ni el texto de la convocatoria 2026. Faltan importe o porcentaje máximo, requisitos, documentos y cómo se pide.",
-     "Hay que comprobar la fecha de publicación en el BOB para saber cuándo abre y cierra el plazo.",
-     "La BDNS dice que los beneficiarios son personas físicas sin actividad económica, pero el título habla de edificios. Hay que confirmar si pueden pedirla las comunidades de propietarios.",
-     "Solo he encontrado datos de la convocatoria 2025 en un blog, que no es fuente oficial, y no los he usado."
+     "No se han podido leer las bases ni la convocatoria. El PDF de las bases de 2018 en el BOB pide un código anti-robots y no se ha podido abrir.",
+     "Comprueba el importe por vivienda o el porcentaje de subvención, con su máximo, y qué obras se subvencionan.",
+     "Comprueba la fecha de publicación en el BOB, de la que depende el plazo de 3 meses, y los requisitos y documentos.",
+     "La URL de solicitud es la lista de trámites de la sede de Barakaldo. Busca en ella la ficha «Subvenciones a la rehabilitación de edificios 2026»."
     ],
     "espera": {
      "desde": "2026-11-05",
-     "intentos": 4,
-     "proxima": "2026-11-30"
+     "intentos": 5,
+     "proxima": "2026-12-15"
     }
    },
    "prov": "Bizkaia",
    "muni": "Barakaldo",
-   "sede": "https://www.barakaldo.eus/OficinaVirtualBarakaldo/tramites/acceso.do?id=919"
+   "sede": "https://www.barakaldo.eus/OficinaVirtualBarakaldo/tramites/tramitesDisponibles.do"
   },
   {
    "id": "bdns-942250",
@@ -363,25 +363,25 @@
    "imp": "No consta la cuantía por vivienda; el presupuesto total de la convocatoria es de 12.000 €",
    "abre": "2026-11-19",
    "cierra": null,
-   "plazo": "Empieza el día siguiente a publicarse el extracto en el BOP (aún sin publicar). Dura 10 días hábiles.",
+   "plazo": "Empieza el día siguiente a la publicación del extracto en el BOP de Granada y dura 10 días hábiles. Ese extracto aún no consta publicado.",
    "irpf": false,
    "fuente": "BDNS nº 943447",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/943447",
-   "resumen": "El Ayuntamiento de Peligros da ayudas para cambiar la bañera por un plato de ducha en viviendas del municipio. Son para personas mayores y personas con discapacidad. El presupuesto total es de 12.000 €. No he podido leer las bases, así que faltan importe por vivienda y requisitos.",
+   "resumen": "El Ayuntamiento de Peligros (Granada) convoca ayudas para cambiar la bañera por un plato de ducha en viviendas del municipio. Van dirigidas a personas mayores y a personas con discapacidad. El presupuesto total es de 12.000 €. No he podido leer las bases oficiales, así que faltan los detalles.",
    "req": [
-    "Vivir en una vivienda situada en Peligros.",
     "Ser persona mayor o persona con discapacidad.",
-    "Cumplir el resto de requisitos de las bases (por confirmar)."
+    "Vivir en una vivienda situada en Peligros.",
+    "Consulta en las bases el resto de requisitos (edad, grado de discapacidad, ingresos)."
    ],
    "docs": [
     "Solicitud en la sede electrónica del Ayuntamiento de Peligros.",
     "Documentación que piden las bases (por confirmar)."
    ],
    "pasos": [
-    "Espera a que se publique el extracto en el BOP.",
+    "Espera a que se publique el extracto en el BOP de Granada.",
     "Lee las bases en la sede electrónica del Ayuntamiento de Peligros.",
-    "Presenta la solicitud en los 10 días hábiles siguientes.",
-    "Justifica la obra cuando te lo pidan."
+    "Presenta la solicitud por la sede electrónica dentro de los 10 días hábiles.",
+    "Justifica la obra cuando las bases lo pidan."
    ],
    "_revisar": {
     "presupuesto_total": 12000,
@@ -390,22 +390,22 @@
     "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "bases_no_corresponden": true,
-    "referencia_bases": "Bases publicadas en la sede electrónica del Ayuntamiento de Peligros (https://peligros.sedelectronica.es/info.0). Extracto pendiente de publicar en el BOP.",
+    "referencia_bases": "Bases en la sede electrónica del Ayuntamiento de Peligros (https://peligros.sedelectronica.es/info.0); extracto pendiente de publicar en el BOP de Granada.",
     "ia": {
-     "fecha": "2026-11-25",
-     "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (extracto; bases en Bases publicadas en la sede electrónica del Ayuntamiento de Peligros (https://peligros.sedelectronica.es/info.0). Extracto pendiente de publicar en el BOP.)",
+     "fecha": "2026-12-01",
+     "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (extracto; bases en Bases en la sede electrónica del Ayuntamiento de Peligros (https://peligros.sedelectronica.es/info.0); extracto pendiente de publicar en el BOP de Granada.)",
      "recomendacion": "publicar",
-     "motivo": "Paga la obra de cambiar la bañera por un plato de ducha (accesibilidad) en viviendas de Peligros de personas mayores o con discapacidad."
+     "motivo": "Paga la sustitución de la bañera por un plato de ducha (obra de accesibilidad) en viviendas de Peligros para personas mayores o con discapacidad."
     },
     "confirmar": [
-     "No se han podido leer las bases: faltan importe por vivienda, requisitos, edad mínima, documentos y forma de justificar.",
-     "Comprobar la fecha de publicación del extracto en el BOP, de la que depende la apertura y el cierre del plazo.",
-     "Comprobar si la fecha de apertura 2026-11-19 de la ficha es solo la de recepción en la BDNS."
+     "No se han podido leer las bases: faltan importe por vivienda, porcentaje, requisitos y documentos.",
+     "Comprobar la edad mínima y el grado de discapacidad exigidos.",
+     "Comprobar la fecha de publicación del extracto en el BOP de Granada, que fija la apertura del plazo."
     ],
     "espera": {
      "desde": "2026-11-20",
-     "intentos": 2,
-     "proxima": "2026-11-30"
+     "intentos": 3,
+     "proxima": "2026-12-08"
     }
    },
    "muni": "Peligros",
@@ -557,21 +557,25 @@
    "imp": "No consta en las fuentes oficiales leídas (presupuesto total de la convocatoria: 25.000 €)",
    "abre": "2026-11-26",
    "cierra": null,
-   "plazo": "Según la BDNS, empieza el día siguiente a la publicación en el BOB y dura 15 días hábiles desde el día siguiente a esa publicación. No he visto la publicación en el BOB ni su fecha.",
+   "plazo": "Según la BDNS, empieza el día siguiente a la publicación en el BOB y dura 15 días hábiles desde ese día. No se ha visto la publicación en el BOB ni su fecha.",
    "irpf": false,
    "fuente": "BDNS nº 945088",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/945088",
-   "resumen": "El Ayuntamiento de Iurreta convoca ayudas para rehabilitar fachadas y cubiertas y para quitar barreras arquitectónicas en edificios de viviendas del municipio. El presupuesto total es de 25.000 €. No he podido leer las bases oficiales, así que faltan los importes por edificio y los requisitos.",
+   "resumen": "El Ayuntamiento de Iurreta convoca subvenciones para rehabilitar fachadas y cubiertas y quitar barreras arquitectónicas en edificios de viviendas del municipio. El presupuesto total es de 25.000 €. Las bases no se han podido leer, así que faltan los importes y los requisitos exactos.",
    "req": [
-    "Consulta los requisitos en la convocatoria oficial"
+    "Obras en edificios de uso residencial colectivo en el municipio de Iurreta.",
+    "Obras de rehabilitación de fachadas, cubiertas o supresión de barreras arquitectónicas.",
+    "Solicitante: persona física sin actividad económica (según la BDNS)."
    ],
    "docs": [
-    "Consulta la documentación en la convocatoria oficial"
+    "Solicitud según el Anexo II publicado en la BDNS.",
+    "El resto de documentos hay que comprobarlos en las bases."
    ],
    "pasos": [
-    "Lee la convocatoria oficial",
-    "Prepara la documentación",
-    "Presenta la solicitud en la sede del organismo"
+    "Consulta las bases en la web del Ayuntamiento de Iurreta.",
+    "Espera a que se publique el anuncio en el BOB y comprueba la fecha.",
+    "Presenta el Anexo II de solicitud en la sede electrónica del Ayuntamiento dentro del plazo.",
+    "Justifica la obra realizada cuando lo piden las bases."
    ],
    "_revisar": {
     "presupuesto_total": 25000,
@@ -579,23 +583,22 @@
     "abierta_segun_bdns": false,
     "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
-    "referencia_bases": "Decreto de Alcaldía 1045-26, de 9 de noviembre, y corrección de errores 1090-26, de 19 de noviembre. Se publica en el BOB (sin fecha ni número) y en https://www.iurreta.eus/es-ES/Ayuntamiento/Subvenciones/Paginas/Urbanismo.aspx",
+    "referencia_bases": "Decreto de Alcaldía 1045-26, de 9 de noviembre, y corrección de errores Decreto 1090-26, de 19 de noviembre. Texto en la web municipal: https://www.iurreta.eus/es-ES/Ayuntamiento/Subvenciones/Paginas/Urbanismo.aspx. Anuncio en el BOB (sin número ni fecha confirmados).",
     "ia": {
-     "fecha": "2026-11-27",
-     "documento": "no se pudo descargar (<urlopen error timed out>) (extracto; bases en Decreto de Alcaldía 1045-26, de 9 de noviembre, y corrección de errores 1090-26, de 19 de noviembre. Se publica en el BOB (sin fecha ni número) y en https://www.iurreta.eus/es-ES/Ayuntamiento/Subvenciones/Paginas/Urbanismo.aspx)",
+     "fecha": "2026-12-01",
+     "documento": "no se pudo descargar (<urlopen error timed out>) (extracto; bases en Decreto de Alcaldía 1045-26, de 9 de noviembre, y corrección de errores Decreto 1090-26, de 19 de noviembre. Texto en la web municipal: https://www.iurreta.eus/es-ES/Ayuntamiento/Subvenciones/Paginas/Urbanismo.aspx. Anuncio en el BOB (sin número ni fecha confirmados).)",
      "recomendacion": "publicar",
      "motivo": "Subvenciona obras de fachadas, cubiertas y supresión de barreras arquitectónicas en edificios de viviendas (uso residencial colectivo) de Iurreta."
     },
     "confirmar": [
-     "No se han podido leer las bases (Decreto 1045-26 y corrección de errores 1090-26): faltan el importe o porcentaje máximo por edificio, los requisitos y los documentos.",
-     "Comprobar la fecha de publicación en el BOB, de la que dependen la apertura y el cierre del plazo.",
-     "Comprobar la página concreta del trámite en la sede electrónica; solo consta la portada.",
-     "Solo encontré prensa sobre ediciones anteriores. No la he usado, porque no es fuente oficial."
+     "No se han podido leer las bases (Decretos 1045-26 y 1090-26): faltan importe por vivienda o porcentaje, requisitos y documentación.",
+     "Comprueba la fecha de publicación en el BOB, de la que depende la apertura y el cierre del plazo.",
+     "Una noticia de prensa de 2021 menciona edificios de más de 30 años en convocatorias anteriores. No es oficial y no se ha usado; verifícalo en las bases."
     ],
     "espera": {
      "desde": "2026-11-27",
-     "intentos": 1,
-     "proxima": "2026-11-30"
+     "intentos": 2,
+     "proxima": "2026-12-06"
     }
    },
    "prov": "Bizkaia",
@@ -619,26 +622,26 @@
    "imp": "No consta el importe por vivienda. Presupuesto total de la convocatoria: 6.000 €.",
    "abre": "2026-11-27",
    "cierra": null,
-   "plazo": "15 días hábiles desde el día siguiente a la publicación del extracto en el BOB. No he visto esa publicación, así que no se conoce la fecha exacta.",
+   "plazo": "Según la BDNS, empieza al día siguiente de la publicación en el BOB y dura 15 días hábiles. No se ha visto la publicación en el BOB, así que no se conocen las fechas exactas.",
    "irpf": false,
    "fuente": "BDNS nº 945337",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/945337",
-   "resumen": "El Ayuntamiento de Iurreta convoca para 2026 subvenciones para instalar y reformar pozos sépticos en viviendas del municipio. Pueden pedirlas personas físicas que no desarrollan actividad económica. El presupuesto total es de 6.000 €. Se concede por concurrencia competitiva. Las bases no se han podido leer, así que faltan importe por vivienda y requisitos.",
+   "resumen": "El Ayuntamiento de Iurreta convoca para 2026 subvenciones para instalar y reformar pozos sépticos en viviendas del municipio. Van dirigidas a personas físicas sin actividad económica. El presupuesto total es de 6.000 €. No se han podido consultar las bases, así que faltan importe por vivienda y requisitos.",
    "req": [
-    "Ser persona física que no desarrolla actividad económica.",
-    "Tener la vivienda en el término municipal de Iurreta.",
-    "Hacer la obra de instalar o reformar un pozo séptico.",
-    "Consulta en las bases el resto de requisitos."
+    "Ser persona física sin actividad económica.",
+    "Tener una vivienda en el término municipal de Iurreta.",
+    "Instalar o reformar un pozo séptico en esa vivienda.",
+    "Consulta las bases en la web del Ayuntamiento para ver el resto de requisitos."
    ],
    "docs": [
-    "Solicitud con el modelo oficial (Anexo II).",
-    "Consulta en las bases el resto de documentos."
+    "Solicitud (Anexo II) firmada.",
+    "Consulta en las bases la documentación que falta."
    ],
    "pasos": [
-    "Lee las bases en la web del Ayuntamiento de Iurreta (Subvenciones, Urbanismo).",
-    "Comprueba la fecha de publicación del extracto en el BOB.",
+    "Espera a que se publique el extracto en el BOB.",
+    "Lee las bases en la web del Ayuntamiento de Iurreta.",
     "Rellena el Anexo II de solicitud.",
-    "Preséntala en la sede electrónica del Ayuntamiento dentro del plazo.",
+    "Preséntalo en la sede electrónica del Ayuntamiento dentro de los 15 días hábiles.",
     "Justifica la obra cuando te lo pidan."
    ],
    "_revisar": {
@@ -647,22 +650,22 @@
     "abierta_segun_bdns": false,
     "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
-    "referencia_bases": "Bases reguladoras en la web del Ayuntamiento de Iurreta (apartado Subvenciones, Urbanismo): https://www.iurreta.eus/es-ES/Ayuntamiento/Subvenciones/Paginas/Urbanismo.aspx. El extracto se publica en el BOB.",
+    "referencia_bases": "Decretos 1044-26 y 1087-26 del Ayuntamiento de Iurreta; extracto pendiente de publicar en el BOB. Bases en https://www.iurreta.eus/es-ES/Ayuntamiento/Subvenciones/Paginas/Urbanismo.aspx",
     "ia": {
-     "fecha": "2026-11-28",
-     "documento": "no se pudo descargar (<urlopen error timed out>) (extracto; bases en Bases reguladoras en la web del Ayuntamiento de Iurreta (apartado Subvenciones, Urbanismo): https://www.iurreta.eus/es-ES/Ayuntamiento/Subvenciones/Paginas/Urbanismo.aspx. El extracto se publica en el BOB.)",
+     "fecha": "2026-12-01",
+     "documento": "no se pudo descargar (<urlopen error timed out>) (extracto; bases en Decretos 1044-26 y 1087-26 del Ayuntamiento de Iurreta; extracto pendiente de publicar en el BOB. Bases en https://www.iurreta.eus/es-ES/Ayuntamiento/Subvenciones/Paginas/Urbanismo.aspx)",
      "recomendacion": "publicar",
-     "motivo": "Subvenciona instalar y reformar pozos sépticos (obra de saneamiento) en viviendas de Iurreta, pero no he podido leer las bases."
+     "motivo": "Subvenciona obras de instalación y reforma de pozos sépticos en viviendas de Iurreta, abierta a particulares. Las bases no se han podido leer."
     },
     "confirmar": [
-     "Comprueba en las bases el importe o porcentaje por vivienda y su máximo.",
-     "Comprueba la fecha de publicación del extracto en el BOB y el plazo real.",
-     "Comprueba los requisitos, la documentación y si la ayuda cubre obra nueva y reforma."
+     "No se han leído las bases: faltan importe por vivienda, porcentaje, requisitos y documentación.",
+     "Comprobar la fecha de publicación en el BOB y el plazo real de solicitud.",
+     "El decreto 1044-26 tiene corrección de errores (decreto 1087-26): revisar qué cambia."
     ],
     "espera": {
      "desde": "2026-11-28",
-     "intentos": 1,
-     "proxima": "2026-12-01"
+     "intentos": 2,
+     "proxima": "2026-12-06"
     }
    },
    "prov": "Bizkaia",
