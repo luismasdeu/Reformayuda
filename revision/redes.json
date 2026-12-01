@@ -59,6 +59,16 @@
    "tipo": "consejo",
    "instagram": "18080274596583660",
    "facebook": "1378134662059664_122103042369563035"
+  },
+  {
+   "fecha": "2026-12-01",
+   "formato": "reel",
+   "nombre": "irpf-ee",
+   "tipo": "ayuda",
+   "ayuda": "irpf-ee",
+   "instagram": "18167661838501473",
+   "prueba": true,
+   "facebook": "1160216439721131"
   }
  ],
  "borradas_por_error": [
