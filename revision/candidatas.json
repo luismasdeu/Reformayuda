@@ -673,22 +673,5 @@
    "sede": "https://www.egoitza.iurreta.eus"
   }
  ],
- "boe": [
-  {
-   "id": "BOE-A-2026-24293",
-   "fecha": "2026-11-20",
-   "titulo": "Resolución de 18 de noviembre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 32/2026, de 3 de noviembre, de ayudas a las víctimas del accidente ferroviario de Urda (Toledo) y por el que se garantiza la accesibilidad equitativa a bienes y servicios en situaciones de emergencia.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24293",
-   "pdf": "https://www.boe.es/boe/dias/2026/11/20/pdfs/BOE-A-2026-24293.pdf",
-   "estado": "vista"
-  },
-  {
-   "id": "BOE-B-2026-39179",
-   "fecha": "2026-11-27",
-   "titulo": "Extracto de la Resolución de 25 de noviembre de 2026, de la Secretaría de Estado de Vivienda y Agenda Urbana, por la que se convocan las ayudas para las actividades que tengan por objeto la difusión, el fomento y la investigación de la arquitectura correspondientes al año 2026.",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39179",
-   "pdf": "https://www.boe.es/boe/dias/2026/11/27/pdfs/BOE-B-2026-39179.pdf",
-   "estado": "vista"
-  }
- ]
+ "boe": []
 }
