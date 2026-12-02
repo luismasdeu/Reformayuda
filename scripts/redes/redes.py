@@ -502,15 +502,19 @@ def comprobar():
         print("  FB:", p)
 
 
-def reiniciar():
+def reiniciar(solo=None):
     """Empezar de cero: borra de Facebook lo publicado y deja el calendario vacío.
+    Con «solo» quita únicamente las publicaciones con ese nombre (para rehacerlas).
     En Instagram se archiva a mano desde la app (el API no deja archivar)."""
     token = os.environ["META_PAGE_TOKEN"]
     yo = graph("GET", "me", token, fields="name")
     if "obrayuda" not in yo.get("name", "").lower():
         sys.exit(f"El token es de «{yo.get('name')}», no de Obrayuda. No borro nada.")
     reg = leer_registro()
-    for p in reg["publicadas"]:
+    quitar = [p for p in reg["publicadas"] if not solo or p.get("nombre") == solo]
+    if not quitar:
+        sys.exit(f"No hay nada publicado con el nombre {solo}")
+    for p in quitar:
         if p.get("facebook"):
             try:
                 graph("DELETE", p["facebook"], token)
@@ -518,16 +522,16 @@ def reiniciar():
                 p["facebook_borrado"] = True
             except RuntimeError as ex:
                 print("No se pudo borrar", p["facebook"], str(ex)[:200])
-        p["motivo"] = "reinicio del perfil (Instagram archivado a mano)"
-    reg.setdefault("archivadas", []).extend(reg["publicadas"])
-    reg["publicadas"] = []
+        p["motivo"] = "rehecho con una versión mejor" if solo else "reinicio del perfil (Instagram archivado a mano)"
+    reg.setdefault("archivadas", []).extend(quitar)
+    reg["publicadas"] = [p for p in reg["publicadas"] if p not in quitar]
     REGISTRO.write_text(json.dumps(reg, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print("Calendario reiniciado.")
 
 
 if __name__ == "__main__":
     if sys.argv[1:2] == ["reiniciar"]:
-        reiniciar()
+        reiniciar(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else None)
         sys.exit(0)
     if sys.argv[1:2] == ["incorporar"]:
         incorporar()

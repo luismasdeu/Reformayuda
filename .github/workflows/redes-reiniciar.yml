@@ -4,6 +4,11 @@ name: Redes · reiniciar
 
 on:
   workflow_dispatch:
+    inputs:
+      nombre:
+        description: "Quitar solo esta publicación (nombre del guion); vacío = todo"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -25,7 +30,7 @@ jobs:
       - name: Borrar de Facebook y vaciar el calendario
         env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
-        run: python scripts/redes/redes.py reiniciar
+        run: python scripts/redes/redes.py reiniciar "${{ inputs.nombre }}"
       - name: Guardar
         run: |
           git config user.name "reformayuda-bot"
