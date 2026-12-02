@@ -1,0 +1,228 @@
+// Reel animado (1080x1920) con HyperFrames: tipografía cinética, iconos animados, subtítulos palabra a palabra.
+// Uso: node scripts/redes/reel_hf.mjs <guion.json> <carpeta-de-salida>
+// Voz: voz.py (edge-tts, Ximena) con el tiempo de cada palabra; sin voz, tiempos estimados.
+// Deja reel.mp4 y portada.jpg. Necesita Node 22, Chrome y ffmpeg (npx hyperframes).
+import { execFileSync } from "node:child_process";
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const AQUI = path.dirname(fileURLToPath(import.meta.url));
+const RAIZ = path.resolve(AQUI, "../..");
+const HF = process.env.HYPERFRAMES_VERSION || "0.10.9";
+process.env.HYPERFRAMES_NO_TELEMETRY = "1";
+const esc = (s = "") => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const limpio = (s = "") => String(s).replace(/\*\*/g, "");
+const dur = (f) => parseFloat(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]).toString());
+const r3 = (x) => Math.round(x * 1000) / 1000;
+
+// ---------- iconos (SVG propios, trazo grueso) ----------
+const I = {
+  casa: `<path d="M20 58 L60 24 L100 58" /><path d="M30 50 V98 H90 V50" /><rect x="52" y="70" width="16" height="28" />`,
+  ventana: `<rect x="24" y="20" width="72" height="80" rx="6"/><path d="M60 20 V100 M24 60 H96"/>`,
+  euro: `<circle cx="60" cy="60" r="42"/><path d="M78 40 A26 26 0 1 0 78 80 M34 54 H66 M34 66 H62"/>`,
+  doc: `<path d="M34 16 H74 L90 32 V104 H34 Z"/><path d="M74 16 V32 H90 M46 52 H78 M46 66 H78 M46 80 H66"/>`,
+  reloj: `<circle cx="60" cy="62" r="40"/><path d="M60 38 V62 L78 74"/>`,
+  ascensor: `<rect x="30" y="16" width="60" height="88" rx="6"/><path d="M60 16 V104 M44 44 L50 36 L56 44 M64 36 L70 44 L76 36"/>`,
+  termo: `<path d="M52 24 A8 8 0 0 1 68 24 V70 A18 18 0 1 1 52 70 Z"/><path d="M60 46 V82"/>`,
+  sol: `<circle cx="60" cy="60" r="20"/><path d="M60 14 V28 M60 92 V106 M14 60 H28 M92 60 H106 M27 27 L37 37 M83 83 L93 93 M27 93 L37 83 M83 37 L93 27"/>`,
+  edificio: `<rect x="28" y="14" width="64" height="92"/><path d="M42 30 H52 M68 30 H78 M42 48 H52 M68 48 H78 M42 66 H52 M68 66 H78 M54 106 V86 H66 V106"/>`,
+  bano: `<path d="M18 62 H102 V72 A26 26 0 0 1 76 98 H44 A26 26 0 0 1 18 72 Z"/><path d="M30 62 V28 A10 10 0 0 1 50 28"/>`,
+  alerta: `<path d="M60 16 L106 98 H14 Z"/><path d="M60 46 V70 M60 82 V86"/>`,
+  movil: `<rect x="36" y="12" width="48" height="96" rx="10"/><path d="M54 94 H66"/>`,
+  check: `<path d="M24 62 L50 88 L98 34"/>`,
+  cruz: `<path d="M30 30 L90 90 M90 30 L30 90"/>`,
+};
+const TEMAS = [
+  [/ventan/i, "ventana"], [/ascensor|salvaescal|rampa|accesib|plataforma/i, "ascensor"], [/baño|ducha|bañera/i, "bano"],
+  [/placa|solar|renovable/i, "sol"], [/calefac|frío|frio|calor|aisla|aerotermia|calient/i, "termo"],
+  [/comunidad|edificio|vecin|fachada|junta/i, "edificio"], [/hacienda|renta|deduc|irpf|€|euros|dinero|devuelv|pag|efectivo/i, "euro"],
+  [/certificad|papel|factura|document|bases|presupuesto|licencia|solicit|justific/i, "doc"],
+  [/plazo|días|dias|cierra|tarde|antes|fecha|enteras/i, "reloj"], [/telegram|avis|móvil|movil/i, "movil"],
+  [/error|cuidado|ojo|pierd|perd|quedas sin/i, "alerta"],
+];
+function icono(s, i) {
+  if (s.marca === "bien") return "check";
+  if (s.marca === "mal") return "cruz";
+  const t = `${s.texto || ""} ${s.voz || ""}`;
+  for (const [re, k] of TEMAS) if (re.test(t)) return k;
+  return ["casa", "doc", "euro"][i % 3];
+}
+const svg = (k, cls = "") => `<svg class="${cls}" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">${I[k] || I.casa}</svg>`;
+
+// ---------- voz y tiempos ----------
+function estimar(texto, total) {
+  const ws = limpio(texto).split(/\s+/).filter(Boolean), pesos = ws.map((w) => w.length + 2), suma = pesos.reduce((a, b) => a + b, 0);
+  let t = 0.15; const util = Math.max(total - 0.4, 0.5);
+  return ws.map((w, k) => { const d = (util * pesos[k]) / suma, x = { w, ini: t, fin: t + d * 0.9 }; t += d; return x; });
+}
+
+const [guionArchivo, salida] = process.argv.slice(2);
+if (!guionArchivo || !salida) { console.error("Uso: node scripts/redes/reel_hf.mjs <guion.json> <carpeta>"); process.exit(1); }
+const guion = JSON.parse(fs.readFileSync(guionArchivo, "utf8"));
+if (!guion.voz || /Elvira/.test(guion.voz)) guion.voz = "es-ES-XimenaNeural";
+fs.mkdirSync(salida, { recursive: true });
+const proy = path.resolve(salida, ".hf");
+fs.rmSync(proy, { recursive: true, force: true });
+fs.mkdirSync(path.join(proy, "assets", "fonts"), { recursive: true });
+fs.copyFileSync(path.join(RAIZ, "web/fonts/bricolage-grotesque.woff2"), path.join(proy, "assets/fonts/bricolage.woff2"));
+fs.copyFileSync(path.join(RAIZ, "web/fonts/nunito-sans.woff2"), path.join(proy, "assets/fonts/nunito.woff2"));
+fs.writeFileSync(path.join(proy, "guion.json"), JSON.stringify(guion));
+// GSAP local (sin depender de internet al renderizar)
+const gsapLocal = path.join(AQUI, "vendor", "gsap-3.14.2.min.js");
+if (!fs.existsSync(gsapLocal)) {
+  fs.mkdirSync(path.dirname(gsapLocal), { recursive: true });
+  const tmpG = fs.mkdtempSync(path.join(proy, ".g-"));
+  execFileSync("npm", ["pack", "gsap@3.14.2", "--silent"], { cwd: tmpG });
+  execFileSync("tar", ["-xzf", fs.readdirSync(tmpG).find((f) => f.endsWith(".tgz")), "package/dist/gsap.min.js"], { cwd: tmpG });
+  fs.copyFileSync(path.join(tmpG, "package/dist/gsap.min.js"), gsapLocal);
+  fs.rmSync(tmpG, { recursive: true, force: true });
+}
+fs.copyFileSync(gsapLocal, path.join(proy, "assets", "gsap.min.js"));
+let conVoz = false;
+try {
+  execFileSync("python3", [path.join(AQUI, "voz.py"), path.join(proy, "guion.json"), path.join(proy, "assets")], { stdio: "pipe", timeout: 300000 });
+  conVoz = true;
+} catch (e) { console.error("Sin voz:", String(e.stderr || e).trim().split("\n").pop().slice(0, 160)); }
+
+const escenas = [];
+let t = 0;
+for (const [i, s] of guion.escenas.entries()) {
+  const texto = s.voz || limpio(s.texto);
+  const mp3 = path.join(proy, "assets", `e${i}.mp3`);
+  const ENTRADA = i === 0 ? 0.1 : 0.3;
+  let palabras = null, dVoz = 0;
+  if (conVoz && fs.existsSync(mp3) && fs.statSync(mp3).size > 1000) {
+    dVoz = dur(mp3);
+    palabras = JSON.parse(fs.readFileSync(path.join(proy, "assets", `e${i}.json`), "utf8"));
+  }
+  const d = r3(Math.max(dVoz ? dVoz + ENTRADA + 0.35 : texto.split(/\s+/).length / 2.6 + 0.6, s.tipo === "cta" ? 3 : 1.6));
+  if (!palabras || !palabras.length) palabras = estimar(texto, d);
+  else palabras = palabras.map((p) => ({ ...p, ini: p.ini + ENTRADA, fin: p.fin + ENTRADA }));
+  escenas.push({ s, i, ini: r3(t), d, palabras, audio: dVoz ? `assets/e${i}.mp3` : null, entrada: ENTRADA });
+  t += d;
+}
+const total = r3(t);
+
+// ---------- HTML ----------
+const tl = [];   // líneas de JS del timeline (tiempos absolutos)
+let html = "";
+const fondoColor = (s) => s.tipo === "golpe" ? "#FF6B4A" : s.tipo === "cta" ? "#FFC23D" : s.marca === "mal" ? "#3A1D1A" : "#0D7A63";
+for (const e of escenas) {
+  const { s, i, ini, d } = e, id = `s${i}`, fin = r3(ini + d);
+  const claro = s.tipo === "cta";
+  html += `<div id="${id}" class="clip escena ${claro ? "claro" : ""}" data-start="${ini}" data-duration="${d}" data-track-index="1" style="z-index:${2 + i}">
+  <div class="fondo" id="${id}-fondo" style="background:${fondoColor(s)}"></div>
+  <div class="deco" id="${id}-deco">${svg(icono(s, i), "deco-svg")}</div>`;
+  const a = ini;
+  tl.push(`tl.fromTo("#${id}-fondo",{opacity:0},{opacity:1,duration:0.18,ease:"power2.out"},${r3(a)});`);
+  tl.push(`tl.fromTo("#${id}-deco",{scale:0.6,rotation:-12,opacity:0},{scale:1,rotation:0,opacity:0.13,duration:0.9,ease:"expo.out"},${r3(a)});`);
+  if (s.tipo === "pregunta" || s.tipo === "golpe") {
+    const palabrasTit = String(s.texto).split(/(\*\*[^*]+\*\*)/).flatMap((tro) => {
+      const fuerte = tro.startsWith("**");
+      return limpio(tro).split(/\s+/).filter(Boolean).map((w) => ({ w, fuerte }));
+    });
+    const largo = limpio(s.texto).length > 55;
+    html += `<div class="titulo ${s.tipo} ${largo ? "largo" : ""}" id="${id}-tit">${s.banner ? `<div class="banner" id="${id}-ban">${esc(s.banner)}</div>` : ""}${palabrasTit.map((p, k) => `<span id="${id}-w${k}" class="${p.fuerte ? "fuerte" : ""}">${esc(p.w)}</span>`).join(" ")}</div>`;
+    if (s.banner) tl.push(`tl.fromTo("#${id}-ban",{y:-40,opacity:0},{y:0,opacity:1,duration:0.4,ease:"back.out(1.6)"},${r3(a + 0.05)});`);
+    palabrasTit.forEach((p, k) => {
+      const at = r3(a + 0.12 + k * (s.tipo === "golpe" ? 0.07 : 0.09));
+      if (p.fuerte) tl.push(`tl.fromTo("#${id}-w${k}",{scale:1.8,opacity:0,filter:"blur(10px)"},{scale:1,opacity:1,filter:"blur(0px)",duration:0.35,ease:"expo.out"},${at});`);
+      else tl.push(`tl.fromTo("#${id}-w${k}",{opacity:0,filter:"blur(8px)"},{opacity:1,filter:"blur(0px)",duration:0.16,ease:"power3.out"},${at});`);
+    });
+    if (s.tipo === "golpe") tl.push(`tl.fromTo("#${id}-tit",{scale:1.06},{scale:1,duration:0.5,ease:"power4.out"},${r3(a + 0.1)});`);
+  } else if (s.tipo === "cta") {
+    html += `<div class="cta-caja" id="${id}-caja"><div class="cta-t">${esc(limpio(s.texto)).replace(new RegExp(esc(s.palabra || "AYUDA"), "g"), `<b>${esc(s.palabra || "AYUDA")}</b>`)}</div>
+      <div class="pildora" id="${id}-pil">${svg("movil", "mini")}<span>${esc(s.palabra || "AYUDA")}</span></div></div>
+      <div class="marca-final" id="${id}-marca">@obrayuda · obrayuda.es</div>`;
+    tl.push(`tl.fromTo("#${id}-caja",{y:80,opacity:0},{y:0,opacity:1,duration:0.6,ease:"expo.out"},${r3(a + 0.1)});`);
+    tl.push(`tl.fromTo("#${id}-pil",{scale:0.4,opacity:0},{scale:1,opacity:1,duration:0.5,ease:"back.out(2)"},${r3(a + 0.45)});`);
+    tl.push(`tl.fromTo("#${id}-marca",{opacity:0},{opacity:1,duration:0.3},${r3(a + 0.8)});`);
+  } else {
+    // punto / cifra: icono grande arriba + texto
+    const k = icono(s, i);
+    const color = s.marca === "mal" ? "#FF6B4A" : s.marca === "bien" ? "#43D17A" : "#FFC23D";
+    html += `<div class="icono-caja" id="${id}-ico" style="color:${color}">${s.n ? `<div class="numero">${esc(s.n)}</div>` : svg(k)}</div>`;
+    if (s.veredicto) html += `<div class="sello ${/mito|falso/i.test(s.veredicto) ? "mito" : "verdad"}" id="${id}-sello">${esc(s.veredicto.toUpperCase())}</div>`;
+    if (s.tipo === "cifra") html += `<div class="cifra" id="${id}-cif">${esc(s.cifra || "")}</div>`;
+    html += `<div class="texto" id="${id}-txt">${esc(limpio(s.tipo === "cifra" ? (s.pie || s.texto) : s.texto))}</div>`;
+    tl.push(`tl.fromTo("#${id}-ico",{scale:0.3,opacity:0,rotation:-20},{scale:1,opacity:1,rotation:0,duration:0.55,ease:"back.out(1.7)"},${r3(a + 0.08)});`);
+    if (s.veredicto) tl.push(`tl.fromTo("#${id}-sello",{scale:2.4,opacity:0,rotation:-20},{scale:1,opacity:1,rotation:-8,duration:0.32,ease:"power4.out"},${r3(a + Math.min(1.2, d * 0.4))});`);
+    if (s.tipo === "cifra") tl.push(`tl.fromTo("#${id}-cif",{scale:0.5,opacity:0,filter:"blur(12px)"},{scale:1,opacity:1,filter:"blur(0px)",duration:0.5,ease:"expo.out"},${r3(a + 0.25)});`);
+    tl.push(`tl.fromTo("#${id}-txt",{opacity:0,filter:"blur(8px)"},{opacity:1,filter:"blur(0px)",duration:0.25,ease:"power3.out"},${r3(a + 0.3)});`);
+  }
+  html += `</div>\n`;
+  // subtítulos (no en pregunta/golpe, que ya son texto gigante)
+  if (!["pregunta", "golpe", "cta"].includes(s.tipo)) {
+    const ws = e.palabras; const grupos = []; let g = [];
+    ws.forEach((p, k) => { const pausa = k > 0 && p.ini - ws[k - 1].fin > 0.2; if (g.length && (g.length >= 3 || pausa)) { grupos.push(g); g = []; } g.push(k); });
+    if (g.length) grupos.push(g);
+    grupos.forEach((gr, gi) => {
+      const gIni = r3(ini + Math.max(ws[gr[0]].ini - 0.05, 0.1));
+      const gFin = r3(Math.min(fin, ini + (gi + 1 < grupos.length ? ws[grupos[gi + 1][0]].ini - 0.02 : d - 0.05)));
+      if (gFin - gIni < 0.08) return;
+      const gid = `${id}-g${gi}`;
+      html += `<div id="${gid}" class="clip sub ${claro ? "osc" : ""}" data-start="${gIni}" data-duration="${r3(gFin - gIni)}" data-track-index="2" style="z-index:50">${gr.map((k) => `<span id="${gid}-${k}">${esc(limpio(ws[k].w))}</span>`).join(" ")}</div>\n`;
+      tl.push(`tl.fromTo("#${gid}",{y:24,opacity:0},{y:0,opacity:1,duration:0.14,ease:"power3.out"},${gIni});`);
+      gr.forEach((k) => tl.push(`tl.fromTo("#${gid}-${k}",{color:"#FFFFFF",scale:1},{color:"#FFC23D",scale:1.08,duration:0.08},${r3(ini + ws[k].ini)});tl.to("#${gid}-${k}",{color:"#FFFFFF",scale:1,duration:0.08},${r3(ini + Math.max(ws[k].fin, ws[k].ini + 0.1))});`));
+    });
+  }
+  if (e.audio) html += `<audio id="${id}-voz" class="clip" src="${e.audio}" data-start="${r3(ini + e.entrada)}" data-volume="1" data-track-index="5"></audio>\n`;
+}
+html += `<div id="barra" class="clip" data-start="0" data-duration="${total}" data-track-index="3" style="z-index:90"><div id="barra-in"></div></div>
+<div id="logo" class="clip" data-start="0" data-duration="${total}" data-track-index="4" style="z-index:91">${svg("casa", "logo-svg")}<span>@obrayuda</span></div>\n`;
+tl.push(`tl.fromTo("#barra-in",{scaleX:0},{scaleX:1,duration:${total},ease:"none"},0);`);
+
+const CSS = `
+@font-face{font-family:"Bricolage";src:url("assets/fonts/bricolage.woff2")}
+@font-face{font-family:"NunitoS";src:url("assets/fonts/nunito.woff2")}
+#root{background:#0A5E4C;overflow:hidden;font-family:"Bricolage",sans-serif;color:#fff}
+.escena{position:absolute;inset:0;overflow:hidden}
+.fondo{position:absolute;inset:0}
+.escena .fondo::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 12%,rgba(255,255,255,.18),transparent 55%),radial-gradient(circle at 10% 95%,rgba(0,0,0,.28),transparent 60%)}
+.deco{position:absolute;right:-140px;bottom:120px;width:760px;height:760px;color:#fff}
+.deco-svg{width:100%;height:100%}
+.claro .deco{color:#11302A}
+.titulo{position:absolute;left:90px;right:110px;top:380px;font-weight:800;font-size:150px;line-height:1.0;letter-spacing:-3px}
+.titulo.largo{font-size:126px}
+.titulo span{display:inline-block}
+.titulo .fuerte{color:#FFC23D}
+.titulo.golpe{top:480px;font-size:164px}.titulo.golpe.largo{font-size:136px}.titulo.golpe .fuerte{color:#11302A}
+.banner{display:inline-block;background:#E5322D;color:#fff;font:800 48px "NunitoS",sans-serif;letter-spacing:2px;padding:14px 30px;border-radius:14px;margin-bottom:30px}
+.icono-caja{position:absolute;left:0;right:0;top:330px;height:330px;display:flex;justify-content:center}
+.icono-caja svg{width:330px;height:330px}
+.numero{width:300px;height:300px;border-radius:50%;background:#FFC23D;color:#11302A;font:800 210px "Bricolage";display:flex;align-items:center;justify-content:center}
+.texto{position:absolute;left:110px;right:130px;top:720px;text-align:center;font:800 76px/1.08 "Bricolage";letter-spacing:-1px}
+.cifra{position:absolute;left:0;right:0;top:640px;text-align:center;font:800 200px/1 "Bricolage";color:#FFC23D;letter-spacing:-6px;white-space:nowrap}
+.cifra ~ .texto{top:880px;font-size:62px}
+.sello{position:absolute;left:0;right:0;margin:auto;top:420px;width:max-content;font:800 150px "Bricolage";padding:6px 40px;border:14px solid;border-radius:28px;background:rgba(0,0,0,.35)}
+.sello.mito{color:#FF5A4F;border-color:#FF5A4F}.sello.verdad{color:#43D17A;border-color:#43D17A}
+.cta-caja{position:absolute;left:96px;right:150px;top:360px;background:#fff;color:#11302A;border-radius:44px;padding:60px 56px;box-shadow:0 24px 60px rgba(0,0,0,.25)}
+.cta-t{font:800 92px/1.04 "Bricolage";letter-spacing:-2px}.cta-t b{color:#0D7A63}
+.pildora{margin-top:40px;display:inline-flex;gap:18px;align-items:center;background:#11302A;color:#FFC23D;border-radius:80px;padding:22px 44px;font:800 64px "NunitoS"}
+.mini{width:64px;height:64px}
+.marca-final{position:absolute;left:96px;top:1160px;color:#11302A;font:800 46px "NunitoS"}
+.sub{position:absolute;left:90px;right:150px;top:1080px;text-align:center;font:800 92px/1.08 "Bricolage";text-transform:uppercase}
+.sub span{display:inline-block;-webkit-text-stroke:14px #000;paint-order:stroke fill;color:#fff}
+.sub.osc span{-webkit-text-stroke:12px #fff;color:#11302A}
+#barra{position:absolute;left:0;top:0;width:1080px;height:12px;background:rgba(255,255,255,.25)}
+#barra-in{width:100%;height:100%;background:#FFC23D;transform-origin:0 50%}
+#logo{position:absolute;left:96px;top:150px;display:flex;align-items:center;gap:16px;font:800 40px "NunitoS";color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.4)}
+.logo-svg{width:60px;height:60px;stroke-width:9}
+`;
+const doc = `<!doctype html><html><head><meta charset="utf-8"><script src="assets/gsap.min.js"></script><style>${CSS}</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="${total}" data-width="1080" data-height="1920">
+${html}</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+${tl.join("\n")}
+window.__timelines["main"] = tl;
+</script></body></html>`;
+fs.writeFileSync(path.join(proy, "index.html"), doc);
+
+const hf = (...args) => execFileSync("npx", ["-y", `hyperframes@${HF}`, ...args], { cwd: proy, stdio: ["ignore", "pipe", "pipe"], timeout: 900000, env: process.env }).toString();
+try { hf("lint"); } catch (e) { console.error("lint:", String(e.stdout || e).slice(-1500)); }
+hf("render", "--quality", process.env.HF_CALIDAD || "looks", "-o", path.resolve(salida, "reel.mp4"));
+execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-ss", "1.2", "-i", path.join(salida, "reel.mp4"), "-frames:v", "1", "-q:v", "3", path.join(salida, "portada.jpg")]);
+if (!process.env.HF_CONSERVAR) fs.rmSync(proy, { recursive: true, force: true });
+console.log(`Reel listo: ${path.join(salida, "reel.mp4")} · ${total.toFixed(1)} s · voz ${conVoz ? "sí" : "no"} · HyperFrames ${HF}`);

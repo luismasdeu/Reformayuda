@@ -50,6 +50,9 @@ jobs:
         run: |
           if [ -n "$META_PAGE_TOKEN" ]; then echo "ok=true" >> "$GITHUB_OUTPUT"; else echo "Falta el secreto META_PAGE_TOKEN: no publico en redes."; echo "ok=false" >> "$GITHUB_OUTPUT"; fi
 
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
       - uses: actions/setup-python@v6
         if: steps.meta.outputs.ok == 'true'
         with:
