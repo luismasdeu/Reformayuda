@@ -1,6 +1,6 @@
 {
  "_leeme": "Ayudas detectadas automáticamente en los boletines. Revísalas: pon \"estado\": \"aprobada\" o \"descartada\". Mira README.md.",
- "ultima_busqueda": "2026-12-01T23:55",
+ "ultima_busqueda": "2026-12-02T05:19",
  "candidatas": [
   {
    "id": "bdns-938584",
@@ -221,33 +221,34 @@
     "edificio"
    ],
    "importe": 0,
-   "imp": "El 15 % del coste subvencionable total de la obra (no consta el máximo por vivienda o edificio)",
+   "imp": "El 15 % del coste subvencionable total (no consta el máximo por edificio)",
    "abre": "2026-11-19",
    "cierra": "2027-02-19",
-   "plazo": "3 meses desde el día siguiente a la publicación del extracto en el BOP de Alicante (publicado el 18/11/2026).",
+   "plazo": "3 meses desde el día siguiente a la publicación del extracto en el BOP de Alicante. El extracto salió en el BOP el 18/11/2026, así que el plazo va del 19/11/2026 al 19/02/2027.",
    "irpf": false,
    "fuente": "BDNS nº 942250",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/942250",
-   "resumen": "El Ayuntamiento de Elche da ayudas a comunidades de propietarios para obras de conservación, seguridad de utilización y accesibilidad en edificios de viviendas. Se incluyen también obras puntuales de ornato (embellecimiento) del edificio. Las obras de conservación deben estar recogidas en el Informe de Evaluación del Edificio (IEE). Hay 700.000 € para toda la convocatoria.",
+   "resumen": "El Ayuntamiento de Elche da ayudas a comunidades de propietarios para obras de conservación, seguridad y accesibilidad en edificios de viviendas. Las obras deben constar en el Informe de Evaluación del Edificio (IEE). También se pagan obras puntuales de ornato. Cubre el 15 % del coste subvencionable. El presupuesto total es de 700.000 €.",
    "req": [
     "Ser comunidad de propietarios, agrupación de comunidades, cooperativa de edificio residencial colectivo o propietario único de un edificio de viviendas.",
     "El edificio debe estar en el término municipal de Elche.",
-    "Las obras deben ser de conservación (según el IEE), de seguridad de utilización, de accesibilidad o de ornato puntual.",
-    "No valen viviendas unifamiliares, residencias de estudiantes ni edificios de alquiler turístico.",
-    "Cumplir el resto de requisitos de la convocatoria (hay que comprobarlos en las bases)."
+    "Las obras deben ser de conservación (recogidas en el IEE), de seguridad de utilización o de accesibilidad.",
+    "No vale para viviendas unifamiliares, residencias de estudiantes ni edificios de alquiler turístico.",
+    "Cumplir el resto de requisitos de la convocatoria."
    ],
    "docs": [
-    "Documentos de la comunidad o del propietario que acrediten quién es el solicitante y su representante (por confirmar en las bases).",
-    "Informe de Evaluación del Edificio (IEE), si la obra es de conservación.",
-    "Presupuesto o proyecto de las obras (por confirmar en las bases).",
-    "Acuerdo de la comunidad para pedir la ayuda y hacer las obras (por confirmar en las bases)."
+    "Solicitud con los datos de la comunidad y de su representante.",
+    "Informe de Evaluación del Edificio (IEE).",
+    "Presupuesto o proyecto de las obras.",
+    "Acuerdo de la comunidad de propietarios para pedir la ayuda y hacer las obras.",
+    "Documentos exactos: comprobar en las bases y la convocatoria."
    ],
    "pasos": [
-    "Comprueba que tu edificio y tu obra entran en la convocatoria.",
-    "Reúne el IEE, el presupuesto y los acuerdos de la comunidad.",
-    "Presenta la solicitud por la sede electrónica del Ayuntamiento de Elche antes del 19/02/2027.",
-    "Espera la resolución del Ayuntamiento.",
-    "Haz las obras y justifica el gasto en el plazo que indiquen las bases."
+    "Comprueba que tu edificio y tus obras entran en la convocatoria.",
+    "Consigue el Informe de Evaluación del Edificio (IEE) si no lo tienes.",
+    "Aprueba las obras y la solicitud en junta de propietarios.",
+    "Presenta la solicitud en la sede electrónica del Ayuntamiento de Elche antes del 19/02/2027.",
+    "Haz las obras y justifica el gasto como indique la convocatoria."
    ],
    "_revisar": {
     "presupuesto_total": 700000,
@@ -257,22 +258,22 @@
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "bases_no_corresponden": true,
     "ia": {
-     "fecha": "2026-11-25",
-     "documento": "PDF de 33 páginas (no eran las bases de esta ayuda: buscada en internet)",
+     "fecha": "2026-12-02",
+     "documento": "PDF de 33 páginas (texto) (no eran las bases de esta ayuda: buscada en internet)",
      "recomendacion": "publicar",
-     "motivo": "Paga obras de conservación, seguridad de uso y accesibilidad en edificios de viviendas de Elche, para comunidades de propietarios."
+     "motivo": "Subvenciona obras de conservación, seguridad de utilización y accesibilidad en edificios de viviendas de Elche, para comunidades de propietarios."
     },
     "confirmar": [
-     "No he podido leer las bases (Base 28, BOP Alicante nº 17 de 27/01/2026) ni el extracto completo: faltan máximos por edificio, documentos exactos, gastos subvencionables y plazo para justificar.",
-     "Comprueba si el 15 % tiene un tope por vivienda o por edificio.",
-     "Busca la página concreta del trámite en la sede electrónica de Elche.",
-     "Confirma la fecha de apertura: se calcula como el día siguiente al anuncio del BOP del 18/11/2026."
+     "No he podido leer las bases ni la convocatoria completa, solo el extracto de la BDNS.",
+     "Comprobar si hay un máximo de ayuda por edificio o vivienda, y los gastos subvencionables.",
+     "Comprobar la lista exacta de documentos y el trámite concreto en la sede electrónica.",
+     "Confirmar la fecha de apertura: el extracto aparece publicado en el BOP el 18/11/2026."
     ],
     "datos_no_oficiales": true,
     "espera": {
      "desde": "2026-11-17",
-     "intentos": 3,
-     "proxima": "2026-12-02"
+     "intentos": 4,
+     "proxima": "2026-12-12"
     }
    },
    "prov": "Alicante",
@@ -281,7 +282,7 @@
   },
   {
    "id": "bdns-942425",
-   "estado": "espera",
+   "estado": "pendiente",
    "title": "Ascensores y eliminación de barreras en viviendas de Xirivella",
    "org": "XIRIVELLA · AYUNTAMIENTO DE XIRIVELLA",
    "scope": "municipal",
@@ -293,29 +294,32 @@
     "vivienda",
     "edificio"
    ],
-   "importe": 0,
-   "imp": "Consulta la convocatoria",
-   "abre": "2026-11-16",
+   "importe": 5000,
+   "imp": "Entre 700 € y 5.000 € según la obra: 5.000 € por ascensor en vivienda colectiva, 2.500 € en unifamiliar, 1.500 € por plataforma elevadora y 700 € por silla salvaescaleras.",
+   "abre": "2026-11-27",
    "cierra": "2026-12-03",
-   "plazo": "El plazo empieza el día siguiente a la publicación de la convocatoria en el BOP y termina el 3 de diciembre de 2026. No he visto la publicación en el BOP con su fecha.",
+   "plazo": "Desde el día siguiente a la publicación en el BOP de Valencia (publicado el 26/11/2026) hasta el 3 de diciembre de 2026.",
    "irpf": false,
    "fuente": "BDNS nº 942425",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/942425",
-   "resumen": "El Ayuntamiento de Xirivella convoca para 2026 ayudas para instalar ascensores y quitar barreras arquitectónicas, para favorecer la accesibilidad. Pueden pedirlas personas físicas y comunidades u otras personas jurídicas sin actividad económica. El presupuesto total es de 30.000 €. No se han podido leer las bases de 2026, así que faltan el importe por vivienda y los requisitos.",
+   "resumen": "El Ayuntamiento de Xirivella da ayudas para instalar ascensores, plataformas elevadoras o salvaescaleras y para quitar barreras en edificios residenciales de más de 15 años. También cubre obras de bajada del ascensor a cota cero. Valen los gastos hechos desde el 1 de enero de 2025. Debes justificarlos antes del 31 de diciembre de 2027.",
    "req": [
-    "Ser persona física o persona jurídica (por ejemplo, una comunidad de propietarios) sin actividad económica.",
-    "Que la obra sea un ascensor o la supresión de barreras arquitectónicas en Xirivella.",
-    "Consulta en las bases el resto de requisitos, porque no se han podido leer."
+    "Ser titular del inmueble donde se hace la obra (persona física, jurídica, comunidad de bienes u otra entidad sin personalidad jurídica).",
+    "El inmueble debe tener más de 15 años de antigüedad.",
+    "Debe estar en suelo urbano con uso residencial en Xirivella, y su uso principal debe ser vivienda.",
+    "El edificio no debe tener ascensor y su instalación debe ser exigible por normas aprobadas después de construirlo.",
+    "Los gastos deben haberse hecho desde el 1 de enero de 2025 y justificarse hasta el 31 de diciembre de 2027."
    ],
    "docs": [
     "Solicitud en la sede electrónica del Ayuntamiento de Xirivella.",
     "Consulta en las bases la lista de documentos, porque no se han podido leer."
    ],
    "pasos": [
-    "Lee las bases y la convocatoria 2026 en la web o la sede del Ayuntamiento de Xirivella.",
-    "Presenta la solicitud por la sede electrónica antes del 3 de diciembre de 2026.",
-    "Aporta la documentación que piden las bases.",
-    "Justifica la obra y el gasto según las bases."
+    "Comprueba que tu inmueble y tu obra cumplen las condiciones.",
+    "Reúne la documentación que piden las bases del Ayuntamiento.",
+    "Presenta la solicitud por la sede electrónica del Ayuntamiento antes del 3 de diciembre de 2026.",
+    "Espera la resolución del Ayuntamiento.",
+    "Justifica la obra y el gasto antes del 31 de diciembre de 2027."
    ],
    "_revisar": {
     "presupuesto_total": 30000,
@@ -324,22 +328,17 @@
     "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "ia": {
-     "fecha": "2026-11-25",
-     "documento": "sin enlace a las bases (extracto; bases en Convocatoria publicada en el BOP de Valencia. Resolución nº 3711 de 16/11/2026 del Ayuntamiento de Xirivella. No se ha comprobado el número ni la fecha del BOP.)",
+     "fecha": "2026-12-02",
+     "documento": "sin enlace a las bases",
      "recomendacion": "publicar",
-     "motivo": "Subvenciona instalar ascensores y quitar barreras arquitectónicas, que son obras de accesibilidad en viviendas y edificios de viviendas."
+     "motivo": "Subvenciona la instalación de ascensores y la supresión de barreras arquitectónicas en edificios y viviendas residenciales existentes de Xirivella."
     },
     "confirmar": [
-     "No se han podido leer las bases ni la convocatoria de 2026. Faltan el importe por vivienda o el porcentaje, los requisitos y los documentos.",
-     "Comprueba la fecha de publicación en el BOP, porque el plazo empieza el día siguiente.",
-     "Comprueba qué gastos se pagan y desde qué fecha, porque en 2025 se pagaban gastos anteriores y puede cambiar.",
-     "Comprueba si pueden pedirla comunidades de propietarios y si hay límites de ingresos."
+     "No se han podido leer las bases completas: faltan documentos a presentar, criterios de reparto y si hay límites de ingresos.",
+     "Comprueba si la ayuda es una cantidad fija o tiene un tope de porcentaje sobre el coste de la obra.",
+     "Comprueba la fecha exacta de apertura, ya que el plazo empieza el día siguiente a la publicación en el BOP (26/11/2026) y la BDNS indica 16/11/2026.",
+     "El presupuesto total es de 30.000 €, así que puede agotarse."
     ],
-    "espera": {
-     "desde": "2026-11-17",
-     "intentos": 3,
-     "proxima": "2026-12-02"
-    },
     "referencia_bases": "Convocatoria publicada en el BOP de Valencia. Resolución nº 3711 de 16/11/2026 del Ayuntamiento de Xirivella. No se ha comprobado el número ni la fecha del BOP."
    },
    "prov": "Valencia",
