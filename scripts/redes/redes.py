@@ -286,7 +286,7 @@ def graph(metodo, ruta, token, **datos):
     if metodo == "GET":
         req = urllib.request.Request(f"{API}/{ruta}?{urllib.parse.urlencode(datos)}")
     else:
-        req = urllib.request.Request(f"{API}/{ruta}", data=urllib.parse.urlencode(datos).encode())
+        req = urllib.request.Request(f"{API}/{ruta}", data=urllib.parse.urlencode(datos).encode(), method=metodo)
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
             return json.loads(r.read())
@@ -502,7 +502,33 @@ def comprobar():
         print("  FB:", p)
 
 
+def reiniciar():
+    """Empezar de cero: borra de Facebook lo publicado y deja el calendario vacío.
+    En Instagram se archiva a mano desde la app (el API no deja archivar)."""
+    token = os.environ["META_PAGE_TOKEN"]
+    yo = graph("GET", "me", token, fields="name")
+    if "obrayuda" not in yo.get("name", "").lower():
+        sys.exit(f"El token es de «{yo.get('name')}», no de Obrayuda. No borro nada.")
+    reg = leer_registro()
+    for p in reg["publicadas"]:
+        if p.get("facebook"):
+            try:
+                graph("DELETE", p["facebook"], token)
+                print("Borrado de Facebook:", p["facebook"], p["nombre"])
+                p["facebook_borrado"] = True
+            except RuntimeError as ex:
+                print("No se pudo borrar", p["facebook"], str(ex)[:200])
+        p["motivo"] = "reinicio del perfil (Instagram archivado a mano)"
+    reg.setdefault("archivadas", []).extend(reg["publicadas"])
+    reg["publicadas"] = []
+    REGISTRO.write_text(json.dumps(reg, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print("Calendario reiniciado.")
+
+
 if __name__ == "__main__":
+    if sys.argv[1:2] == ["reiniciar"]:
+        reiniciar()
+        sys.exit(0)
     if sys.argv[1:2] == ["incorporar"]:
         incorporar()
         sys.exit(0)

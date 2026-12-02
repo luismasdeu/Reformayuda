@@ -1,0 +1,34 @@
+# Empezar el perfil de cero: borra de Facebook lo publicado y vacía el calendario de redes.
+# (En Instagram se archiva a mano desde la app.)
+name: Redes · reiniciar
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: redes
+  cancel-in-progress: false
+
+jobs:
+  reiniciar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Borrar de Facebook y vaciar el calendario
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+        run: python scripts/redes/redes.py reiniciar
+      - name: Guardar
+        run: |
+          git config user.name "reformayuda-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add revision/redes.json
+          git diff --cached --quiet || (git commit -m "Redes: perfil reiniciado" && (for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break || (git rebase --abort 2>/dev/null; sleep 7); done))
