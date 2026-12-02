@@ -133,7 +133,7 @@ const fondoColor = (s) => s.tipo === "golpe" ? "#D9472B" : s.tipo === "cta" ? "#
 for (const e of escenas) {
   const { s, i, ini, d } = e, id = `s${i}`, fin = r3(ini + d);
   const claro = s.tipo === "cta";
-  html += `<div id="${id}" class="clip escena ${claro ? "claro" : ""}" data-start="${ini}" data-duration="${d}" data-track-index="1" style="z-index:${2 + i}">
+  html += `<div id="${id}" class="clip escena ${claro ? "claro" : ""} ${s.tipo === "golpe" ? "calido" : s.marca === "mal" ? "oscuro" : ""}" data-start="${ini}" data-duration="${d}" data-track-index="1" style="z-index:${2 + i}">
   <div class="capa" id="${id}-capa">
   <div class="fondo" id="${id}-fondo" style="background:${fondoColor(s)}"></div>
   <div class="blob b1" id="${id}-b1"></div><div class="blob b2" id="${id}-b2"></div>
@@ -273,6 +273,8 @@ const CSS = `
 .blob{position:absolute;width:900px;height:900px;border-radius:50%;filter:blur(120px);opacity:.45}
 .b1{left:-300px;top:-200px;background:#16C79A}.b2{right:-350px;bottom:-250px;background:#0B4F40}
 .claro .b1{background:#FFE08A}.claro .b2{background:#F2A91E}
+.calido .b1{background:#F2795A}.calido .b2{background:#A8321C}
+.oscuro .b1{background:#6B2A22}.oscuro .b2{background:#1E0E0C}
 .escena .fondo::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 12%,rgba(255,255,255,.18),transparent 55%),radial-gradient(circle at 10% 95%,rgba(0,0,0,.28),transparent 60%)}
 .deco{position:absolute;right:-140px;bottom:120px;width:760px;height:760px;color:#fff}
 .deco-svg{width:100%;height:100%}
