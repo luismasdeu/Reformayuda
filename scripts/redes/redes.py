@@ -254,8 +254,9 @@ def planificar_reel():
     d = hoy()
     reg = leer_registro()
     previas = hechas(reg, "reel")
-    if any(p["fecha"] == d.isoformat() for p in previas):
-        print("Hoy ya se ha publicado el reel.")
+    modo = os.environ.get("MODO_REEL", "alternos")  # prueba (a mediodía) · normal (por la tarde) · alternos
+    if any(p["fecha"] == d.isoformat() and (modo == "alternos" or bool(p.get("prueba")) == (modo == "prueba")) for p in previas):
+        print(f"Hoy ya se ha publicado el reel ({modo}).")
         return
     ya_guion = {p["nombre"] for p in previas if p.get("tipo") == "guion"}
     ya_ayuda = {p["ayuda"] for p in previas if p.get("ayuda")}
@@ -434,9 +435,10 @@ def publicar(carpeta):
     if ig:
         try:
             if es_reel:
-                # Reels de prueba en uno de cada dos reels, para que el perfil siga mostrando reels normales
+                # MODO_REEL=prueba: reel de prueba (a mediodía) · normal: al perfil (por la tarde) · alternos: uno y uno
                 n = len([p for p in leer_registro()["publicadas"] if p.get("formato") == "reel" and p.get("instagram")])
-                prueba = os.environ.get("REELS_PRUEBA", "alternos") == "todos" or (os.environ.get("REELS_PRUEBA", "alternos") == "alternos" and n % 2 == 1)
+                modo = os.environ.get("MODO_REEL", "alternos")
+                prueba = modo == "prueba" or (modo == "alternos" and n % 2 == 1)
                 entrada["instagram"] = publicar_reel_instagram(token, ig, video, spec["texto"], prueba)
                 entrada["prueba"] = prueba
             else:

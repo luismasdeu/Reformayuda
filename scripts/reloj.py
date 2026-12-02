@@ -32,7 +32,8 @@ TAREAS = [
     ("buscar", "actualizar.yml", "06:17", range(7), {}),
     ("generar", "redes-generar.yml", "07:23", [0], {}),
     ("carrusel", "redes.yml", "12:17", range(6), {"formato": "carrusel"}),
-    ("reel", "redes.yml", "19:43", range(7), {"formato": "reel"}),
+    ("reel-prueba", "redes.yml", "14:37", range(7), {"formato": "reel", "modo": "prueba"}),  # solo para quien no sigue la cuenta
+    ("reel", "redes.yml", "19:43", range(7), {"formato": "reel", "modo": "normal"}),
 ]
 
 
@@ -69,11 +70,13 @@ def guardar_cambios(mensaje, rutas):
             time.sleep(5)
 
 
-def ya_publicado(formato, hoy):
+def ya_publicado(nombre, hoy):
     reg = RAIZ / "revision" / "redes.json"
     if not reg.exists():
         return False
+    formato, prueba = ("reel", True) if nombre == "reel-prueba" else (nombre, False)
     return any(p.get("fecha") == hoy and p.get("formato", "carrusel") == formato and p.get("instagram")
+               and (formato != "reel" or bool(p.get("prueba")) == prueba)
                for p in json.loads(reg.read_text(encoding="utf-8"))["publicadas"])
 
 
@@ -84,7 +87,7 @@ def tareas_del_dia(estado):
     for nombre, workflow, hora, dias, entradas in TAREAS:
         if nombre in hechas or ahora.weekday() not in dias or ahora.strftime("%H:%M") < hora:
             continue
-        if nombre in ("carrusel", "reel") and ya_publicado(nombre, hoy):
+        if nombre in ("carrusel", "reel", "reel-prueba") and ya_publicado(nombre, hoy):
             hechas[nombre] = "ya publicado"
             continue
         try:

@@ -17,6 +17,11 @@ on:
         description: "Reel concreto a publicar (nombre del guion, opcional)"
         type: string
         default: ""
+      modo:
+        description: "Reel de prueba (solo a quien no te sigue), normal, o uno y uno"
+        type: choice
+        options: [alternos, prueba, normal]
+        default: alternos
       usar_prueba:
         description: "Usar el vídeo ya generado en docs/redes/pruebas/ si existe"
         type: boolean
@@ -38,6 +43,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       FORMATO: ${{ inputs.formato || (github.event.schedule == '43 18 * * *' && 'reel' || 'carrusel') }}
+      MODO_REEL: ${{ inputs.modo || 'alternos' }}
     steps:
       - uses: actions/checkout@v5
         with:
