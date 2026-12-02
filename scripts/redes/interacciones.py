@@ -43,8 +43,9 @@ TELEGRAM = "https://t.me/obrayuda"
 MODELO = os.environ.get("CLAUDE_MODEL") or "claude-sonnet-5-5"
 PRECIO = {"claude-opus-5-5": (4, 20), "claude-sonnet-5-5": (2, 10), "claude-haiku-5-5": (0.10, 0.50)}
 
-PALABRAS_BASE = {"AYUDA", "AYUDAS", "EDIFICIO", "PLACAS", "BAÑO", "BANO", "CONSTRUIR", "MAYORES", "ICIO", "IBI",
-                 "PUEBLO", "DANA", "VERDAD", "TELEGRAM", "INFO", "QUIERO", "LINK", "ENLACE"}
+# Palabras de «Comenta …»: una sola lista, la misma que tiene la automatización de Meta Business Suite
+_PC = json.loads((RAIZ / "docs" / "redes" / "palabras-clave.json").read_text(encoding="utf-8"))
+PALABRAS_BASE = set(_PC["principales"]) | set(_PC["variantes"])
 GRACIAS = re.compile(r"^\W*(gracias|muchas gracias|genial|top|buen[oa]? ?(info|dato|post)?|qué útil|que util|útil|util|"
                      r"me sirve|interesante|bravo|perfecto|ok|👏|🙌|❤️?|🔥|💪|👍|😍|🙏)+\W*$", re.I)
 SPAM = re.compile(r"(https?://|www\.|\.com\b|\.net\b|bit\.ly|bitcoin|cripto|crypto|forex|invierte|inversi[oó]n|"
@@ -92,14 +93,7 @@ def zona_de(texto):
 
 
 def palabras_clave():
-    out = set(PALABRAS_BASE)
-    for carpeta in (redes.REELS, redes.BANCO):
-        for f in carpeta.glob("*.json"):
-            for m in re.finditer(r"[Cc]omenta \*{0,2}([A-ZÁÉÍÓÚÑ]{3,})", f.read_text(encoding="utf-8")):
-                out.add(m.group(1))
-            for m in re.finditer(r'"palabra":\s*"([^"]+)"', f.read_text(encoding="utf-8")):
-                out.add(m.group(1).upper())
-    return out
+    return set(PALABRAS_BASE)
 
 
 def es_palabra(texto, claves):

@@ -21,6 +21,8 @@ RAIZ = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import redes  # noqa: E402
 
+PALABRAS = json.loads((redes.RAIZ / "docs" / "redes" / "palabras-clave.json").read_text(encoding="utf-8"))["principales"]
+
 PROPUESTAS = RAIZ / "revision" / "redes-propuestas.json"
 GASTO = RAIZ / "revision" / "gasto-ia.json"
 MODELO = os.environ.get("CLAUDE_MODEL") or "claude-sonnet-5-5"
@@ -38,7 +40,7 @@ Reglas que no se pueden saltar:
 - No te inventes cifras, normas ni plazos. No cites números de leyes o reales decretos. Las únicas cifras permitidas son las de la lista de datos fiables que te paso.
 - Nada sobre comprar una casa ya construida, alquiler, recibos o ayudas sociales: Obrayuda es solo de obras.
 - No repitas temas ni ganchos de la lista de ya publicados o preparados.
-- Cada pieza acaba invitando a comentar una PALABRA en mayúsculas (AYUDA, EDIFICIO, PLACAS, BAÑO, CONSTRUIR, MAYORES, ICIO, PUEBLO…).
+- Cada pieza acaba invitando a comentar una PALABRA en mayúsculas, SOLO de esta lista (la que mejor encaje con el tema; varía, no pongas siempre AYUDA): @PALABRAS@.
 
 Reels (vídeos verticales de 20-30 s con voz y texto grande):
 - El gancho son DOS clips con letra enorme. «pregunta» (máximo 80 caracteres): la persona se reconoce en 1 segundo y sabe de qué va («¿Vas a cambiar las ventanas este año?», «¿Pensabas pedir una subvención para tu reforma… y ya has empezado la obra?»). «golpe» (máximo 55 caracteres): lo que se juega («Puede que ya hayas **perdido la ayuda**», «Hacienda te devuelve hasta **3.000 €**»). Sigue las fórmulas virales de abajo. Resalta 1-3 palabras con **dobles asteriscos**.
@@ -56,7 +58,7 @@ Estilos de reel (reparte la tanda entre todos, y haz más de los que mejor funci
 En los campos que no apliquen al estilo, deja cadena vacía ("") o 0.
 
 Carruseles (4-6 imágenes): portada con gancho, 2-4 diapositivas de lista (3 puntos cada una, máximo 90 caracteres) o de texto (máximo 300 caracteres), y llamada final. «texto_publicacion» como en los reels.
-"""
+""".replace("@PALABRAS@", ", ".join(PALABRAS))
 
 TEXTO = {"type": "string"}
 ESQUEMA = {
@@ -73,7 +75,7 @@ ESQUEMA = {
                 "escenas": {"type": "array", "items": {"type": "object", "additionalProperties": False,
                             "required": ["texto", "voz", "emoji", "veredicto", "marca", "n"],
                             "properties": {"texto": TEXTO, "voz": TEXTO, "emoji": TEXTO, "veredicto": TEXTO, "marca": TEXTO, "n": {"type": "integer"}}}},
-                "palabra": TEXTO, "cta": TEXTO, "voz_cta": TEXTO, "texto_publicacion": TEXTO}}},
+                "palabra": {"type": "string", "enum": PALABRAS}, "cta": TEXTO, "voz_cta": TEXTO, "texto_publicacion": TEXTO}}},
         "carruseles": {"type": "array", "items": {
             "type": "object", "additionalProperties": False,
             "required": ["nombre", "ceja", "titulo", "subtitulo", "diapositivas", "cta", "texto_publicacion"],
