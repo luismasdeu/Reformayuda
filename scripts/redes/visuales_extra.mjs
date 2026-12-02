@@ -385,7 +385,7 @@ const REGLAS = [
   ["telegram", /telegram|te avis|avisamos|canal/i],
   ["fotos", /\bfotos?\b/i],
   ["renta", /hacienda|renta|irpf|deduc|desgrav|declaraci/i],
-  ["comunidad", /comunidad|vecin|junta|acta|edificio|fachada/i],
+  ["comunidad", /comunidad(?! aut)|vecin|junta|\bacta\b|edificio|fachada/i],
   ["pago", /factura|efectivo|transferencia|pagar|pago|a tu nombre/i],
   ["casa-pueblo", /pueblo|vacía|vacia|rural|casa antigua|rehabilit/i],
   ["calendario", /plazo|cierra|días|dias|termina|último día|ultimo dia|fecha|esperes/i],

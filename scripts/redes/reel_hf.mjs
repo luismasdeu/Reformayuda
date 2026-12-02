@@ -271,7 +271,7 @@ const CSS = `
 .vis{position:absolute;left:0;right:0;margin:auto;width:1080px;overflow:visible}
 .vis-arriba{top:190px;height:760px}
 .vis-abajo{top:960px;height:600px}
-.vis-cta{top:150px;height:520px}
+.vis-cta{top:230px;height:440px}
 .lot-arriba{top:230px;width:700px;height:560px}
 .lot-abajo{top:1110px;width:640px;height:460px}
 .lot-cta{top:200px;width:560px;height:420px}
@@ -310,7 +310,7 @@ const CSS = `
 .marca-final{position:absolute;left:96px;top:1190px;color:#11302A;font:800 46px "NunitoS"}
 .sub{position:absolute;left:90px;right:150px;top:1080px;text-align:center;font:800 92px/1.08 "Bricolage";text-transform:uppercase}
 .sub.sub-lot{top:990px;font-size:100px}
-.sub span{display:inline-block;-webkit-text-stroke:14px #000;paint-order:stroke fill;color:#fff}
+.sub span{display:inline-block;margin:0 8px;-webkit-text-stroke:14px #000;paint-order:stroke fill;color:#fff}
 .sub.osc span{-webkit-text-stroke:12px #fff;color:#11302A}
 #barra{position:absolute;left:0;top:0;width:1080px;height:12px;background:rgba(255,255,255,.25)}
 #barra-in{width:100%;height:100%;background:#FFC23D;transform-origin:0 50%}

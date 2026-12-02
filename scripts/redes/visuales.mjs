@@ -121,18 +121,21 @@ export const VISUALES = {
   },
 
   // Una lupa recorre las bases y subraya las líneas; aparece el contrato con un check
-  "lupa-bases": ({ id, a, d, en }) => {
-    const tBases = en(/bases/i, 0.35), tContrato = en(/contratar|contrat/i, 0.8);
-    const svg = `${documento(`${id}-doc`, 120, 30, 380, 520, "BASES", 7)}
-      ${[0, 1, 2, 3, 4, 5, 6].map((k) => `<rect id="${id}-h${k}" x="164" y="${146 + k * 46 - 12}" width="${292 - (k % 2) * 70}" height="18" rx="9" fill="${C.amarillo}" opacity=".85"/>`).join("")}
+  "lupa-bases": ({ id, a, d, en, s = {} }) => {
+    const txt = `${s.texto || ""} ${s.voz || ""}`;
+    const titulo = /boletín|boletin|\bboe\b|bop/i.test(txt) && !/bases/i.test(txt) ? "BOLETÍN" : "BASES";
+    const conContrato = /contrat|presupuest|empresa/i.test(txt) || !s.texto;
+    const tBases = en(/bases|boletín|boletin|sali/i, 0.35), tContrato = en(/contratar|contrat|cerraba|cierra|plazo/i, 0.8);
+    const svg = `${documento(`${id}-doc`, 120, 30, 380, 520, titulo, 7)}
+      ${[0, 1, 2, 3, 4, 5, 6].map((k) => `<rect id="${id}-h${k}" x="164" y="${146 + k * 46 - 12}" width="${292 - (k % 2) * 70}" height="18" rx="9" fill="${C.amarillo}"/>`).join("")}
       <g transform="translate(190 170)"><g id="${id}-lupa"><circle r="70" fill="rgba(255,255,255,.25)" stroke="${C.tinta}" stroke-width="16"/><path d="M50 50 L110 110" stroke="${C.tinta}" stroke-width="22" stroke-linecap="round"/></g></g>
-      <g id="${id}-con">${documento(`${id}-c`, 570, 220, 230, 300, "CONTRATO", 4, C.crema)}${check(`${id}-ok`, 790, 230, 0.7)}</g>`;
+      ${conContrato ? `<g id="${id}-con">${documento(`${id}-c`, 570, 220, 230, 300, "CONTRATO", 4, C.crema)}${check(`${id}-ok`, 790, 230, 0.7)}</g>` : check(`${id}-ok`, 680, 300, 1.3)}`;
     const tl = [
       `tl.fromTo("#${id}-doc",{y:60,opacity:0},{y:0,opacity:1,duration:0.5,ease:"expo.out"},${r3(a + 0.05)});`,
       pop(`#${id}-lupa`, a + 0.3),
       `tl.fromTo("#${id}-lupa",{x:0,y:0},{x:180,y:300,duration:${r3(Math.max(1.2, tContrato - tBases))},ease:"sine.inOut"},${r3(tBases)});`,
       ...[0, 1, 2, 3, 4, 5, 6].map((k) => `tl.fromTo("#${id}-h${k}",{scaleX:0,transformOrigin:"0% 50%"},{scaleX:1,duration:0.25,ease:"power2.out"},${r3(tBases + k * Math.max(0.12, (tContrato - tBases) / 8))});`),
-      `tl.fromTo("#${id}-con",{x:200,opacity:0},{x:0,opacity:1,duration:0.5,ease:"expo.out"},${r3(tContrato - 0.2)});`,
+      ...(conContrato ? [`tl.fromTo("#${id}-con",{x:200,opacity:0},{x:0,opacity:1,duration:0.5,ease:"expo.out"},${r3(tContrato - 0.2)});`] : []),
       pop(`#${id}-ok`, tContrato + 0.3),
     ];
     return { svg, tl, sfx: [["pop", r3(a + 0.3)], ["ding", r3(tContrato + 0.35)]] };
