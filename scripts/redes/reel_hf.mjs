@@ -129,7 +129,7 @@ const total = r3(t);
 const tl = [];   // líneas de JS del timeline (tiempos absolutos)
 const sfx = [];  // [tipo, segundo]
 let html = "";
-const fondoColor = (s) => s.tipo === "golpe" ? "#FF6B4A" : s.tipo === "cta" ? "#FFC23D" : s.marca === "mal" ? "#3A1D1A" : "#0D7A63";
+const fondoColor = (s) => s.tipo === "golpe" ? "#D9472B" : s.tipo === "cta" ? "#FFC23D" : s.marca === "mal" ? "#3A1D1A" : "#0D7A63";
 for (const e of escenas) {
   const { s, i, ini, d } = e, id = `s${i}`, fin = r3(ini + d);
   const claro = s.tipo === "cta";
@@ -137,20 +137,21 @@ for (const e of escenas) {
   <div class="capa" id="${id}-capa">
   <div class="fondo" id="${id}-fondo" style="background:${fondoColor(s)}"></div>
   <div class="blob b1" id="${id}-b1"></div><div class="blob b2" id="${id}-b2"></div>
-  <div class="deco" id="${id}-deco">${svg(icono(s, i), "deco-svg")}</div>`;
+  ${s.visual && VISUALES[s.visual] ? "" : `<div class="deco" id="${id}-deco">${svg(icono(s, i), "deco-svg")}</div>`}`;
   const a = ini;
   // Transición de entrada distinta según la escena (nunca la misma dos veces seguidas)
   const tipoTr = i === 0 ? "nada" : s.tipo === "golpe" ? "flood" : s.tipo === "cta" ? "subida" : ["whip", "zoom", "whipv"][i % 3];
   if (tipoTr === "flood") tl.push(`tl.fromTo("#${id}-capa",{clipPath:"circle(0% at 50% 45%)"},{clipPath:"circle(150% at 50% 45%)",duration:0.42,ease:"power2.inOut"},${r3(a)});`);
-  else if (tipoTr === "whip") tl.push(`tl.fromTo("#${id}-capa",{x:1080,filter:"blur(18px)"},{x:0,filter:"blur(0px)",duration:0.32,ease:"expo.out"},${r3(a)});`);
-  else if (tipoTr === "whipv") tl.push(`tl.fromTo("#${id}-capa",{y:-1920,filter:"blur(18px)"},{y:0,filter:"blur(0px)",duration:0.34,ease:"expo.out"},${r3(a)});`);
-  else if (tipoTr === "zoom") tl.push(`tl.fromTo("#${id}-capa",{scale:1.25,opacity:0,filter:"blur(14px)"},{scale:1,opacity:1,filter:"blur(0px)",duration:0.38,ease:"expo.out"},${r3(a)});`);
+  else if (tipoTr === "whip") tl.push(`tl.fromTo("#${id}-capa",{x:1080},{x:0,duration:0.32,ease:"expo.out"},${r3(a)});`);
+  else if (tipoTr === "whipv") tl.push(`tl.fromTo("#${id}-capa",{y:-1920},{y:0,duration:0.34,ease:"expo.out"},${r3(a)});`);
+  else if (tipoTr === "zoom") tl.push(`tl.fromTo("#${id}-capa",{scale:1.25,opacity:0},{scale:1,opacity:1,duration:0.38,ease:"expo.out"},${r3(a)});`);
   else if (tipoTr === "subida") tl.push(`tl.fromTo("#${id}-capa",{y:1920},{y:0,duration:0.45,ease:"expo.out"},${r3(a)});`);
   // Fondo vivo: manchas de luz que se desplazan despacio durante toda la escena
   tl.push(`tl.fromTo("#${id}-b1",{x:-120,y:0},{x:160,y:240,duration:${d},ease:"none"},${r3(a)});`);
   tl.push(`tl.fromTo("#${id}-b2",{x:100,y:0},{x:-180,y:-200,duration:${d},ease:"none"},${r3(a)});`);
-  tl.push(`tl.fromTo("#${id}-deco",{scale:0.7,rotation:-10,opacity:0},{scale:1,rotation:0,opacity:0.12,duration:0.9,ease:"expo.out"},${r3(a)});`);
-  tl.push(`tl.fromTo("#${id}-deco",{y:0},{y:-60,duration:${d},ease:"none"},${r3(a)});`);
+  // Con escena animada no hay icono de fondo: nada debe asomar detrás del dibujo
+  if (!(s.visual && VISUALES[s.visual])) tl.push(`tl.fromTo("#${id}-deco",{scale:0.7,rotation:-10,opacity:0},{scale:1,rotation:0,opacity:0.12,duration:0.9,ease:"expo.out"},${r3(a)});`);
+  if (!(s.visual && VISUALES[s.visual])) tl.push(`tl.fromTo("#${id}-deco",{y:0},{y:-60,duration:${d},ease:"none"},${r3(a)});`);
   if (i > 0) sfx.push(["whoosh", r3(Math.max(a - 0.12, 0))]);
   // Visual a medida (escena animada que cuenta lo que se dice): tiene prioridad sobre Lottie
   const vis = s.visual && VISUALES[s.visual];
@@ -181,8 +182,8 @@ for (const e of escenas) {
     if (s.banner) tl.push(`tl.fromTo("#${id}-ban",{y:-40,opacity:0},{y:0,opacity:1,duration:0.4,ease:"back.out(1.6)"},${r3(a + 0.05)});`);
     palabrasTit.forEach((p, k) => {
       const at = r3(a + (i === 0 ? 0.02 + k * 0.045 : 0.12 + k * (s.tipo === "golpe" ? 0.07 : 0.09)));
-      if (p.fuerte) tl.push(`tl.fromTo("#${id}-w${k}",{scale:1.8,opacity:0,filter:"blur(10px)"},{scale:1,opacity:1,filter:"blur(0px)",duration:0.35,ease:"expo.out"},${at});`);
-      else tl.push(`tl.fromTo("#${id}-w${k}",{opacity:0,filter:"blur(8px)"},{opacity:1,filter:"blur(0px)",duration:0.16,ease:"power3.out"},${at});`);
+      if (p.fuerte) tl.push(`tl.fromTo("#${id}-w${k}",{scale:1.8,opacity:0},{scale:1,opacity:1,duration:0.35,ease:"expo.out"},${at});`);
+      else tl.push(`tl.fromTo("#${id}-w${k}",{opacity:0},{opacity:1,duration:0.16,ease:"power3.out"},${at});`);
     });
     if (s.tipo === "golpe") { tl.push(`tl.fromTo("#${id}-tit",{scale:1.12},{scale:1,duration:0.6,ease:"power4.out"},${r3(a + 0.1)});`); sfx.push(["golpe", r3(a + 0.15)]); }
   } else if (s.tipo === "cta") {
@@ -211,8 +212,8 @@ for (const e of escenas) {
       }
     }
     if (s.veredicto) tl.push(`tl.fromTo("#${id}-sello",{scale:2.4,opacity:0,rotation:-20},{scale:1,opacity:1,rotation:-8,duration:0.32,ease:"power4.out"},${r3(a + Math.min(1.2, d * 0.4))});`);
-    if (s.tipo === "cifra") tl.push(`tl.fromTo("#${id}-cif",{scale:0.5,opacity:0,filter:"blur(12px)"},{scale:1,opacity:1,filter:"blur(0px)",duration:0.5,ease:"expo.out"},${r3(a + 0.25)});`);
-    if (!e.lot || s.tipo === "cifra") tl.push(`tl.fromTo("#${id}-txt",{opacity:0,filter:"blur(8px)"},{opacity:1,filter:"blur(0px)",duration:0.25,ease:"power3.out"},${r3(a + 0.3)});`);
+    if (s.tipo === "cifra") tl.push(`tl.fromTo("#${id}-cif",{scale:0.5,opacity:0},{scale:1,opacity:1,duration:0.5,ease:"expo.out"},${r3(a + 0.25)});`);
+    if (!e.lot || s.tipo === "cifra") tl.push(`tl.fromTo("#${id}-txt",{opacity:0},{opacity:1,duration:0.25,ease:"power3.out"},${r3(a + 0.3)});`);
   }
   html += `</div></div>\n`;
   // subtítulos (no en pregunta/golpe, que ya son texto gigante)
@@ -318,7 +319,7 @@ fs.writeFileSync(path.join(proy, "index.html"), doc);
 
 const hf = (...args) => execFileSync("npx", ["-y", `hyperframes@${HF}`, ...args], { cwd: proy, stdio: ["ignore", "pipe", "pipe"], timeout: 900000, env: process.env }).toString();
 try { hf("lint"); } catch (e) { console.error("lint:", String(e.stdout || e).slice(-1500)); }
-hf("render", "--quality", process.env.HF_CALIDAD || "looks", "-o", path.resolve(salida, "reel.mp4"));
+hf("render", "--quality", process.env.HF_CALIDAD || "delivery", "--crf", process.env.HF_CRF || "12", "--page-motion-blur", "off", "-o", path.resolve(salida, "reel.mp4"));
 execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-ss", "1.2", "-i", path.join(salida, "reel.mp4"), "-frames:v", "1", "-q:v", "3", path.join(salida, "portada.jpg")]);
 if (!process.env.HF_CONSERVAR) fs.rmSync(proy, { recursive: true, force: true });
 console.log(`Reel listo: ${path.join(salida, "reel.mp4")} · ${total.toFixed(1)} s · voz ${conVoz ? "sí" : "no"} · HyperFrames ${HF}`);

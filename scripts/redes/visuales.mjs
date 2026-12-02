@@ -3,6 +3,11 @@
 // Uso desde reel_hf.mjs: VISUALES[nombre]({ id, a, d, en }) -> { svg, tl: [líneas JS] }
 //   id: prefijo único · a: inicio absoluto de la escena · d: duración · en(re, frac): segundo absoluto
 //   en que se dice la primera palabra que encaja con re (o a + d*frac si no aparece).
+// Reglas de calidad (para todas las escenas nuevas):
+//   · Nitidez: nada de desenfoques ni de piezas semitransparentes; las piezas entran opacas
+//     (aparecen de golpe o se deslizan) y sin rebotes largos que emborronen el movimiento.
+//   · Contraste: todo texto va sobre una placa sólida (blanca/crema con texto oscuro o rojo,
+//     o tinta con texto claro) con borde y sombra; nunca texto de color directamente sobre el fondo.
 const C = { verde: "#0D7A63", verdeOsc: "#0A5E4C", amarillo: "#FFC23D", coral: "#FF6B4A", rojo: "#E5322D", crema: "#FFF4E0", tinta: "#11302A", blanco: "#FFFFFF", ladrillo: "#E07A4F", ladrilloOsc: "#B85B36" };
 const r3 = (x) => Math.round(x * 1000) / 1000;
 
@@ -36,10 +41,10 @@ export const VISUALES = {
     for (let f = 0; f < filas; f++) for (let c = 0; c < cols; c++) {
       const x = 380 + c * (bw + 6) - (f % 2 ? bw / 2 : 0), y = 520 - f * (bh + 6);
       if (x < 330 || x > 820) continue;
-      ladrillos += `<rect id="${id}-b${f}-${c}" x="${x}" y="${y}" width="${bw}" height="${bh}" rx="6" fill="${C.ladrillo}" stroke="${C.ladrilloOsc}" stroke-width="5"/>`;
+      ladrillos += `<rect id="${id}-b${f}-${c}" style="visibility:hidden" x="${x}" y="${y}" width="${bw}" height="${bh}" rx="6" fill="${C.ladrillo}" stroke="${C.ladrilloOsc}" stroke-width="5"/>`;
     }
     const tObra = en(/obra|empezad/i, 0.6);
-    const svg = `<line x1="40" y1="572" x2="860" y2="572" stroke="${C.crema}" stroke-width="8" stroke-linecap="round" opacity=".5"/>
+    const svg = `<line x1="40" y1="572" x2="860" y2="572" stroke="${C.crema}" stroke-width="8" stroke-linecap="round"/>
       ${ladrillos}
       <g id="${id}-sol">${documento(`${id}-doc`, 60, 260, 230, 300, "", 4)}${moneda(`${id}-mon`, 250, 270, 46)}
       <text x="175" y="610" text-anchor="middle" font-family="NunitoS" font-weight="800" font-size="34" fill="${C.crema}">SUBVENCIÓN</text></g>`;
@@ -49,7 +54,7 @@ export const VISUALES = {
     for (let f = 0; f < filas; f++) for (let c = 0; c < cols; c++) {
       const x = 380 + c * (bw + 6) - (f % 2 ? bw / 2 : 0);
       if (x < 330 || x > 820) continue;
-      tl.push(`tl.fromTo("#${id}-b${f}-${c}",{y:-260,opacity:0},{y:0,opacity:1,duration:0.32,ease:"bounce.out"},${r3(inicio + k * paso)});`);
+      tl.push(`tl.set("#${id}-b${f}-${c}",{visibility:"visible"},${r3(inicio + k * paso)});`, `tl.fromTo("#${id}-b${f}-${c}",{y:-140},{y:0,duration:0.22,ease:"power3.out",immediateRender:false},${r3(inicio + k * paso)});`);
       k++;
     }
     tl.push(`tl.fromTo("#${id}-mon",{rotation:0,transformOrigin:"50% 50%"},{rotation:360,duration:1,ease:"power2.inOut"},${r3(a + 0.6)});`);
@@ -62,8 +67,10 @@ export const VISUALES = {
     const tSello = en(/perdid|pierd|sin la ayuda|ayuda/i, 0.45);
     const svg = `${documento(`${id}-doc`, 270, 40, 360, 470, "SOLICITUD", 6)}
       ${[0, 1, 2, 3].map((k) => moneda(`${id}-m${k}`, 700 + (k % 2) * 70, 120 + k * 90, 40)).join("")}
-      <g transform="translate(450 300) rotate(-14)"><g id="${id}-sello"><rect x="-250" y="-62" width="500" height="124" rx="16" fill="none" stroke="${C.rojo}" stroke-width="14"/>
-      <text y="30" text-anchor="middle" font-family="Bricolage" font-weight="800" font-size="92" fill="${C.rojo}" letter-spacing="4">DENEGADA</text></g></g>`;
+      <g transform="translate(450 300) rotate(-12)"><g id="${id}-sello">
+      <rect x="-262" y="-60" width="540" height="140" rx="18" fill="${C.tinta}" opacity=".55"/>
+      <rect x="-270" y="-74" width="540" height="140" rx="18" fill="${C.blanco}" stroke="${C.rojo}" stroke-width="14"/>
+      <text y="30" text-anchor="middle" font-family="Bricolage" font-weight="800" font-size="96" fill="${C.rojo}" letter-spacing="4">DENEGADA</text></g></g>`;
     const tl = [
       `tl.fromTo("#${id}-doc",{y:60,opacity:0},{y:0,opacity:1,duration:0.5,ease:"expo.out"},${r3(a + 0.05)});`,
       ...[0, 1, 2, 3].map((k) => pop(`#${id}-m${k}`, a + 0.2 + k * 0.08)),
