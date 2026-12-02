@@ -1,0 +1,42 @@
+# Descarga las animaciones Lottie encontradas y hace hojas de muestra para elegir.
+name: Lottie muestras
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  muestras:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Descargar y hacer hojas
+        run: |
+          pip install -q pillow
+          python3 - <<'PY'
+          import json, os, io, urllib.request
+          from PIL import Image, ImageDraw
+          d = json.load(open("docs/redes/lottie/busqueda.json"))
+          os.makedirs("docs/redes/lottie/json", exist_ok=True); os.makedirs("docs/redes/lottie/hojas", exist_ok=True)
+          get = lambda u: urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=40).read()
+          for tema, nodos in d.items():
+              if not isinstance(nodos, list) or not nodos: continue
+              celdas = []
+              for n in nodos[:12]:
+                  try:
+                      j = get(n["jsonUrl"]); open(f"docs/redes/lottie/json/{n['id']}.json", "wb").write(j)
+                      im = Image.open(io.BytesIO(get(n.get("imageUrl") or n.get("gifUrl")))).convert("RGB")
+                  except Exception as e:
+                      print("fallo", n["id"], e); continue
+                  im.thumbnail((240, 240)); c = Image.new("RGB", (250, 270), "white"); c.paste(im, (5, 5))
+                  ImageDraw.Draw(c).text((6, 250), str(n["id"]), fill="black"); celdas.append(c)
+              if celdas:
+                  W = Image.new("RGB", (250 * 6, 270 * ((len(celdas) + 5) // 6)), "#ddd")
+                  for k, c in enumerate(celdas): W.paste(c, ((k % 6) * 250, (k // 6) * 270))
+                  W.save(f"docs/redes/lottie/hojas/{tema.replace(' ', '-')}.jpg", quality=80)
+          PY
+          du -sh docs/redes/lottie
+          git config user.name "reformayuda-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/redes/lottie && git commit -qm "Lottie: muestras" && (for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done)
