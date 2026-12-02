@@ -1,0 +1,12 @@
+{
+ "_leeme": "Animaciones Lottie gratuitas (LottieFiles, licencia Lottie Simple: uso comercial permitido) que usan los reels. Cada tema: lista de ids de docs/redes/lottie/json/. El primero que encaje con la escena se usa; no se repite en el mismo reel.",
+ "temas": [
+  {"re": "empez|obra|reforma|albañil|obrer|constru|contrat", "ids": ["72550", "133965", "91847"]},
+  {"re": "perd|quedas sin|cuidado|ojo|error|no vale|tampoco", "ids": ["147284", "101299"]},
+  {"re": "pide|pedir|solicit|firma|papel|document|certificad|licencia|factura", "ids": ["95411", "143545"]},
+  {"re": "bases|mira|revisa|antes de|piensa|sabías|sabias", "ids": ["86047"]},
+  {"re": "€|euro|dinero|hacienda|devuel|renta|deduc|ahorr|pag", "ids": ["45239"]},
+  {"re": "casa|vivienda|hogar|pueblo", "ids": ["96159", "144791"]},
+  {"re": "telegram|avis|móvil|movil|comenta|mensaje", "ids": ["54661"]}
+ ]
+}

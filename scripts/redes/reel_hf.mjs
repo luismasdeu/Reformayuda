@@ -79,6 +79,26 @@ if (!fs.existsSync(gsapLocal)) {
   fs.rmSync(tmpG, { recursive: true, force: true });
 }
 fs.copyFileSync(gsapLocal, path.join(proy, "assets", "gsap.min.js"));
+fs.copyFileSync(path.join(AQUI, "vendor", "lottie-5.12.2-svg.min.js"), path.join(proy, "assets", "lottie.min.js"));
+// Animaciones Lottie: elegidas en el guion («lottie») o por tema desde docs/redes/lottie/biblioteca.json, sin repetir en el reel
+const LOT_DIR = path.join(RAIZ, "docs", "redes", "lottie", "json");
+const BIB = fs.existsSync(path.join(RAIZ, "docs/redes/lottie/biblioteca.json")) ? JSON.parse(fs.readFileSync(path.join(RAIZ, "docs/redes/lottie/biblioteca.json"), "utf8")).temas : [];
+const lotUsadas = new Set();
+const lotScripts = [];
+function elegirLottie(s) {
+  const disp = (id) => id && fs.existsSync(path.join(LOT_DIR, `${id}.json`)) && !lotUsadas.has(id);
+  let id = disp(s.lottie) ? s.lottie : null;
+  if (!id && s.lottie !== false) {
+    const txt = `${s.texto || ""} ${s.voz || ""}`;
+    for (const tm of BIB) if (new RegExp(tm.re, "i").test(txt)) { id = tm.ids.find(disp); if (id) break; }
+  }
+  if (!id) return null;
+  lotUsadas.add(id);
+  const datos = JSON.parse(fs.readFileSync(path.join(LOT_DIR, `${id}.json`), "utf8"));
+  fs.writeFileSync(path.join(proy, "assets", `lot-${id}.js`), `window.__L=window.__L||{};window.__L["${id}"]=${JSON.stringify(datos)};`);
+  lotScripts.push(`assets/lot-${id}.js`);
+  return { id, frames: Math.max(1, (datos.op || 60) - (datos.ip || 0)), fr: datos.fr || 30 };
+}
 let conVoz = false;
 try {
   execFileSync("python3", [path.join(AQUI, "voz.py"), path.join(proy, "guion.json"), path.join(proy, "assets")], { stdio: "pipe", timeout: 300000 });
@@ -131,13 +151,22 @@ for (const e of escenas) {
   tl.push(`tl.fromTo("#${id}-deco",{scale:0.7,rotation:-10,opacity:0},{scale:1,rotation:0,opacity:0.12,duration:0.9,ease:"expo.out"},${r3(a)});`);
   tl.push(`tl.fromTo("#${id}-deco",{y:0},{y:-60,duration:${d},ease:"none"},${r3(a)});`);
   if (i > 0) sfx.push(["whoosh", r3(Math.max(a - 0.12, 0))]);
+  const lot = s.tipo === "cta" ? elegirLottie({ ...s, lottie: s.lottie || "54661" }) : elegirLottie(s);
+  if (lot) {
+    const pos = s.tipo === "cta" ? "lot-cta" : (s.tipo === "pregunta" || s.tipo === "golpe") ? "lot-abajo" : "lot-arriba";
+    html += `<div class="lot ${pos}" id="${id}-lot"></div>`;
+    tl.push(`(()=>{const an=lottie.loadAnimation({container:document.querySelector("#${id}-lot"),renderer:"svg",loop:false,autoplay:false,animationData:window.__L["${lot.id}"],rendererSettings:{preserveAspectRatio:"xMidYMid meet"}});const o={t:0};tl.fromTo(o,{t:0},{t:${d},duration:${d},ease:"none",onUpdate:()=>{const f=(o.t*${lot.fr})%${lot.frames};an.goToAndStop(f,true)}},${r3(a)});})();`);
+    tl.push(`tl.fromTo("#${id}-lot",{scale:0.6,opacity:0,y:60},{scale:1,opacity:1,y:0,duration:0.55,ease:"back.out(1.5)"},${r3(a + 0.15)});`);
+    sfx.push(["pop", r3(a + 0.18)]);
+  }
+  e.lot = lot;
   if (s.tipo === "pregunta" || s.tipo === "golpe") {
     const palabrasTit = String(s.texto).split(/(\*\*[^*]+\*\*)/).flatMap((tro) => {
       const fuerte = tro.startsWith("**");
       return limpio(tro).split(/\s+/).filter(Boolean).map((w) => ({ w, fuerte }));
     });
     const largo = limpio(s.texto).length > 55;
-    html += `<div class="titulo ${s.tipo} ${largo ? "largo" : ""}" id="${id}-tit">${s.banner ? `<div class="banner" id="${id}-ban">${esc(s.banner)}</div>` : ""}${palabrasTit.map((p, k) => `<span id="${id}-w${k}" class="${p.fuerte ? "fuerte" : ""}">${esc(p.w)}</span>`).join(" ")}</div>`;
+    html += `<div class="titulo ${s.tipo} ${largo ? "largo" : ""} ${e.lot ? "con-lottie" : ""}" id="${id}-tit">${s.banner ? `<div class="banner" id="${id}-ban">${esc(s.banner)}</div>` : ""}${palabrasTit.map((p, k) => `<span id="${id}-w${k}" class="${p.fuerte ? "fuerte" : ""}">${esc(p.w)}</span>`).join(" ")}</div>`;
     if (s.banner) tl.push(`tl.fromTo("#${id}-ban",{y:-40,opacity:0},{y:0,opacity:1,duration:0.4,ease:"back.out(1.6)"},${r3(a + 0.05)});`);
     palabrasTit.forEach((p, k) => {
       const at = r3(a + (i === 0 ? 0.02 + k * 0.045 : 0.12 + k * (s.tipo === "golpe" ? 0.07 : 0.09)));
@@ -148,20 +177,19 @@ for (const e of escenas) {
   } else if (s.tipo === "cta") {
     html += `<div class="cta-caja" id="${id}-caja"><div class="cta-t">${esc(limpio(s.texto)).replace(new RegExp(esc(s.palabra || "AYUDA"), "g"), `<b>${esc(s.palabra || "AYUDA")}</b>`)}</div>
       <div class="pildora" id="${id}-pil">${svg("movil", "mini")}<span>${esc(s.palabra || "AYUDA")}</span></div></div>
-      <div class="marca-final" id="${id}-marca">@obrayuda · obrayuda.es</div>`;
+`;
     tl.push(`tl.fromTo("#${id}-caja",{y:80,opacity:0},{y:0,opacity:1,duration:0.6,ease:"expo.out"},${r3(a + 0.1)});`);
     tl.push(`tl.fromTo("#${id}-pil",{scale:0.4,opacity:0},{scale:1,opacity:1,duration:0.5,ease:"back.out(2)"},${r3(a + 0.45)});`);
-    tl.push(`tl.fromTo("#${id}-marca",{opacity:0},{opacity:1,duration:0.3},${r3(a + 0.8)});`);
   } else {
     // punto / cifra: icono grande arriba + texto
     const k = icono(s, i);
     const color = s.marca === "mal" ? "#FF6B4A" : s.marca === "bien" ? "#43D17A" : "#FFC23D";
-    html += `<div class="icono-caja" id="${id}-ico" style="color:${color}">${s.n ? `<div class="numero">${esc(s.n)}</div>` : svg(k)}</div>`;
+    if (!e.lot || s.n) html += `<div class="icono-caja ${e.lot ? "con-lot" : ""}" id="${id}-ico" style="color:${color}">${s.n ? `<div class="numero">${esc(s.n)}</div>` : svg(k)}</div>`;
     if (s.veredicto) html += `<div class="sello ${/mito|falso/i.test(s.veredicto) ? "mito" : "verdad"}" id="${id}-sello">${esc(s.veredicto.toUpperCase())}</div>`;
     if (s.tipo === "cifra") html += `<div class="cifra" id="${id}-cif">${esc(s.cifra || "")}</div>`;
-    html += `<div class="texto" id="${id}-txt">${esc(limpio(s.tipo === "cifra" ? (s.pie || s.texto) : s.texto))}</div>`;
-    tl.push(`tl.fromTo("#${id}-ico",{scale:0.3,opacity:0,rotation:-20},{scale:1,opacity:1,rotation:0,duration:0.55,ease:"back.out(1.7)"},${r3(a + 0.08)});`);
-    tl.push(`tl.fromTo("#${id}-ico svg [pathLength]",{strokeDasharray:1,strokeDashoffset:1},{strokeDashoffset:0,duration:0.7,ease:"power2.inOut",stagger:0.08},${r3(a + 0.1)});`);
+    if (!e.lot || s.tipo === "cifra") html += `<div class="texto" id="${id}-txt">${esc(limpio(s.tipo === "cifra" ? (s.pie || s.texto) : s.texto))}</div>`;
+    if (!e.lot || s.n) tl.push(`tl.fromTo("#${id}-ico",{scale:0.3,opacity:0,rotation:-20},{scale:1,opacity:1,rotation:0,duration:0.55,ease:"back.out(1.7)"},${r3(a + 0.08)});`);
+    if (!e.lot) tl.push(`tl.fromTo("#${id}-ico svg [pathLength]",{strokeDasharray:1,strokeDashoffset:1},{strokeDashoffset:0,duration:0.7,ease:"power2.inOut",stagger:0.08},${r3(a + 0.1)});`);
     sfx.push(["pop", r3(a + 0.12)]);
     if (s.tipo === "cifra") {
       const m = String(s.cifra || "").match(/(\d{1,3}(?:\.\d{3})+|\d+)/);
@@ -173,7 +201,7 @@ for (const e of escenas) {
     }
     if (s.veredicto) tl.push(`tl.fromTo("#${id}-sello",{scale:2.4,opacity:0,rotation:-20},{scale:1,opacity:1,rotation:-8,duration:0.32,ease:"power4.out"},${r3(a + Math.min(1.2, d * 0.4))});`);
     if (s.tipo === "cifra") tl.push(`tl.fromTo("#${id}-cif",{scale:0.5,opacity:0,filter:"blur(12px)"},{scale:1,opacity:1,filter:"blur(0px)",duration:0.5,ease:"expo.out"},${r3(a + 0.25)});`);
-    tl.push(`tl.fromTo("#${id}-txt",{opacity:0,filter:"blur(8px)"},{opacity:1,filter:"blur(0px)",duration:0.25,ease:"power3.out"},${r3(a + 0.3)});`);
+    if (!e.lot || s.tipo === "cifra") tl.push(`tl.fromTo("#${id}-txt",{opacity:0,filter:"blur(8px)"},{opacity:1,filter:"blur(0px)",duration:0.25,ease:"power3.out"},${r3(a + 0.3)});`);
   }
   html += `</div></div>\n`;
   // subtítulos (no en pregunta/golpe, que ya son texto gigante)
@@ -186,7 +214,7 @@ for (const e of escenas) {
       const gFin = r3(Math.min(fin, ini + (gi + 1 < grupos.length ? ws[grupos[gi + 1][0]].ini - 0.02 : d - 0.05)));
       if (gFin - gIni < 0.08) return;
       const gid = `${id}-g${gi}`;
-      html += `<div id="${gid}" class="clip sub ${claro ? "osc" : ""}" data-start="${gIni}" data-duration="${r3(gFin - gIni)}" data-track-index="2" style="z-index:50">${gr.map((k) => `<span id="${gid}-${k}">${esc(limpio(ws[k].w))}</span>`).join(" ")}</div>\n`;
+      html += `<div id="${gid}" class="clip sub ${claro ? "osc" : ""} ${e.lot && s.tipo !== "cifra" ? "sub-lot" : ""}" data-start="${gIni}" data-duration="${r3(gFin - gIni)}" data-track-index="2" style="z-index:50">${gr.map((k) => `<span id="${gid}-${k}">${esc(limpio(ws[k].w))}</span>`).join(" ")}</div>\n`;
       tl.push(`tl.fromTo("#${gid}",{y:24,opacity:0},{y:0,opacity:1,duration:0.14,ease:"power3.out"},${gIni});`);
       gr.forEach((k) => tl.push(`tl.fromTo("#${gid}-${k}",{color:"#FFFFFF",scale:1},{color:"#FFC23D",scale:1.08,duration:0.08},${r3(ini + ws[k].ini)});tl.to("#${gid}-${k}",{color:"#FFFFFF",scale:1,duration:0.08},${r3(ini + Math.max(ws[k].fin, ws[k].ini + 0.1))});`));
     });
@@ -219,6 +247,12 @@ const CSS = `
 #root{background:#0A5E4C;overflow:hidden;font-family:"Bricolage",sans-serif;color:#fff}
 .escena{position:absolute;inset:0;overflow:hidden}
 .capa{position:absolute;inset:0;overflow:hidden}
+.lot{position:absolute;left:0;right:0;margin:auto}
+.lot-arriba{top:230px;width:700px;height:560px}
+.lot-abajo{top:1110px;width:640px;height:460px}
+.lot-cta{top:200px;width:560px;height:420px}
+.icono-caja.con-lot{top:800px;height:150px}
+.icono-caja.con-lot .numero{width:140px;height:140px;font-size:96px}
 .fondo{position:absolute;inset:0}
 .blob{position:absolute;width:900px;height:900px;border-radius:50%;filter:blur(120px);opacity:.45}
 .b1{left:-300px;top:-200px;background:#16C79A}.b2{right:-350px;bottom:-250px;background:#0B4F40}
@@ -230,23 +264,26 @@ const CSS = `
 .titulo{position:absolute;left:90px;right:110px;top:380px;font-weight:800;font-size:150px;line-height:1.0;letter-spacing:-3px}
 .titulo.largo{font-size:126px}
 .titulo span{display:inline-block}
+.titulo.con-lottie{top:300px;font-size:124px}.titulo.con-lottie.largo{font-size:108px}
+.titulo.golpe.con-lottie{top:330px;font-size:140px}.titulo.golpe.con-lottie.largo{font-size:118px}
 .titulo .fuerte{color:#FFC23D}
 .titulo.golpe{top:480px;font-size:164px}.titulo.golpe.largo{font-size:136px}.titulo.golpe .fuerte{color:#11302A}
 .banner{display:table;background:#E5322D;color:#fff;font:800 48px "NunitoS",sans-serif;letter-spacing:2px;padding:14px 30px;border-radius:14px;margin-bottom:30px}
 .icono-caja{position:absolute;left:0;right:0;top:330px;height:330px;display:flex;justify-content:center}
 .icono-caja svg{width:330px;height:330px}
 .numero{width:300px;height:300px;border-radius:50%;background:#FFC23D;color:#11302A;font:800 210px "Bricolage";display:flex;align-items:center;justify-content:center}
-.texto{position:absolute;left:110px;right:130px;top:720px;text-align:center;font:800 76px/1.08 "Bricolage";letter-spacing:-1px}
+.texto{position:absolute;left:110px;right:130px;top:740px;text-align:center;font:800 76px/1.08 "Bricolage";letter-spacing:-1px}
 .cifra{position:absolute;left:0;right:0;top:640px;text-align:center;font:800 200px/1 "Bricolage";color:#FFC23D;letter-spacing:-6px;white-space:nowrap}
 .cifra ~ .texto{top:880px;font-size:62px}
 .sello{position:absolute;left:0;right:0;margin:auto;top:420px;width:max-content;font:800 150px "Bricolage";padding:6px 40px;border:14px solid;border-radius:28px;background:rgba(0,0,0,.35)}
 .sello.mito{color:#FF5A4F;border-color:#FF5A4F}.sello.verdad{color:#43D17A;border-color:#43D17A}
-.cta-caja{position:absolute;left:96px;right:150px;top:360px;background:#fff;color:#11302A;border-radius:44px;padding:60px 56px;box-shadow:0 24px 60px rgba(0,0,0,.25)}
+.cta-caja{position:absolute;left:96px;right:150px;top:660px;background:#fff;color:#11302A;border-radius:44px;padding:60px 56px;box-shadow:0 24px 60px rgba(0,0,0,.25)}
 .cta-t{font:800 92px/1.04 "Bricolage";letter-spacing:-2px}.cta-t b{color:#0D7A63}
 .pildora{margin-top:40px;display:inline-flex;gap:18px;align-items:center;background:#11302A;color:#FFC23D;border-radius:80px;padding:22px 44px;font:800 64px "NunitoS"}
 .mini{width:64px;height:64px}
-.marca-final{position:absolute;left:96px;top:1160px;color:#11302A;font:800 46px "NunitoS"}
+.marca-final{position:absolute;left:96px;top:1190px;color:#11302A;font:800 46px "NunitoS"}
 .sub{position:absolute;left:90px;right:150px;top:1080px;text-align:center;font:800 92px/1.08 "Bricolage";text-transform:uppercase}
+.sub.sub-lot{top:990px;font-size:100px}
 .sub span{display:inline-block;-webkit-text-stroke:14px #000;paint-order:stroke fill;color:#fff}
 .sub.osc span{-webkit-text-stroke:12px #fff;color:#11302A}
 #barra{position:absolute;left:0;top:0;width:1080px;height:12px;background:rgba(255,255,255,.25)}
@@ -254,7 +291,7 @@ const CSS = `
 #logo{position:absolute;left:96px;top:150px;display:flex;align-items:center;gap:16px;font:800 40px "NunitoS";color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.4)}
 .logo-svg{width:60px;height:60px;stroke-width:9}
 `;
-const doc = `<!doctype html><html><head><meta charset="utf-8"><script src="assets/gsap.min.js"></script><style>${CSS}</style></head><body>
+const doc = `<!doctype html><html><head><meta charset="utf-8"><script src="assets/gsap.min.js"></script><script src="assets/lottie.min.js"></script>${lotScripts.map((f) => `<script src="${f}"></script>`).join("")}<style>${CSS}</style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="${total}" data-width="1080" data-height="1920">
 ${html}</div>
 <script>
