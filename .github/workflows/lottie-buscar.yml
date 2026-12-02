@@ -1,0 +1,39 @@
+# Busca animaciones Lottie gratuitas por tema (herramienta de preparación, no publica nada).
+name: Buscar Lottie
+on:
+  workflow_dispatch:
+    inputs:
+      temas:
+        description: "Temas en inglés separados por comas"
+        default: "construction worker,house,window,money,piggy bank,document,calendar,elevator,solar panel,thinking,warning,stopwatch,phone notification,checklist,wheelchair,bathroom,paint roller,family home"
+permissions:
+  contents: write
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Buscar
+        env:
+          TEMAS: ${{ inputs.temas }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          out = {}
+          Q = """query($q:String!){searchPublicAnimations(query:$q,first:12){edges{node{id name slug jsonUrl lottieUrl gifUrl imageUrl createdBy{username} }}}}"""
+          for tema in os.environ["TEMAS"].split(","):
+              tema = tema.strip()
+              body = json.dumps({"query": Q, "variables": {"q": tema}}).encode()
+              req = urllib.request.Request("https://graphql.lottiefiles.com/2022-08", data=body, headers={"Content-Type": "application/json", "User-Agent": "Mozilla/5.0"})
+              try:
+                  d = json.loads(urllib.request.urlopen(req, timeout=30).read())
+                  out[tema] = [e["node"] for e in d.get("data", {}).get("searchPublicAnimations", {}).get("edges", [])]
+              except Exception as ex:
+                  out[tema] = {"error": str(ex)[:300]}
+              print(tema, len(out[tema]) if isinstance(out[tema], list) else out[tema])
+          os.makedirs("docs/redes/lottie", exist_ok=True)
+          json.dump(out, open("docs/redes/lottie/busqueda.json", "w"), indent=1)
+          PY
+          git config user.name "reformayuda-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/redes/lottie && git commit -qm "Lottie: búsqueda" && (for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done)
