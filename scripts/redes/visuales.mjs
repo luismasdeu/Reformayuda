@@ -54,7 +54,7 @@ export const VISUALES = {
     for (let f = 0; f < filas; f++) for (let c = 0; c < cols; c++) {
       const x = 380 + c * (bw + 6) - (f % 2 ? bw / 2 : 0);
       if (x < 330 || x > 820) continue;
-      tl.push(`tl.set("#${id}-b${f}-${c}",{visibility:"visible"},${r3(inicio + k * paso)});`, `tl.fromTo("#${id}-b${f}-${c}",{y:-140},{y:0,duration:0.22,ease:"power3.out",immediateRender:false},${r3(inicio + k * paso)});`);
+      tl.push(`tl.set("#${id}-b${f}-${c}",{visibility:"visible"},${r3(inicio + k * paso)});`, `tl.fromTo("#${id}-b${f}-${c}",{y:-24,scale:0.7,transformOrigin:"50% 100%"},{y:0,scale:1,duration:0.28,ease:"back.out(2)",immediateRender:false},${r3(inicio + k * paso)});`);
       k++;
     }
     tl.push(`tl.fromTo("#${id}-mon",{rotation:0,transformOrigin:"50% 50%"},{rotation:360,duration:1,ease:"power2.inOut"},${r3(a + 0.6)});`);

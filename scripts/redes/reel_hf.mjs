@@ -329,7 +329,7 @@ fs.writeFileSync(path.join(proy, "index.html"), doc);
 
 const hf = (...args) => execFileSync("npx", ["-y", `hyperframes@${HF}`, ...args], { cwd: proy, stdio: ["ignore", "pipe", "pipe"], timeout: 900000, env: process.env }).toString();
 try { hf("lint"); } catch (e) { console.error("lint:", String(e.stdout || e).slice(-1500)); }
-hf("render", "--quality", process.env.HF_CALIDAD || "delivery", "--crf", process.env.HF_CRF || "12", "--page-motion-blur", "off", "-o", path.resolve(salida, "reel.mp4"));
+hf("render", "--quality", process.env.HF_CALIDAD || "delivery", "--crf", process.env.HF_CRF || "12", "--fps", process.env.HF_FPS || "60", "--page-motion-blur", "off", "-o", path.resolve(salida, "reel.mp4"));
 execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-ss", "1.2", "-i", path.join(salida, "reel.mp4"), "-frames:v", "1", "-q:v", "3", path.join(salida, "portada.jpg")]);
 if (!process.env.HF_CONSERVAR) fs.rmSync(proy, { recursive: true, force: true });
 console.log(`Reel listo: ${path.join(salida, "reel.mp4")} · ${total.toFixed(1)} s · voz ${conVoz ? "sí" : "no"} · HyperFrames ${HF}`);
