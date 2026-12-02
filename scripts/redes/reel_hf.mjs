@@ -6,6 +6,7 @@ import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { VISUALES } from "./visuales.mjs";
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const RAIZ = path.resolve(AQUI, "../..");
@@ -151,7 +152,17 @@ for (const e of escenas) {
   tl.push(`tl.fromTo("#${id}-deco",{scale:0.7,rotation:-10,opacity:0},{scale:1,rotation:0,opacity:0.12,duration:0.9,ease:"expo.out"},${r3(a)});`);
   tl.push(`tl.fromTo("#${id}-deco",{y:0},{y:-60,duration:${d},ease:"none"},${r3(a)});`);
   if (i > 0) sfx.push(["whoosh", r3(Math.max(a - 0.12, 0))]);
-  const lot = s.tipo === "cta" ? elegirLottie({ ...s, lottie: s.lottie || "54661" }) : elegirLottie(s);
+  // Visual a medida (escena animada que cuenta lo que se dice): tiene prioridad sobre Lottie
+  const vis = s.visual && VISUALES[s.visual];
+  if (vis) {
+    const en = (re, frac) => { const p = e.palabras.find((w) => re.test(w.w)); return r3(ini + (p ? p.ini : d * frac)); };
+    const r = vis({ id: `${id}v`, a: ini, d, en, palabra: s.palabra });
+    const pos = s.tipo === "cta" ? "vis-cta" : (s.tipo === "pregunta" || s.tipo === "golpe") ? "vis-abajo" : "vis-arriba";
+    html += `<svg class="vis ${pos}" viewBox="0 0 900 620" preserveAspectRatio="xMidYMid meet">${r.svg}</svg>`;
+    tl.push(...r.tl);
+    (r.sfx || []).forEach((x) => sfx.push(x));
+  }
+  const lot = vis ? null : s.tipo === "cta" ? elegirLottie({ ...s, lottie: s.lottie || "54661" }) : elegirLottie(s);
   if (lot) {
     const pos = s.tipo === "cta" ? "lot-cta" : (s.tipo === "pregunta" || s.tipo === "golpe") ? "lot-abajo" : "lot-arriba";
     html += `<div class="lot ${pos}" id="${id}-lot"></div>`;
@@ -159,7 +170,7 @@ for (const e of escenas) {
     tl.push(`tl.fromTo("#${id}-lot",{scale:0.6,opacity:0,y:60},{scale:1,opacity:1,y:0,duration:0.55,ease:"back.out(1.5)"},${r3(a + 0.15)});`);
     sfx.push(["pop", r3(a + 0.18)]);
   }
-  e.lot = lot;
+  e.lot = lot || (vis ? { visual: true } : null);
   if (s.tipo === "pregunta" || s.tipo === "golpe") {
     const palabrasTit = String(s.texto).split(/(\*\*[^*]+\*\*)/).flatMap((tro) => {
       const fuerte = tro.startsWith("**");
@@ -184,11 +195,11 @@ for (const e of escenas) {
     // punto / cifra: icono grande arriba + texto
     const k = icono(s, i);
     const color = s.marca === "mal" ? "#FF6B4A" : s.marca === "bien" ? "#43D17A" : "#FFC23D";
-    if (!e.lot || s.n) html += `<div class="icono-caja ${e.lot ? "con-lot" : ""}" id="${id}-ico" style="color:${color}">${s.n ? `<div class="numero">${esc(s.n)}</div>` : svg(k)}</div>`;
+    if (!e.lot || (s.n && !e.lot.visual)) html += `<div class="icono-caja ${e.lot ? "con-lot" : ""}" id="${id}-ico" style="color:${color}">${s.n ? `<div class="numero">${esc(s.n)}</div>` : svg(k)}</div>`;
     if (s.veredicto) html += `<div class="sello ${/mito|falso/i.test(s.veredicto) ? "mito" : "verdad"}" id="${id}-sello">${esc(s.veredicto.toUpperCase())}</div>`;
     if (s.tipo === "cifra") html += `<div class="cifra" id="${id}-cif">${esc(s.cifra || "")}</div>`;
     if (!e.lot || s.tipo === "cifra") html += `<div class="texto" id="${id}-txt">${esc(limpio(s.tipo === "cifra" ? (s.pie || s.texto) : s.texto))}</div>`;
-    if (!e.lot || s.n) tl.push(`tl.fromTo("#${id}-ico",{scale:0.3,opacity:0,rotation:-20},{scale:1,opacity:1,rotation:0,duration:0.55,ease:"back.out(1.7)"},${r3(a + 0.08)});`);
+    if (!e.lot || (s.n && !e.lot.visual)) tl.push(`tl.fromTo("#${id}-ico",{scale:0.3,opacity:0,rotation:-20},{scale:1,opacity:1,rotation:0,duration:0.55,ease:"back.out(1.7)"},${r3(a + 0.08)});`);
     if (!e.lot) tl.push(`tl.fromTo("#${id}-ico svg [pathLength]",{strokeDasharray:1,strokeDashoffset:1},{strokeDashoffset:0,duration:0.7,ease:"power2.inOut",stagger:0.08},${r3(a + 0.1)});`);
     sfx.push(["pop", r3(a + 0.12)]);
     if (s.tipo === "cifra") {
@@ -248,6 +259,10 @@ const CSS = `
 .escena{position:absolute;inset:0;overflow:hidden}
 .capa{position:absolute;inset:0;overflow:hidden}
 .lot{position:absolute;left:0;right:0;margin:auto}
+.vis{position:absolute;left:0;right:0;margin:auto;width:1080px;overflow:visible}
+.vis-arriba{top:190px;height:760px}
+.vis-abajo{top:960px;height:600px}
+.vis-cta{top:150px;height:520px}
 .lot-arriba{top:230px;width:700px;height:560px}
 .lot-abajo{top:1110px;width:640px;height:460px}
 .lot-cta{top:200px;width:560px;height:420px}
