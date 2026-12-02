@@ -99,7 +99,7 @@ export const EXTRA = {
 
   // Edificio: el ascensor sube planta a planta con una persona dentro
   "ascensor": ({ id, a, d, en }) => {
-    const t = en(/ascensor|sub|salvaescal|accesib/i, 0.25);
+    const t = r3(a + Math.min(0.6, d * 0.15));
     const vent = [0, 1, 2, 3, 4].map((f) => [0, 1].map((c) => `<rect x="${c ? 520 : 290}" y="${470 - f * 98}" width="70" height="56" rx="6" fill="#9FD8F5" stroke="${C.tinta}" stroke-width="5"/>`).join("")).join("");
     const svg = `<rect x="250" y="20" width="400" height="590" fill="${C.crema}" stroke="${C.tinta}" stroke-width="7"/>${vent}
       <rect x="395" y="20" width="110" height="590" fill="#D9D2C5" stroke="${C.tinta}" stroke-width="5"/>

@@ -310,7 +310,7 @@ const CSS = `
 .marca-final{position:absolute;left:96px;top:1190px;color:#11302A;font:800 46px "NunitoS"}
 .sub{position:absolute;left:90px;right:150px;top:1080px;text-align:center;font:800 92px/1.08 "Bricolage";text-transform:uppercase}
 .sub.sub-lot{top:990px;font-size:100px}
-.sub span{display:inline-block;margin:0 8px;-webkit-text-stroke:14px #000;paint-order:stroke fill;color:#fff}
+.sub span{display:inline-block;margin:0 3px;-webkit-text-stroke:14px #000;paint-order:stroke fill;color:#fff}
 .sub.osc span{-webkit-text-stroke:12px #fff;color:#11302A}
 #barra{position:absolute;left:0;top:0;width:1080px;height:12px;background:rgba(255,255,255,.25)}
 #barra-in{width:100%;height:100%;background:#FFC23D;transform-origin:0 50%}
