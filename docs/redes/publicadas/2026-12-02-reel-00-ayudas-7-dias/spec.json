@@ -1,0 +1,47 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "estilo": "noticia",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "texto": "¿Sabías que hay ayudas que **solo duran 7 días**?",
+   "voz": "¿Sabías que hay ayudas que solo duran siete días?",
+   "banner": "⚠️ OJO"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "Y si te enteras tarde, **te quedas sin ella**",
+   "voz": "Y si te enteras tarde, te quedas sin ella."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🏢",
+   "texto": "Un ayuntamiento de Valencia daba hasta **5.000 € por poner ascensor**",
+   "voz": "Esta semana, un ayuntamiento de Valencia daba hasta cinco mil euros por poner ascensor."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "📅",
+   "texto": "Salió en el boletín el 26 de noviembre… y **cerraba el 3 de diciembre**",
+   "voz": "Salió en el boletín el veintiséis de noviembre, y cerraba el tres de diciembre."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🏃",
+   "texto": "Y se reparte **por orden de llegada**",
+   "voz": "Y además se repartía por orden de llegada."
+  },
+  {
+   "tipo": "cta",
+   "texto": "Avisos el mismo día en **Telegram**: enlace en el perfil",
+   "voz": "En nuestro Telegram te avisamos el mismo día que salen. El enlace está en el perfil.",
+   "palabra": "TELEGRAM"
+  }
+ ],
+ "texto": "¿Sabías que hay ayudas que solo duran 7 días? ⏰\n\nEsta semana, el Ayuntamiento de Xirivella (Valencia) daba hasta 5.000 € por instalar un ascensor. Salió en el boletín el 26 de noviembre y cerraba el 3 de diciembre, por orden de llegada.\n\n🔔 En nuestro canal de Telegram te avisamos el mismo día que sale cada ayuda: t.me/obrayuda (enlace en el perfil)\n🔎 Todas las de tu zona en obrayuda.es\n\nFuente: BOP de Valencia 26/11/2026 (BOPV-2026/14408).\n\n#ayudasvivienda #subvenciones #ascensor #telegram #reformas",
+ "formato": "reel",
+ "tipo": "guion",
+ "nombre": "00-ayudas-7-dias",
+ "ayuda": null,
+ "fecha": "2026-12-02"
+}
