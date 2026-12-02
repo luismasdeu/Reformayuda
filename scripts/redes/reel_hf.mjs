@@ -188,7 +188,7 @@ const CSS = `
 .titulo span{display:inline-block}
 .titulo .fuerte{color:#FFC23D}
 .titulo.golpe{top:480px;font-size:164px}.titulo.golpe.largo{font-size:136px}.titulo.golpe .fuerte{color:#11302A}
-.banner{display:inline-block;background:#E5322D;color:#fff;font:800 48px "NunitoS",sans-serif;letter-spacing:2px;padding:14px 30px;border-radius:14px;margin-bottom:30px}
+.banner{display:table;background:#E5322D;color:#fff;font:800 48px "NunitoS",sans-serif;letter-spacing:2px;padding:14px 30px;border-radius:14px;margin-bottom:30px}
 .icono-caja{position:absolute;left:0;right:0;top:330px;height:330px;display:flex;justify-content:center}
 .icono-caja svg{width:330px;height:330px}
 .numero{width:300px;height:300px;border-radius:50%;background:#FFC23D;color:#11302A;font:800 210px "Bricolage";display:flex;align-items:center;justify-content:center}
