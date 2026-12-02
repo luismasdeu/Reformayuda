@@ -1,94 +1,5 @@
 {
- "publicadas": [
-  {
-   "fecha": "2026-11-27",
-   "formato": "carrusel",
-   "nombre": "01-que-es-obrayuda",
-   "tipo": "consejo",
-   "instagram": "17945428389365412",
-   "facebook": "1378134662059664_122100262713563035"
-  },
-  {
-   "fecha": "2026-11-28",
-   "formato": "reel",
-   "nombre": "03-ya-has-empezado-la-obra",
-   "tipo": "guion",
-   "instagram": "18650282071021672",
-   "facebook": "3636255283211240"
-  },
-  {
-   "fecha": "2026-11-28",
-   "formato": "carrusel",
-   "nombre": "02-errores-subvencion",
-   "tipo": "consejo",
-   "instagram": "18084771347341968",
-   "facebook": "1378134662059664_122101018071563035"
-  },
-  {
-   "fecha": "2026-11-29",
-   "formato": "reel",
-   "nombre": "bdns-935567",
-   "tipo": "ayuda",
-   "ayuda": "bdns-935567",
-   "instagram": "18101609042435417",
-   "prueba": true,
-   "facebook": "2592164007947864"
-  },
-  {
-   "fecha": "2026-11-30",
-   "formato": "reel",
-   "nombre": "01-hay-ayudas-y-nadie-lo-dice",
-   "tipo": "guion",
-   "instagram": "18123893492065782",
-   "prueba": false,
-   "facebook": "2048890292495330"
-  },
-  {
-   "fecha": "2026-11-30",
-   "formato": "carrusel",
-   "nombre": "bdns-935567",
-   "tipo": "ayuda",
-   "ayuda": "bdns-935567",
-   "instagram": "17918262786474507",
-   "facebook": "1378134662059664_122102588055563035"
-  },
-  {
-   "fecha": "2026-12-01",
-   "formato": "carrusel",
-   "nombre": "03-deduccion-irpf",
-   "tipo": "consejo",
-   "instagram": "18080274596583660",
-   "facebook": "1378134662059664_122103042369563035"
-  },
-  {
-   "fecha": "2026-12-01",
-   "formato": "reel",
-   "nombre": "irpf-ee",
-   "tipo": "ayuda",
-   "ayuda": "irpf-ee",
-   "instagram": "18167661838501473",
-   "prueba": true,
-   "facebook": "1160216439721131"
-  },
-  {
-   "fecha": "2026-12-02",
-   "formato": "carrusel",
-   "nombre": "irpf-ee",
-   "tipo": "ayuda",
-   "ayuda": "irpf-ee",
-   "instagram": "18100873907444026",
-   "facebook": "1378134662059664_122104348203563035"
-  },
-  {
-   "fecha": "2026-12-02",
-   "formato": "reel",
-   "nombre": "00-ayudas-7-dias",
-   "tipo": "guion",
-   "instagram": "18136360312805976",
-   "prueba": false,
-   "facebook": "1543745900910802"
-  }
- ],
+ "publicadas": [],
  "borradas_por_error": [
   {
    "fecha": "2026-11-27",
@@ -101,6 +12,116 @@
    "motivo": "reel con voz antigua, se rehará",
    "instagram": "18053910161608872",
    "facebook": "1470315667840792"
+  }
+ ],
+ "archivadas": [
+  {
+   "fecha": "2026-11-27",
+   "formato": "carrusel",
+   "nombre": "01-que-es-obrayuda",
+   "tipo": "consejo",
+   "instagram": "17945428389365412",
+   "facebook": "1378134662059664_122100262713563035",
+   "facebook_borrado": true,
+   "motivo": "reinicio del perfil (Instagram archivado a mano)"
+  },
+  {
+   "fecha": "2026-11-28",
+   "formato": "reel",
+   "nombre": "03-ya-has-empezado-la-obra",
+   "tipo": "guion",
+   "instagram": "18650282071021672",
+   "facebook": "3636255283211240",
+   "facebook_borrado": true,
+   "motivo": "reinicio del perfil (Instagram archivado a mano)"
+  },
+  {
+   "fecha": "2026-11-28",
+   "formato": "carrusel",
+   "nombre": "02-errores-subvencion",
+   "tipo": "consejo",
+   "instagram": "18084771347341968",
+   "facebook": "1378134662059664_122101018071563035",
+   "facebook_borrado": true,
+   "motivo": "reinicio del perfil (Instagram archivado a mano)"
+  },
+  {
+   "fecha": "2026-11-29",
+   "formato": "reel",
+   "nombre": "bdns-935567",
+   "tipo": "ayuda",
+   "ayuda": "bdns-935567",
+   "instagram": "18101609042435417",
+   "prueba": true,
+   "facebook": "2592164007947864",
+   "facebook_borrado": true,
+   "motivo": "reinicio del perfil (Instagram archivado a mano)"
+  },
+  {
+   "fecha": "2026-11-30",
+   "formato": "reel",
+   "nombre": "01-hay-ayudas-y-nadie-lo-dice",
+   "tipo": "guion",
+   "instagram": "18123893492065782",
+   "prueba": false,
+   "facebook": "2048890292495330",
+   "facebook_borrado": true,
+   "motivo": "reinicio del perfil (Instagram archivado a mano)"
+  },
+  {
+   "fecha": "2026-11-30",
+   "formato": "carrusel",
+   "nombre": "bdns-935567",
+   "tipo": "ayuda",
+   "ayuda": "bdns-935567",
+   "instagram": "17918262786474507",
+   "facebook": "1378134662059664_122102588055563035",
+   "facebook_borrado": true,
+   "motivo": "reinicio del perfil (Instagram archivado a mano)"
+  },
+  {
+   "fecha": "2026-12-01",
+   "formato": "carrusel",
+   "nombre": "03-deduccion-irpf",
+   "tipo": "consejo",
+   "instagram": "18080274596583660",
+   "facebook": "1378134662059664_122103042369563035",
+   "facebook_borrado": true,
+   "motivo": "reinicio del perfil (Instagram archivado a mano)"
+  },
+  {
+   "fecha": "2026-12-01",
+   "formato": "reel",
+   "nombre": "irpf-ee",
+   "tipo": "ayuda",
+   "ayuda": "irpf-ee",
+   "instagram": "18167661838501473",
+   "prueba": true,
+   "facebook": "1160216439721131",
+   "facebook_borrado": true,
+   "motivo": "reinicio del perfil (Instagram archivado a mano)"
+  },
+  {
+   "fecha": "2026-12-02",
+   "formato": "carrusel",
+   "nombre": "irpf-ee",
+   "tipo": "ayuda",
+   "ayuda": "irpf-ee",
+   "instagram": "18100873907444026",
+   "facebook": "1378134662059664_122104348203563035",
+   "facebook_borrado": true,
+   "motivo": "reinicio del perfil (Instagram archivado a mano)"
+  },
+  {
+   "fecha": "2026-12-02",
+   "formato": "reel",
+   "nombre": "00-ayudas-7-dias",
+   "tipo": "guion",
+   "instagram": "18136360312805976",
+   "prueba": false,
+   "facebook": "1543745900910802",
+   "facebook_borrado": true,
+   "motivo": "reinicio del perfil (Instagram archivado a mano)"
   }
  ]
 }
