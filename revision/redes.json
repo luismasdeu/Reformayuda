@@ -1,5 +1,14 @@
 {
- "publicadas": [],
+ "publicadas": [
+  {
+   "fecha": "2026-12-02",
+   "formato": "carrusel",
+   "nombre": "01-que-es-obrayuda",
+   "tipo": "consejo",
+   "instagram": "18135398848823584",
+   "facebook": "1378134662059664_122104927551563035"
+  }
+ ],
  "borradas_por_error": [
   {
    "fecha": "2026-11-27",
