@@ -1084,31 +1084,37 @@
     "edificio"
    ],
    "importe": 5000,
-   "imp": "Entre 700 € y 5.000 € según la obra: 5.000 € por ascensor en vivienda colectiva, 2.500 € en unifamiliar, 1.500 € por plataforma elevadora y 700 € por silla salvaescaleras.",
+   "imp": "Cantidad fija según la obra: 5.000 € por ascensor en edificio de viviendas, 2.500 € en unifamiliar o por bajar el ascensor a cota cero, 1.500 € por plataforma elevadora y 700 € por silla salvaescaleras",
    "abre": "2026-11-27",
    "cierra": "2026-12-03",
-   "plazo": "Hasta el 03/12/2026",
+   "plazo": "Del 27 de noviembre al 3 de diciembre de 2026 (convocatoria en el BOP de Valencia del 26/11/2026). Se reparte por orden de entrada de las solicitudes completas, hasta agotar 30.000 €.",
    "irpf": false,
-   "fuente": "BDNS nº 942425",
-   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/942425",
-   "resumen": "El Ayuntamiento de Xirivella da ayudas para instalar ascensores, plataformas elevadoras o salvaescaleras y para quitar barreras en edificios residenciales de más de 15 años. También cubre obras de bajada del ascensor a cota cero. Valen los gastos hechos desde el 1 de enero de 2025. Debes justificarlos antes del 31 de diciembre de 2027.",
+   "fuente": "BOP de Valencia 26/11/2026 (BOPV-2026/14408) · BDNS nº 942425",
+   "url": "https://bop.dival.es/bop/downloads?anuncioCSV=BOPV-2026/14408&lang=es",
+   "resumen": "El Ayuntamiento de Xirivella da una cantidad fija por instalar ascensores, plataformas elevadoras o sillas salvaescaleras, o por bajar el ascensor a cota cero, en edificios de viviendas de más de 15 años que no tenían. Valen gastos desde el 1 de enero de 2025. Se paga por adelantado y se reparte por orden de entrada hasta agotar 30.000 €.",
    "req": [
-    "Ser titular del inmueble donde se hace la obra (persona física, jurídica, comunidad de bienes u otra entidad sin personalidad jurídica).",
-    "El inmueble debe tener más de 15 años de antigüedad.",
-    "Debe estar en suelo urbano con uso residencial en Xirivella, y su uso principal debe ser vivienda.",
-    "El edificio no debe tener ascensor y su instalación debe ser exigible por normas aprobadas después de construirlo.",
-    "Los gastos deben haberse hecho desde el 1 de enero de 2025 y justificarse hasta el 31 de diciembre de 2027."
+    "Ser titular del inmueble (persona, empresa o comunidad); una sola solicitud por titular.",
+    "El edificio tiene más de 15 años, es de uso residencial y está en suelo urbano de Xirivella.",
+    "Tener ya la licencia o título habilitante de la obra (aunque no haya empezado).",
+    "Gastos hechos desde el 1 de enero de 2025; también cuenta el proyecto y las obras de estructura necesarias.",
+    "No incurrir en infracción urbanística ni en las prohibiciones del art. 13.2 de la Ley General de Subvenciones."
    ],
    "docs": [
-    "Solicitud en la sede electrónica del Ayuntamiento de Xirivella.",
-    "Consulta en las bases la lista de documentos, porque no se han podido leer."
+    "Solicitud en el modelo normalizado.",
+    "NIF por las dos caras.",
+    "Licencia o título habilitante de la obra.",
+    "Presupuesto detallado y firmado.",
+    "Documento que acredite que el edificio tiene más de 15 años.",
+    "Escritura de propiedad o, si es una comunidad, acta del acuerdo de la junta.",
+    "Declaración de estar al corriente con Hacienda, Ayuntamiento y Seguridad Social.",
+    "Datos bancarios (anexo II) y representación si actúa otra persona (anexo I)."
    ],
    "pasos": [
-    "Comprueba que tu inmueble y tu obra cumplen las condiciones.",
-    "Reúne la documentación que piden las bases del Ayuntamiento.",
-    "Presenta la solicitud por la sede electrónica del Ayuntamiento antes del 3 de diciembre de 2026.",
-    "Espera la resolución del Ayuntamiento.",
-    "Justifica la obra y el gasto antes del 31 de diciembre de 2027."
+    "Asegúrate de tener la licencia de la obra.",
+    "Reúne la documentación.",
+    "Preséntala completa por la sede electrónica de Xirivella antes del 3 de diciembre (cuenta la hora de entrada).",
+    "Si te la conceden, se paga por adelantado.",
+    "Justifica la obra hasta el 31 de diciembre de 2027."
    ],
    "prov": "Valencia",
    "muni": "Xirivella",
