@@ -12,8 +12,8 @@
   },
   "2026-11-11": {
    "nuevos": 5,
-   "fichas": 1,
-   "visitas": 7
+   "visitas": 7,
+   "fichas": 1
   },
   "2026-11-12": {
    "nuevos": 3,
@@ -25,27 +25,27 @@
   },
   "2026-11-19": {
    "nuevos": 1,
-   "app": 1,
-   "fichas": 2,
    "chat": 1,
-   "visitas": 1
+   "visitas": 1,
+   "app": 1,
+   "fichas": 2
   },
   "2026-11-23": {
    "nuevos": 1,
    "visitas": 1
   },
   "2026-11-25": {
-   "app": 1,
-   "visitas": 1
+   "visitas": 1,
+   "app": 1
   },
   "2026-11-27": {
-   "app": 1,
-   "visitas": 1
+   "visitas": 1,
+   "app": 1
   },
   "2026-12-01": {
+   "visitas": 1,
    "busquedas": 1,
-   "app": 1,
-   "visitas": 1
+   "app": 1
   }
  }
 }
