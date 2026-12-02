@@ -16,7 +16,7 @@ const documento = (id, x, y, w, h, titulo, lineas = 5, color = C.blanco) => `
 <g transform="translate(${x} ${y})"><g id="${id}">
   <rect width="${w}" height="${h}" rx="22" fill="${color}" />
   <path d="M${w - 70} 0 H${w - 22} A22 22 0 0 1 ${w} 22 V70 Z" fill="#E8E1D4"/>
-  ${titulo ? `<text x="${w / 2}" y="74" text-anchor="middle" font-family="Bricolage" font-weight="800" font-size="46" fill="${C.tinta}">${titulo}</text>` : ""}
+  ${titulo ? `<text x="${w / 2}" y="74" text-anchor="middle" font-family="Bricolage" font-weight="800" font-size="${Math.min(46, Math.floor((w - 30) / (titulo.length * 0.68)))}" fill="${C.tinta}">${titulo}</text>` : ""}
   ${Array.from({ length: lineas }, (_, k) => `<rect id="${id}-l${k}" x="44" y="${116 + k * 46}" width="${w - 88 - (k % 2) * 70}" height="18" rx="9" fill="#D9D2C5"/>`).join("")}
 </g></g>`;
 const moneda = (id, x, y, r = 42) => `<g transform="translate(${x} ${y})"><g id="${id}"><circle r="${r}" fill="${C.amarillo}" stroke="#E0A21F" stroke-width="7"/><text y="${r * 0.36}" text-anchor="middle" font-family="Bricolage" font-weight="800" font-size="${r * 1.05}" fill="#8A5A00">€</text></g></g>`;
@@ -144,7 +144,7 @@ export const VISUALES = {
     const svg = `<g transform="translate(330 10)"><g id="${id}-tel"><rect width="240" height="420" rx="36" fill="${C.tinta}"/><rect x="14" y="20" width="212" height="380" rx="24" fill="${C.crema}"/>
       <rect x="30" y="300" width="180" height="58" rx="29" fill="${C.blanco}" stroke="#D9D2C5" stroke-width="4"/>
       ${letras.map((l, k) => `<text id="${id}-l${k}" x="${52 + k * 30}" y="340" font-family="Bricolage" font-weight="800" font-size="36" fill="${C.verde}">${l}</text>`).join("")}
-      <g id="${id}-resp"><rect x="30" y="60" width="180" height="90" rx="20" fill="${C.verde}"/><text x="120" y="118" text-anchor="middle" font-family="NunitoS" font-weight="800" font-size="30" fill="${C.blanco}">¡Te lo mando!</text></g></g></g>
+      <g id="${id}-resp"><rect x="30" y="60" width="180" height="90" rx="20" fill="${C.verde}"/><text x="120" y="118" text-anchor="middle" font-family="NunitoS" font-weight="800" font-size="24" fill="${C.blanco}">¡Te lo mando!</text></g></g></g>
       ${moneda(`${id}-m1`, 230, 120, 36)}${moneda(`${id}-m2`, 680, 220, 30)}`;
     const tl = [
       `tl.fromTo("#${id}-tel",{y:120,opacity:0},{y:0,opacity:1,duration:0.5,ease:"expo.out"},${r3(a + 0.05)});`,
@@ -156,3 +156,5 @@ export const VISUALES = {
     return { svg, tl, sfx: [["ding", r3(a + 0.6 + letras.length * 0.12 + 0.3)]] };
   },
 };
+
+export { C, r3, documento, moneda, tarjeta, cruz, check, pop, iconoPapel, iconoLadrillos };

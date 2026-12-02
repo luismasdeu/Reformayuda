@@ -6,7 +6,9 @@ import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { VISUALES } from "./visuales.mjs";
+import { VISUALES as BASE } from "./visuales.mjs";
+import { EXTRA, elegirVisual } from "./visuales_extra.mjs";
+const VISUALES = { ...BASE, ...EXTRA };
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const RAIZ = path.resolve(AQUI, "../..");
@@ -106,6 +108,12 @@ try {
   conVoz = true;
 } catch (e) { console.error("Sin voz:", String(e.stderr || e).trim().split("\n").pop().slice(0, 160)); }
 
+// Escena animada para cada parte del guion: la que diga el guion o una elegida por lo que se dice (sin repetir)
+{
+  const usadas = new Set(guion.escenas.map((s) => s.visual).filter(Boolean));
+  for (const s of guion.escenas) if (!s.visual && !process.env.SIN_VISUALES) { const v = elegirVisual(s, usadas, VISUALES); if (v) { s.visual = v; usadas.add(v); } }
+  console.log("Escenas animadas:", guion.escenas.map((s) => s.visual || "-").join(", "));
+}
 const escenas = [];
 let t = 0;
 for (const [i, s] of guion.escenas.entries()) {
@@ -157,7 +165,7 @@ for (const e of escenas) {
   const vis = s.visual && VISUALES[s.visual];
   if (vis) {
     const en = (re, frac) => { const p = e.palabras.find((w) => re.test(w.w)); return r3(ini + (p ? p.ini : d * frac)); };
-    const r = vis({ id: `${id}v`, a: ini, d, en, palabra: s.palabra });
+    const r = vis({ id: `${id}v`, a: ini, d, en, palabra: s.palabra, s });
     const pos = s.tipo === "cta" ? "vis-cta" : (s.tipo === "pregunta" || s.tipo === "golpe") ? "vis-abajo" : "vis-arriba";
     html += `<svg class="vis ${pos}" viewBox="0 0 900 620" preserveAspectRatio="xMidYMid meet">${r.svg}</svg>`;
     tl.push(...r.tl);

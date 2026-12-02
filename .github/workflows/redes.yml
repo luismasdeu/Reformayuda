@@ -95,7 +95,7 @@ jobs:
           C="${{ steps.plan.outputs.carpeta }}"
           P="docs/redes/pruebas/${{ inputs.nombre }}.mp4"
           if [ "$FORMATO" = reel ] && [ "${{ inputs.usar_prueba }}" = true ] && [ -f "$P" ]; then cp "$P" "$C/reel.mp4"; echo "Uso el vídeo ya revisado: $P"
-          elif [ "$FORMATO" = reel ]; then node scripts/redes/reel.mjs "$C/spec.json" "$C"; else node scripts/redes/carrusel.mjs "$C/spec.json" "$C"; fi
+          elif [ "$FORMATO" = reel ]; then node scripts/redes/reel_hf.mjs "$C/spec.json" "$C" || { echo "Falló el reel animado, uso el motor antiguo"; node scripts/redes/reel.mjs "$C/spec.json" "$C"; }; else node scripts/redes/carrusel.mjs "$C/spec.json" "$C"; fi
 
       - name: Subir las imágenes (Instagram las descarga desde GitHub)
         if: steps.plan.outputs.carpeta != ''
