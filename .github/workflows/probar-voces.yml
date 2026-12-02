@@ -1,4 +1,4 @@
-# Genera muestras de las voces en español de edge-tts para elegir una.
+# Compara voces gratuitas en español con la misma frase (no publica nada).
 name: Probar voces
 on: workflow_dispatch
 permissions:
@@ -6,23 +6,58 @@ permissions:
 jobs:
   voces:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with:
-          python-version: "3.12"
-      - run: pip install --quiet edge-tts==7.3.1
-      - name: Muestras
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Preparar
         run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng > /dev/null
           mkdir -p docs/redes/pruebas/voces
-          edge-tts --list-voices | grep -E "^es-(ES|MX|US)" | tee docs/redes/pruebas/voces/lista.txt
-          T="¿Vas a cambiar las ventanas? Hacienda te puede devolver parte del dinero. Pero casi todo el mundo la pierde por un error muy tonto. Te lo cuento en diez segundos."
-          for v in $(edge-tts --list-voices | awk '/^es-ES/{print $1}'); do
-            edge-tts --voice "$v" --text "$T" --write-media "docs/redes/pruebas/voces/$v.mp3" || echo "falla $v"
+          echo "¿Pensabas pedir una subvención para tu reforma… y ya has empezado la obra? Puede que ya hayas perdido la ayuda. Te explico por qué en diez segundos." > frase.txt
+      - name: Ximena (edge-tts)
+        continue-on-error: true
+        run: |
+          pip install -q edge-tts==7.3.1
+          edge-tts --voice es-ES-XimenaNeural --rate +10% --file frase.txt --write-media docs/redes/pruebas/voces/1-ximena.mp3
+      - name: Kokoro (HyperFrames)
+        continue-on-error: true
+        env:
+          HYPERFRAMES_NO_TELEMETRY: "1"
+        run: |
+          for v in ef_dora em_alex; do npx -y hyperframes@0.10.9 tts --text-file frase.txt --voice $v --lang es -o k-$v.wav && ffmpeg -loglevel error -y -i k-$v.wav docs/redes/pruebas/voces/2-kokoro-$v.mp3; done
+      - name: Piper
+        continue-on-error: true
+        run: |
+          pip install -q piper-tts==1.8.0
+          for m in es/es_ES/davefx/medium/es_ES-davefx-medium es/es_ES/sharvard/medium/es_ES-sharvard-medium es/es_MX/claude/high/es_MX-claude-high; do
+            n=$(basename $m); curl -sSfL -o $n.onnx https://huggingface.co/rhasspy/piper-voices/resolve/main/$m.onnx; curl -sSfL -o $n.onnx.json https://huggingface.co/rhasspy/piper-voices/resolve/main/$m.onnx.json
+            piper -m $n.onnx -f p-$n.wav < frase.txt && ffmpeg -loglevel error -y -i p-$n.wav docs/redes/pruebas/voces/3-piper-$n.mp3
           done
+      - name: Chatterbox multilingüe
+        continue-on-error: true
+        run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q chatterbox-tts
+          python - <<'PY'
+          import torchaudio as ta
+          from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+          m = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
+          t = open("frase.txt").read().strip()
+          for ex in (0.5, 0.8):
+              w = m.generate(t, language_id="es", exaggeration=ex, cfg_weight=0.5)
+              ta.save(f"c-{ex}.wav", w, m.sr)
+          PY
+          for f in c-*.wav; do ffmpeg -loglevel error -y -i $f docs/redes/pruebas/voces/4-chatterbox-${f#c-}.mp3; done
+      - name: Guardar
+        run: |
           ls -la docs/redes/pruebas/voces
-      - run: |
           git config user.name "reformayuda-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -f docs/redes/pruebas/voces
-          git commit -qm "Redes: muestras de voces" && (for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done)
+          git commit -qm "Redes: comparación de voces" && (for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done)
