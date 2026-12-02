@@ -1,6 +1,6 @@
 {
  "_leeme": "Ayudas publicadas en la app. Edita con cuidado: el formato se comprueba antes de publicar (scripts/validar.py).",
- "actualizado": "2026-11-28",
+ "actualizado": "2026-12-02",
  "ayudas": [
   {
    "id": "pev-rehab",
@@ -1069,6 +1069,51 @@
    "muni": "Vilalba Dels Arcs",
    "sede": "https://vilalbadelsarcs.eadministracio.cat/info.0",
    "revisada": "2026-11-28"
+  },
+  {
+   "id": "bdns-942425",
+   "title": "Ascensores y eliminación de barreras en viviendas de Xirivella",
+   "org": "XIRIVELLA · AYUNTAMIENTO DE XIRIVELLA",
+   "scope": "municipal",
+   "ccaa": "Comunitat Valenciana",
+   "tipo": [
+    "accesibilidad"
+   ],
+   "dest": [
+    "vivienda",
+    "edificio"
+   ],
+   "importe": 5000,
+   "imp": "Entre 700 € y 5.000 € según la obra: 5.000 € por ascensor en vivienda colectiva, 2.500 € en unifamiliar, 1.500 € por plataforma elevadora y 700 € por silla salvaescaleras.",
+   "abre": "2026-11-27",
+   "cierra": "2026-12-03",
+   "plazo": "Hasta el 03/12/2026",
+   "irpf": false,
+   "fuente": "BDNS nº 942425",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/942425",
+   "resumen": "El Ayuntamiento de Xirivella da ayudas para instalar ascensores, plataformas elevadoras o salvaescaleras y para quitar barreras en edificios residenciales de más de 15 años. También cubre obras de bajada del ascensor a cota cero. Valen los gastos hechos desde el 1 de enero de 2025. Debes justificarlos antes del 31 de diciembre de 2027.",
+   "req": [
+    "Ser titular del inmueble donde se hace la obra (persona física, jurídica, comunidad de bienes u otra entidad sin personalidad jurídica).",
+    "El inmueble debe tener más de 15 años de antigüedad.",
+    "Debe estar en suelo urbano con uso residencial en Xirivella, y su uso principal debe ser vivienda.",
+    "El edificio no debe tener ascensor y su instalación debe ser exigible por normas aprobadas después de construirlo.",
+    "Los gastos deben haberse hecho desde el 1 de enero de 2025 y justificarse hasta el 31 de diciembre de 2027."
+   ],
+   "docs": [
+    "Solicitud en la sede electrónica del Ayuntamiento de Xirivella.",
+    "Consulta en las bases la lista de documentos, porque no se han podido leer."
+   ],
+   "pasos": [
+    "Comprueba que tu inmueble y tu obra cumplen las condiciones.",
+    "Reúne la documentación que piden las bases del Ayuntamiento.",
+    "Presenta la solicitud por la sede electrónica del Ayuntamiento antes del 3 de diciembre de 2026.",
+    "Espera la resolución del Ayuntamiento.",
+    "Justifica la obra y el gasto antes del 31 de diciembre de 2027."
+   ],
+   "prov": "Valencia",
+   "muni": "Xirivella",
+   "sede": "https://sede.xirivella.es",
+   "revisada": "2026-12-02"
   }
  ]
 }
