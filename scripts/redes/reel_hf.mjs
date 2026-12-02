@@ -48,7 +48,7 @@ function icono(s, i) {
   for (const [re, k] of TEMAS) if (re.test(t)) return k;
   return ["casa", "doc", "euro"][i % 3];
 }
-const svg = (k, cls = "") => `<svg class="${cls}" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">${I[k] || I.casa}</svg>`;
+const svg = (k, cls = "") => `<svg class="${cls}" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">${(I[k] || I.casa).replace(/<(path|rect|circle)/g, '<$1 pathLength="1"')}</svg>`;
 
 // ---------- voz y tiempos ----------
 function estimar(texto, total) {
@@ -106,17 +106,31 @@ const total = r3(t);
 
 // ---------- HTML ----------
 const tl = [];   // líneas de JS del timeline (tiempos absolutos)
+const sfx = [];  // [tipo, segundo]
 let html = "";
 const fondoColor = (s) => s.tipo === "golpe" ? "#FF6B4A" : s.tipo === "cta" ? "#FFC23D" : s.marca === "mal" ? "#3A1D1A" : "#0D7A63";
 for (const e of escenas) {
   const { s, i, ini, d } = e, id = `s${i}`, fin = r3(ini + d);
   const claro = s.tipo === "cta";
   html += `<div id="${id}" class="clip escena ${claro ? "claro" : ""}" data-start="${ini}" data-duration="${d}" data-track-index="1" style="z-index:${2 + i}">
+  <div class="capa" id="${id}-capa">
   <div class="fondo" id="${id}-fondo" style="background:${fondoColor(s)}"></div>
+  <div class="blob b1" id="${id}-b1"></div><div class="blob b2" id="${id}-b2"></div>
   <div class="deco" id="${id}-deco">${svg(icono(s, i), "deco-svg")}</div>`;
   const a = ini;
-  tl.push(`tl.fromTo("#${id}-fondo",{opacity:0},{opacity:1,duration:0.18,ease:"power2.out"},${r3(a)});`);
-  tl.push(`tl.fromTo("#${id}-deco",{scale:0.6,rotation:-12,opacity:0},{scale:1,rotation:0,opacity:0.13,duration:0.9,ease:"expo.out"},${r3(a)});`);
+  // Transición de entrada distinta según la escena (nunca la misma dos veces seguidas)
+  const tipoTr = i === 0 ? "nada" : s.tipo === "golpe" ? "flood" : s.tipo === "cta" ? "subida" : ["whip", "zoom", "whipv"][i % 3];
+  if (tipoTr === "flood") tl.push(`tl.fromTo("#${id}-capa",{clipPath:"circle(0% at 50% 45%)"},{clipPath:"circle(150% at 50% 45%)",duration:0.42,ease:"power2.inOut"},${r3(a)});`);
+  else if (tipoTr === "whip") tl.push(`tl.fromTo("#${id}-capa",{x:1080,filter:"blur(18px)"},{x:0,filter:"blur(0px)",duration:0.32,ease:"expo.out"},${r3(a)});`);
+  else if (tipoTr === "whipv") tl.push(`tl.fromTo("#${id}-capa",{y:-1920,filter:"blur(18px)"},{y:0,filter:"blur(0px)",duration:0.34,ease:"expo.out"},${r3(a)});`);
+  else if (tipoTr === "zoom") tl.push(`tl.fromTo("#${id}-capa",{scale:1.25,opacity:0,filter:"blur(14px)"},{scale:1,opacity:1,filter:"blur(0px)",duration:0.38,ease:"expo.out"},${r3(a)});`);
+  else if (tipoTr === "subida") tl.push(`tl.fromTo("#${id}-capa",{y:1920},{y:0,duration:0.45,ease:"expo.out"},${r3(a)});`);
+  // Fondo vivo: manchas de luz que se desplazan despacio durante toda la escena
+  tl.push(`tl.fromTo("#${id}-b1",{x:-120,y:0},{x:160,y:240,duration:${d},ease:"none"},${r3(a)});`);
+  tl.push(`tl.fromTo("#${id}-b2",{x:100,y:0},{x:-180,y:-200,duration:${d},ease:"none"},${r3(a)});`);
+  tl.push(`tl.fromTo("#${id}-deco",{scale:0.7,rotation:-10,opacity:0},{scale:1,rotation:0,opacity:0.12,duration:0.9,ease:"expo.out"},${r3(a)});`);
+  tl.push(`tl.fromTo("#${id}-deco",{y:0},{y:-60,duration:${d},ease:"none"},${r3(a)});`);
+  if (i > 0) sfx.push(["whoosh", r3(Math.max(a - 0.12, 0))]);
   if (s.tipo === "pregunta" || s.tipo === "golpe") {
     const palabrasTit = String(s.texto).split(/(\*\*[^*]+\*\*)/).flatMap((tro) => {
       const fuerte = tro.startsWith("**");
@@ -126,11 +140,11 @@ for (const e of escenas) {
     html += `<div class="titulo ${s.tipo} ${largo ? "largo" : ""}" id="${id}-tit">${s.banner ? `<div class="banner" id="${id}-ban">${esc(s.banner)}</div>` : ""}${palabrasTit.map((p, k) => `<span id="${id}-w${k}" class="${p.fuerte ? "fuerte" : ""}">${esc(p.w)}</span>`).join(" ")}</div>`;
     if (s.banner) tl.push(`tl.fromTo("#${id}-ban",{y:-40,opacity:0},{y:0,opacity:1,duration:0.4,ease:"back.out(1.6)"},${r3(a + 0.05)});`);
     palabrasTit.forEach((p, k) => {
-      const at = r3(a + 0.12 + k * (s.tipo === "golpe" ? 0.07 : 0.09));
+      const at = r3(a + (i === 0 ? 0.02 + k * 0.045 : 0.12 + k * (s.tipo === "golpe" ? 0.07 : 0.09)));
       if (p.fuerte) tl.push(`tl.fromTo("#${id}-w${k}",{scale:1.8,opacity:0,filter:"blur(10px)"},{scale:1,opacity:1,filter:"blur(0px)",duration:0.35,ease:"expo.out"},${at});`);
       else tl.push(`tl.fromTo("#${id}-w${k}",{opacity:0,filter:"blur(8px)"},{opacity:1,filter:"blur(0px)",duration:0.16,ease:"power3.out"},${at});`);
     });
-    if (s.tipo === "golpe") tl.push(`tl.fromTo("#${id}-tit",{scale:1.06},{scale:1,duration:0.5,ease:"power4.out"},${r3(a + 0.1)});`);
+    if (s.tipo === "golpe") { tl.push(`tl.fromTo("#${id}-tit",{scale:1.12},{scale:1,duration:0.6,ease:"power4.out"},${r3(a + 0.1)});`); sfx.push(["golpe", r3(a + 0.15)]); }
   } else if (s.tipo === "cta") {
     html += `<div class="cta-caja" id="${id}-caja"><div class="cta-t">${esc(limpio(s.texto)).replace(new RegExp(esc(s.palabra || "AYUDA"), "g"), `<b>${esc(s.palabra || "AYUDA")}</b>`)}</div>
       <div class="pildora" id="${id}-pil">${svg("movil", "mini")}<span>${esc(s.palabra || "AYUDA")}</span></div></div>
@@ -147,11 +161,21 @@ for (const e of escenas) {
     if (s.tipo === "cifra") html += `<div class="cifra" id="${id}-cif">${esc(s.cifra || "")}</div>`;
     html += `<div class="texto" id="${id}-txt">${esc(limpio(s.tipo === "cifra" ? (s.pie || s.texto) : s.texto))}</div>`;
     tl.push(`tl.fromTo("#${id}-ico",{scale:0.3,opacity:0,rotation:-20},{scale:1,opacity:1,rotation:0,duration:0.55,ease:"back.out(1.7)"},${r3(a + 0.08)});`);
+    tl.push(`tl.fromTo("#${id}-ico svg [pathLength]",{strokeDasharray:1,strokeDashoffset:1},{strokeDashoffset:0,duration:0.7,ease:"power2.inOut",stagger:0.08},${r3(a + 0.1)});`);
+    sfx.push(["pop", r3(a + 0.12)]);
+    if (s.tipo === "cifra") {
+      const m = String(s.cifra || "").match(/(\d{1,3}(?:\.\d{3})+|\d+)/);
+      if (m) {
+        const objetivo = parseInt(m[1].replace(/\./g, ""), 10), antes = esc(String(s.cifra).slice(0, m.index)), despues = esc(String(s.cifra).slice(m.index + m[1].length));
+        tl.push(`(()=>{const o={v:0},el=document.querySelector("#${id}-cif");tl.fromTo(o,{v:0},{v:${objetivo},duration:0.9,ease:"power2.out",onUpdate:()=>{el.textContent=${JSON.stringify(antes)}+Math.round(o.v).toLocaleString("es-ES")+${JSON.stringify(despues)}}},${r3(a + 0.25)});})();`);
+        sfx.push(["ding", r3(a + 1.15)]);
+      }
+    }
     if (s.veredicto) tl.push(`tl.fromTo("#${id}-sello",{scale:2.4,opacity:0,rotation:-20},{scale:1,opacity:1,rotation:-8,duration:0.32,ease:"power4.out"},${r3(a + Math.min(1.2, d * 0.4))});`);
     if (s.tipo === "cifra") tl.push(`tl.fromTo("#${id}-cif",{scale:0.5,opacity:0,filter:"blur(12px)"},{scale:1,opacity:1,filter:"blur(0px)",duration:0.5,ease:"expo.out"},${r3(a + 0.25)});`);
     tl.push(`tl.fromTo("#${id}-txt",{opacity:0,filter:"blur(8px)"},{opacity:1,filter:"blur(0px)",duration:0.25,ease:"power3.out"},${r3(a + 0.3)});`);
   }
-  html += `</div>\n`;
+  html += `</div></div>\n`;
   // subtítulos (no en pregunta/golpe, que ya son texto gigante)
   if (!["pregunta", "golpe", "cta"].includes(s.tipo)) {
     const ws = e.palabras; const grupos = []; let g = [];
@@ -169,6 +193,22 @@ for (const e of escenas) {
   }
   if (e.audio) html += `<audio id="${id}-voz" class="clip" src="${e.audio}" data-start="${r3(ini + e.entrada)}" data-volume="1" data-track-index="5"></audio>\n`;
 }
+// Efectos de sonido hechos con ffmpeg (sin repetir el mismo whoosh dos veces seguidas)
+const FX = {
+  whoosh: [["-f", "lavfi", "-i", "anoisesrc=d=0.45:c=pink:a=0.6"], "highpass=f=600,lowpass=f=6500,afade=t=in:d=0.2,afade=t=out:st=0.2:d=0.25,volume=0.22"],
+  whoosh2: [["-f", "lavfi", "-i", "anoisesrc=d=0.35:c=white:a=0.5"], "bandpass=f=3000:w=2600,afade=t=in:d=0.12,afade=t=out:st=0.12:d=0.22,volume=0.16"],
+  pop: [["-f", "lavfi", "-i", "sine=f=880:d=0.09"], "afade=t=out:st=0.01:d=0.08,volume=0.22"],
+  ding: [["-f", "lavfi", "-i", "sine=f=1318:d=0.5"], "afade=t=out:st=0.02:d=0.48,volume=0.18"],
+  golpe: [["-f", "lavfi", "-i", "sine=f=55:d=0.6"], "afade=t=out:st=0.05:d=0.55,volume=1.1"],
+};
+let ultimoWhoosh = "whoosh2";
+sfx.forEach(([tipo, seg], k) => {
+  let f = tipo;
+  if (tipo === "whoosh") { f = ultimoWhoosh === "whoosh" ? "whoosh2" : "whoosh"; ultimoWhoosh = f; }
+  const dest = path.join(proy, "assets", `fx-${f}.wav`);
+  if (!fs.existsSync(dest)) execFileSync("ffmpeg", ["-y", "-loglevel", "error", ...FX[f][0], "-af", FX[f][1], "-ar", "44100", "-ac", "2", dest]);
+  html += `<audio id="fx${k}" class="clip" src="assets/fx-${f}.wav" data-start="${seg}" data-volume="1" data-track-index="6"></audio>\n`;
+});
 html += `<div id="barra" class="clip" data-start="0" data-duration="${total}" data-track-index="3" style="z-index:90"><div id="barra-in"></div></div>
 <div id="logo" class="clip" data-start="0" data-duration="${total}" data-track-index="4" style="z-index:91">${svg("casa", "logo-svg")}<span>@obrayuda</span></div>\n`;
 tl.push(`tl.fromTo("#barra-in",{scaleX:0},{scaleX:1,duration:${total},ease:"none"},0);`);
@@ -178,7 +218,11 @@ const CSS = `
 @font-face{font-family:"NunitoS";src:url("assets/fonts/nunito.woff2")}
 #root{background:#0A5E4C;overflow:hidden;font-family:"Bricolage",sans-serif;color:#fff}
 .escena{position:absolute;inset:0;overflow:hidden}
+.capa{position:absolute;inset:0;overflow:hidden}
 .fondo{position:absolute;inset:0}
+.blob{position:absolute;width:900px;height:900px;border-radius:50%;filter:blur(120px);opacity:.45}
+.b1{left:-300px;top:-200px;background:#16C79A}.b2{right:-350px;bottom:-250px;background:#0B4F40}
+.claro .b1{background:#FFE08A}.claro .b2{background:#F2A91E}
 .escena .fondo::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 12%,rgba(255,255,255,.18),transparent 55%),radial-gradient(circle at 10% 95%,rgba(0,0,0,.28),transparent 60%)}
 .deco{position:absolute;right:-140px;bottom:120px;width:760px;height:760px;color:#fff}
 .deco-svg{width:100%;height:100%}
