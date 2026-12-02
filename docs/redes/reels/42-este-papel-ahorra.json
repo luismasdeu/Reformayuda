@@ -1,0 +1,41 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "estilo": "subtitulos",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "texto": "¿Vas a hacer obra para **ahorrar energía**?",
+   "voz": "¿Vas a hacer obra en casa para ahorrar energía?"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "Este papel decide si **Hacienda te devuelve dinero**",
+   "voz": "Este papel decide si Hacienda te devuelve dinero."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "📄",
+   "texto": "El **certificado energético** de antes de la obra",
+   "voz": "Es el certificado energético. Y tiene que ser de antes de empezar."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "📈",
+   "texto": "Y otro **después**, para demostrar la mejora",
+   "voz": "Luego necesitas otro después, para demostrar que la casa mejora."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🚫",
+   "texto": "Sin los dos, **no hay deducción** en la renta",
+   "voz": "Sin los dos, no hay deducción en la renta."
+  },
+  {
+   "tipo": "cta",
+   "texto": "Comenta **AYUDA** y te digo qué más hay en tu zona",
+   "voz": "Comenta ayuda, y te digo qué más hay en tu zona.",
+   "palabra": "AYUDA"
+  }
+ ],
+ "texto": "Este papel decide si Hacienda te devuelve dinero por tu obra 📄\n\n• El certificado energético de antes de la obra\n• Otro certificado después, para demostrar la mejora\n• Sin los dos no hay deducción del IRPF por eficiencia energética\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta AYUDA y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#certificadoenergetico #deduccionirpf #ahorroenergetico #ayudasvivienda #reformas"
+}

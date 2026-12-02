@@ -1,0 +1,41 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "estilo": "subtitulos",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "texto": "¿Pones la calefacción y tu casa **sigue fría**?",
+   "voz": "¿Pones la calefacción, y tu casa sigue fría?"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "Es muy probable que **se te escape el calor**",
+   "voz": "Es muy probable que se te escape el calor."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🏠",
+   "texto": "Por las **ventanas**, el tejado o las paredes sin aislar",
+   "voz": "Por las ventanas, por el tejado, o por paredes sin aislar."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🌡️",
+   "texto": "Aislar suele ahorrar más que **subir el termostato**",
+   "voz": "Aislar suele ahorrar más que subir el termostato."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "💶",
+   "texto": "Y esas obras pueden tener **deducción en la renta**",
+   "voz": "Y esas obras pueden tener deducción en la renta, si mejoran el certificado energético."
+  },
+  {
+   "tipo": "cta",
+   "texto": "Comenta **AISLAR** y te digo qué ayudas hay en tu zona",
+   "voz": "Comenta aislar, y te digo qué ayudas hay en tu zona.",
+   "palabra": "AISLAR"
+  }
+ ],
+ "texto": "¿Pones la calefacción y tu casa sigue fría? 🥶\n\n• El calor se escapa por ventanas, tejado o paredes sin aislar\n• Aislar suele ahorrar más que subir el termostato\n• Esas obras pueden tener deducción del IRPF si mejoran el certificado energético\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta AISLAR y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#aislamiento #calefaccion #ahorroenergetico #ayudasvivienda #reformas"
+}

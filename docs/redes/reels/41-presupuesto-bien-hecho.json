@@ -1,0 +1,51 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "estilo": "error",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "texto": "¿Crees que tu **presupuesto de obra** está bien hecho?",
+   "voz": "¿Crees que tu presupuesto de obra está bien hecho?"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "Si no está desglosado, **puede costarte la ayuda**",
+   "voz": "Si no está desglosado, puede costarte la ayuda."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "",
+   "texto": "«**Todo incluido**» en una sola línea",
+   "voz": "Así no: todo incluido, en una sola línea.",
+   "marca": "mal"
+  },
+  {
+   "tipo": "punto",
+   "emoji": "",
+   "texto": "Partidas separadas: **material, mano de obra e IVA**",
+   "voz": "Así sí: partidas separadas, con material, mano de obra e IVA.",
+   "marca": "bien"
+  },
+  {
+   "tipo": "punto",
+   "emoji": "",
+   "texto": "Sin tu **nombre** ni fecha",
+   "voz": "Así no: sin tu nombre, ni fecha.",
+   "marca": "mal"
+  },
+  {
+   "tipo": "punto",
+   "emoji": "",
+   "texto": "A tu nombre y **con fecha**",
+   "voz": "Así sí: a tu nombre y con fecha. Igual que las facturas.",
+   "marca": "bien"
+  },
+  {
+   "tipo": "cta",
+   "texto": "Comenta **AYUDA** y te digo cuáles hay en tu zona",
+   "voz": "Comenta ayuda, y te digo cuáles hay en tu zona.",
+   "palabra": "AYUDA"
+  }
+ ],
+ "texto": "¿Crees que tu presupuesto de obra está bien hecho? 📋\n\n• Así no: «todo incluido» en una línea\n• Así sí: partidas separadas (material, mano de obra, IVA)\n• Así sí: a tu nombre y con fecha, igual que las facturas\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta AYUDA y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#presupuesto #reformas #subvenciones #ayudasvivienda #consejos"
+}

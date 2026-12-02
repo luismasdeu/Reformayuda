@@ -1,0 +1,44 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "estilo": "lista",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "texto": "¿Sabías qué ayuda pedir para cambiar las **ventanas**?",
+   "voz": "¿Sabías qué ayuda pedir para cambiar las ventanas de casa?"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "Hay **3 vías** y casi nadie las mira todas",
+   "voz": "Hay tres vías, y casi nadie las mira todas."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🧾",
+   "texto": "La **deducción del IRPF** por eficiencia energética",
+   "voz": "Tres. La deducción del IRPF por eficiencia energética, si la obra mejora el certificado.",
+   "n": 3
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🏛️",
+   "texto": "Las ayudas de **tu comunidad** cuando hay convocatoria",
+   "voz": "Dos. Las ayudas de tu comunidad autónoma, cuando hay convocatoria abierta.",
+   "n": 2
+  },
+  {
+   "tipo": "punto",
+   "emoji": "📝",
+   "texto": "La **bonificación del ICIO** de tu ayuntamiento",
+   "voz": "Y uno. La bonificación del ICIO de tu ayuntamiento, al pedir la licencia.",
+   "n": 1
+  },
+  {
+   "tipo": "cta",
+   "texto": "Comenta **VENTANAS** y te digo las de tu zona",
+   "voz": "Comenta ventanas, y te digo las de tu zona.",
+   "palabra": "VENTANAS"
+  }
+ ],
+ "texto": "¿Sabías qué ayuda pedir para cambiar las ventanas? 🪟\n\n• Deducción del IRPF por eficiencia energética (con certificado antes y después)\n• Ayudas de tu comunidad autónoma cuando hay convocatoria\n• Bonificación del ICIO de tu ayuntamiento\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta VENTANAS y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#ventanas #deduccionirpf #ayudasvivienda #eficienciaenergetica #reformas"
+}

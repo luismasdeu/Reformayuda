@@ -1,0 +1,42 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "estilo": "noticia",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "texto": "¿Tienes una casa en el pueblo **cerrada**?",
+   "voz": "¿Tienes una casa en el pueblo cerrada y sin arreglar?",
+   "banner": "📊 DATO"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "No eres el único: hay **millones** en España",
+   "voz": "No eres el único. En España hay millones de viviendas vacías."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "📊",
+   "texto": "Más de **3 millones** de viviendas vacías, según el censo del INE",
+   "voz": "Según el último censo del INE, hay más de tres millones de viviendas vacías."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🛠️",
+   "texto": "Algunas comunidades ayudan a **rehabilitarlas**",
+   "voz": "Algunas comunidades y ayuntamientos tienen ayudas para rehabilitarlas."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🔑",
+   "texto": "Sobre todo si vas a **vivir en ella** o alquilarla",
+   "voz": "Sobre todo si vas a vivir en ella, o a ponerla en alquiler."
+  },
+  {
+   "tipo": "cta",
+   "texto": "Comenta **PUEBLO** y te digo si hay ayudas en tu zona",
+   "voz": "Comenta pueblo, y te digo si hay ayudas en tu zona.",
+   "palabra": "PUEBLO"
+  }
+ ],
+ "texto": "¿Tienes una casa en el pueblo cerrada? 🏚️\n\n• En España hay más de 3 millones de viviendas vacías (Censo INE 2021)\n• Algunas comunidades y ayuntamientos ayudan a rehabilitarlas\n• Suelen pedir que sea vivienda habitual o que se ponga en alquiler\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta PUEBLO y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#casadepueblo #rehabilitacion #viviendavacia #ayudasvivienda #mundorural"
+}
