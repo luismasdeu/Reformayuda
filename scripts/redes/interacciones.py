@@ -294,7 +294,8 @@ def main():
                         # El mensaje privado lo envía la automatización de Meta Business Suite
                         # («Mensaje de respuesta a comentario»); aquí solo se contesta en público.
                         graph("POST", f"{c['id']}/replies", token, message=random.choice(
-                            ["¡Te lo mandamos por privado! 📩", "¡Hecho! Mira tus mensajes 📩", "¡Te lo enviamos por privado! 📩"]))
+                            ["¡Te lo mandamos por privado! 📩", "¡Hecho! Mira tus mensajes 📩", "¡Te lo enviamos por privado! 📩"])
+                            + " Y si no te llega, tienes todas las de tu zona en obrayuda.es 🔎 (enlace en el perfil)")
                         print("Palabra clave de", c["username"], ": respuesta pública (el privado lo manda Meta)")
                     elif GRACIAS.match(t):
                         graph("POST", f"{c['id']}/replies", token, message=random.choice(
