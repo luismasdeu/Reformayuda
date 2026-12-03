@@ -1,0 +1,51 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "texto": "¿Vives en Comunitat Valenciana y vas a reformar tu casa?",
+   "voz": "¿Vives en Comunitat Valenciana y vas a reformar tu casa?"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "Te pueden dar **hasta 6.000 €**",
+   "voz": "Te pueden dar hasta 6.000 €."
+  },
+  {
+   "tipo": "cifra",
+   "texto": "Reparación de fachadas dañadas por la DANA en la C. Valenciana",
+   "cifra": "Hasta 6.000 €",
+   "voz": "Reparación de fachadas dañadas por la DANA en la C. Valenciana. Hasta 6.000 €."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "✅",
+   "texto": "Tener un edificio de viviendas con daños visibles de la DANA en la fachada",
+   "voz": "Tener un edificio de viviendas con daños visibles de la DANA en la fachada."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "✅",
+   "texto": "El edificio debe estar en uno de los municipios de los anexos III y IV de las bases",
+   "voz": "El edificio debe estar en uno de los municipios de los anexos III y IV de las bases."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "📅",
+   "texto": "Plazo hasta el 22 de diciembre",
+   "voz": "Plazo hasta el 22 de diciembre. Mejor no esperes al último día."
+  },
+  {
+   "tipo": "cta",
+   "texto": "Comenta **AYUDA** y te paso el enlace oficial",
+   "palabra": "AYUDA",
+   "voz": "Comenta ayuda, y te paso el enlace oficial."
+  }
+ ],
+ "texto": "🏠 Reparación de fachadas dañadas por la DANA en la C. Valenciana\n\n📍 Comunitat Valenciana\n💶 Hasta el 100 % del coste de la obra, con un máximo de 6.000 € por actuación y un mínimo de 300 €\n📅 Plazo hasta el 22 de diciembre\n\nAyuda para limpiar y reparar las fachadas de edificios de viviendas con daños visibles de la DANA de octubre de 2024. Sirve para devolverles el aspecto que tenían antes. Solo se da una ayuda por inmueble y se concede por orden de llegada de las solicitudes completas, hasta agotar el dinero (4.000.000 €).\n\n💬 Comenta AYUDA y te paso el enlace oficial.\n🔎 Más ayudas de tu zona: obrayuda.es (enlace en el perfil)\n\nFuente: BDNS nº 935567. Obrayuda no es un organismo público.\n\n#ayudasvivienda #subvenciones #rehabilitacion #comunitatvalenciana #reformas",
+ "formato": "reel",
+ "tipo": "ayuda",
+ "nombre": "bdns-935567",
+ "ayuda": "bdns-935567",
+ "fecha": "2026-12-03"
+}
