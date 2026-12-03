@@ -21,6 +21,8 @@
   "bdns-941790",
   "bdns-942425",
   "bdns-942439",
+  "bdns-946085",
+  "bdns-946358",
   "irpf-ee",
   "mun-ibi",
   "mun-icio",
@@ -30,7 +32,9 @@
  "auto_avisadas": [
   "bdns-940941",
   "bdns-941790",
-  "bdns-942439"
+  "bdns-942439",
+  "bdns-946085",
+  "bdns-946358"
  ],
  "avisos_ia": [
   "tope-2026-11"
