@@ -1,6 +1,6 @@
 {
  "_leeme": "Contadores anónimos por día (solo de quien acepta la medición anónima).",
- "actualizado": "2026-12-03T15:42",
+ "actualizado": "2026-12-03T16:47",
  "dias": {
   "2026-11-07": {
    "visitas": 2,
@@ -24,32 +24,32 @@
    "nuevos": 1
   },
   "2026-11-19": {
-   "chat": 1,
-   "app": 1,
-   "visitas": 1,
    "fichas": 2,
-   "nuevos": 1
+   "visitas": 1,
+   "nuevos": 1,
+   "chat": 1,
+   "app": 1
   },
   "2026-11-23": {
    "visitas": 1,
    "nuevos": 1
   },
   "2026-11-25": {
-   "app": 1,
-   "visitas": 1
+   "visitas": 1,
+   "app": 1
   },
   "2026-11-27": {
-   "app": 1,
-   "visitas": 1
+   "visitas": 1,
+   "app": 1
   },
   "2026-12-01": {
+   "visitas": 1,
    "busquedas": 1,
-   "app": 1,
-   "visitas": 1
+   "app": 1
   },
   "2026-12-02": {
-   "app": 2,
-   "visitas": 2
+   "visitas": 2,
+   "app": 2
   }
  }
 }
