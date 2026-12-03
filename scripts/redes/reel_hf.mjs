@@ -8,7 +8,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { VISUALES as BASE } from "./visuales.mjs";
 import { EXTRA, elegirVisual } from "./visuales_extra.mjs";
-import { mascota } from "./mascota.mjs";
+import { animarMascota } from "./mascota.mjs";
 const VISUALES = { ...BASE, ...EXTRA };
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
@@ -261,30 +261,11 @@ sfx.forEach(([tipo, seg], k) => {
 html += `<div id="barra" class="clip" data-start="0" data-duration="${total}" data-track-index="3" style="z-index:90"><div id="barra-in"></div></div>
 <div id="logo" class="clip" data-start="0" data-duration="${total}" data-track-index="4" style="z-index:91">${svg("casa", "logo-svg")}<span>@obrayuda</span></div>\n`;
 tl.push(`tl.fromTo("#barra-in",{scaleX:0},{scaleX:1,duration:${total},ease:"none"},0);`);
-// Mascota (Obri): abajo a la izquierda durante todo el reel, cambia de gesto según lo que se cuenta
-function poseDe(s, i) {
-  if (s.mascota) return s.mascota;
-  const t = `${s.texto || ""} ${s.voz || ""}`;
-  if (s.tipo === "cta") return "senala";
-  if (s.marca === "mal" || s.visual === "denegada" || /perd|pierd|deneg|sin la ayuda|te quedas sin|rechaz/i.test(t)) return "triste";
-  if (s.marca === "bien" || s.tipo === "cifra" || ["orden-bien", "hucha", "renta"].includes(s.visual) || /devuelv|ahorr|te dan|consigue/i.test(t)) return "celebra";
-  if (s.tipo === "pregunta") return i === 0 ? "saluda" : "piensa";
-  if (s.tipo === "golpe") return "sorpresa";
-  return ["senala", "piensa"][i % 2];
-}
+// Mascota (Obri): pasea por la franja de abajo, nunca está quieta y reacciona a cada escena
 if (!process.env.SIN_MASCOTA && guion.mascota !== false) {
-  const poses = escenas.map((e) => poseDe(e.s, e.i));
-  const usadas = [...new Set(poses)];
-  html += `<div id="obri" class="clip" data-start="0" data-duration="${total}" data-track-index="7" style="z-index:60"><svg viewBox="0 20 340 345"><g id="obri-c">${usadas.map((p) => `<g id="obri-${p}" style="visibility:hidden">${mascota(`o-${p}`, p)}</g>`).join("")}</g></svg></div>\n`;
-  tl.push(`tl.fromTo("#obri-c",{y:420},{y:0,duration:0.55,ease:"back.out(1.4)"},0.35);`);
-  escenas.forEach((e, k) => {
-    const t0 = r3(e.ini + (k ? 0.12 : 0));
-    usadas.forEach((p) => tl.push(`tl.set("#obri-${p}",{visibility:"${p === poses[k] ? "visible" : "hidden"}"},${t0});`));
-    if (k) tl.push(`tl.fromTo("#obri-c",{scaleY:0.86,scaleX:1.1,transformOrigin:"50% 100%"},{scaleY:1,scaleX:1,duration:0.4,ease:"elastic.out(1,0.5)"},${t0});`);
-    if (poses[k] === "saluda") tl.push(`tl.fromTo("#o-saluda-bd",{rotation:0,transformOrigin:"238px 215px"},{rotation:-18,duration:0.22,yoyo:true,repeat:5,ease:"sine.inOut"},${r3(t0 + 0.6)});`);
-    if (poses[k] === "celebra") tl.push(`tl.fromTo("#obri-c",{y:0},{y:-36,duration:0.22,yoyo:true,repeat:3,ease:"power2.out"},${r3(t0 + 0.2)});`);
-    if (poses[k] === "senala") tl.push(`tl.fromTo("#o-senala-bd",{rotation:0,transformOrigin:"238px 222px"},{rotation:-12,duration:0.3,yoyo:true,repeat:3,ease:"sine.inOut"},${r3(t0 + 0.3)});`);
-  });
+  const m = animarMascota(escenas, total, r3);
+  html += m.html;
+  tl.push(...m.tl);
 }
 
 const CSS = `
@@ -296,7 +277,7 @@ const CSS = `
 .lot{position:absolute;left:0;right:0;margin:auto}
 .vis{position:absolute;left:0;right:0;margin:auto;width:1080px;overflow:visible}
 .vis-arriba{top:190px;height:760px}
-.vis-abajo{top:960px;height:600px}\n#obri{position:absolute;left:30px;top:1255px;width:260px;height:310px}\n#obri svg{width:100%;height:100%}\n.vis.vis-abajo{left:255px;right:auto;margin:0;width:805px}
+.vis-abajo{top:960px;height:600px}\n#obri{position:absolute;left:30px;top:1255px;width:260px;height:310px}\n#obri-x,#obri svg{width:100%;height:100%;overflow:visible}\n.vis.vis-abajo{left:255px;right:auto;margin:0;width:805px}
 .vis-cta{top:230px;height:440px}
 .lot-arriba{top:230px;width:700px;height:560px}
 .lot-abajo{top:1110px;width:640px;height:460px}

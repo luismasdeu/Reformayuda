@@ -61,3 +61,79 @@ export function mascota(id, pose = "saluda") {
 }
 
 export const POSES = Object.keys(CARA);
+
+// ---------- Obri en un reel ----------
+// Elige el gesto de cada escena según lo que se cuenta
+export function poseDe(s, i) {
+  if (s.mascota) return s.mascota;
+  const t = `${s.texto || ""} ${s.voz || ""}`;
+  if (s.tipo === "cta") return "senala";
+  if (s.marca === "mal" || s.visual === "denegada" || /perd|pierd|deneg|sin la ayuda|te quedas sin|rechaz/i.test(t)) return "triste";
+  if (s.marca === "bien" || s.tipo === "cifra" || ["orden-bien", "hucha", "renta"].includes(s.visual) || /devuelv|ahorr|te dan|consigue/i.test(t)) return "celebra";
+  if (s.tipo === "pregunta") return i === 0 ? "saluda" : "piensa";
+  if (s.tipo === "golpe") return "sorpresa";
+  return ["senala", "piensa"][i % 2];
+}
+
+// Adornos que acompañan a cada gesto (coordenadas del dibujo)
+const ADORNO = {
+  sorpresa: (id) => `<g transform="translate(290 40)"><g id="${id}"><circle r="34" fill="${C.amarillo}" stroke="${C.tinta}" stroke-width="6"/><rect x="-6" y="-22" width="12" height="28" rx="6" fill="${C.tinta}"/><circle cy="15" r="6" fill="${C.tinta}"/></g></g>`,
+  triste: (id) => `<g transform="translate(98 238)"><g id="${id}"><path d="M0 -16 Q12 4 0 12 Q-12 4 0 -16 Z" fill="#4FB3E8" stroke="${C.tinta}" stroke-width="3"/></g></g>`,
+  celebra: (id) => `<g transform="translate(150 120)"><g id="${id}">${[[-120, -60, C.amarillo], [120, -70, C.coral], [-90, -120, "#43D17A"], [100, -130, C.amarillo], [0, -150, C.coral], [-150, 10, "#4FB3E8"], [150, 0, "#43D17A"]].map(([x, y, c], k) => `<g transform="translate(${x} ${y})"><rect id="${id}-${k}" x="-8" y="-14" width="16" height="28" rx="4" fill="${c}"/></g>`).join("")}</g></g>`,
+  piensa: (id) => `<g transform="translate(285 50)"><g id="${id}"><circle cx="-38" cy="52" r="9" fill="${C.blanco}"/><circle cx="-20" cy="30" r="14" fill="${C.blanco}"/><circle r="36" fill="${C.blanco}" stroke="${C.tinta}" stroke-width="5"/><text y="18" text-anchor="middle" font-family="Bricolage" font-weight="800" font-size="52" fill="${C.verde}">?</text></g></g>`,
+};
+
+// Devuelve { html, tl } con Obri moviéndose durante todo el reel.
+// escenas: [{ s, i, ini, d }], hueco(s): true si la escena deja libre la franja de abajo (puede pasear).
+export function animarMascota(escenas, total, r3) {
+  const poses = escenas.map((e) => poseDe(e.s, e.i));
+  const usadas = [...new Set(poses)];
+  const tl = [];
+  const adornos = escenas.map((e, k) => ADORNO[poses[k]] ? ADORNO[poses[k]](`obri-a${k}`) : "").join("");
+  const html = `<div id="obri" class="clip" data-start="0" data-duration="${total}" data-track-index="7" style="z-index:60"><div id="obri-x"><svg viewBox="0 20 340 345">
+    <g id="obri-salto"><g id="obri-resp"><g id="obri-c">${usadas.map((p) => `<g id="obri-${p}" style="visibility:hidden">${mascota(`o-${p}`, p)}</g>`).join("")}${adornos}</g></g></g></svg></div></div>\n`;
+  // Dónde se pone en cada escena (px hacia la derecha): con dibujo abajo se queda a la izquierda; si no, pasea
+  const sitio = escenas.map((e, k) => {
+    const s = e.s, abajo = s.tipo === "pregunta" || s.tipo === "golpe";
+    if (abajo) return 0;
+    if (s.tipo === "cta") return 400;
+    return [260, 470, 120][k % 3];
+  });
+  // Entrada: sube desde abajo con un saltito
+  tl.push(`tl.fromTo("#obri-salto",{y:420},{y:0,duration:0.55,ease:"back.out(1.6)"},0.3);`);
+  // Respira y se balancea siempre (nunca está quieto)
+  const ciclos = Math.max(1, Math.floor(total / 0.9));
+  tl.push(`tl.fromTo("#obri-resp",{scaleY:1,scaleX:1,rotation:-2,svgOrigin:"150 350"},{scaleY:1.04,scaleX:0.98,rotation:2,svgOrigin:"150 350",duration:0.45,yoyo:true,repeat:${ciclos * 2 - 1},ease:"sine.inOut"},0);`);
+  // Parpadeo cada ~2,6 s
+  for (let t = 1.4; t < total - 0.3; t += 2.6) usadas.forEach((p) => { if (p !== "celebra") tl.push(`tl.fromTo("#o-${p}-ojos",{scaleY:1,svgOrigin:"150 222"},{scaleY:0.1,svgOrigin:"150 222",duration:0.07,yoyo:true,repeat:1,immediateRender:false},${r3(t)});`); });
+  let x = 0;
+  escenas.forEach((e, k) => {
+    const t0 = r3(e.ini + (k ? 0.05 : 0)), p = poses[k];
+    usadas.forEach((q) => tl.push(`tl.set("#obri-${q}",{visibility:"${q === p ? "visible" : "hidden"}"},${t0});`));
+    if (k) {
+      // Salta hasta su nuevo sitio (o da un brinco donde está) y aterriza con un pequeño aplastamiento
+      const nx = sitio[k], dur = nx === x ? 0.32 : 0.5, alto = nx === x ? 70 : 150;
+      if (nx !== x) tl.push(`tl.fromTo("#obri-x",{x:${x}},{x:${nx},duration:${dur},ease:"power1.inOut",immediateRender:false},${t0});`);
+      tl.push(`tl.fromTo("#obri-salto",{y:0},{y:${-alto},duration:${r3(dur / 2)},ease:"power2.out",immediateRender:false},${t0});`);
+      tl.push(`tl.to("#obri-salto",{y:0,duration:${r3(dur / 2)},ease:"power2.in"},${r3(t0 + dur / 2)});`);
+      tl.push(`tl.fromTo("#obri-c",{scaleY:0.88,scaleX:1.08,svgOrigin:"150 350"},{scaleY:1,scaleX:1,svgOrigin:"150 350",duration:0.35,ease:"back.out(3)",immediateRender:false},${r3(t0 + dur)});`);
+      x = nx;
+    }
+    const ta = r3(t0 + 0.55);
+    if (p === "saluda") tl.push(`tl.fromTo("#o-saluda-bd",{rotation:0,svgOrigin:"238 215"},{rotation:-22,svgOrigin:"238 215",duration:0.2,yoyo:true,repeat:7,ease:"sine.inOut",immediateRender:false},${ta});`);
+    if (p === "senala") tl.push(`tl.fromTo("#o-senala-bd",{rotation:0,svgOrigin:"238 222"},{rotation:-14,svgOrigin:"238 222",duration:0.25,yoyo:true,repeat:5,ease:"sine.inOut",immediateRender:false},${ta});`);
+    if (p === "celebra") tl.push(`tl.fromTo("#obri-c",{y:0},{y:-40,duration:0.2,yoyo:true,repeat:5,ease:"power2.out",immediateRender:false},${ta});`);
+    if (p === "piensa") tl.push(`tl.fromTo("#o-piensa-ojos",{x:-4},{x:6,duration:0.5,yoyo:true,repeat:3,ease:"sine.inOut",immediateRender:false},${ta});`);
+    if (p === "triste") tl.push(`tl.fromTo("#obri-c",{rotation:0,svgOrigin:"150 350"},{rotation:-5,svgOrigin:"150 350",duration:0.4,yoyo:true,repeat:3,ease:"sine.inOut",immediateRender:false},${ta});`);
+    // Adorno del gesto
+    if (ADORNO[p]) {
+      const a = `#obri-a${k}`;
+      tl.push(`tl.set("${a}",{visibility:"hidden"},0);`, `tl.set("${a}",{visibility:"visible"},${ta});`, `tl.set("${a}",{visibility:"hidden"},${r3(e.ini + e.d)});`);
+      if (p === "sorpresa") tl.push(`tl.fromTo("${a}",{scale:0,svgOrigin:"0 0"},{scale:1,svgOrigin:"0 0",duration:0.35,ease:"back.out(3)",immediateRender:false},${ta});`, `tl.fromTo("${a}",{rotation:-10},{rotation:10,svgOrigin:"0 0",duration:0.12,yoyo:true,repeat:5,immediateRender:false},${r3(ta + 0.35)});`);
+      if (p === "triste") tl.push(`tl.fromTo("${a}",{y:0,opacity:1},{y:70,opacity:0,duration:0.9,ease:"power1.in",repeat:2,immediateRender:false},${ta});`);
+      if (p === "piensa") tl.push(`tl.fromTo("${a}",{scale:0,svgOrigin:"0 0"},{scale:1,svgOrigin:"0 0",duration:0.4,ease:"back.out(2.5)",immediateRender:false},${ta});`, `tl.fromTo("${a}",{y:0},{y:-12,duration:0.5,yoyo:true,repeat:3,ease:"sine.inOut",immediateRender:false},${r3(ta + 0.4)});`);
+      if (p === "celebra") for (let c = 0; c < 7; c++) tl.push(`tl.fromTo("${a}-${c}",{x:0,y:40,rotation:0},{x:${(c % 2 ? 1 : -1) * (20 + c * 8)},y:${-60 - c * 10},rotation:${180 + c * 40},duration:0.7,ease:"power2.out",immediateRender:false},${ta});`, `tl.to("${a}-${c}",{y:"+=180",duration:0.8,ease:"power1.in"},${r3(ta + 0.7)});`);
+    }
+  });
+  return { html, tl };
+}
