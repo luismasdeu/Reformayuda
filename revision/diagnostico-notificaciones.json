@@ -1,9 +1,9 @@
 {
- "fecha": "2026-12-03T05:27",
+ "fecha": "2026-12-03T14:15",
  "modo": "diario",
  "suscripciones": 1,
- "con_algo_que_enviar": 1,
- "enviadas": 1,
+ "con_algo_que_enviar": 0,
+ "enviadas": 0,
  "caducadas_borradas": 0,
  "zonas": [
   "Andalucía/Málaga"
