@@ -1,0 +1,28 @@
+{
+ "_nota": "Qué busca scripts/escucha.py cada día. Cambia las frases cuando quieras; «rss» admite feeds de Alertas de Google (google.es/alerts → crear alerta → «Enviar a: Feed RSS») u otros foros.",
+ "proyecto": "Obrayuda",
+ "descripcion": "Obrayuda (obrayuda.es) es una web y app gratuita, no oficial, sin registro ni publicidad, que reúne las ayudas públicas españolas para obras en vivienda: ventanas, aislamiento, placas solares, aerotermia, baño adaptado, ascensor y accesibilidad, rehabilitación de edificios y comunidades, casas en pueblos, construir vivienda, bonificaciones de IBI e ICIO. Se filtra por comunidad, provincia y tipo de obra y cada ayuda enlaza a la convocatoria oficial. Canal de Telegram con avisos de convocatorias nuevas: t.me/obrayuda. Lo ha hecho Luis como proyecto personal.",
+ "enlaces": "obrayuda.es · t.me/obrayuda",
+ "busquedas": [
+  "subvención ventanas",
+  "ayudas cambiar ventanas",
+  "subvención placas solares",
+  "ayudas aerotermia",
+  "ayudas aislamiento fachada",
+  "ayudas rehabilitación edificio",
+  "subvención reforma casa",
+  "ayudas reforma vivienda",
+  "ayudas reformar baño",
+  "subvención ascensor comunidad",
+  "ayudas next generation vivienda",
+  "ayudas eficiencia energética vivienda",
+  "bonificación IBI placas",
+  "ayudas casa pueblo",
+  "subvenciones obras casa"
+ ],
+ "subreddits": ["spain", "askspain", "SpainFIRE", "Asi_va_Espana", "es", "Barcelona", "Madrid", "valencia", "andalucia", "galicia", "Asturias", "Bilbao", "Zaragoza", "Sevilla", "Malaga", "SpainHousing", "reformas", "bricolaje"],
+ "rss": [],
+ "youtube": {"busquedas": ["ayudas reforma vivienda", "subvención ventanas", "ayudas placas solares", "ayudas aerotermia", "ayudas rehabilitación edificios"], "videos_por_busqueda": 6},
+ "dias": 4,
+ "max_por_dia": 8
+}

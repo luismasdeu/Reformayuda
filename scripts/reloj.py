@@ -34,6 +34,7 @@ TAREAS = [
     ("carrusel", "redes.yml", "12:17", range(6), {"formato": "carrusel"}),
     ("reel-prueba", "redes.yml", "14:37", range(7), {"formato": "reel", "modo": "prueba"}),  # solo para quien no sigue la cuenta
     ("reel", "redes.yml", "19:43", range(7), {"formato": "reel", "modo": "normal"}),
+    ("radar", "escucha.yml", "10:41", range(7), {}),  # gente que pregunta por ayudas en Reddit, foros y YouTube
 ]
 
 
