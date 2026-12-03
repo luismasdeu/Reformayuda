@@ -82,7 +82,11 @@
   "bdns-945307",
   "bdns-945392",
   "bdns-945694",
-  "bdns-945856"
+  "bdns-945856",
+  "bdns-946322",
+  "bdns-946341",
+  "bdns-946362",
+  "bdns-946370"
  ],
  "ia": [
   {
@@ -2538,6 +2542,214 @@
      "No es una ayuda abierta a particulares: el único beneficiario es el Ayuntamiento de Abanilla."
     ]
    }
+  },
+  {
+   "id": "bdns-946341",
+   "estado": "descartada",
+   "title": "Subvención del Ayuntamiento de Elorrio para acometer intervenciones constructivas de rehabilitación del patrimonio cultural mueble e inmueble de Elorrio en 2026",
+   "org": "ELORRIO · AYUNTAMIENTO DE ELORRIO",
+   "scope": "municipal",
+   "ccaa": "País Vasco",
+   "tipo": [
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-12-02",
+   "cierra": null,
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 946341",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/946341",
+   "resumen": "Subvención del Ayuntamiento de Elorrio para acometer intervenciones constructivas de rehabilitación del patrimonio cultural mueble e inmueble de Elorrio en 2026.",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 10000,
+    "bases_reguladoras": "https://www.elorrio.eus/es-ES/Ayuntamiento/Secretaria/Subvenciones/Subv_Cultura_Patrimonio/Paginas/default.aspx",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "ia": {
+     "fecha": "2026-12-03",
+     "documento": "no se pudo descargar (<urlopen error timed out>)",
+     "recomendacion": "descartar",
+     "motivo": "Es una subvención de cultura para rehabilitar patrimonio cultural mueble e inmueble. No consta que pague obras en viviendas o en edificios de viviendas, y no he podido leer las bases."
+    },
+    "confirmar": [
+     "No se han leído las bases ni el anuncio del BAO: comprobar si cubre obras en viviendas o solo bienes patrimoniales.",
+     "Faltan el importe por beneficiario, los requisitos, la documentación y la fecha exacta de apertura."
+    ]
+   },
+   "prov": "Bizkaia",
+   "muni": "Elorrio"
+  },
+  {
+   "id": "bdns-946370",
+   "estado": "descartada",
+   "title": "BASES y CONVOCATORIA REGULADORAS PROCEDIMIENTO DE CONCESIÓN DIRECTA DE AYUDAS ECONÓMICAS PARA FINANCIAR LA ADQUISICIÓN DE MATERIAL QUE RESTABLEZCA LA ACCESIBILI",
+   "org": "SEDAVÍ · AYUNTAMIENTO DE SEDAVÍ",
+   "scope": "municipal",
+   "ccaa": "Comunitat Valenciana",
+   "tipo": [
+    "accesibilidad"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-12-02",
+   "cierra": null,
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 946370",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/946370",
+   "resumen": "BASES y CONVOCATORIA REGULADORAS PROCEDIMIENTO DE CONCESIÓN DIRECTA DE AYUDAS ECONÓMICAS PARA FINANCIAR LA ADQUISICIÓN DE MATERIAL QUE RESTABLEZCA LA ACCESIBILIDAD UNIVERSAL DE LAS PERSONAS CON DISCAPACIDAD QUE HAYAN SUFRIDO PÉRDIDAS O DAÑOS IRREPARABLES",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 60167,
+    "bases_reguladoras": "https://bop.dival.es/bop/",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "ia": {
+     "fecha": "2026-12-03",
+     "documento": "página web",
+     "recomendacion": "descartar",
+     "motivo": "Es una ayuda social para comprar material que restablezca la accesibilidad de personas con discapacidad que sufrieron daños o pérdidas, no paga obras en una vivienda."
+    },
+    "confirmar": [
+     "El texto descargado es solo la portada del BOP de València y no contiene las bases de esta ayuda.",
+     "No constan importe por persona, requisitos ni cómo se solicita.",
+     "Falta la fecha de publicación en el BOP, de la que depende el plazo."
+    ]
+   },
+   "prov": "Valencia",
+   "muni": "Sedaví"
+  },
+  {
+   "id": "bdns-946362",
+   "estado": "descartada",
+   "title": "Convocatoria de subvenciones para el impulso de la accesibilidad a las bibliotecas integradas en el Sistema de Lectura Pública de Cataluña",
+   "org": "CATALUÑA · OFICINA DE SUPORT A LA INICIATIVA CULTURAL",
+   "scope": "autonomica",
+   "ccaa": "Cataluña",
+   "tipo": [
+    "accesibilidad"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-12-11",
+   "cierra": "2027-01-20",
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 946362",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/946362",
+   "resumen": "Convocatoria de subvenciones para el impulso de la accesibilidad a las bibliotecas integradas en el Sistema de Lectura Pública de Cataluña",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 500000,
+    "bases_reguladoras": "https://portaldogc.gencat.cat/utilsEADOP/PDF/9795/2180053.pdf",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "ia": {
+     "fecha": "2026-12-03",
+     "documento": "no se pudo descargar (<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>) (descartada con la pregunta rápida)",
+     "recomendacion": "descartar",
+     "motivo": "Se trata de subvenciones para mejorar la accesibilidad de bibliotecas públicas, dirigidas a entidades (personas jurídicas sin actividad económica), no a obras en viviendas ni en edificios de viviendas."
+    },
+    "confirmar": []
+   }
+  },
+  {
+   "id": "bdns-946322",
+   "estado": "descartada",
+   "title": "BASES y CONVOCATORIA REGULADORAS  PROCEDIMIENTO DE CONCESIÓN DIRECTA DE AYUDAS ECONÓMICAS PARA FINANCIAR  ADQUISICIÓN DE MATERIAL QUE RESTABLEZCA LA ACCESIBILID",
+   "org": "SEDAVÍ · AYUNTAMIENTO DE SEDAVÍ",
+   "scope": "municipal",
+   "ccaa": "Comunitat Valenciana",
+   "tipo": [
+    "accesibilidad"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-12-02",
+   "cierra": null,
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 946322",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/946322",
+   "resumen": "BASES y CONVOCATORIA REGULADORAS  PROCEDIMIENTO DE CONCESIÓN DIRECTA DE AYUDAS ECONÓMICAS PARA FINANCIAR  ADQUISICIÓN DE MATERIAL QUE RESTABLEZCA LA ACCESIBILIDAD UNIVERSAL DE LAS PERSONAS CON DISCAPACIDAD QUE HAYAN SUFRIDO PÉRDIDAS O DAÑOS IRREPARABLES",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 60167,
+    "bases_reguladoras": "https://bop.dival.es/bop/",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "ia": {
+     "fecha": "2026-12-03",
+     "documento": "página web",
+     "recomendacion": "descartar",
+     "motivo": "Es una ayuda para comprar material que restablezca la accesibilidad de personas con discapacidad afectadas por pérdidas o daños (ayuda social), no para obras en una vivienda."
+    },
+    "confirmar": [
+     "El texto descargado del BOP es solo el índice del boletín y no contiene las bases ni la convocatoria.",
+     "No constan importe por persona, requisitos, documentación ni forma de solicitar.",
+     "Comprobar si se pagan obras de accesibilidad en la vivienda o solo material."
+    ]
+   },
+   "muni": "Sedaví"
   }
  ]
 }
