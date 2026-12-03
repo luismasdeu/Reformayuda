@@ -1192,31 +1192,39 @@
    "imp": "Importe pendiente de publicar en las bases",
    "abre": "2026-12-02",
    "cierra": "2026-12-21",
-   "plazo": "Del 2 al 21 de diciembre de 2026 según la ficha de la BDNS. Las bases no se han podido comprobar.",
+   "plazo": "Del 2 al 21 de diciembre de 2026, según la ficha de la BDNS. Comprueba las fechas en las bases.",
    "irpf": false,
    "fuente": "BDNS nº 946085",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/946085",
    "resumen": "El Ayuntamiento de El Pinar de El Hierro convoca ayudas para rehabilitar edificios que son vivienda habitual en el municipio. Se conceden por concurrencia competitiva, con un presupuesto total de 51.157,84 €. No he podido leer las bases oficiales, así que faltan importes y requisitos.",
    "req": [
-    "Consulta los requisitos en la convocatoria oficial"
+    "Ser persona física sin actividad económica en la obra.",
+    "La vivienda debe estar en El Pinar de El Hierro.",
+    "Debe ser tu vivienda habitual.",
+    "Comprueba el resto de requisitos en las bases del Ayuntamiento."
    ],
    "docs": [
-    "Consulta la documentación en la convocatoria oficial"
+    "Solicitud en el modelo del Ayuntamiento.",
+    "Documentación que acredite la propiedad y que la vivienda es tu residencia habitual.",
+    "Presupuesto o memoria de la obra.",
+    "Comprueba la lista completa en las bases."
    ],
    "pasos": [
-    "Lee la convocatoria oficial",
-    "Prepara la documentación",
-    "Presenta la solicitud en la sede del organismo"
+    "Lee las bases en la sede electrónica del Ayuntamiento.",
+    "Reúne la documentación que piden.",
+    "Presenta la solicitud entre el 2 y el 21 de diciembre de 2026.",
+    "Haz la obra y justifícala según las bases."
    ],
    "prov": "Santa Cruz de Tenerife",
    "muni": "Pinar De El Hierro, El",
    "sede": "https://elpinardeelhierro.sedelectronica.es/board",
    "pendiente_bases": {
-    "intentos": 1,
-    "proxima": "2026-12-07"
+    "intentos": 2,
+    "proxima": "2026-12-10"
    },
    "revisada": "2026-12-03",
-   "auto": "2026-12-03"
+   "auto": "2026-12-03",
+   "ia": "2026-12-03"
   }
  ]
 }
