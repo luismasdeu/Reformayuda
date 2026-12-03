@@ -1,23 +1,53 @@
 {
- "fecha": "2026-12-02T05:19",
+ "fecha": "2026-12-03T05:05",
  "modelo": "claude-sonnet-5-5",
  "procesadas": [
   {
-   "id": "bdns-942250",
-   "documento": "PDF de 33 páginas (texto) (no eran las bases de esta ayuda: buscada en internet)",
-   "coste_usd": 0.1396,
-   "recomendacion": "publicar"
+   "id": "bdns-946358",
+   "documento": "12 de 341 páginas (extracto; bases en BOP de Santa Cruz de Tenerife nº 72, de 14 de junio de 2024 (anuncio 114236))",
+   "coste_usd": 0.1313,
+   "recomendacion": "publicada sola (sin bases)"
   },
   {
-   "id": "bdns-942425",
-   "documento": "sin enlace a las bases",
-   "coste_usd": 0.0374,
+   "id": "bdns-946085",
+   "documento": "página web (no eran las bases de esta ayuda: buscada en internet)",
+   "coste_usd": 0.1876,
+   "recomendacion": "publicada sola (sin bases)"
+  },
+  {
+   "id": "bdns-946341",
+   "documento": "no se pudo descargar (<urlopen error timed out>)",
+   "coste_usd": 0.0362,
+   "recomendacion": "descartar"
+  },
+  {
+   "id": "bdns-946370",
+   "documento": "página web",
+   "coste_usd": 0.0252,
+   "recomendacion": "descartar"
+  },
+  {
+   "id": "bdns-946362",
+   "documento": "no se pudo descargar (<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>) (descartada con la pregunta rápida)",
+   "coste_usd": 0.0059,
+   "recomendacion": "descartar"
+  },
+  {
+   "id": "bdns-946322",
+   "documento": "página web",
+   "coste_usd": 0.0252,
+   "recomendacion": "descartar"
+  },
+  {
+   "id": "bdns-943945",
+   "documento": "no se pudo descargar (HTTP Error 404: Not Found) (extracto; bases en Bases y anexos de la 2ª convocatoria adjuntos a la ficha BDNS 943945; extracto pendiente de publicación en el BOCM.)",
+   "coste_usd": 0.4949,
    "recomendacion": "publicar"
   }
  ],
  "errores": [],
- "coste_usd": 0.177,
+ "coste_usd": 0.906,
  "pendientes_por_tope": 0,
- "gasto_mes_usd": 1.833,
+ "gasto_mes_usd": 2.739,
  "limite_mes_usd": 20.0
 }
