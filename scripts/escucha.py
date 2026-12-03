@@ -14,7 +14,7 @@ Lo lanza .github/workflows/escucha.yml una vez al día (desde el Reloj).
 4. Lo deja en revision/escucha.json y te avisa al móvil. Lo revisas en obrayuda.es/revisar/: abres
    el enlace, copias la respuesta, la retocas y la publicas TÚ. Nada se publica solo.
 
-Necesita ANTHROPIC_API_KEY. Opcional: YOUTUBE_API_KEY, FIREBASE_SERVICE_ACCOUNT (aviso al móvil).
+Necesita ANTHROPIC_API_KEY. Opcional: REDDIT_CLIENT_ID y REDDIT_CLIENT_SECRET, YOUTUBE_API_KEY, FIREBASE_SERVICE_ACCOUNT (aviso al móvil).
 """
 import datetime as dt
 import html
@@ -41,6 +41,9 @@ DESDE = AHORA - dt.timedelta(days=int(CONFIG.get("dias", 4)))
 PREGUNTA = re.compile(r"\?|alguien sab|sab[eé]is|conoc[eé]is|hay alguna|existe alguna|alguna ayuda|qu[eé] ayudas|"
                       r"c[oó]mo (se )?pid|se puede pedir|me pueden dar|recomend|d[oó]nde (se )?pid|vale la pena|merece la pena|"
                       r"experiencia con|alguien ha pedido|alguien ha solicitado|duda", re.I)
+TEMA = re.compile(r"ayuda|subvenci|bonificaci|next ?generation|deducci|plan renove|moves|prae", re.I)
+OBRA = re.compile(r"obra|reform|ventan|placa|solar|aerotermi|aisla|rehabilit|ascensor|ba[ñn]o|vivienda|casa|piso|edificio|"
+                  r"comunidad de (propietarios|vecinos)|fachada|tejado|cubierta|caldera|bomba de calor|eficiencia|accesib|ibi|icio", re.I)
 estado_fuentes = {}
 
 
@@ -80,13 +83,36 @@ def fecha(s):
 
 # ---------- fuentes ----------
 
+def token_reddit():
+    """API oficial de Reddit (app gratuita tipo «script»): Reddit bloquea las peticiones sin clave desde GitHub."""
+    cid, secreto = os.environ.get("REDDIT_CLIENT_ID", "").strip(), os.environ.get("REDDIT_CLIENT_SECRET", "").strip()
+    if not cid or not secreto:
+        return None
+    import base64
+    req = urllib.request.Request("https://www.reddit.com/api/v1/access_token", data=b"grant_type=client_credentials",
+                                 headers={"User-Agent": UA, "Authorization": "Basic " + base64.b64encode(f"{cid}:{secreto}".encode()).decode()})
+    with urllib.request.urlopen(req, timeout=25) as r:
+        return json.loads(r.read()).get("access_token")
+
+
 def reddit():
     subs = {s.lower() for s in CONFIG.get("subreddits", [])}
     out, errores = [], []
+    try:
+        tk = token_reddit()
+    except Exception as e:  # noqa: BLE001
+        tk = None
+        errores.append(f"clave: {e}")
     for q in CONFIG["busquedas"]:
-        url = "https://www.reddit.com/search.json?" + urllib.parse.urlencode({"q": q, "sort": "new", "t": "week", "limit": 25})
+        url = ("https://oauth.reddit.com/search?" if tk else "https://www.reddit.com/search.json?") + \
+            urllib.parse.urlencode({"q": q, "sort": "new", "t": "week", "limit": 25, "raw_json": 1})
         try:
-            datos = json.loads(bajar(url))
+            if tk:
+                req = urllib.request.Request(url, headers={"User-Agent": UA, "Authorization": "Bearer " + tk})
+                with urllib.request.urlopen(req, timeout=25) as r:
+                    datos = json.loads(r.read())
+            else:
+                datos = json.loads(bajar(url))
             for h in datos.get("data", {}).get("children", []):
                 p = h["data"]
                 f = dt.datetime.fromtimestamp(p["created_utc"], dt.timezone.utc)
@@ -97,6 +123,9 @@ def reddit():
             continue
         except Exception as e:  # noqa: BLE001  → probamos el feed RSS, que Reddit bloquea menos
             errores.append(f"json {q}: {e}")
+            if "403" in str(e) and not tk:
+                errores.append("Reddit bloquea a GitHub sin clave: faltan REDDIT_CLIENT_ID y REDDIT_CLIENT_SECRET")
+                break
         try:
             url = "https://www.reddit.com/search.rss?" + urllib.parse.urlencode({"q": q, "sort": "new", "t": "week"})
             out += [dict(x, id="reddit:" + x["url"].rstrip("/").split("/comments/")[-1].split("/")[0], fuente="Reddit",
@@ -104,7 +133,7 @@ def reddit():
                     for x in leer_feed(bajar(url))]
         except Exception as e:  # noqa: BLE001
             errores.append(f"rss {q}: {e}")
-    estado_fuentes["reddit"] = f"{len(out)} encontrados" + (f" · {len(errores)} errores (p. ej. {errores[0]})" if errores else "")
+    estado_fuentes["reddit"] = f"{len(out)} encontrados" + (f" · errores: {errores[0]} … {errores[-1]}" if errores else "")
     return out
 
 
@@ -259,7 +288,10 @@ def main():
             continue
         if x.get("_respuestas", 0) >= 3:  # en YouTube, si ya le han contestado varios, llegamos tarde
             continue
-        if not PREGUNTA.search(x["titulo"] + " " + x["texto"]):
+        t = x["titulo"] + " " + x["texto"]
+        if not PREGUNTA.search(t):
+            continue
+        if x["fuente"] != "YouTube" and not (TEMA.search(t) and OBRA.search(t)):  # en YouTube ya son vídeos del tema
             continue
         encontrados[x["id"]] = x
     print("Fuentes:", json.dumps(estado_fuentes, ensure_ascii=False))
