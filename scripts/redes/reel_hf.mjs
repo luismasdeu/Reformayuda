@@ -277,7 +277,7 @@ const CSS = `
 .lot{position:absolute;left:0;right:0;margin:auto}
 .vis{position:absolute;left:0;right:0;margin:auto;width:1080px;overflow:visible}
 .vis-arriba{top:190px;height:760px}
-.vis-abajo{top:960px;height:600px}\n#obri{position:absolute;left:30px;top:1255px;width:260px;height:310px}\n#obri-x,#obri svg{width:100%;height:100%;overflow:visible}\n.vis.vis-abajo{left:255px;right:auto;margin:0;width:805px}
+.vis-abajo{top:960px;height:600px}\n#obri{position:absolute;left:24px;top:1180px;width:325px;height:388px}\n#obri-x,#obri svg{width:100%;height:100%;overflow:visible}\n.vis.vis-abajo{left:315px;right:auto;margin:0;width:745px}
 .vis-cta{top:230px;height:440px}
 .lot-arriba{top:230px;width:700px;height:560px}
 .lot-abajo{top:1110px;width:640px;height:460px}
