@@ -315,6 +315,8 @@ def telegram(nuevos):
         try:
             with urllib.request.urlopen(urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", data=datos), timeout=30):
                 pass
+        except urllib.error.HTTPError as ex:
+            print("Telegram:", ex, ex.read().decode(errors="replace")[:300])
         except Exception as ex:  # noqa: BLE001
             print("Telegram:", ex)
 
