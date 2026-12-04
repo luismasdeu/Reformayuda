@@ -1,0 +1,24 @@
+{
+ "_nota": "Qué propone scripts/calentar.py cada mañana por Telegram para calentar tus cuentas (Reddit personal e Instagram @obrayuda). Cambia las listas cuando quieras.",
+ "inicio": "2026-12-04",
+ "dias_sin_enlaces": 14,
+ "reddit": {
+  "subreddits": ["askspain", "spain", "SpainHousing", "HipotecaEspana", "HipotecasyVivienda", "Energia_ESP", "tarifasluzES", "bricolaje", "SpainFIRE", "Madrid", "Barcelona", "valencia", "Sevilla", "Malaga", "Zaragoza", "Asturias", "galicia", "Bilbao", "Murcia", "canarias"],
+  "tema": "reform|obra|humedad|aisla|ventan|caldera|aerotermi|placas|solar|autoconsumo|factura de la luz|tarifa|calefacci|comunidad de (vecinos|propietarios)|derrama|\\bite\\b|fachada|tejado|goteras?|bricolaje|presupuesto|alba[ñn]il|fontaner|electricista|cocina|ba[ñn]o|piso viejo|casa de pueblo|comprar (un )?piso|vivienda|certificado energ",
+  "max": 3
+ },
+ "instagram": {
+  "cuentas": ["raulgb_01", "tu_blog_fiscal", "elidefferary", "idae_es", "ocu_org", "facua", "fundacionlaboral", "habitissimo", "leroymerlin_es", "bricomart_es"],
+  "dias": 3,
+  "max": 3
+ },
+ "facebook": [
+  "Únete (con tu perfil personal) a 2 grupos de reformas de tu zona: busca en Facebook «reformas [tu ciudad]» o «comunidad de propietarios». Solo lee y da «me gusta» esta semana.",
+  "En los grupos a los que te has unido, contesta 1 duda de alguien sobre obras o reformas, sin enlaces: solo ayudar.",
+  "Busca en Facebook el grupo «Autoconsumo fotovoltaico España» (u otro parecido) y únete. Mira qué preguntan sobre ayudas: son ideas para reels.",
+  "Comparte en tu perfil personal (público) una publicación de Obrayuda que te guste. Tus amigos son los primeros seguidores.",
+  "Da «me gusta» y comenta algo útil en 3 publicaciones de los grupos de reformas. Así Facebook te enseña más gente del tema.",
+  "Desde la página Obrayuda, da «me gusta» a páginas oficiales: IDAE, tu comunidad autónoma, el ayuntamiento de tu ciudad. Comparte alguna convocatoria suya cuando salga.",
+  "Responde con calma a cualquier comentario pendiente en la página Obrayuda: las respuestas rápidas ayudan a que Facebook la muestre más."
+ ]
+}

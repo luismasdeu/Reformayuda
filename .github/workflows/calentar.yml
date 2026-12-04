@@ -1,0 +1,42 @@
+# Calentar cuentas: cada mañana manda por Telegram qué comentar y dónde (Reddit, Instagram, Facebook).
+name: Calentar cuentas
+
+# Normalmente lo lanza el Reloj (reloj.yml) una vez al día; esto queda para lanzarlo a mano.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: calentar
+  cancel-in-progress: false
+
+jobs:
+  calentar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet anthropic==2.3.0
+      - name: Preparar las tareas de hoy
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
+          REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scripts/calentar.py
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name "reformayuda-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add revision/calentar.json revision/gasto-ia.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -q -m "Calentar cuentas" && for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done)
