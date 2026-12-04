@@ -401,7 +401,7 @@ button.loc{font:inherit;font-weight:700;color:var(--ink);cursor:pointer;padding:
 <!-- SOLICITUD -->
 <section class="view" id="v-solicitud" hidden>
   <div class="row-head"><h1 style="font-size:1.9rem">Asistente de solicitud</h1>
-    <label class="frow"><span class="flabel">Ayuda</span><select class="sel" id="w-aid" aria-label="Ayuda a solicitar" style="max-width:340px"></select></label></div>
+    <p id="w-titulo" class="muted" style="margin:0;font-weight:700;color:var(--ink,inherit);font-size:1.05rem" hidden></p><label class="frow" id="w-aid-wrap"><span class="flabel">Ayuda</span><select class="sel" id="w-aid" aria-label="Ayuda a solicitar" style="max-width:340px"></select></label></div>
   <div class="wiz-head" id="w-head"></div>
   <div class="two">
     <div class="box" id="w-body"></div>
@@ -638,7 +638,7 @@ function go(v){
   window.scrollTo({top:0});
   render();
 }
-document.addEventListener("click",e=>{const g=e.target.closest("[data-go]");if(g){e.preventDefault();go(g.dataset.go)}});
+document.addEventListener("click",e=>{const g=e.target.closest("[data-go]");if(g){e.preventDefault();if(g.dataset.go==="solicitud")S.wFijo=false;go(g.dataset.go)}});
 
 /* ---------- location ---------- */
 const PROV={"Andalucía":["Almería","Cádiz","Córdoba","Granada","Huelva","Jaén","Málaga","Sevilla"],"Aragón":["Huesca","Teruel","Zaragoza"],"Asturias":["Asturias"],"Illes Balears":["Illes Balears"],
@@ -715,7 +715,7 @@ document.addEventListener("click",e=>{
     toast(S.favs.has(id)?"Guardada. Te avisaremos al abrir Obrayuda":"Quitada de tus ayudas");render();
     if(!$("#drawer").hidden&&$("#drawer").dataset.id===id)openDrawer(id);return}
   const o=e.target.closest("[data-open]"); if(o) openDrawer(o.dataset.open);
-  const s=e.target.closest("[data-start]"); if(s){closeDrawer();S.wAid=s.dataset.start;S.wStep=0;go("solicitud")}
+  const s=e.target.closest("[data-start]"); if(s){closeDrawer();S.wAid=s.dataset.start;S.wStep=0;S.wFijo=true;go("solicitud")}
 });
 
 /* ---------- drawer ---------- */
@@ -854,6 +854,7 @@ function renderWizard(){
   if(!opts.find(a=>a.id===S.wAid))S.wAid=opts[0].id;
   $("#w-aid").innerHTML=opts.map(a=>`<option value="${a.id}" ${a.id===S.wAid?"selected":""}>${esc(a.title)}${inZone(a)?"":" · fuera de tu zona"}</option>`).join("");
   const a=AIDS.find(x=>x.id===S.wAid), w=wstate(a.id);
+  $("#w-aid-wrap").hidden=!!S.wFijo; $("#w-titulo").hidden=!S.wFijo; $("#w-titulo").textContent=a.title;
   const reqOk=a.req.filter((_,i)=>w.req[i]).length, docOk=a.docs.filter((_,i)=>w.docs[i]).length;
   const done=[reqOk===a.req.length,docOk===a.docs.length,false];
   $("#w-head").innerHTML=WSTEPS.map((s,i)=>`<button class="wstep ${done[i]?"done":""}" data-ws="${i}" aria-current="${S.wStep===i?"step":"false"}"><span class="n">${done[i]?"✓":i+1}</span>${s}</button>`).join("");
