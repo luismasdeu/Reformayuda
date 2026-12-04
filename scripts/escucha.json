@@ -69,5 +69,10 @@
  },
  "dias": 7,
  "max_por_dia": 8,
- "busqueda_subreddit": "subvencion OR subvención OR subvenciones OR ayuda OR ayudas OR bonificacion OR bonificación OR deducción OR deduccion"
+ "busqueda_subreddit": "subvencion OR subvención OR subvenciones OR ayuda OR ayudas OR bonificacion OR bonificación OR deducción OR deduccion",
+ "consejos": {
+  "YouTube": "Mejor sin enlace («búscala como Obrayuda»): YouTube suele ocultar los comentarios con enlaces de cuentas pequeñas.",
+  "Reddit": "Di que es tuyo («lo hice yo»). Si el subreddit prohíbe la autopromoción, contesta sin enlace.",
+  "Web": "Responde primero la duda y el enlace al final. Si el foro pide registro y no te compensa, sáltala."
+ }
 }

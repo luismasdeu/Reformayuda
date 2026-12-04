@@ -243,7 +243,7 @@ Te paso publicaciones y comentarios encontrados en internet. Para cada uno decid
 Si encaja, escribe la respuesta que publicará Luis con su cuenta personal:
 - Español de España, cercano, natural, como una persona y no como una marca. Sin emojis en Reddit y en foros; como mucho uno en YouTube.
 - PRIMERO resuelve su duda con información general y verdadera (p. ej. que la mayoría de ayudas hay que pedirlas ANTES de empezar la obra, que dependen de la comunidad autónoma o del ayuntamiento, que hay que mirar las bases oficiales). No inventes cifras, plazos ni nombres de ayudas concretas. No prometas que vaya a recibir dinero.
-- AL FINAL, una frase que diga que es un proyecto propio y gratuito, con el enlace. P. ej.: «Yo hice obrayuda.es, gratis y sin registro, donde las tengo reunidas por comunidad, por si te sirve». Si conviene, menciona también t.me/obrayuda.
+- AL FINAL, una frase que diga que es un proyecto propio y gratuito, con el enlace. P. ej.: «Yo hice obrayuda.es, gratis y sin registro, donde las tengo reunidas por comunidad, por si te sirve». Si conviene, menciona también t.me/obrayuda. En YouTube no pongas enlaces: di «búscala como Obrayuda» o «Obrayuda (punto es)».
 - Máximo 600 caracteres. Cada respuesta distinta: no repitas frases de una a otra.
 También encaja un debate de particulares sobre ayudas para obras en vivienda en España (p. ej. quejas de que tardan en pagarse) donde un comentario útil, con datos generales, aporte de forma natural; nunca noticias ni publicaciones de empresas.
 Si no encaja, encaja=false y respuesta vacía. Sé exigente: mejor pocas y buenas."""
@@ -296,6 +296,39 @@ def avisar(n):
                 print("Aviso no enviado:", ex)
     except Exception as ex:  # noqa: BLE001
         print("Firebase no disponible:", ex)
+
+
+# ---------- aviso por Telegram (a tu chat privado) ----------
+
+def telegram(nuevos):
+    token, chat = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip(), os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    if not token or not chat or not nuevos:
+        if nuevos and not chat:
+            print("Sin TELEGRAM_CHAT_ID: no aviso por Telegram.")
+        return
+    e = html.escape
+    consejos = CONFIG.get("consejos", {})
+
+    def enviar(texto):
+        datos = urllib.parse.urlencode({"chat_id": chat, "text": texto, "parse_mode": "HTML",
+                                        "link_preview_options": json.dumps({"is_disabled": True})}).encode()
+        try:
+            with urllib.request.urlopen(urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", data=datos), timeout=30):
+                pass
+        except Exception as ex:  # noqa: BLE001
+            print("Telegram:", ex)
+
+    enviar(f"🔎 <b>Radar {e(CONFIG['proyecto'])}</b>: {len(nuevos)} pregunta{'s' if len(nuevos) > 1 else ''} para contestar.\n"
+           "Toca la respuesta para copiarla, retócala a tu manera y publícala con tu cuenta. Mejor 2–5 al día.")
+    for n, x in enumerate(nuevos, 1):
+        cita = (x["titulo"] + " — " if x["titulo"] else "") + x["texto"]
+        cita = cita[:350] + ("…" if len(cita) > 350 else "")
+        partes = [f"<b>{n}. {e(x['fuente'])}</b> · {e(x['sitio'][:80])}" + (f" · {e(x['autor'])}" if x.get("autor") else ""),
+                  f"<i>«{e(cita)}»</i>", "", f"👉 <a href=\"{e(x['url'])}\">Abrir la conversación</a>", "",
+                  "✍️ Respuesta (toca para copiar):", f"<code>{e(x['borrador'])}</code>"]
+        if consejos.get(x["fuente"]):
+            partes += ["", "💡 " + e(consejos[x["fuente"]])]
+        enviar("\n".join(partes))
 
 
 # ---------- pasada ----------
@@ -371,6 +404,7 @@ def main():
     for x in nuevos:
         print(f"  · {x['fuente']} {x['sitio']}: {x['titulo'] or x['texto'][:80]}")
     avisar(len(nuevos))
+    telegram(nuevos)
 
 
 if __name__ == "__main__":
