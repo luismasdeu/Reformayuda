@@ -1,9 +1,4 @@
 {
- "2026-11-27": {
-  "buscar": "14:29",
-  "carrusel": "ya publicado",
-  "reel": "19:47"
- },
  "2026-11-28": {
   "buscar": "06:25",
   "carrusel": "12:29",
@@ -45,5 +40,6 @@
   "reel-prueba": "14:50",
   "historia": "19:25",
   "reel": "ya publicado"
- }
+ },
+ "2026-12-05": {}
 }
