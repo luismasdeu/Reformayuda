@@ -308,6 +308,8 @@ def main():
             try:
                 for r in valorar(cliente, candidatos[i:i + 20], gasto):
                     x = por_id.get(r["id"])
+                    if x:
+                        print(f"  {'✔' if r['encaja'] else '✗'} {x['sitio']}: {(x['titulo'] or x['texto'])[:90]} → {r['motivo'][:140]}")
                     if x and r["encaja"] and r["respuesta"].strip():
                         nuevos.append({k: v for k, v in x.items() if not k.startswith("_")} |
                                       {"borrador": r["respuesta"].strip(), "motivo": r["motivo"], "estado": "pendiente",
