@@ -54,13 +54,17 @@
  "rss": [],
  "youtube": {
   "busquedas": [
-   "ayudas reforma vivienda",
+   "ayudas reforma vivienda 2026",
    "subvención ventanas",
-   "ayudas placas solares",
-   "ayudas aerotermia",
-   "ayudas rehabilitación edificios"
+   "ayudas aerotermia 2026",
+   "ayudas placas solares 2026",
+   "ayudas rehabilitación vivienda",
+   "deducción IRPF eficiencia energética",
+   "subvenciones comunidad de vecinos",
+   "ayudas accesibilidad vivienda"
   ],
-  "videos_por_busqueda": 6
+  "videos_por_busqueda": 12,
+  "dias_videos": 400
  },
  "dias": 7,
  "max_por_dia": 8,

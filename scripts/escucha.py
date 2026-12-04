@@ -212,14 +212,14 @@ def youtube():
         for q in yt["busquedas"]:  # 100 unidades cada búsqueda (hay 10.000 gratis al día)
             r = json.loads(bajar(api + "search?" + urllib.parse.urlencode({
                 "part": "snippet", "q": q, "type": "video", "regionCode": "ES", "relevanceLanguage": "es",
-                "publishedAfter": (AHORA - dt.timedelta(days=120)).isoformat(timespec="seconds").replace("+00:00", "Z"),
-                "maxResults": yt.get("videos_por_busqueda", 6), "key": clave})))
+                "publishedAfter": (AHORA - dt.timedelta(days=int(yt.get("dias_videos", 365)))).isoformat(timespec="seconds").replace("+00:00", "Z"),
+                "order": "relevance", "maxResults": yt.get("videos_por_busqueda", 6), "key": clave})))
             for v in r.get("items", []):
                 videos[v["id"]["videoId"]] = limpio(v["snippet"]["title"], 200)
         for vid, titulo in videos.items():  # 1 unidad cada vídeo
             try:
                 r = json.loads(bajar(api + "commentThreads?" + urllib.parse.urlencode({
-                    "part": "snippet", "videoId": vid, "order": "time", "maxResults": 50, "textFormat": "plainText", "key": clave})))
+                    "part": "snippet", "videoId": vid, "order": "time", "maxResults": 100, "textFormat": "plainText", "key": clave})))
             except urllib.error.HTTPError:  # comentarios desactivados
                 continue
             for c in r.get("items", []):
