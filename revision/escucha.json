@@ -1,48 +1,5 @@
 {
- "items": [
-  {
-   "id": "yt:UgxnXlFYIOww1hb2cOd4AaABAg",
-   "fuente": "YouTube",
-   "sitio": "Deducciones IRPF 2026: Placas Solares y Aerotermia | Hasta el 60 %",
-   "url": "https://www.youtube.com/watch?v=eM3Df19RUqc&lc=UgxnXlFYIOww1hb2cOd4AaABAg",
-   "titulo": "",
-   "texto": "Hola, un adosado unifamiliar entraría dentro del 60% o del 40%?",
-   "autor": "@juanmatrie3408",
-   "fecha": "2026-11-20T15:25:51Z",
-   "borrador": "Hola, si el 60 % o el 40 % te toca depende del tipo de obra que hagas y del ejercicio fiscal, y las condiciones cambian de un año a otro, así que no te quiero dar un dato a ojo. Lo mirarías en la normativa del IRPF de ese año y en la web de la AEAT, y si tienes dudas concretas sobre tu adosado, un gestor te lo aclara rápido. Yo hice obrayuda.es, gratis y sin registro, donde tengo reunidas las ayudas por comunidad, por si te sirve.",
-   "motivo": "Particular que pregunta sobre la deducción de IRPF por obra en vivienda (adosado unifamiliar).",
-   "estado": "pendiente",
-   "encontrado": "2026-12-04T08:57+00:00"
-  },
-  {
-   "id": "yt:UgxSJRu4DRPcgD4KNfp4AaABAg",
-   "fuente": "YouTube",
-   "sitio": "Errores que te pueden hacer perder la deducción de IRPF por instalar placas solares o aerotermia",
-   "url": "https://www.youtube.com/watch?v=P0BTzN7XKGY&lc=UgxSJRu4DRPcgD4KNfp4AaABAg",
-   "titulo": "",
-   "texto": "Hay limite de instalación yo instale un deye 10kw con una potencia instalada de 10700kw tmabien tengo la subvención?",
-   "autor": "@jesuslopezjimenez6384",
-   "fecha": "2026-11-08T19:53:07Z",
-   "borrador": "Hola, las subvenciones de placas suelen tener topes de potencia y condiciones que cambian según la comunidad y el programa, así que que tu inversor de 10 kW con esa potencia instalada encaje o no depende de las bases de la convocatoria. Lo que más pesa suele ser la fecha: la solicitud se exige normalmente antes de empezar la obra o instalar. Yo hice obrayuda.es, gratis y sin registro, donde tengo las ayudas reunidas por comunidad, por si te sirve.",
-   "motivo": "Particular que pregunta si su instalación fotovoltaica de 10 kW recibe subvención pese a la potencia.",
-   "estado": "pendiente",
-   "encontrado": "2026-12-04T08:57+00:00"
-  },
-  {
-   "id": "yt:UgxDtQUTJ-9BHSqoq294AaABAg",
-   "fuente": "YouTube",
-   "sitio": "Errores que te pueden hacer perder la deducción de IRPF por instalar placas solares o aerotermia",
-   "url": "https://www.youtube.com/watch?v=P0BTzN7XKGY&lc=UgxDtQUTJ-9BHSqoq294AaABAg",
-   "titulo": "",
-   "texto": "Excelente vídeo. En diciembre de 2025 instalé aerotermia y la estoy deduciendo en este año 2026 y tres ejercicios más, ahora estoy interesado en poner un autoconsumo con batería, pero creí que el plazo se acababa el 31 de diciembre 2026, en el vídeo comentáis que se ha ampliado un año más hasta finales del 2027. Para poder acogerme a la deducción del 60% tengo que reducir un 30% la energía consumida no renovable del 2º certificado que me hicieron cuando me instalaron la aerotermia y que podré desgravar en tres ejercicios consecutivos. Esto es así, o se me escapa algo? gracias",
-   "autor": "@carlosgrande3672",
-   "fecha": "2026-11-06T22:59:47Z",
-   "borrador": "Hola, lo que comentas de la reducción del 30 % de energía no renovable es una de las condiciones habituales en las deducciones por rehabilitación energética, pero los plazos y requisitos se fijan en la normativa de cada ejercicio, así que no me fiaría de lo que recuerdes ni de lo que te diga de memoria. Antes de instalar el autoconsumo, revisa la ley del IRPF vigente y la guía de la AEAT, y pregunta al técnico que hizo el certificado. Yo hice obrayuda.es, gratis y sin registro, por si te sirve para ver ayudas por comunidad.",
-   "motivo": "Particular con dudas sobre plazos y requisitos de la deducción IRPF por aerotermia y autoconsumo en vivienda.",
-   "estado": "pendiente",
-   "encontrado": "2026-12-04T08:57+00:00"
-  }
- ],
+ "items": [],
  "vistos": [
   "reddit:1y75fof",
   "reddit:1y7u4yw",
@@ -72,16 +29,33 @@
   "reddit:1ychtlj",
   "reddit:1ychu3e",
   "reddit:1yciw8o",
+  "yt:UgwGJdHOvTxiHfDihzt4AaABAg",
+  "yt:UgwQG0ZW4Zl_C1Keweh4AaABAg",
+  "yt:Ugwb6d1dpciUjpeusIB4AaABAg",
+  "yt:Ugwe38eLYVOPeuswvtt4AaABAg",
+  "yt:UgwsTJRy9aemg8IlUfh4AaABAg",
+  "yt:Ugwt5ZaH9wAxpAr8_TF4AaABAg",
+  "yt:UgwxhYFrammc0hcbOj94AaABAg",
+  "yt:Ugx8rNSISTU5adXkon54AaABAg",
+  "yt:UgxDee1KOM_Ki0j9sdB4AaABAg",
   "yt:UgxDtQUTJ-9BHSqoq294AaABAg",
+  "yt:UgxKeGJARBi7SwpXJ9l4AaABAg",
   "yt:UgxR93-PFhs-zATs-EZ4AaABAg",
   "yt:UgxSJRu4DRPcgD4KNfp4AaABAg",
+  "yt:UgxVj3e52mr7iTesaRF4AaABAg",
+  "yt:UgxjttkDipLTbM8r8lN4AaABAg",
   "yt:UgxnXlFYIOww1hb2cOd4AaABAg",
-  "yt:UgxrBUtUg9c_1Da4RYJ4AaABAg"
+  "yt:UgxrBUtUg9c_1Da4RYJ4AaABAg",
+  "yt:Ugyoizx1Y_Th-oRn8hl4AaABAg",
+  "yt:UgyrCPOAu4QN9IO4YOB4AaABAg",
+  "yt:UgysexoCX8xFINEXCYl4AaABAg",
+  "yt:UgzCfl6SjmTX-ulLg2N4AaABAg",
+  "yt:UgzPkgLc1Gthqn6BzOp4AaABAg"
  ],
- "ultima": "2026-12-04T08:57+00:00",
+ "ultima": "2026-12-04T09:46+00:00",
  "fuentes": {
-  "reddit": "288 encontrados · errores: r/reformas: HTTP Error 404: Not Found … r/Spanish_Expats: 'subreddit'",
+  "reddit": "289 encontrados · errores: r/reformas: HTTP Error 404: Not Found … r/Spanish_Expats: 'subreddit'",
   "rss": "0 feeds · 0 encontrados",
-  "youtube": "77 vídeos · 535 comentarios"
+  "youtube": "80 vídeos · 724 comentarios"
  }
 }
