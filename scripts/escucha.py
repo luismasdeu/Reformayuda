@@ -41,7 +41,10 @@ DESDE = AHORA - dt.timedelta(days=int(CONFIG.get("dias", 4)))
 PREGUNTA = re.compile(r"\?|alguien sab|sab[eé]is|conoc[eé]is|hay alguna|existe alguna|alguna ayuda|qu[eé] ayudas|"
                       r"c[oó]mo (se )?pid|se puede pedir|me pueden dar|recomend|d[oó]nde (se )?pid|vale la pena|merece la pena|"
                       r"experiencia con|alguien ha pedido|alguien ha solicitado|duda", re.I)
-TEMA = re.compile(r"ayuda|subvenci|bonificaci|next ?generation|deducci|plan renove|moves|prae", re.I)
+TEMA = re.compile(r"subvenci|bonificaci|next ?generation|deducci|plan renove|\bprae\b|"
+                  r"ayudas? (para|a|de|del|por) (la |el |los |las |un |una |mi )?(obra|reform|rehabilit|ventan|placa|solar|aerotermi|aisla|"
+                  r"ascensor|eficiencia|vivienda|accesib|comunidad|fachada|tejado|ba[ñn]o|caldera|casa)|"
+                  r"ayudas? (p[uú]blicas?|del gobierno|de la junta|de la generalitat|del ayuntamiento|europeas?|estatal)", re.I)
 OBRA = re.compile(r"obra|reform|ventan|placa|solar|aerotermi|aisla|rehabilit|ascensor|ba[ñn]o|vivienda|casa|piso|edificio|"
                   r"comunidad de (propietarios|vecinos)|fachada|tejado|cubierta|caldera|bomba de calor|eficiencia|accesib|ibi|icio", re.I)
 estado_fuentes = {}
@@ -241,6 +244,7 @@ Si encaja, escribe la respuesta que publicará Luis con su cuenta personal:
 - PRIMERO resuelve su duda con información general y verdadera (p. ej. que la mayoría de ayudas hay que pedirlas ANTES de empezar la obra, que dependen de la comunidad autónoma o del ayuntamiento, que hay que mirar las bases oficiales). No inventes cifras, plazos ni nombres de ayudas concretas. No prometas que vaya a recibir dinero.
 - AL FINAL, una frase que diga que es un proyecto propio y gratuito, con el enlace. P. ej.: «Yo hice obrayuda.es, gratis y sin registro, donde las tengo reunidas por comunidad, por si te sirve». Si conviene, menciona también t.me/obrayuda.
 - Máximo 600 caracteres. Cada respuesta distinta: no repitas frases de una a otra.
+También encaja un debate de particulares sobre ayudas para obras en vivienda en España (p. ej. quejas de que tardan en pagarse) donde un comentario útil, con datos generales, aporte de forma natural; nunca noticias ni publicaciones de empresas.
 Si no encaja, encaja=false y respuesta vacía. Sé exigente: mejor pocas y buenas."""
 
 ESQUEMA = {"type": "object", "additionalProperties": False, "required": ["resultados"], "properties": {"resultados": {
