@@ -5,6 +5,11 @@ name: Radar de preguntas
 # Normalmente lo lanza el Reloj (reloj.yml) una vez al día; esto queda para lanzarlo a mano.
 on:
   workflow_dispatch:
+    inputs:
+      prueba:
+        description: "Prueba: reenvía por Telegram las preguntas pendientes"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -35,6 +40,7 @@ jobs:
           ESCUCHA_RSS: ${{ secrets.ESCUCHA_RSS }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          RADAR_PRUEBA: ${{ inputs.prueba && '1' || '' }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
         run: python scripts/escucha.py

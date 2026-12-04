@@ -404,6 +404,12 @@ def main():
     for x in nuevos:
         print(f"  · {x['fuente']} {x['sitio']}: {x['titulo'] or x['texto'][:80]}")
     avisar(len(nuevos))
+    if os.environ.get("RADAR_PRUEBA") and not nuevos:  # prueba: reenvía las pendientes para ver cómo llegan
+        nuevos = [x for x in datos["items"] if x.get("estado") == "pendiente"][:2]
+        if not nuevos:
+            nuevos = [{"fuente": "Prueba", "sitio": "aviso de prueba", "autor": "", "titulo": "",
+                       "texto": "Hoy no hay preguntas nuevas. Si ves este mensaje, los avisos por Telegram funcionan.",
+                       "url": "https://github.com/" + os.environ.get("GITHUB_REPOSITORY", ""), "borrador": "(aquí irá la respuesta preparada)"}]
     telegram(nuevos)
 
 
