@@ -303,19 +303,29 @@ def main():
     datos = leer(SALIDA, {"items": [], "vistos": []})
     vistos = set(datos["vistos"])
     encontrados = {}
+    from collections import Counter
+    filtro = Counter()
     for x in reddit() + feeds() + youtube():
         f = fecha(x["fecha"])
-        if x["id"] in vistos or x["id"] in encontrados or not f or f < DESDE:
+        if x["id"] in vistos or x["id"] in encontrados:
+            filtro["ya visto"] += 1
+            continue
+        if not f or f < DESDE:
+            filtro[x["fuente"] + " antiguo"] += 1
             continue
         if x.get("_respuestas", 0) >= 3:  # en YouTube, si ya le han contestado varios, llegamos tarde
+            filtro["ya contestado"] += 1
             continue
         t = x["titulo"] + " " + x["texto"]
         if not PREGUNTA.search(t):
+            filtro[x["fuente"] + " no pregunta"] += 1
             continue
         if x["fuente"] != "YouTube" and not (TEMA.search(t) and OBRA.search(t)):  # en YouTube ya son vídeos del tema
+            filtro[x["fuente"] + " otro tema"] += 1
             continue
         encontrados[x["id"]] = x
     print("Fuentes:", json.dumps(estado_fuentes, ensure_ascii=False))
+    print("Descartes:", dict(filtro))
     candidatos = sorted(encontrados.values(), key=lambda x: x["fecha"], reverse=True)[:60]
     print(f"{len(candidatos)} posibles preguntas")
 
