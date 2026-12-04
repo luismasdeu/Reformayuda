@@ -64,7 +64,8 @@
    "ayudas accesibilidad vivienda"
   ],
   "videos_por_busqueda": 12,
-  "dias_videos": 400
+  "dias_videos": 400,
+  "dias_comentarios": 30
  },
  "dias": 7,
  "max_por_dia": 8,

@@ -310,7 +310,8 @@ def main():
         if x["id"] in vistos or x["id"] in encontrados:
             filtro["ya visto"] += 1
             continue
-        if not f or f < DESDE:
+        limite = AHORA - dt.timedelta(days=int((CONFIG.get("youtube") or {}).get("dias_comentarios", 30))) if x["fuente"] == "YouTube" else DESDE
+        if not f or f < limite:
             filtro[x["fuente"] + " antiguo"] += 1
             continue
         if x.get("_respuestas", 0) >= 3:  # en YouTube, si ya le han contestado varios, llegamos tarde
