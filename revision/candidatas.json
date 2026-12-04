@@ -1,6 +1,6 @@
 {
  "_leeme": "Ayudas detectadas automáticamente en los boletines. Revísalas: pon \"estado\": \"aprobada\" o \"descartada\". Mira README.md.",
- "ultima_busqueda": "2026-12-03T05:26",
+ "ultima_busqueda": "2026-12-04T05:29",
  "candidatas": [
   {
    "id": "bdns-938584",
@@ -433,11 +433,11 @@
    "imp": "Consulta la convocatoria",
    "abre": "2026-11-25",
    "cierra": null,
-   "plazo": "20 días hábiles desde el día siguiente a la publicación de la convocatoria en el BOP de Las Palmas. Esa publicación aún no consta.",
+   "plazo": "20 días hábiles desde el día siguiente a la publicación de la convocatoria en el BOP de Las Palmas. No he visto esa publicación ni su fecha.",
    "irpf": false,
    "fuente": "BDNS nº 944688",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/944688",
-   "resumen": "El Ayuntamiento de Valsequillo convoca ayudas para rehabilitar viviendas de propiedad privada en el municipio. Forman parte del Programa para Combatir la Despoblación en el Medio Rural. El presupuesto total es de 154.421,02 €. No hemos podido leer las bases, así que faltan importes, requisitos y trámites.",
+   "resumen": "El Ayuntamiento de Valsequillo de Gran Canaria convoca ayudas para rehabilitar viviendas de titularidad privada del municipio. Forman parte del Programa para Combatir la Despoblación en el Medio Rural del Plan de Vivienda de Canarias 2020-2025. El presupuesto total es de 154.421,02 €. No he podido leer las bases, así que faltan los detalles.",
    "req": [
     "Consulta los requisitos en la convocatoria oficial"
    ],
@@ -456,21 +456,21 @@
     "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "ia": {
-     "fecha": "2026-11-29",
-     "documento": "no se pudo descargar (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>) (extracto; bases en Bases en el portal de transparencia de la sede electrónica del Ayuntamiento de Valsequillo; convocatoria pendiente de publicar en el BOP de Las Palmas.)",
+     "fecha": "2026-12-04",
+     "documento": "no se pudo descargar (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>)",
      "recomendacion": "publicar",
-     "motivo": "Subvención abierta a particulares para rehabilitar viviendas privadas en Valsequillo de Gran Canaria."
+     "motivo": "Ayuda a rehabilitar viviendas de titularidad privada en Valsequillo de Gran Canaria, dentro del Programa contra la Despoblación del Plan de Vivienda de Canarias."
     },
     "confirmar": [
-     "No se han podido leer las bases ni el decreto de convocatoria: faltan importe por vivienda, porcentaje, requisitos y documentos.",
-     "Comprueba la fecha de publicación en el BOP de Las Palmas, de la que depende el plazo de 20 días hábiles.",
-     "Comprueba si hay límites de edad, de ingresos o de personas en la vivienda.",
-     "La búsqueda solo ha dado prensa local. No se ha usado ningún dato de ella."
+     "No se han podido leer las bases ni el decreto de convocatoria. Faltan el importe por vivienda, el porcentaje y el máximo de ayuda.",
+     "Hay que comprobar la fecha de publicación en el BOP de Las Palmas, porque de ella depende la apertura y el cierre del plazo.",
+     "Hay que revisar los requisitos de los solicitantes (edad, ingresos, vivienda habitual) y los documentos que piden.",
+     "Hay que comprobar el trámite concreto en la sede electrónica."
     ],
     "espera": {
      "desde": "2026-11-26",
-     "intentos": 2,
-     "proxima": "2026-12-04"
+     "intentos": 3,
+     "proxima": "2026-12-11"
     },
     "referencia_bases": "Bases en el portal de transparencia de la sede electrónica del Ayuntamiento de Valsequillo; convocatoria pendiente de publicar en el BOP de Las Palmas."
    },
@@ -610,6 +610,120 @@
    "prov": "Bizkaia",
    "muni": "Iurreta",
    "sede": "https://www.egoitza.iurreta.eus"
+  },
+  {
+   "id": "bdns-946826",
+   "estado": "espera",
+   "title": "Rehabilitación de viviendas en La Aldea de San Nicolás",
+   "org": "ALDEA DE SAN NICOLÁS, LA · AYUNTAMIENTO DE ALDEA DE SAN NICOLÁS, LA",
+   "scope": "municipal",
+   "ccaa": "Canarias",
+   "tipo": [
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-12-03",
+   "cierra": null,
+   "plazo": "15 días hábiles desde el día siguiente a la publicación en el Boletín Oficial de la Provincia (BOP de Las Palmas). No he visto esa publicación, así que no se sabe la fecha exacta de apertura.",
+   "irpf": false,
+   "fuente": "BDNS nº 946826",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/946826",
+   "resumen": "El Ayuntamiento de La Aldea de San Nicolás ofrece ayudas para rehabilitar viviendas de propiedad privada. Forman parte del programa para combatir la despoblación en el medio rural del Plan de Vivienda de Canarias (anualidad 2024). El presupuesto total es de 163.175,81 €. No he podido leer las bases, así que faltan importe por vivienda y requisitos.",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 163175.81,
+    "bases_reguladoras": "https://laaldeadesannicolas.sedelectronica.es/info.0",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "bases_no_corresponden": true,
+    "referencia_bases": "Bases y convocatoria en la sede electrónica del Ayuntamiento (https://laaldeadesannicolas.sedelectronica.es/info.0) y en la BDNS (convocatoria 946826). Falta localizar el anuncio en el BOP de Las Palmas.",
+    "ia": {
+     "fecha": "2026-12-04",
+     "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (extracto; bases en Bases y convocatoria en la sede electrónica del Ayuntamiento (https://laaldeadesannicolas.sedelectronica.es/info.0) y en la BDNS (convocatoria 946826). Falta localizar el anuncio en el BOP de Las Palmas.)",
+     "recomendacion": "publicar",
+     "motivo": "Son ayudas del Ayuntamiento para rehabilitar viviendas privadas dentro del programa contra la despoblación rural del Plan de Vivienda de Canarias."
+    },
+    "confirmar": [
+     "No se han podido leer las bases: faltan importe por vivienda, porcentaje, requisitos y documentación.",
+     "Falta localizar el anuncio en el BOP de Las Palmas y su fecha, que marca el inicio del plazo de 15 días hábiles.",
+     "Comprueba si hay requisitos de edad, de empadronamiento o de ingresos, y qué obras se pagan."
+    ],
+    "espera": {
+     "desde": "2026-12-04",
+     "intentos": 1,
+     "proxima": "2026-12-07"
+    }
+   },
+   "prov": "Las Palmas",
+   "muni": "Aldea De San Nicolás, La",
+   "sede": "https://laaldeadesannicolas.sedelectronica.es/"
+  },
+  {
+   "id": "bdns-946627",
+   "estado": "descartada",
+   "title": "202603801141 Dir_22.2.c SUBVENCIÓN DESTINADA A COLECTIVOS DE ESPECIAL VULNERABILIDAD. JESÚS ABANDONADO, VIVIENDAS EN FEMENINO.",
+   "org": "MURCIA · AYUNTAMIENTO DE MURCIA",
+   "scope": "municipal",
+   "ccaa": "all",
+   "tipo": [
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-01-01",
+   "cierra": "2026-12-31",
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 946627",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/946627",
+   "resumen": "202603801141 Dir_22.2.c SUBVENCIÓN DESTINADA A COLECTIVOS DE ESPECIAL VULNERABILIDAD. JESÚS ABANDONADO, VIVIENDAS EN FEMENINO.",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 160000,
+    "bases_reguladoras": "https://www.borm.es/services/anuncio/ano/2023/numero/843/pdf",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "ia": {
+     "fecha": "2026-12-04",
+     "documento": "PDF de 32 páginas (texto)",
+     "recomendacion": "descartar",
+     "motivo": "Es una subvención directa a una entidad para colectivos vulnerables (Jesús Abandonado, viviendas en femenino), no una ayuda abierta al público para obras en vivienda."
+    },
+    "confirmar": [
+     "El documento adjunto es la Ordenanza general de subvenciones de Murcia, no la convocatoria concreta.",
+     "No se ha leído el acuerdo de concesión directa, por lo que no constan importes por vivienda ni requisitos."
+    ]
+   },
+   "muni": "Murcia"
   }
  ],
  "boe": []
