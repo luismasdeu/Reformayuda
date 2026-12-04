@@ -171,13 +171,14 @@ let html = "";
 // Escena de meme: dibujo a pantalla completa con Obri en grande y el texto arriba y abajo, al estilo de los memes
 function escenaMeme(e) {
   const { s, i, ini, d } = e, id = `s${i}`, p = `m${i}-`, M = MEMES[s.meme];
-  const sc = (M.escala || 1.75) * 1.05, tx = 540 - 150 * sc, ty = 1400 - 350 * sc;
+  const sc = (M.escala || 1.75) * 1.05, tx = 540 - 150 * sc, ty = (M.suelo ? M.suelo + 15 : 1400) - 350 * sc;
   const fondo = M.fondo.replace(/id="f"/g, `id="${p}f"`).replace(/url\(#f\)/g, `url(#${p}f)`);
   const trozos = String(s.texto).split(/(\*\*[^*]+\*\*)/).flatMap((tro) => limpio(tro).split(/\s+/).filter(Boolean).map((w) => ({ w, fuerte: tro.startsWith("**") })));
   const largo = limpio(s.texto).length > 40;
   html += `<div id="${id}" class="clip escena" data-start="${ini}" data-duration="${d}" data-track-index="1" style="z-index:${2 + i}"><div class="capa" id="${id}-capa">
   <svg class="meme-svg" viewBox="0 0 1080 1920"><g id="${p}fondo">${fondo}</g></svg>
   <div class="meme-obri" id="${p}obri" style="left:${r3(tx)}px;top:${r3(ty)}px;width:${r3(300 * sc)}px;height:${r3(350 * sc)}px"><svg viewBox="0 0 300 350" width="100%" height="100%" style="overflow:visible">${obriPosado(s.meme, p)}</svg></div>
+  ${M.delante ? `<svg class="meme-svg" viewBox="0 0 1080 1920">${M.delante}</svg>` : ""}
   <div class="meme-t arriba ${largo ? "largo" : ""}">${trozos.map((w, k) => `<span id="${id}-w${k}" class="${w.fuerte ? "fuerte" : ""}">${esc(w.w)}</span>`).join(" ")}</div>
   ${s.abajo ? `<div class="meme-t abajo" id="${id}-ab">${esc(limpio(s.abajo))}</div>` : ""}
   </div></div>\n`;
@@ -200,6 +201,7 @@ function escenaMeme(e) {
     espera: [`tl.to("#${id} .aguja",{attr:{transform:"rotate(1440)"},duration:${r3(d)},ease:"none"},${r3(a)});`, `tl.to("${O}",{scaleY:0.97,transformOrigin:"50% 100%",duration:0.8,ease:"sine.inOut",repeat:${veces(0.8)},yoyo:true},${b});`, `tl.fromTo("#${p}o-encima text",{y:0,opacity:1},{y:-40,opacity:0,duration:1.2,repeat:${veces(1.2)},ease:"none"},${b});`],
     papeleo: [`tl.to("${O}",{x:6,duration:0.06,ease:"none",repeat:${veces(0.06)},yoyo:true},${b});`, `tl.fromTo("#${id} .papel",{y:-700,opacity:0},{y:0,opacity:1,duration:0.45,ease:"bounce.out",stagger:0.12},${r3(a + 0.1)});`],
     pantalla: [`tl.to("${O}",{x:6,duration:0.06,ease:"none",repeat:${veces(0.06)},yoyo:true},${b});`, `tl.fromTo("#${id} .aviso",{opacity:0},{opacity:1,duration:0.08,repeat:4,yoyo:true},${r3(a + 0.3)});`],
+    telediario: [`tl.fromTo("#${id} .parpadeo",{opacity:1},{opacity:0.25,duration:0.35,repeat:${veces(0.35)},yoyo:true,ease:"steps(1)"},${b});`, brazo("rs", -95)],
     boletines: [`tl.fromTo("#${id} .papel",{scale:0,opacity:0},{scale:1,opacity:1,transformOrigin:"50% 50%",duration:0.35,ease:"back.out(2)",stagger:0.1},${r3(a + 0.1)});`, `tl.to("#${p}o-pupilas",{x:-7,duration:0.25,ease:"sine.inOut",repeat:${veces(0.25)},yoyo:true},${b});`],
   };
   tl.push(...(anim[s.meme] || []));
@@ -339,6 +341,18 @@ sfx.forEach(([tipo, seg], k) => {
 html += `<div id="barra" class="clip" data-start="0" data-duration="${total}" data-track-index="3" style="z-index:90"><div id="barra-in"></div></div>
 <div id="logo" class="clip" data-start="0" data-duration="${total}" data-track-index="4" style="z-index:91">${svg("casa", "logo-svg")}<span>@obrayuda</span></div>\n`;
 tl.push(`tl.fromTo("#barra-in",{scaleX:0},{scaleX:1,duration:${total},ease:"none"},0);`);
+// Modo noticia («Última hora»): destello rojo al empezar, rótulo que se desplaza abajo y pastilla EN DIRECTO
+if (guion.noticia) {
+  const frase = esc(limpio(guion.rotulo || "NUEVA AYUDA PARA OBRAS · OBRAYUDA.ES"));
+  html += `<div id="flash" class="clip" data-start="0" data-duration="0.8" data-track-index="8" style="z-index:95"></div>
+<div id="vivo" class="clip" data-start="0" data-duration="${total}" data-track-index="8" style="z-index:93"><span id="vivo-p"></span>EN DIRECTO</div>
+<div id="rotulo" class="clip" data-start="0" data-duration="${total}" data-track-index="8" style="z-index:94"><div class="rot-et">ÚLTIMA HORA</div><div class="rot-v"><div id="rot-in">${(frase + " &nbsp;•&nbsp; ").repeat(6)}</div></div></div>\n`;
+  tl.push(`tl.fromTo("#flash",{opacity:0.95},{opacity:0,duration:0.7,ease:"power2.out"},0);`);
+  tl.push(`tl.fromTo("#vivo-p",{opacity:1},{opacity:0.15,duration:0.5,repeat:${Math.floor(total / 0.5)},yoyo:true},0);`);
+  tl.push(`tl.fromTo("#rotulo",{y:140},{y:0,duration:0.5,ease:"expo.out"},0.2);`);
+  tl.push(`tl.fromTo("#rot-in",{x:0},{x:${-Math.round(total * 170)},duration:${total},ease:"none"},0);`);
+  sfx.push(["golpe", 0.05]);
+}
 // Mascota (Obri): pasea por la franja de abajo, nunca está quieta y reacciona a cada escena
 if (!process.env.SIN_MASCOTA && guion.mascota !== false) {
   const m = animarMascota(escenas, total, r3, semilla);
@@ -409,6 +423,13 @@ const CSS = `
 #barra-in{width:100%;height:100%;background:#FFC23D;transform-origin:0 50%}
 #logo{position:absolute;left:96px;top:150px;display:flex;align-items:center;gap:16px;font:800 40px "NunitoS";color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.4)}
 .logo-svg{width:60px;height:60px;stroke-width:9}
+#flash{position:absolute;inset:0;background:#E5322D}
+#vivo{position:absolute;right:70px;top:146px;display:flex;align-items:center;gap:12px;background:#E5322D;color:#fff;font:800 34px "NunitoS";padding:10px 22px;border-radius:12px}
+#vivo-p{width:18px;height:18px;border-radius:50%;background:#fff}
+#rotulo{position:absolute;left:0;right:0;top:1592px;height:78px;display:flex;background:#11302A;border-top:5px solid #FFC23D}
+.rot-et{flex:none;background:#E5322D;color:#fff;font:800 38px/78px "Bricolage";padding:0 26px}
+.rot-v{flex:1;overflow:hidden;white-space:nowrap;color:#fff;font:800 38px/74px "NunitoS"}
+#rot-in{display:inline-block}
 `;
 const doc = `<!doctype html><html><head><meta charset="utf-8"><script src="assets/gsap.min.js"></script><script src="assets/lottie.min.js"></script>${lotScripts.map((f) => `<script src="${f}"></script>`).join("")}<style>${CSS}</style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="${total}" data-width="1080" data-height="1920">

@@ -17,7 +17,7 @@ const esc = (s = "") => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").r
 function html(m) {
   const e = ESCENAS[m.escena];
   if (!e) throw new Error(`Escena desconocida: ${m.escena}`);
-  const escala = e.escala || 1.75, suelo = 1385;
+  const escala = e.escala || 1.75, suelo = e.suelo || 1385;
   // Obri mide 300x350 en sus coordenadas (pies en y=350): centrado en x y con los pies en el suelo
   const tx = 540 - 150 * escala, ty = suelo - 350 * escala;
   return `<html><head><meta charset="utf-8"><style>
@@ -33,7 +33,7 @@ svg.e{position:absolute;inset:0}
 .pie svg{width:58px;height:58px;border-radius:14px;box-shadow:0 0 0 3px #fff}
 </style></head><body>
 <svg class="e" viewBox="0 0 1080 1920" width="1080" height="1920">${e.fondo}
-  <g transform="translate(${tx} ${ty}) scale(${escala})">${obriPosado(m.escena)}</g></svg>
+  <g transform="translate(${tx} ${ty}) scale(${escala})">${obriPosado(m.escena)}</g>${e.delante || ""}</svg>
 <div class="t arriba">${esc(m.arriba)}</div>
 <div class="t abajo">${esc(m.abajo || "")}</div>
 <div class="pie">${ICONO}<span>@obrayuda · obrayuda.es</span></div>

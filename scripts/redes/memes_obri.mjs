@@ -106,6 +106,21 @@ export const ESCENAS = {
     pose: { ...G.piensa, b: [150, 30, -150, -30], boca: "abierta", ojos: "grandes", cejas: [-10, -6, -10, 6] },
     encima: ADORNO_PREGUNTAS,
   },
+  telediario: {
+    fondo: `<defs><linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1E3F"/><stop offset="1" stop-color="#1B3A6B"/></linearGradient></defs>
+      <rect width="1080" height="1920" fill="url(#f)"/>
+      ${Array.from({ length: 12 }, (_, k) => `<rect x="${k * 95}" y="430" width="60" height="760" fill="#fff" opacity=".035"/>`).join("")}
+      <g transform="translate(110 482)"><rect width="860" height="420" rx="24" fill="#0A1530" stroke="#2C5AA0" stroke-width="10"/>
+        <rect x="30" y="30" width="800" height="360" rx="12" fill="#C8102E"/>
+        <g class="parpadeo"><text x="430" y="180" text-anchor="middle" font-family="B" font-weight="800" font-size="112" fill="#fff">ÚLTIMA</text>
+        <text x="430" y="296" text-anchor="middle" font-family="B" font-weight="800" font-size="112" fill="#FFC23D">HORA</text></g></g>
+      <rect x="0" y="1400" width="1080" height="520" fill="#08162E"/>`,
+    delante: `<path d="M40 1240 H1040 L1000 1400 H80 Z" fill="#0D7A63"/><rect x="40" y="1220" width="1000" height="34" rx="10" fill="#16C79A"/>
+      <text x="540" y="1345" text-anchor="middle" font-family="B" font-weight="800" font-size="60" fill="#fff">OBRAYUDA NOTICIAS</text>`,
+    pose: { ...G.senala, b: [12, -8, -70, -20], boca: "abierta", ojos: "normal", cejas: [-8, 0, -8, 0], mirar: [4, 0] },
+    mano: `<g transform="translate(-4 -10) rotate(20)"><rect x="-26" y="-6" width="52" height="66" rx="4" fill="#fff" stroke="${T}" stroke-width="4"/><path d="M-16 10 H16 M-16 24 H16 M-16 38 H8" stroke="#9AA" stroke-width="4"/></g>`,
+    escala: 1.6, suelo: 1290,
+  },
 };
 
 function copos(n) {

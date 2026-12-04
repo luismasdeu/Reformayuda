@@ -1,0 +1,78 @@
+# Reel de «Última hora» cuando sale una ayuda grande (ver scripts/redes/noticias.py).
+name: Noticia
+
+# Normalmente lo lanza el Reloj (reloj.yml) cada tarde; esto queda para lanzarlo a mano.
+on:
+  workflow_dispatch:
+    inputs:
+      forzar:
+        description: "Aunque hoy ya se haya publicado una noticia"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: redes
+  cancel-in-progress: false
+
+jobs:
+  noticia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: ¿Hay una ayuda grande nueva?
+        id: plan
+        env:
+          TZ: Europe/Madrid
+          FORZAR: ${{ inputs.forzar && '1' || '' }}
+        run: |
+          python scripts/redes/noticias.py detectar
+          git config user.name "reformayuda-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add revision/noticias.json
+          git diff --cached --quiet || (git commit -q -m "Noticias: ayudas vistas" && (for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break || (git rebase --abort 2>/dev/null; sleep 7); done))
+      - name: Preparar las herramientas
+        if: steps.plan.outputs.carpeta != ''
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install --quiet edge-tts==7.3.1 piper-tts==1.8.0
+          mkdir -p ~/piper && cd ~/piper && for f in es_ES-davefx-medium.onnx es_ES-davefx-medium.onnx.json; do curl -sSfL -o $f "https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_ES/davefx/medium/$f"; done && cd - > /dev/null
+          echo "PIPER_MODELO=$HOME/piper/es_ES-davefx-medium.onnx" >> "$GITHUB_ENV"
+          npm install --no-save --silent playwright@1.49.1
+          npx playwright install --with-deps chromium > /dev/null
+      - name: Hacer el reel
+        if: steps.plan.outputs.carpeta != ''
+        run: node scripts/redes/reel_hf.mjs "${{ steps.plan.outputs.carpeta }}/spec.json" "${{ steps.plan.outputs.carpeta }}"
+      - name: Subir el reel
+        if: steps.plan.outputs.carpeta != ''
+        run: |
+          git add "${{ steps.plan.outputs.carpeta }}"
+          git diff --cached --quiet || (git commit -q -m "Noticia: reel de $(date +%F)" && (for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break || (git rebase --abort 2>/dev/null; sleep 7); done))
+      - name: Publicar en Instagram y Facebook
+        if: steps.plan.outputs.carpeta != ''
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          MODO_REEL: normal
+        run: python scripts/redes/redes.py publicar "${{ steps.plan.outputs.carpeta }}"
+      - name: Avisar por Telegram
+        if: always() && steps.plan.outputs.carpeta != ''
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scripts/redes/noticias.py avisar "${{ steps.plan.outputs.carpeta }}"
+      - name: Guardar el registro
+        if: always() && steps.plan.outputs.carpeta != ''
+        run: |
+          git add revision/redes.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -q -m "Noticia: registro $(date +%F)" && (for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break || (git rebase --abort 2>/dev/null; sleep 7); done))

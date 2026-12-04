@@ -37,6 +37,7 @@ TAREAS = [
     ("calentar", "calentar.yml", "09:53", range(7), {}),  # qué comentar hoy en Reddit, Instagram y Facebook
     ("radar", "escucha.yml", "10:41", range(7), {}),  # gente que pregunta por ayudas en Reddit, foros y YouTube
     ("historia", "historias.yml", "13:23", range(7), {}),  # meme de Obri en historias + idea de meme por Telegram
+    ("noticia", "noticia.yml", "16:47", range(7), {}),  # reel de «Última hora» si ha salido una ayuda grande
 ]
 
 
