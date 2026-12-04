@@ -189,14 +189,15 @@ def leer_feed(xml):
 
 def feeds():
     out, errores = [], 0
-    for url in CONFIG.get("rss", []):
+    lista = CONFIG.get("rss", []) + [u.strip() for u in os.environ.get("ESCUCHA_RSS", "").split() if u.strip().startswith("http")]
+    for url in lista:
         try:
             for x in leer_feed(bajar(url)):
                 sitio = urllib.parse.urlparse(x["url"]).netloc.replace("www.", "")
                 out.append(dict(x, id="web:" + x["url"], fuente="Web", sitio=sitio, _conocido=True))
         except Exception:  # noqa: BLE001
             errores += 1
-    estado_fuentes["rss"] = f"{len(CONFIG.get('rss', []))} feeds · {len(out)} encontrados" + (f" · {errores} con error" if errores else "")
+    estado_fuentes["rss"] = f"{len(lista)} feeds · {len(out)} encontrados" + (f" · {errores} con error" if errores else "")
     return out
 
 

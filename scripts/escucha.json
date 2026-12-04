@@ -1,5 +1,5 @@
 {
- "_nota": "Qué busca scripts/escucha.py cada día. Cambia las frases cuando quieras; «rss» admite feeds de Alertas de Google (google.es/alerts → crear alerta → «Enviar a: Feed RSS») u otros foros.",
+ "_nota": "Qué busca scripts/escucha.py cada día. Los feeds de Alertas de Google van en el secreto ESCUCHA_RSS (uno por línea), no aquí; «rss» admite otros feeds públicos.",
  "proyecto": "Obrayuda",
  "descripcion": "Obrayuda (obrayuda.es) es una web y app gratuita, no oficial, sin registro ni publicidad, que reúne las ayudas públicas españolas para obras en vivienda: ventanas, aislamiento, placas solares, aerotermia, baño adaptado, ascensor y accesibilidad, rehabilitación de edificios y comunidades, casas en pueblos, construir vivienda, bonificaciones de IBI e ICIO. Se filtra por comunidad, provincia y tipo de obra y cada ayuda enlaza a la convocatoria oficial. Canal de Telegram con avisos de convocatorias nuevas: t.me/obrayuda. Lo ha hecho Luis como proyecto personal.",
  "enlaces": "obrayuda.es · t.me/obrayuda",
@@ -51,14 +51,7 @@
   "GoingToSpain",
   "Spanish_Expats"
  ],
- "rss": [
-  "https://www.google.com/alerts/feeds/00741703925435453180/2609246037784562842",
-  "https://www.google.com/alerts/feeds/00741703925435453180/10647617816707438506",
-  "https://www.google.com/alerts/feeds/00741703925435453180/15624662685375200420",
-  "https://www.google.com/alerts/feeds/00741703925435453180/5130528604585645545",
-  "https://www.google.com/alerts/feeds/00741703925435453180/17634665857454125873",
-  "https://www.google.com/alerts/feeds/00741703925435453180/17634665857454126755"
- ],
+ "rss": [],
  "youtube": {
   "busquedas": [
    "ayudas reforma vivienda 2026",
