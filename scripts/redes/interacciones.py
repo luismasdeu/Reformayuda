@@ -5,7 +5,8 @@ Lo lanza .github/workflows/redes-interacciones.yml cada 15 minutos.
 
 Comentarios nuevos (de publicaciones de Obrayuda):
   · Con la palabra clave (AYUDA, EDIFICIO, PLACAS…):
-      Instagram → respuesta pública «te lo mandamos por privado». El mensaje privado con los
+      Instagram → respuesta pública con dónde mirarlo (obrayuda.es, por provincia) y el Telegram. (En Europa
+                  Meta no deja el mensaje privado automático por comentario.) Antes: el mensaje privado con los
                   enlaces lo envía la automatización de Meta Business Suite («Mensaje de respuesta
                   a comentario»), que sí llega a cualquier persona. (El flujo con el botón
                   «Ya os sigo ✅» sigue aquí para cuando Meta apruebe los permisos avanzados.)
@@ -129,6 +130,18 @@ def enlaces(texto_comentario, media_id):
         lineas.append(f"🔎 Las ayudas de tu zona: {DOMINIO} (elige tu provincia)")
     lineas.append(f"🔔 Avisos de ayudas nuevas en Telegram: {TELEGRAM}")
     return "\n".join(lineas)
+
+
+def respuesta_publica(texto_comentario):
+    """Respuesta pública a quien comenta la palabra clave: lo justo para encontrarlo (los enlaces no se pueden pulsar)."""
+    ccaa = zona_de(texto_comentario)
+    donde = (f"Las de {ccaa} las tienes en obrayuda.es/subvenciones/{slug(ccaa)}" if ccaa else
+             "Entra en obrayuda.es y elige tu provincia")
+    inicio = random.choice(["¡Aquí lo tienes! 🙌", "¡Hecho! 🙌", "¡Claro! 😊"])
+    cierre = random.choice(["🔔 Y avisos de las nuevas en t.me/obrayuda",
+                            "🔔 Si quieres avisos de las nuevas: t.me/obrayuda",
+                            "Síguenos para enterarte de las nuevas 😉"])
+    return f"{inicio} 🔎 {donde} (el enlace está en nuestro perfil). {cierre}"
 
 
 def mensaje_seguir():
@@ -285,11 +298,10 @@ def main():
                         graph("POST", c["id"], token, hide="true")
                         print("Oculto (spam):", t[:60])
                     elif es_palabra(t, claves):
-                        # El mensaje privado lo envía la automatización de Meta Business Suite
-                        # («Mensaje de respuesta a comentario»); aquí solo se contesta en público.
-                        graph("POST", f"{c['id']}/replies", token, message=random.choice(
-                            ["¡Te lo mandamos por privado! 📩", "¡Hecho! Mira tus mensajes 📩", "¡Te lo enviamos por privado! 📩"]))
-                        print("Palabra clave de", c["username"], ": respuesta pública (el privado lo manda Meta)")
+                        # En Europa Meta no deja mandar el privado automático (ni Business Suite ni nuestra app
+                        # sin revisión), así que la respuesta pública lleva ya la información.
+                        graph("POST", f"{c['id']}/replies", token, message=respuesta_publica(t))
+                        print("Palabra clave de", c["username"], ": respuesta pública con los enlaces")
                     elif GRACIAS.match(t):
                         graph("POST", f"{c['id']}/replies", token, message=random.choice(
                             ["¡Gracias! 🙌", "¡Gracias por comentar! 😊", "¡Nos alegra que te sirva! 🙌"]))
