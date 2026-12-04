@@ -52,15 +52,6 @@
    "ayuda": "bdns-935567",
    "instagram": "18038753909907992",
    "facebook": "1378134662059664_122106547161563035"
-  },
-  {
-   "fecha": "2026-12-04",
-   "formato": "reel",
-   "nombre": "01-hay-ayudas-y-nadie-lo-dice",
-   "tipo": "guion",
-   "instagram": "18645335221011470",
-   "prueba": true,
-   "facebook": "1165969279630530"
   }
  ],
  "borradas_por_error": [
@@ -194,6 +185,17 @@
    "instagram": "18112651169311486",
    "prueba": false,
    "facebook": "1976406683349810",
+   "facebook_borrado": true,
+   "motivo": "rehecho con una versión mejor"
+  },
+  {
+   "fecha": "2026-12-04",
+   "formato": "reel",
+   "nombre": "01-hay-ayudas-y-nadie-lo-dice",
+   "tipo": "guion",
+   "instagram": "18645335221011470",
+   "prueba": true,
+   "facebook": "1165969279630530",
    "facebook_borrado": true,
    "motivo": "rehecho con una versión mejor"
   }
