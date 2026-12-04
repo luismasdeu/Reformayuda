@@ -20,9 +20,49 @@
   "ayudas casa pueblo",
   "subvenciones obras casa"
  ],
- "subreddits": ["spain", "askspain", "SpainFIRE", "Asi_va_Espana", "es", "Barcelona", "Madrid", "valencia", "andalucia", "galicia", "Asturias", "Bilbao", "Zaragoza", "Sevilla", "Malaga", "SpainHousing", "reformas", "bricolaje"],
+ "subreddits": [
+  "spain",
+  "askspain",
+  "SpainFIRE",
+  "SpainHousing",
+  "HipotecaEspana",
+  "HipotecasyVivienda",
+  "Energia_ESP",
+  "tarifasluzES",
+  "autoconsumo",
+  "reformas",
+  "bricolaje",
+  "Barcelona",
+  "Madrid",
+  "valencia",
+  "andalucia",
+  "galicia",
+  "Asturias",
+  "Bilbao",
+  "Zaragoza",
+  "Sevilla",
+  "Malaga",
+  "Murcia",
+  "canarias",
+  "Mallorca",
+  "Granada",
+  "AskBarcelona",
+  "askmadrid",
+  "GoingToSpain",
+  "Spanish_Expats"
+ ],
  "rss": [],
- "youtube": {"busquedas": ["ayudas reforma vivienda", "subvención ventanas", "ayudas placas solares", "ayudas aerotermia", "ayudas rehabilitación edificios"], "videos_por_busqueda": 6},
- "dias": 4,
- "max_por_dia": 8
+ "youtube": {
+  "busquedas": [
+   "ayudas reforma vivienda",
+   "subvención ventanas",
+   "ayudas placas solares",
+   "ayudas aerotermia",
+   "ayudas rehabilitación edificios"
+  ],
+  "videos_por_busqueda": 6
+ },
+ "dias": 7,
+ "max_por_dia": 8,
+ "busqueda_subreddit": "subvencion OR subvención OR subvenciones OR ayuda OR ayudas OR bonificacion OR bonificación OR deducción OR deduccion"
 }

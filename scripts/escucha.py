@@ -133,6 +133,23 @@ def reddit():
                     for x in leer_feed(bajar(url))]
         except Exception as e:  # noqa: BLE001
             errores.append(f"rss {q}: {e}")
+    if tk and CONFIG.get("busqueda_subreddit"):  # dentro de los subreddits españoles, donde de verdad preguntan
+        for sub in CONFIG.get("subreddits", []):
+            url = f"https://oauth.reddit.com/r/{sub}/search?" + urllib.parse.urlencode(
+                {"q": CONFIG["busqueda_subreddit"], "restrict_sr": 1, "sort": "new", "t": "week", "limit": 50, "raw_json": 1})
+            try:
+                req = urllib.request.Request(url, headers={"User-Agent": UA, "Authorization": "Bearer " + tk})
+                with urllib.request.urlopen(req, timeout=25) as r:
+                    datos = json.loads(r.read())
+                for h in datos.get("data", {}).get("children", []):
+                    p = h["data"]
+                    out.append({"id": "reddit:" + p["id"], "fuente": "Reddit", "sitio": "r/" + p["subreddit"],
+                                "url": "https://www.reddit.com" + p["permalink"], "titulo": limpio(p.get("title"), 300),
+                                "texto": limpio(p.get("selftext")), "autor": p.get("author", ""),
+                                "fecha": dt.datetime.fromtimestamp(p["created_utc"], dt.timezone.utc).isoformat(timespec="minutes"),
+                                "_conocido": True})
+            except Exception as e:  # noqa: BLE001  (subreddit privado o que no existe)
+                errores.append(f"r/{sub}: {e}")
     estado_fuentes["reddit"] = f"{len(out)} encontrados" + (f" · errores: {errores[0]} … {errores[-1]}" if errores else "")
     return out
 
