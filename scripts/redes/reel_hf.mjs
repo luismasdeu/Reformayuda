@@ -110,10 +110,39 @@ try {
 } catch (e) { console.error("Sin voz:", String(e.stderr || e).trim().split("\n").pop().slice(0, 160)); }
 
 // Escena animada para cada parte del guion: la que diga el guion o una elegida por lo que se dice (sin repetir)
+// Para que los reels no se parezcan: se evitan los dibujos de los 3 últimos reels publicados y nunca se empieza
+// con el mismo dibujo que alguno de los 6 últimos.
+const PUBLICADAS = path.join(AQUI, "..", "..", "docs", "redes", "publicadas");
+function historial() {
+  const aqui = path.resolve(salida || ".");
+  let dirs = [];
+  try { dirs = fs.readdirSync(PUBLICADAS).filter((d) => /-reel-/.test(d)).sort().reverse(); } catch { /* sin historial */ }
+  const listas = [];
+  for (const d of dirs) {
+    const dir = path.join(PUBLICADAS, d);
+    if (path.resolve(dir) === aqui || listas.length >= 6) continue;
+    try { listas.push(JSON.parse(fs.readFileSync(path.join(dir, "visuales.json"), "utf8"))); continue; } catch { /* reel antiguo */ }
+    try { // reel antiguo sin visuales.json: se reconstruye cómo se eligieron
+      const g = JSON.parse(fs.readFileSync(path.join(dir, "spec.json"), "utf8")), u = new Set();
+      listas.push(g.escenas.map((s) => { const v = s.visual || elegirVisual(s, u, VISUALES); if (v) u.add(v); return v || null; }));
+    } catch { /* sin spec */ }
+  }
+  return { evitar: new Set(listas.slice(0, 3).flat().filter((v) => v && v !== "movil-comenta" && v !== "telegram")),
+           inicios: new Set(listas.map((l) => l.find(Boolean)).filter(Boolean)) };
+}
+// Semilla del reel: cambia el color de fondo y cómo entra Obri de un reel a otro
+const semilla = [...(guion.nombre || path.basename(guionArchivo))].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
 {
   const usadas = new Set(guion.escenas.map((s) => s.visual).filter(Boolean));
-  for (const s of guion.escenas) if (!s.visual && !process.env.SIN_VISUALES) { const v = elegirVisual(s, usadas, VISUALES); if (v) { s.visual = v; usadas.add(v); } }
+  const { evitar, inicios } = process.env.SIN_HISTORIAL ? { evitar: new Set(), inicios: new Set() } : historial();
+  guion.escenas.forEach((s, k) => {
+    if (s.visual || process.env.SIN_VISUALES) return;
+    const v = elegirVisual(s, usadas, VISUALES, evitar, k === 0, inicios, semilla + k);
+    if (v) { s.visual = v; usadas.add(v); }
+  });
+  console.log("Evito (reels anteriores):", [...evitar].join(", ") || "-", "· inicios:", [...inicios].join(", ") || "-");
   console.log("Escenas animadas:", guion.escenas.map((s) => s.visual || "-").join(", "));
+  if (salida) try { fs.writeFileSync(path.join(salida, "visuales.json"), JSON.stringify(guion.escenas.map((s) => s.visual || null)) + "\n"); } catch { /* sin carpeta */ }
 }
 const escenas = [];
 let t = 0;
@@ -138,7 +167,10 @@ const total = r3(t);
 const tl = [];   // líneas de JS del timeline (tiempos absolutos)
 const sfx = [];  // [tipo, segundo]
 let html = "";
-const fondoColor = (s) => s.tipo === "golpe" ? "#D9472B" : s.tipo === "cta" ? "#FFC23D" : s.marca === "mal" ? "#3A1D1A" : "#0D7A63";
+// Tres gamas de la marca (verde, azul petróleo, verde noche); cada reel usa una según su semilla
+const GAMAS = [{ fondo: "#0D7A63", b1: "#16C79A", b2: "#0B4F40" }, { fondo: "#155E75", b1: "#2BB3C8", b2: "#0C3B4D" }, { fondo: "#1F4D3A", b1: "#7CC96B", b2: "#0E2B20" }];
+const GAMA = GAMAS[semilla % GAMAS.length];
+const fondoColor = (s) => s.tipo === "golpe" ? "#D9472B" : s.tipo === "cta" ? "#FFC23D" : s.marca === "mal" ? "#3A1D1A" : GAMA.fondo;
 for (const e of escenas) {
   const { s, i, ini, d } = e, id = `s${i}`, fin = r3(ini + d);
   const claro = s.tipo === "cta";
@@ -263,7 +295,7 @@ html += `<div id="barra" class="clip" data-start="0" data-duration="${total}" da
 tl.push(`tl.fromTo("#barra-in",{scaleX:0},{scaleX:1,duration:${total},ease:"none"},0);`);
 // Mascota (Obri): pasea por la franja de abajo, nunca está quieta y reacciona a cada escena
 if (!process.env.SIN_MASCOTA && guion.mascota !== false) {
-  const m = animarMascota(escenas, total, r3);
+  const m = animarMascota(escenas, total, r3, semilla);
   html += m.html;
   tl.push(...m.tl);
 }
@@ -286,7 +318,7 @@ const CSS = `
 .icono-caja.con-lot .numero{width:140px;height:140px;font-size:96px}
 .fondo{position:absolute;inset:0}
 .blob{position:absolute;width:900px;height:900px;border-radius:50%;filter:blur(120px);opacity:.45}
-.b1{left:-300px;top:-200px;background:#16C79A}.b2{right:-350px;bottom:-250px;background:#0B4F40}
+.b1{left:-300px;top:-200px;background:${GAMA.b1}}.b2{right:-350px;bottom:-250px;background:${GAMA.b2}}
 .claro .b1{background:#FFE08A}.claro .b2{background:#F2A91E}
 .calido .b1{background:#F2795A}.calido .b2{background:#A8321C}
 .oscuro .b1{background:#6B2A22}.oscuro .b2{background:#1E0E0C}

@@ -395,17 +395,29 @@ const REGLAS = [
   ["alerta", /error|cuidado|ojo|fallo|equivoc|nunca|no hagas/i],
   ["obra", /obra|reforma|empresa|albañil|constru/i],
 ];
-const COMODINES = { pregunta: ["pensando", "obra", "hucha"], golpe: ["alerta", "hucha", "calendario"], punto: ["lista", "obra", "hucha", "pensando", "alerta"] };
+const COMODINES = {
+  pregunta: ["pensando", "alerta", "obra", "hucha", "calendario", "lista", "casa-pueblo"],
+  golpe: ["alerta", "hucha", "calendario", "pensando", "lista"],
+  punto: ["lista", "obra", "hucha", "pensando", "alerta", "calendario"],
+};
 
-// Devuelve el nombre de la escena animada para s (o null), sin repetir las ya usadas en el reel
-export function elegirVisual(s, usadas, disponibles) {
+// Devuelve el nombre de la escena animada para s (o null), sin repetir las ya usadas en el reel.
+// «evitar»: dibujos de los últimos reels publicados, para que no se parezcan entre sí (se usan solo si no hay otro
+// que encaje). «primera»: la escena del gancho, que nunca repite el dibujo inicial de los reels anteriores.
+export function elegirVisual(s, usadas, disponibles, evitar = new Set(), primera = false, inicios = new Set(), giro = 0) {
   if (s.visual === false || s.tipo === "cifra" || s.veredicto) return null;
   if (s.tipo === "cta") {
     const v = /telegram/i.test(`${s.texto} ${s.voz}`) ? "telegram" : "movil-comenta";
     return usadas.has(v) ? (usadas.has("movil-comenta") ? null : "movil-comenta") : v;
   }
   const txt = `${s.texto || ""} ${s.voz || ""}`.replace(/\*\*/g, "");
-  for (const [v, re] of REGLAS) if (re.test(txt) && !usadas.has(v) && disponibles[v]) return v;
-  for (const v of COMODINES[s.tipo] || COMODINES.punto) if (!usadas.has(v) && disponibles[v]) return v;
+  const ok = (v, estricto) => disponibles[v] && !usadas.has(v) && !(primera && inicios.has(v)) && !(estricto && evitar.has(v));
+  const reglas = REGLAS.filter(([, re]) => re.test(txt)).map(([v]) => v);
+  const base = COMODINES[s.tipo] || COMODINES.punto, g = giro % base.length;
+  const comodines = [...base.slice(g), ...base.slice(0, g)];  // el orden cambia de un reel a otro
+  // Primero lo que encaja con el texto y no salió en los últimos reels; luego lo que encaja (salvo en el gancho);
+  // luego un comodín nuevo; y si no queda otra, cualquiera que no se repita dentro del reel
+  const pasos = [[reglas, true], ...(primera ? [] : [[reglas, false]]), [comodines, true], [reglas, false], [comodines, false]];
+  for (const [lista, estricto] of pasos) for (const v of lista) if (ok(v, estricto)) return v;
   return null;
 }

@@ -213,9 +213,18 @@ def reel_de_ayuda(a, d):
     obra = {"ventanas": "cambiar las ventanas", "solar": "poner placas solares", "aerotermia": "cambiar la calefacción",
             "accesibilidad": "adaptar tu casa", "eficiencia": "mejorar el aislamiento", "construccion": "construir tu casa"}
     que = next((obra[x] for x in a.get("tipo", []) if x in obra), "reformar tu casa")
-    pregunta = (f"¿Vas a {que}?" if a["ccaa"] == "all" else f"¿Vives en {zona} y vas a {que}?")
+    # El gancho cambia de un reel a otro (según la ayuda) para que no empiecen todos igual
+    en = "" if a["ccaa"] == "all" else f" en {zona}"
+    ganchos = [f"¿Vas a {que}?" if not en else f"¿Vives en {zona} y vas a {que}?",
+               f"Si vas a {que}{en}, mira esto",
+               f"¿Sabías que{en} te ayudan a {que}?",
+               f"Antes de {que}{en}, para un momento",
+               f"Ojo{(', ' + zona) if en else ''}: hay dinero para {que}"]
+    pregunta = ganchos[sum(map(ord, a["id"])) % len(ganchos)]
     c0 = cifra(a)
-    golpe = (f"Te pueden dar **{c0.replace('Hasta ', 'hasta ')}**" if c0 else "Hay una **ayuda abierta** ahora")
+    golpes = [f"Te pueden dar **{c0.replace('Hasta ', 'hasta ')}**", f"Hasta **{c0.replace('Hasta ', '')}** para tu obra",
+              f"**{c0}** que mucha gente deja sin pedir"] if c0 else ["Hay una **ayuda abierta** ahora", "Ahora mismo hay **una ayuda abierta**"]
+    golpe = golpes[sum(map(ord, a["id"][::-1])) % len(golpes)]
     escenas = [{"tipo": "pregunta", "texto": pregunta, "voz": pregunta},
                {"tipo": "golpe", "texto": golpe, "voz": golpe.replace("**", "") + "."}]
     c = cifra(a)

@@ -90,7 +90,7 @@ const ESCALERA = `<g id="obri-esc" style="visibility:hidden"><g transform="trans
 </g></g></g>`;
 
 // ---------- animación ----------
-export function animarMascota(escenas, total, r3) {
+export function animarMascota(escenas, total, r3, semilla = 0) {
   const tl = [];
   const T = (x) => r3(x);
   const rot = (sel, deg, t, dur, ease) => tl.push(`tl.to("${sel}",{attr:{transform:"rotate(${deg})"},duration:${dur},ease:"${ease}"},${T(t)});`);
@@ -180,12 +180,17 @@ export function animarMascota(escenas, total, r3) {
 
   // Sitios por escena (px hacia la derecha): con dibujo abajo, a la izquierda; si no, pasea
   const libre = (s) => !(s.tipo === "pregunta" || s.tipo === "golpe");
-  const sitios = [0, 150, 300, 470];
+  const RECORRIDOS = [[0, 150, 300, 470], [0, 470, 150, 300], [0, 300, 470, 150]];
+  const sitios = RECORRIDOS[Math.floor(semilla / 3) % RECORRIDOS.length];
   let x = 0, usadosAdorno = [];
   const adornos = [];
-  // Entrada: sube desde abajo, aterriza y saluda
-  tl.push(`tl.fromTo("#obri-salto",{y:460},{y:0,duration:0.5,ease:"power2.out"},0.25);`);
-  tl.push(`tl.to("#obri-c",{scaleY:0.86,scaleX:1.1,svgOrigin:"150 350",duration:0.06},0.75);`, `tl.to("#obri-c",{scaleY:1,scaleX:1,svgOrigin:"150 350",duration:0.4,ease:"back.out(3)"},0.81);`);
+  // Entrada (cambia de un reel a otro): sube desde abajo, cae desde arriba, entra andando o aparece de un salto
+  const entrada = semilla % 4;
+  if (entrada === 0) tl.push(`tl.fromTo("#obri-salto",{y:460},{y:0,duration:0.5,ease:"power2.out"},0.25);`);
+  if (entrada === 1) tl.push(`tl.fromTo("#obri-salto",{y:-900},{y:0,duration:0.5,ease:"power2.in"},0.25);`);
+  if (entrada === 2) { tl.push(`tl.set("#obri-x",{x:-360},0);`); caminar(-360, 0, 0.1); }
+  if (entrada === 3) tl.push(`tl.fromTo("#obri-salto",{scale:0,svgOrigin:"150 350"},{scale:1,svgOrigin:"150 350",duration:0.5,ease:"back.out(2.2)"},0.25);`);
+  if (entrada !== 2) tl.push(`tl.to("#obri-c",{scaleY:0.86,scaleX:1.1,svgOrigin:"150 350",duration:0.06},0.75);`, `tl.to("#obri-c",{scaleY:1,scaleX:1,svgOrigin:"150 350",duration:0.4,ease:"back.out(3)"},0.81);`);
   // Respira y se balancea siempre; parpadea cada 2,4–3 s
   const ciclos = Math.max(1, Math.floor(total / 0.9));
   tl.push(`tl.fromTo("#obri-resp",{scaleY:1,scaleX:1,rotation:-1.5,svgOrigin:"150 350"},{scaleY:1.035,scaleX:0.985,rotation:1.5,svgOrigin:"150 350",duration:0.45,yoyo:true,repeat:${ciclos * 2 - 1},ease:"sine.inOut"},0);`);
@@ -193,7 +198,7 @@ export function animarMascota(escenas, total, r3) {
 
   escenas.forEach((e, k) => {
     const s = e.s, fin = e.ini + e.d;
-    let t = k ? e.ini + 0.05 : 0.85;
+    let t = k ? e.ini + 0.05 : (entrada === 2 ? 1.35 : 0.85);
     const nombre = gestoDe(s, e.i);
     if (k) {
       const objetivo = libre(s) ? sitios[(k * 2 + 1) % sitios.length] : 0;
