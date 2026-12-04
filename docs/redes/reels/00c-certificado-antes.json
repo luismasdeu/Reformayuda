@@ -1,0 +1,38 @@
+{
+ "escenas": [
+  {
+   "tipo": "golpe",
+   "meme": "congelado",
+   "texto": "Cuando te dicen que el **certificado energético**",
+   "abajo": "había que hacerlo ANTES de empezar",
+   "voz": "Cuando te dicen que el certificado energético había que hacerlo antes de empezar la obra."
+  },
+  {
+   "tipo": "punto",
+   "texto": "Muchas ayudas piden el certificado **de antes y de después**",
+   "voz": "Muchas ayudas y la deducción de Hacienda piden el certificado energético de antes y de después de la obra."
+  },
+  {
+   "tipo": "punto",
+   "marca": "mal",
+   "texto": "Sin el de antes, **te quedas sin ayuda**",
+   "voz": "Si no tienes el de antes, te quedas sin ayuda aunque cumplas todo lo demás."
+  },
+  {
+   "tipo": "golpe",
+   "meme": "fiesta",
+   "texto": "Los que lo hicieron **antes**",
+   "abajo": "cobrando la ayuda",
+   "voz": "Y los que lo hicieron antes, cobrando."
+  },
+  {
+   "tipo": "cta",
+   "texto": "Comenta **AYUDA** y te digo las de tu provincia",
+   "voz": "Comenta ayuda, y te digo las de tu provincia.",
+   "palabra": "AYUDA",
+   "visual": "movil-comenta"
+  }
+ ],
+ "texto": "El error más caro de las ayudas para obras: empezar sin el certificado energético 🥶\n\nMuchas ayudas (y la deducción del IRPF por eficiencia energética) piden el certificado de ANTES y el de DESPUÉS de la obra. Sin el de antes, no hay ayuda.\n\nEn Obrayuda tienes los requisitos de cada ayuda antes de empezar.\n\n💬 Comenta AYUDA y tu provincia y te digo cuáles hay.\n🔎 obrayuda.es (enlace en el perfil)\n\n#ayudasvivienda #subvenciones #reformas #reformacasa #obrayuda",
+ "voz": "es-ES-XimenaNeural"
+}

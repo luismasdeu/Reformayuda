@@ -1,0 +1,43 @@
+{
+ "escenas": [
+  {
+   "tipo": "golpe",
+   "meme": "espera",
+   "texto": "Yo esperando",
+   "abajo": "a que paguen la subvención",
+   "voz": "Esta es la cara de esperar a que te paguen la subvención."
+  },
+  {
+   "tipo": "punto",
+   "texto": "Muchas ayudas se cobran **meses después**",
+   "voz": "Muchas ayudas se cobran meses después de acabar la obra."
+  },
+  {
+   "tipo": "punto",
+   "texto": "Y piden **justificar** con facturas y pagos",
+   "voz": "Y para cobrarlas tienes que justificar con facturas y justificantes de pago."
+  },
+  {
+   "tipo": "punto",
+   "marca": "bien",
+   "texto": "Paga por **transferencia o tarjeta** y guárdalo todo",
+   "voz": "Así que paga por transferencia o tarjeta, nunca en efectivo, y guárdalo todo."
+  },
+  {
+   "tipo": "golpe",
+   "meme": "brindis",
+   "texto": "Cuando por fin llega el ingreso",
+   "abajo": "y lo tenías todo guardado",
+   "voz": "Y cuando llega el ingreso, a brindar."
+  },
+  {
+   "tipo": "cta",
+   "texto": "Comenta **AYUDA** y te digo las de tu provincia",
+   "voz": "Comenta ayuda, y te digo las de tu provincia.",
+   "palabra": "AYUDA",
+   "visual": "movil-comenta"
+  }
+ ],
+ "texto": "Lo que nadie te cuenta de las subvenciones: se cobran después ⏳\n\nMuchas ayudas se pagan meses después de la obra y piden justificar con facturas y pagos. Paga por transferencia o tarjeta (nunca en efectivo) y guarda todo.\n\nEn Obrayuda tienes los requisitos y papeles de cada ayuda.\n\n💬 Comenta AYUDA y tu provincia y te digo cuáles hay.\n🔎 obrayuda.es (enlace en el perfil)\n\n#ayudasvivienda #subvenciones #reformas #reformacasa #obrayuda",
+ "voz": "es-ES-XimenaNeural"
+}

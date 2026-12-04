@@ -9,6 +9,7 @@ import { fileURLToPath } from "node:url";
 import { VISUALES as BASE } from "./visuales.mjs";
 import { EXTRA, elegirVisual } from "./visuales_extra.mjs";
 import { animarMascota } from "./mascota.mjs";
+import { ESCENAS as MEMES, obriPosado } from "./memes_obri.mjs";
 const VISUALES = { ...BASE, ...EXTRA };
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
@@ -136,7 +137,7 @@ const semilla = [...(guion.nombre || path.basename(guionArchivo))].reduce((h, c)
   const usadas = new Set(guion.escenas.map((s) => s.visual).filter(Boolean));
   const { evitar, inicios } = process.env.SIN_HISTORIAL ? { evitar: new Set(), inicios: new Set() } : historial();
   guion.escenas.forEach((s, k) => {
-    if (s.visual || process.env.SIN_VISUALES) return;
+    if (s.visual || s.meme || process.env.SIN_VISUALES) return;
     const v = elegirVisual(s, usadas, VISUALES, evitar, k === 0, inicios, semilla + k);
     if (v) { s.visual = v; usadas.add(v); }
   });
@@ -167,12 +168,57 @@ const total = r3(t);
 const tl = [];   // líneas de JS del timeline (tiempos absolutos)
 const sfx = [];  // [tipo, segundo]
 let html = "";
+// Escena de meme: dibujo a pantalla completa con Obri en grande y el texto arriba y abajo, al estilo de los memes
+function escenaMeme(e) {
+  const { s, i, ini, d } = e, id = `s${i}`, p = `m${i}-`, M = MEMES[s.meme];
+  const sc = (M.escala || 1.75) * 1.05, tx = 540 - 150 * sc, ty = 1400 - 350 * sc;
+  const fondo = M.fondo.replace(/id="f"/g, `id="${p}f"`).replace(/url\(#f\)/g, `url(#${p}f)`);
+  const trozos = String(s.texto).split(/(\*\*[^*]+\*\*)/).flatMap((tro) => limpio(tro).split(/\s+/).filter(Boolean).map((w) => ({ w, fuerte: tro.startsWith("**") })));
+  const largo = limpio(s.texto).length > 40;
+  html += `<div id="${id}" class="clip escena" data-start="${ini}" data-duration="${d}" data-track-index="1" style="z-index:${2 + i}"><div class="capa" id="${id}-capa">
+  <svg class="meme-svg" viewBox="0 0 1080 1920"><g id="${p}fondo">${fondo}</g></svg>
+  <div class="meme-obri" id="${p}obri" style="left:${r3(tx)}px;top:${r3(ty)}px;width:${r3(300 * sc)}px;height:${r3(350 * sc)}px"><svg viewBox="0 0 300 350" width="100%" height="100%" style="overflow:visible">${obriPosado(s.meme, p)}</svg></div>
+  <div class="meme-t arriba ${largo ? "largo" : ""}">${trozos.map((w, k) => `<span id="${id}-w${k}" class="${w.fuerte ? "fuerte" : ""}">${esc(w.w)}</span>`).join(" ")}</div>
+  ${s.abajo ? `<div class="meme-t abajo" id="${id}-ab">${esc(limpio(s.abajo))}</div>` : ""}
+  </div></div>\n`;
+  const a = ini, O = `#${p}obri`;
+  if (i > 0) { tl.push(`tl.fromTo("#${id}-capa",{scale:1.3,opacity:0},{scale:1,opacity:1,duration:0.35,ease:"expo.out"},${r3(a)});`); sfx.push(["whoosh", r3(Math.max(a - 0.12, 0))]); }
+  trozos.forEach((w, k) => tl.push(w.fuerte ? `tl.fromTo("#${id}-w${k}",{scale:1.8,opacity:0},{scale:1,opacity:1,duration:0.3,ease:"expo.out"},${r3(a + 0.05 + k * 0.06)});`
+    : `tl.fromTo("#${id}-w${k}",{opacity:0,y:20},{opacity:1,y:0,duration:0.18,ease:"power3.out"},${r3(a + 0.05 + k * 0.06)});`));
+  // Obri entra de golpe y luego hace su gesto todo el rato
+  tl.push(`tl.fromTo("${O}",{scale:0.2,opacity:0},{scale:1,opacity:1,transformOrigin:"50% 100%",duration:0.5,ease:"back.out(1.9)"},${r3(a + 0.12)});`);
+  sfx.push(["pop", r3(a + 0.2)]);
+  const b = r3(a + 0.65), resto = Math.max(d - 0.75, 0.4), veces = (x) => Math.max(1, Math.floor(resto / x));
+  const brazo = (k, v) => `tl.to("#${p}o-${k}",{attr:{transform:"rotate(${v})"},duration:0.3,ease:"sine.inOut",repeat:${veces(0.3)},yoyo:true},${b});`;
+  const anim = {
+    congelado: [`tl.to("${O}",{x:5,duration:0.05,ease:"none",repeat:${veces(0.05)},yoyo:true},${b});`, `tl.fromTo("#${p}fondo",{y:-30},{y:40,duration:${r3(d)},ease:"none"},${r3(a)});`],
+    impacto: [`tl.fromTo("${O}",{scale:1},{scale:1.12,transformOrigin:"50% 55%",duration:0.12,ease:"power2.out",repeat:3,yoyo:true},${b});`, `tl.fromTo("#${id}-capa",{x:-12},{x:12,duration:0.05,repeat:7,yoyo:true,ease:"none"},${b});`, `tl.fromTo("#${p}fondo",{rotation:0},{rotation:18,svgOrigin:"540 1000",duration:${r3(d)},ease:"none"},${r3(a)});`],
+    fiesta: [`tl.to("${O}",{y:-40,duration:0.25,ease:"power2.out",repeat:${veces(0.25)},yoyo:true},${b});`, brazo("le", 50), brazo("re", -50), `tl.fromTo("#${p}fondo",{y:-60},{y:60,duration:${r3(d)},ease:"none"},${r3(a)});`],
+    brindis: [brazo("rs", -100), `tl.to("${O}",{rotation:-3,transformOrigin:"50% 100%",duration:0.6,ease:"sine.inOut",repeat:${veces(0.6)},yoyo:true},${b});`],
+    llora: [`tl.fromTo("#${p}o-encima",{scaleY:0},{scaleY:1,transformOrigin:"50% 0%",duration:0.6,ease:"power1.out"},${b});`, `tl.to("${O}",{y:8,duration:0.18,ease:"sine.inOut",repeat:${veces(0.18)},yoyo:true},${b});`, `tl.fromTo("#${p}fondo",{y:-50},{y:50,duration:${r3(d)},ease:"none"},${r3(a)});`],
+    lupa: [brazo("rs", -40), `tl.to("#${p}o-pupilas",{x:6,duration:0.4,ease:"sine.inOut",repeat:${veces(0.4)},yoyo:true},${b});`],
+    espera: [`tl.to("#${id} .aguja",{attr:{transform:"rotate(1440)"},duration:${r3(d)},ease:"none"},${r3(a)});`, `tl.to("${O}",{scaleY:0.97,transformOrigin:"50% 100%",duration:0.8,ease:"sine.inOut",repeat:${veces(0.8)},yoyo:true},${b});`, `tl.fromTo("#${p}o-encima text",{y:0,opacity:1},{y:-40,opacity:0,duration:1.2,repeat:${veces(1.2)},ease:"none"},${b});`],
+    papeleo: [`tl.to("${O}",{x:6,duration:0.06,ease:"none",repeat:${veces(0.06)},yoyo:true},${b});`, `tl.fromTo("#${id} .papel",{y:-700,opacity:0},{y:0,opacity:1,duration:0.45,ease:"bounce.out",stagger:0.12},${r3(a + 0.1)});`],
+    pantalla: [`tl.to("${O}",{x:6,duration:0.06,ease:"none",repeat:${veces(0.06)},yoyo:true},${b});`, `tl.fromTo("#${id} .aviso",{opacity:0},{opacity:1,duration:0.08,repeat:4,yoyo:true},${r3(a + 0.3)});`],
+    boletines: [`tl.fromTo("#${id} .papel",{scale:0,opacity:0},{scale:1,opacity:1,transformOrigin:"50% 50%",duration:0.35,ease:"back.out(2)",stagger:0.1},${r3(a + 0.1)});`, `tl.to("#${p}o-pupilas",{x:-7,duration:0.25,ease:"sine.inOut",repeat:${veces(0.25)},yoyo:true},${b});`],
+  };
+  tl.push(...(anim[s.meme] || []));
+  if (s.abajo) {
+    const at = r3(a + Math.min(Math.max(d * 0.45, 0.9), d - 0.6));
+    tl.push(`tl.fromTo("#${id}-ab",{scale:2,opacity:0},{scale:1,opacity:1,duration:0.3,ease:"expo.out"},${at});`);
+    sfx.push(["golpe", at]);
+  }
+  if (e.audio) html += `<audio id="${id}-voz" class="clip" src="${e.audio}" data-start="${r3(ini + e.entrada)}" data-volume="1" data-track-index="5"></audio>\n`;
+}
 // Tres gamas de la marca (verde, azul petróleo, verde noche); cada reel usa una según su semilla
 const GAMAS = [{ fondo: "#0D7A63", b1: "#16C79A", b2: "#0B4F40" }, { fondo: "#155E75", b1: "#2BB3C8", b2: "#0C3B4D" }, { fondo: "#1F4D3A", b1: "#7CC96B", b2: "#0E2B20" }];
 const GAMA = GAMAS[semilla % GAMAS.length];
 const fondoColor = (s) => s.tipo === "golpe" ? "#D9472B" : s.tipo === "cta" ? "#FFC23D" : s.marca === "mal" ? "#3A1D1A" : GAMA.fondo;
 for (const e of escenas) {
   const { s, i, ini, d } = e, id = `s${i}`, fin = r3(ini + d);
+  // Obri que pasea abajo: se esconde en las escenas de meme (allí Obri es el protagonista, en grande)
+  tl.push(`tl.set("#obri-x",{autoAlpha:${s.meme && MEMES[s.meme] ? 0 : 1}},${r3(ini)});`);
+  if (s.meme && MEMES[s.meme]) { escenaMeme(e); continue; }
   const claro = s.tipo === "cta";
   html += `<div id="${id}" class="clip escena ${claro ? "claro" : ""} ${s.tipo === "golpe" ? "calido" : s.marca === "mal" ? "oscuro" : ""}" data-start="${ini}" data-duration="${d}" data-track-index="1" style="z-index:${2 + i}">
   <div class="capa" id="${id}-capa">
@@ -303,8 +349,16 @@ if (!process.env.SIN_MASCOTA && guion.mascota !== false) {
 const CSS = `
 @font-face{font-family:"Bricolage";src:url("assets/fonts/bricolage.woff2")}
 @font-face{font-family:"NunitoS";src:url("assets/fonts/nunito.woff2")}
+@font-face{font-family:"B";src:url("assets/fonts/bricolage.woff2")}
+@font-face{font-family:"N";src:url("assets/fonts/nunito.woff2")}
 #root{background:#0A5E4C;overflow:hidden;font-family:"Bricolage",sans-serif;color:#fff}
 .escena{position:absolute;inset:0;overflow:hidden}
+.meme-svg{position:absolute;inset:0;width:1080px;height:1920px}
+.meme-obri{position:absolute}
+.meme-t{position:absolute;left:70px;right:70px;text-align:center;font:800 100px/1.04 "Bricolage";color:#fff;-webkit-text-stroke:11px #11302A;paint-order:stroke fill;word-spacing:4px}
+.meme-t span{display:inline-block}.meme-t .fuerte{color:#FFC23D}
+.meme-t.arriba{top:250px}.meme-t.arriba.largo{font-size:84px}
+.meme-t.abajo{top:1420px;font-size:88px;color:#FFC23D}
 .capa{position:absolute;inset:0;overflow:hidden}
 .lot{position:absolute;left:0;right:0;margin:auto}
 .vis{position:absolute;left:0;right:0;margin:auto;width:1080px;overflow:visible}

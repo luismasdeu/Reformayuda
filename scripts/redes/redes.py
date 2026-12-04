@@ -225,8 +225,16 @@ def reel_de_ayuda(a, d):
     golpes = [f"Te pueden dar **{c0.replace('Hasta ', 'hasta ')}**", f"Hasta **{c0.replace('Hasta ', '')}** para tu obra",
               f"**{c0}** que mucha gente deja sin pedir"] if c0 else ["Hay una **ayuda abierta** ahora", "Ahora mismo hay **una ayuda abierta**"]
     golpe = golpes[sum(map(ord, a["id"][::-1])) % len(golpes)]
-    escenas = [{"tipo": "pregunta", "texto": pregunta, "voz": pregunta},
-               {"tipo": "golpe", "texto": golpe, "voz": golpe.replace("**", "") + "."}]
+    # Empieza con un meme de Obri (dibujo a pantalla completa): engancha más que una pregunta sola
+    cuanto = c0.replace("Hasta ", "hasta ") if c0 else "dinero"
+    pregunta = pregunta if pregunta[-1] in "?.!" else pregunta + "."
+    memes = [{"meme": "impacto", "texto": f"Tu cara al saber que te dan **{cuanto}**", "abajo": f"por {que}",
+              "voz": f"{pregunta} Te pueden dar {cuanto}."},
+             {"meme": "lupa", "texto": f"Yo buscando ayudas para **{que}**", "abajo": f"y{en or ' en España'} hay una abierta",
+              "voz": f"{pregunta} Pues ahora mismo{en} hay una ayuda abierta."},
+             {"meme": "fiesta", "texto": f"Cuando descubres que te pagan **parte de la obra**", "abajo": f"{c0}" if c0 else "y aún está abierta",
+              "voz": f"{pregunta} {golpe.replace('**', '')}."}]
+    escenas = [{"tipo": "golpe", **memes[sum(map(ord, a["id"])) % len(memes)]}]
     c = cifra(a)
     if c:
         escenas.append({"tipo": "cifra", "texto": a["title"], "cifra": c,
