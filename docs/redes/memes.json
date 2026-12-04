@@ -1,0 +1,37 @@
+{
+ "_nota": "Historias de memes. «obri»: se publican solas (scripts/redes/historias.py), en orden, una al día. «peliculas»: ideas que llegan por Telegram para hacerlas tú a mano con la imagen del meme (imagen fija, sin vídeo ni sonido de la película). Escenas de Obri: congelado, impacto, fiesta, brindis, llora, lupa, espera.",
+ "obri": [
+  {"id": "congelado-despues", "escena": "congelado", "arriba": "Cuando te enteras de la subvención…", "abajo": "…después de acabar la obra"},
+  {"id": "fiesta-ingreso", "escena": "fiesta", "arriba": "Cuando te ingresan la ayuda", "abajo": "por hacerlo todo bien"},
+  {"id": "impacto-vecino", "escena": "impacto", "arriba": "Tu cara al saber que el vecino cobró 3.000 €", "abajo": "por las mismas ventanas"},
+  {"id": "lupa-bases", "escena": "lupa", "arriba": "Yo leyendo las bases de la convocatoria", "abajo": "a las 2 de la mañana"},
+  {"id": "congelado-certificado", "escena": "congelado", "arriba": "Cuando te dicen que el certificado energético", "abajo": "había que hacerlo ANTES de empezar"},
+  {"id": "brindis-cunado", "escena": "brindis", "arriba": "Yo viendo a mi cuñado", "abajo": "pagar la obra entera sin pedir ninguna ayuda"},
+  {"id": "llora-plazo", "escena": "llora", "arriba": "Cuando el plazo de la ayuda", "abajo": "cerró ayer"},
+  {"id": "espera-pago", "escena": "espera", "arriba": "Yo esperando", "abajo": "a que paguen la subvención"},
+  {"id": "fiesta-renta", "escena": "fiesta", "arriba": "Cuando haces la renta", "abajo": "y te desgravas el 60 % de las ventanas"},
+  {"id": "impacto-efectivo", "escena": "impacto", "arriba": "Cuando te dicen que si pagaste en efectivo", "abajo": "no te lo desgravas"},
+  {"id": "llora-factura", "escena": "llora", "arriba": "Yo buscando la factura del albañil", "abajo": "que tiré en 2024"},
+  {"id": "brindis-avisos", "escena": "brindis", "arriba": "Los que tienen activados los avisos de Obrayuda", "abajo": "cuando sale una ayuda nueva"},
+  {"id": "congelado-caldera", "escena": "congelado", "arriba": "Mi casa en enero", "abajo": "esperando a que alguien pida la ayuda de aislamiento"},
+  {"id": "lupa-sede", "escena": "lupa", "arriba": "Yo buscando el botón de «Presentar solicitud»", "abajo": "en la sede electrónica"},
+  {"id": "espera-respuesta", "escena": "espera", "arriba": "Cuando pides la ayuda", "abajo": "y te dicen «en 6 meses le contestamos»"},
+  {"id": "fiesta-aprobada", "escena": "fiesta", "arriba": "Cuando llega la carta", "abajo": "y pone «RESOLUCIÓN FAVORABLE»"}
+ ],
+ "peliculas": [
+  {"imagen": "Jack Nicholson congelado (El resplandor)", "buscar": "jack nicholson congelado meme", "texto": "Cuando te enteras de la subvención después de acabar la obra", "musica": "algo de suspense o de viento helado (busca «suspense»)"},
+  {"imagen": "Pedro Pascal riendo y luego llorando (El insoportable peso de un talento descomunal)", "buscar": "pedro pascal riendo llorando meme", "texto": "Yo cuando me aprueban la ayuda / Yo cuando leo que la pagan dentro de un año", "musica": "una canción triste de violín (busca «sad violin»)"},
+  {"imagen": "Leonardo DiCaprio con gafas de sol brindando en la fiesta (El gran Gatsby)", "buscar": "dicaprio gatsby brindis meme", "texto": "Brindo por los que pidieron la ayuda a tiempo", "musica": "una de fiesta (busca «party»)"},
+  {"imagen": "Leonardo DiCaprio señalando la tele (Érase una vez en Hollywood)", "buscar": "dicaprio señalando tele meme", "texto": "Yo cuando veo en un reel la ayuda que llevaba meses buscando", "musica": "una animada o de sorpresa (busca «surprise»)"},
+  {"imagen": "Gafas de sol que caen del cielo («deal with it»)", "buscar": "deal with it gafas meme", "texto": "Cuando te ingresan la subvención por hacerlo todo bien", "musica": "una de fiesta o hip hop (busca «party» o «deal with it»)"},
+  {"imagen": "Nicolas Cage «You don't say?»", "buscar": "nicolas cage you don't say meme", "texto": "¿Que hay que guardar las facturas 4 años? No me digas…", "musica": "efecto cómico (busca «funny»)"},
+  {"imagen": "John Travolta confundido mirando a los lados (Pulp Fiction)", "buscar": "travolta confundido meme", "texto": "Yo buscando la convocatoria en la web del ayuntamiento", "musica": "música de ascensor o de espera (busca «elevator»)"},
+  {"imagen": "Gandalf «¡No puedes pasar!» (El señor de los anillos)", "buscar": "gandalf no puedes pasar meme", "texto": "La sede electrónica cuando no tienes certificado digital", "musica": "épica (busca «epic»)"},
+  {"imagen": "Esqueleto esperando en el banco", "buscar": "esqueleto esperando meme", "texto": "Yo esperando a que paguen la subvención", "musica": "música de espera (busca «waiting»)"},
+  {"imagen": "Thanos chasqueando los dedos (Vengadores)", "buscar": "thanos chasquido meme", "texto": "El plazo de la convocatoria cuando aún te falta un papel", "musica": "dramática (busca «dramatic»)"},
+  {"imagen": "Chico distraído mirando a otra chica (foto de stock)", "buscar": "distracted boyfriend meme", "texto": "Tú / la ayuda de ventanas / la de aerotermia que acaba de salir", "musica": "divertida (busca «funny»)"},
+  {"imagen": "Perro «This is fine» en la habitación en llamas (cómic)", "buscar": "this is fine perro meme", "texto": "Yo con las ventanas de 1985 pagando 200 € de calefacción", "musica": "tranquila de cafetería (busca «lofi»)"},
+  {"imagen": "Homer Simpson metiéndose en el arbusto", "buscar": "homer arbusto meme", "texto": "Cuando tu cuñado pregunta si pediste la ayuda de la obra", "musica": "efecto cómico (busca «funny»)"},
+  {"imagen": "Leonardo DiCaprio sonriendo con la copa (Django)", "buscar": "dicaprio django risa meme", "texto": "Yo cuando el técnico me dice que la obra entra en la ayuda", "musica": "una alegre (busca «happy»)"}
+ ]
+}

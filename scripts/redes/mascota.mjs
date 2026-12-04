@@ -47,7 +47,7 @@ export function obriSVG() {
 // ---------- gestos ----------
 // brazos: [hombro izq, codo izq, hombro der, codo der] en grados (positivo = sentido horario).
 // cejas: [subir izq, girar izq, subir der, girar der] · mirar: [x, y] de las pupilas
-const G = {
+export const G = {
   reposo:   { b: [12, -8, -12, 8], boca: "sonrisa", ojos: "normal", cejas: [0, 0, 0, 0], mirar: [0, 0] },
   saluda:   { b: [12, -8, -130, -40], boca: "sonrisa", ojos: "normal", cejas: [-3, 0, -3, 0], mirar: [3, 0] },
   senala:   { b: [12, -8, -100, -12], boca: "sonrisa", ojos: "normal", cejas: [-5, 0, -5, 0], mirar: [6, -2] },
