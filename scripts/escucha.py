@@ -323,8 +323,13 @@ def main():
         por_id = {x["id"]: x for x in candidatos}
         for i in range(0, len(candidatos), 20):
             try:
-                for r in valorar(cliente, candidatos[i:i + 20], gasto):
-                    x = por_id.get(r["id"])
+                res = valorar(cliente, candidatos[i:i + 20], gasto)
+                print(f"  IA: {len(res)} valoradas de {len(candidatos[i:i + 20])}")
+                for r in res:
+                    rid = str(r["id"]).strip().strip("[]").replace("id ", "")
+                    x = por_id.get(rid) or next((v for k, v in por_id.items() if k.endswith(rid) or rid.endswith(k)), None)
+                    if not x:
+                        print("  ? id desconocido:", r["id"])
                     if x:
                         print(f"  {'✔' if r['encaja'] else '✗'} {x['sitio']}: {(x['titulo'] or x['texto'])[:90]} → {r['motivo'][:140]}")
                     if x and r["encaja"] and r["respuesta"].strip():
