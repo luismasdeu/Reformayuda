@@ -57,24 +57,31 @@ Estilos de reel (reparte la tanda entre todos, y haz más de los que mejor funci
 - "error": escenas alternas del error y de lo correcto; pon "marca" = "mal" o "bien".
 En los campos que no apliquen al estilo, deja cadena vacía ("") o 0.
 
+Memes de Obri (la mascota, una casita con casco): escenas dibujadas a pantalla completa, con texto arriba («meme_texto» o «texto», máximo 60 caracteres, estilo meme: «Cuando…», «Yo…», «Tu cara al…») y remate abajo («abajo», máximo 40 caracteres). Son muy buen gancho y hacen gracia. Escenas disponibles:
+congelado (helado: te enteras tarde, la ayuda ya cerró, faltaba un papel), impacto (cara de asombro: una cifra, algo inesperado), fiesta (gafas de sol y confeti: te pagan, lo hiciste bien), brindis (en el sofá con una copa, chulito: el que sí se enteró), llora (llorando: perdiste la ayuda, cerró ayer), lupa (de noche leyendo: bases, letra pequeña), espera (telarañas y reloj: esperar el pago o la respuesta), papeleo (le llueven papeles: documentación), pantalla (web oficial con error: sede electrónica, Cl@ve), boletines (rodeado de BOE, BOJA…: enterarse de las ayudas).
+Varía de un reel a otro: unos SIN memes, otros con 1 (como gancho, en «meme_gancho»: sustituye al golpe) y otros con 2 o 3 (gancho y alguna escena con «meme»). Nunca dos memes seguidos con la misma escena. Usa sobre todo situaciones reales: lo difícil que es enterarse de las ayudas, los papeles, las webs oficiales, los plazos, esperar el pago.
+
 Carruseles (4-6 imágenes): portada con gancho, 2-4 diapositivas de lista (3 puntos cada una, máximo 90 caracteres) o de texto (máximo 300 caracteres), y llamada final. «texto_publicacion» como en los reels.
 """.replace("@PALABRAS@", ", ".join(PALABRAS))
 
 TEXTO = {"type": "string"}
+MEME = {"type": "string", "enum": ["", "congelado", "impacto", "fiesta", "brindis", "llora", "lupa", "espera", "papeleo", "pantalla", "boletines"],
+        "description": "escena de meme de Obri, o vacío si no hay meme"}
 ESQUEMA = {
     "type": "object", "additionalProperties": False, "required": ["reels", "carruseles"],
     "properties": {
         "reels": {"type": "array", "items": {
             "type": "object", "additionalProperties": False,
-            "required": ["nombre", "estilo", "banner", "emoji", "pregunta", "voz_pregunta", "golpe", "voz_golpe", "escenas", "palabra", "cta", "voz_cta", "texto_publicacion"],
+            "required": ["nombre", "estilo", "banner", "emoji", "pregunta", "voz_pregunta", "golpe", "voz_golpe", "meme_gancho", "meme_texto", "meme_abajo", "escenas", "palabra", "cta", "voz_cta", "texto_publicacion"],
             "properties": {
                 "nombre": {"type": "string", "description": "slug corto en minúsculas con guiones"},
                 "emoji": TEXTO, "pregunta": TEXTO, "voz_pregunta": TEXTO, "golpe": TEXTO, "voz_golpe": TEXTO,
                 "estilo": {"type": "string", "enum": ["subtitulos", "noticia", "mito", "lista", "pov", "error"]},
+                "meme_gancho": MEME, "meme_texto": TEXTO, "meme_abajo": TEXTO,
                 "banner": TEXTO,
                 "escenas": {"type": "array", "items": {"type": "object", "additionalProperties": False,
-                            "required": ["texto", "voz", "emoji", "veredicto", "marca", "n"],
-                            "properties": {"texto": TEXTO, "voz": TEXTO, "emoji": TEXTO, "veredicto": TEXTO, "marca": TEXTO, "n": {"type": "integer"}}}},
+                            "required": ["texto", "voz", "emoji", "veredicto", "marca", "n", "meme", "abajo"],
+                            "properties": {"texto": TEXTO, "voz": TEXTO, "emoji": TEXTO, "veredicto": TEXTO, "marca": TEXTO, "n": {"type": "integer"}, "meme": MEME, "abajo": TEXTO}}},
                 "palabra": {"type": "string", "enum": PALABRAS}, "cta": TEXTO, "voz_cta": TEXTO, "texto_publicacion": TEXTO}}},
         "carruseles": {"type": "array", "items": {
             "type": "object", "additionalProperties": False,
@@ -118,8 +125,15 @@ def a_guion(r):
     pregunta = {"tipo": "pregunta", "texto": r["pregunta"], "voz": r["voz_pregunta"]}
     if r.get("banner"):
         pregunta["banner"] = r["banner"]
-    esc = [pregunta, {"tipo": "golpe", "texto": r["golpe"], "voz": r["voz_golpe"]}]
+    if r.get("meme_gancho"):  # el gancho es un meme de Obri: lleva también lo que se decía en el golpe
+        esc = [{"tipo": "golpe", "meme": r["meme_gancho"], "texto": r.get("meme_texto") or r["golpe"], "abajo": r.get("meme_abajo", ""),
+                "voz": f"{r['voz_pregunta']} {r['voz_golpe']}".strip()}]
+    else:
+        esc = [pregunta, {"tipo": "golpe", "texto": r["golpe"], "voz": r["voz_golpe"]}]
     for e in r["escenas"][:4]:
+        if e.get("meme"):
+            esc.append({"tipo": "golpe", "meme": e["meme"], "texto": e["texto"], "abajo": e.get("abajo", ""), "voz": e["voz"]})
+            continue
         x = {"tipo": "punto", "emoji": e["emoji"], "texto": e["texto"], "voz": e["voz"]}
         for k in ("veredicto", "marca"):
             if e.get(k):
