@@ -1,28 +1,9 @@
 {
- "fecha": "2026-12-04T05:29",
+ "fecha": "2026-12-04T05:59",
  "modelo": "claude-sonnet-5-5",
- "procesadas": [
-  {
-   "id": "bdns-946826",
-   "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (extracto; bases en Bases y convocatoria en la sede electrónica del Ayuntamiento (https://laaldeadesannicolas.sedelectronica.es/info.0) y en la BDNS (convocatoria 946826). Falta localizar el anuncio en el BOP de Las Palmas.)",
-   "coste_usd": 0.2996,
-   "recomendacion": "publicar"
-  },
-  {
-   "id": "bdns-946627",
-   "documento": "PDF de 32 páginas (texto)",
-   "coste_usd": 0.0784,
-   "recomendacion": "descartar"
-  },
-  {
-   "id": "bdns-944688",
-   "documento": "no se pudo descargar (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>)",
-   "coste_usd": 0.1176,
-   "recomendacion": "publicar"
-  }
- ],
+ "procesadas": [],
  "errores": [],
- "coste_usd": 0.496,
+ "coste_usd": 0.0,
  "pendientes_por_tope": 0,
  "gasto_mes_usd": 3.426,
  "limite_mes_usd": 20.0
