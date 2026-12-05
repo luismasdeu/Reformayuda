@@ -40,9 +40,13 @@ Reglas que no se pueden saltar:
 - No te inventes cifras, normas ni plazos. No cites números de leyes o reales decretos. Las únicas cifras permitidas son las de la lista de datos fiables que te paso.
 - Nada sobre comprar una casa ya construida, alquiler, recibos o ayudas sociales: Obrayuda es solo de obras.
 - No repitas temas ni ganchos de la lista de ya publicados o preparados.
-- Cada pieza acaba invitando a comentar una PALABRA en mayúsculas, SOLO de esta lista (la que mejor encaje con el tema; varía, no pongas siempre AYUDA): @PALABRAS@.
+- Cuando una pieza acaba invitando a comentar una PALABRA en mayúsculas, usa SOLO una de esta lista (la que mejor encaje con el tema; varía, no pongas siempre AYUDA): @PALABRAS@.
 
 Reels (vídeos verticales de 20-30 s con voz y texto grande):
+- PARTE DE LO QUE PREOCUPA DE VERDAD A LA GENTE: te paso preguntas reales de Reddit, foros y YouTube. La mayoría de los reels (al menos 2 de cada 3) deben responder a una de esas dudas o miedos, con sus mismas palabras.
+- El GANCHO es una pregunta potente que da ganas de ver el vídeo hasta el final: que la persona se reconozca y deje algo pendiente que solo se resuelve al final («¿Sabes cuál es el papel que hace que te denieguen la ayuda? Casi nadie lo pide a tiempo», «¿Cambias las ventanas y Hacienda no te devuelve nada? Te falta esto»). Nada de ganchos genéricos.
+- El GUION, con palabras sencillas, como si se lo explicaras a un vecino: frases cortas, sin tecnicismos (si sale uno, explícalo en 3 palabras). Cada escena tiene que dar un motivo para seguir viendo la siguiente («y lo peor viene ahora», «pero hay un truco»), y la respuesta prometida en el gancho llega en la última escena de desarrollo.
+- El FINAL («final»): en unos 2 de cada 3 reels, «pregunta»: una pregunta sencilla para que la gente comente su caso («¿Tú pediste alguna ayuda para tu obra? Cuéntamelo», «¿Qué obra tienes pendiente en casa?»), en «pregunta_final» y «voz_pregunta_final»; deja «cta» y «voz_cta» vacíos. En el resto, «palabra»: invitar a comentar la PALABRA con «cta» y «voz_cta». En «texto_publicacion» acaba con la misma pregunta o con la llamada a comentar la palabra.
 - El gancho son DOS clips con letra enorme. «pregunta» (máximo 80 caracteres): la persona se reconoce en 1 segundo y sabe de qué va («¿Vas a cambiar las ventanas este año?», «¿Pensabas pedir una subvención para tu reforma… y ya has empezado la obra?»). «golpe» (máximo 55 caracteres): lo que se juega («Puede que ya hayas **perdido la ayuda**», «Hacienda te devuelve hasta **3.000 €**»). Sigue las fórmulas virales de abajo. Resalta 1-3 palabras con **dobles asteriscos**.
 - 3 escenas de desarrollo, cada una con una idea. «texto» es lo que se ve (máximo 90 caracteres, con **resaltado**); «voz» es lo que se dice (natural, máximo 160 caracteres; escribe los números como se dicen si son porcentajes o cifras grandes).
 - Escena final de llamada a la acción.
@@ -72,7 +76,7 @@ ESQUEMA = {
     "properties": {
         "reels": {"type": "array", "items": {
             "type": "object", "additionalProperties": False,
-            "required": ["nombre", "estilo", "banner", "emoji", "pregunta", "voz_pregunta", "golpe", "voz_golpe", "meme_gancho", "meme_texto", "meme_abajo", "escenas", "palabra", "cta", "voz_cta", "texto_publicacion"],
+            "required": ["nombre", "estilo", "banner", "emoji", "pregunta", "voz_pregunta", "golpe", "voz_golpe", "meme_gancho", "meme_texto", "meme_abajo", "escenas", "palabra", "final", "pregunta_final", "voz_pregunta_final", "cta", "voz_cta", "texto_publicacion"],
             "properties": {
                 "nombre": {"type": "string", "description": "slug corto en minúsculas con guiones"},
                 "emoji": TEXTO, "pregunta": TEXTO, "voz_pregunta": TEXTO, "golpe": TEXTO, "voz_golpe": TEXTO,
@@ -82,7 +86,8 @@ ESQUEMA = {
                 "escenas": {"type": "array", "items": {"type": "object", "additionalProperties": False,
                             "required": ["texto", "voz", "emoji", "veredicto", "marca", "n", "meme", "abajo"],
                             "properties": {"texto": TEXTO, "voz": TEXTO, "emoji": TEXTO, "veredicto": TEXTO, "marca": TEXTO, "n": {"type": "integer"}, "meme": MEME, "abajo": TEXTO}}},
-                "palabra": {"type": "string", "enum": PALABRAS}, "cta": TEXTO, "voz_cta": TEXTO, "texto_publicacion": TEXTO}}},
+                "palabra": {"type": "string", "enum": PALABRAS}, "final": {"type": "string", "enum": ["pregunta", "palabra"]},
+                "pregunta_final": TEXTO, "voz_pregunta_final": TEXTO, "cta": TEXTO, "voz_cta": TEXTO, "texto_publicacion": TEXTO}}},
         "carruseles": {"type": "array", "items": {
             "type": "object", "additionalProperties": False,
             "required": ["nombre", "ceja", "titulo", "subtitulo", "diapositivas", "cta", "texto_publicacion"],
@@ -141,7 +146,10 @@ def a_guion(r):
         if e.get("n"):
             x["n"] = e["n"]
         esc.append(x)
-    esc.append({"tipo": "cta", "texto": r["cta"], "voz": r["voz_cta"], "palabra": r["palabra"].upper()})
+    if r.get("final") == "pregunta" and r.get("pregunta_final"):
+        esc.append({"tipo": "cta", "comentario": True, "texto": r["pregunta_final"], "voz": r.get("voz_pregunta_final") or r["pregunta_final"].replace("**", "")})
+    else:
+        esc.append({"tipo": "cta", "texto": r["cta"], "voz": r["voz_cta"], "palabra": r["palabra"].upper()})
     return {"voz": "es-ES-XimenaNeural", "estilo": r.get("estilo", "subtitulos"), "escenas": esc, "texto": r["texto_publicacion"]}
 
 
@@ -190,6 +198,18 @@ def a_carrusel(c):
     return {"slides": s, "texto": c["texto_publicacion"]}
 
 
+def preocupaciones():
+    """Preguntas reales recientes (las guarda el radar, scripts/escucha.py) para que los reels respondan a dudas de verdad."""
+    ruta = RAIZ / "revision" / "preocupaciones.json"
+    if not ruta.exists():
+        return ""
+    ps = json.loads(ruta.read_text(encoding="utf-8"))["preguntas"][-80:]
+    if not ps:
+        return ""
+    return ("Lo que pregunta y preocupa a la gente estos días (Reddit, foros y YouTube; úsalo como base de la mayoría de reels, "
+            "sin copiar datos personales):\n" + "\n".join(f"- [{p['fuente']}] {p['texto']}" for p in ps) + "\n\n")
+
+
 def main():
     forzar = "--forzar" in sys.argv
     props = json.loads(PROPUESTAS.read_text(encoding="utf-8")) if PROPUESTAS.exists() else {"propuestas": []}
@@ -214,7 +234,7 @@ def main():
                                                                          ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     pedir_r = TANDA_REELS if n_reels < MIN_REELS or forzar else 0
     pedir_c = TANDA_CARRUSELES if n_carr < MIN_CARRUSELES or forzar else 0
-    peticion = (f"Escribe {pedir_r} reels y {pedir_c} carruseles nuevos.\n\n"
+    peticion = (f"Escribe {pedir_r} reels y {pedir_c} carruseles nuevos.\n\n" + preocupaciones() +
                 "Ya publicados o preparados (no repitas tema ni gancho):\n" + "\n".join(existentes()) +
                 "\n\n" + resumen_metricas(ms) +
                 "\n\nDatos fiables que puedes usar: deducción del IRPF por obras de eficiencia energética en vivienda del 20 % "

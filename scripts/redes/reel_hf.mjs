@@ -137,7 +137,7 @@ const semilla = [...(guion.nombre || path.basename(guionArchivo))].reduce((h, c)
   const usadas = new Set(guion.escenas.map((s) => s.visual).filter(Boolean));
   const { evitar, inicios } = process.env.SIN_HISTORIAL ? { evitar: new Set(), inicios: new Set() } : historial();
   guion.escenas.forEach((s, k) => {
-    if (s.visual || s.meme || process.env.SIN_VISUALES) return;
+    if (s.visual || s.meme || s.comentario || process.env.SIN_VISUALES) return;
     const v = elegirVisual(s, usadas, VISUALES, evitar, k === 0, inicios, semilla + k);
     if (v) { s.visual = v; usadas.add(v); }
   });
@@ -252,7 +252,7 @@ for (const e of escenas) {
     tl.push(...r.tl);
     (r.sfx || []).forEach((x) => sfx.push(x));
   }
-  const lot = vis ? null : s.tipo === "cta" ? elegirLottie({ ...s, lottie: s.lottie || "54661" }) : elegirLottie(s);
+  const lot = vis || s.comentario ? null : s.tipo === "cta" ? elegirLottie({ ...s, lottie: s.lottie || "54661" }) : elegirLottie(s);
   if (lot) {
     const pos = s.tipo === "cta" ? "lot-cta" : (s.tipo === "pregunta" || s.tipo === "golpe") ? "lot-abajo" : "lot-arriba";
     html += `<div class="lot ${pos}" id="${id}-lot"></div>`;
@@ -276,9 +276,12 @@ for (const e of escenas) {
     });
     if (s.tipo === "golpe") { tl.push(`tl.fromTo("#${id}-tit",{scale:1.12},{scale:1,duration:0.6,ease:"power4.out"},${r3(a + 0.1)});`); sfx.push(["golpe", r3(a + 0.15)]); }
   } else if (s.tipo === "cta") {
-    html += `<div class="cta-caja" id="${id}-caja"><div class="cta-t">${esc(limpio(s.texto)).replace(new RegExp(esc(s.palabra || "AYUDA"), "g"), `<b>${esc(s.palabra || "AYUDA")}</b>`)}</div>
-      <div class="pildora" id="${id}-pil">${svg("movil", "mini")}<span>${esc(s.palabra || "AYUDA")}</span></div></div>
-`;
+    html += s.comentario
+      ? `<div class="burbuja" id="${id}-bur">💬</div><div class="cta-caja comentario" id="${id}-caja"><div class="cta-t">${String(s.texto).split(/(\*\*[^*]+\*\*)/).map((t) => t.startsWith("**") ? `<b>${esc(limpio(t))}</b>` : esc(t)).join("")}</div>
+      <div class="pildora" id="${id}-pil" style="font-size:50px"><span>💬 Te leo en comentarios</span></div></div>`
+      : `<div class="cta-caja" id="${id}-caja"><div class="cta-t">${esc(limpio(s.texto)).replace(new RegExp(esc(s.palabra || "AYUDA"), "g"), `<b>${esc(s.palabra || "AYUDA")}</b>`)}</div>
+      <div class="pildora" id="${id}-pil">${svg("movil", "mini")}<span>${esc(s.palabra || "AYUDA")}</span></div></div>`;
+    if (s.comentario) tl.push(`tl.fromTo("#${id}-bur",{scale:0,rotation:-25},{scale:1,rotation:0,duration:0.6,ease:"back.out(2.2)"},${r3(a + 0.05)});`, `tl.to("#${id}-bur",{y:-24,duration:0.5,ease:"sine.inOut",repeat:${Math.max(1, Math.floor((d - 0.7) / 0.5))},yoyo:true},${r3(a + 0.7)});`);
     tl.push(`tl.fromTo("#${id}-caja",{y:80,opacity:0},{y:0,opacity:1,duration:0.6,ease:"expo.out"},${r3(a + 0.1)});`);
     tl.push(`tl.fromTo("#${id}-pil",{scale:0.4,opacity:0},{scale:1,opacity:1,duration:0.5,ease:"back.out(2)"},${r3(a + 0.45)});`);
   } else {
@@ -411,6 +414,8 @@ const CSS = `
 .sello{position:absolute;left:0;right:0;margin:auto;top:420px;width:max-content;font:800 150px "Bricolage";padding:6px 40px;border:14px solid;border-radius:28px;background:rgba(0,0,0,.35)}
 .sello.mito{color:#FF5A4F;border-color:#FF5A4F}.sello.verdad{color:#43D17A;border-color:#43D17A}
 .cta-caja{position:absolute;left:96px;right:150px;top:660px;background:#fff;color:#11302A;border-radius:44px;padding:60px 56px;box-shadow:0 24px 60px rgba(0,0,0,.25)}
+.cta-caja.comentario{top:520px}
+.burbuja{position:absolute;left:0;right:0;top:220px;text-align:center;font-size:230px;line-height:1}
 .cta-t{font:800 92px/1.04 "Bricolage";letter-spacing:-2px}.cta-t b{color:#0D7A63}
 .pildora{margin-top:40px;display:inline-flex;gap:18px;align-items:center;background:#11302A;color:#FFC23D;border-radius:80px;padding:22px 44px;font:800 64px "NunitoS"}
 .mini{width:64px;height:64px}

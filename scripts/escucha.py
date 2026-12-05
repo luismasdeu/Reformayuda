@@ -335,6 +335,20 @@ def telegram(nuevos):
 
 # ---------- pasada ----------
 
+def guardar_preocupaciones(preguntas):
+    """Lo que pregunta la gente (aunque no se conteste): lo usa scripts/redes/generar_contenido.py para los reels."""
+    ruta = SALIDA.parent / "preocupaciones.json"
+    datos = leer(ruta, {"preguntas": []})
+    ya = {p["id"] for p in datos["preguntas"]}
+    for x in preguntas:
+        if x["id"] not in ya:
+            datos["preguntas"].append({"id": x["id"], "fecha": (x.get("fecha") or "")[:10], "fuente": x["fuente"],
+                                       "texto": limpio((x.get("titulo", "") + " — " + x.get("texto", "")).strip(" —"), 300)})
+    corte = (AHORA - dt.timedelta(days=90)).date().isoformat()
+    datos["preguntas"] = sorted([p for p in datos["preguntas"] if p["fecha"] >= corte], key=lambda p: p["fecha"])[-400:]
+    ruta.write_text(json.dumps(datos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
 def main():
     datos = leer(SALIDA, {"items": [], "vistos": []})
     vistos = set(datos["vistos"])
@@ -364,6 +378,7 @@ def main():
     print("Fuentes:", json.dumps(estado_fuentes, ensure_ascii=False))
     print("Descartes:", dict(filtro))
     candidatos = sorted(encontrados.values(), key=lambda x: x["fecha"], reverse=True)[:60]
+    guardar_preocupaciones(encontrados.values())
     print(f"{len(candidatos)} posibles preguntas")
 
     nuevos = []

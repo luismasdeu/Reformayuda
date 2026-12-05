@@ -25,12 +25,11 @@
   },
   {
    "tipo": "cta",
-   "texto": "Comenta **AYUDA** y te digo las de tu provincia",
-   "voz": "Comenta ayuda, y te digo las de tu provincia.",
-   "palabra": "AYUDA",
-   "visual": "movil-comenta"
+   "comentario": true,
+   "texto": "¿Qué obra tienes pendiente en casa?",
+   "voz": "¿Y tú, qué obra tienes pendiente en casa? Cuéntamelo y te digo si hay ayuda."
   }
  ],
- "texto": "Tu vecino no tuvo suerte: se enteró a tiempo 👀\n\nLas ayudas para ventanas, aislamiento, placas o baño salen sin avisar y muchas cierran en semanas o cuando se acaba el dinero.\n\nActiva los avisos de Obrayuda y te enteras el primero. Gratis.\n\n💬 Comenta AYUDA y tu provincia y te digo cuáles hay.\n🔔 t.me/obrayuda\n\n#ayudasvivienda #subvenciones #reformas #reformacasa #obrayuda",
+ "texto": "Tu vecino no tuvo suerte: se enteró a tiempo 👀\n\nLas ayudas para ventanas, aislamiento, placas o baño salen sin avisar y muchas cierran en semanas o cuando se acaba el dinero.\n\nActiva los avisos de Obrayuda y te enteras el primero. Gratis.\n\n💬 ¿Y tú, qué obra tienes pendiente en casa? Cuéntamelo y te digo si hay ayuda.\n🔔 t.me/obrayuda\n\n#ayudasvivienda #subvenciones #reformas #reformacasa #obrayuda",
  "voz": "es-ES-XimenaNeural"
 }

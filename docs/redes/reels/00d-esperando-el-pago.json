@@ -32,12 +32,11 @@
   },
   {
    "tipo": "cta",
-   "texto": "Comenta **AYUDA** y te digo las de tu provincia",
-   "voz": "Comenta ayuda, y te digo las de tu provincia.",
-   "palabra": "AYUDA",
-   "visual": "movil-comenta"
+   "comentario": true,
+   "texto": "¿Cuánto tardaron en pagarte a ti? **Te leo**",
+   "voz": "¿Y a ti, cuánto tardaron en pagarte la ayuda? Te leo en comentarios."
   }
  ],
- "texto": "Lo que nadie te cuenta de las subvenciones: se cobran después ⏳\n\nMuchas ayudas se pagan meses después de la obra y piden justificar con facturas y pagos. Paga por transferencia o tarjeta (nunca en efectivo) y guarda todo.\n\nEn Obrayuda tienes los requisitos y papeles de cada ayuda.\n\n💬 Comenta AYUDA y tu provincia y te digo cuáles hay.\n🔎 obrayuda.es (enlace en el perfil)\n\n#ayudasvivienda #subvenciones #reformas #reformacasa #obrayuda",
+ "texto": "Lo que nadie te cuenta de las subvenciones: se cobran después ⏳\n\nMuchas ayudas se pagan meses después de la obra y piden justificar con facturas y pagos. Paga por transferencia o tarjeta (nunca en efectivo) y guarda todo.\n\nEn Obrayuda tienes los requisitos y papeles de cada ayuda.\n\n💬 ¿Y a ti, cuánto tardaron en pagarte la ayuda?\n🔎 obrayuda.es (enlace en el perfil)\n\n#ayudasvivienda #subvenciones #reformas #reformacasa #obrayuda",
  "voz": "es-ES-XimenaNeural"
 }
