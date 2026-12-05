@@ -117,12 +117,15 @@ jobs:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
         run: python scripts/redes/redes.py publicar "${{ steps.plan.outputs.carpeta }}"
 
-      - name: Short de YouTube por Telegram
+      - name: Short de YouTube
         if: always() && steps.plan.outputs.carpeta != '' && env.FORMATO == 'reel' && env.MODO_REEL != 'prueba'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python scripts/redes/shorts.py telegram "${{ steps.plan.outputs.carpeta }}"
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: python scripts/redes/shorts.py publicar "${{ steps.plan.outputs.carpeta }}"
 
       - name: Guardar el reel para revisarlo
         if: always() && steps.plan.outputs.carpeta != '' && env.FORMATO == 'reel'

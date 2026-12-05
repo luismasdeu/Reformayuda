@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Shorts de YouTube: manda por Telegram cada reel publicado, con el título y la descripción listos para copiar,
-para subirlo al canal @Obrayuda desde el móvil en un minuto (YouTube → + → Short).
+"""Shorts de YouTube del canal @Obrayuda: cada reel publicado se sube también como Short.
 
-  python scripts/redes/shorts.py telegram docs/redes/publicadas/<carpeta>
-
-Cuando Google apruebe la subida automática (revisión de la API de YouTube), este paso se cambiará por la subida directa.
+  python scripts/redes/shorts.py publicar docs/redes/publicadas/<carpeta>
+      Con los secretos YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET y YOUTUBE_REFRESH_TOKEN lo sube solo y te avisa
+      por Telegram. Sin ellos, o si falla, o si YouTube lo deja privado (hasta que Google apruebe la revisión de la
+      API), te manda el vídeo por Telegram con el título y la descripción para subirlo a mano en un minuto.
+  python scripts/redes/shorts.py telegram docs/redes/publicadas/<carpeta>   → solo lo de Telegram
 """
 import html
 import json
@@ -84,8 +85,87 @@ def telegram(carpeta):
         print("Telegram:", ex, ex.read().decode(errors="replace")[:300])
 
 
+def aviso(texto):
+    token, chat = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip(), os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    if not token or not chat:
+        print(texto)
+        return
+    datos = urllib.parse.urlencode({"chat_id": chat, "parse_mode": "HTML", "text": texto}).encode()
+    try:
+        urllib.request.urlopen(urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", data=datos), timeout=60).read()
+    except urllib.error.HTTPError as ex:
+        print("Telegram:", ex, ex.read().decode(errors="replace")[:300])
+
+
+def token_youtube():
+    datos = urllib.parse.urlencode({"client_id": os.environ["YOUTUBE_CLIENT_ID"].strip(), "client_secret": os.environ["YOUTUBE_CLIENT_SECRET"].strip(),
+                                    "refresh_token": os.environ["YOUTUBE_REFRESH_TOKEN"].strip(), "grant_type": "refresh_token"}).encode()
+    try:
+        with urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token", data=datos), timeout=30) as r:
+            return json.loads(r.read())["access_token"]
+    except urllib.error.HTTPError as ex:
+        raise RuntimeError(f"token de YouTube: {ex.code} {ex.read().decode(errors='replace')[:300]}") from None
+
+
+def subir_youtube(spec, video):
+    acceso = token_youtube()
+    meta = {"snippet": {"title": titulo(spec).replace("<", "").replace(">", "")[:100], "description": descripcion(spec).replace("<", "").replace(">", ""),
+                        "categoryId": "26", "defaultLanguage": "es", "defaultAudioLanguage": "es",
+                        "tags": ["ayudas", "subvenciones", "reformas", "obras", "vivienda", "Obrayuda"]},
+            "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "embeddable": True}}
+    cuerpo = video.read_bytes()
+    req = urllib.request.Request("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+                                 data=json.dumps(meta).encode(), method="POST", headers={
+                                     "Authorization": f"Bearer {acceso}", "Content-Type": "application/json; charset=UTF-8",
+                                     "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(len(cuerpo))})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            destino = r.headers["Location"]
+        with urllib.request.urlopen(urllib.request.Request(destino, data=cuerpo, method="PUT", headers={"Content-Type": "video/mp4"}), timeout=600) as r:
+            v = json.loads(r.read())
+    except urllib.error.HTTPError as ex:
+        raise RuntimeError(f"subida a YouTube: {ex.code} {ex.read().decode(errors='replace')[:400]}") from None
+    return v["id"], v.get("status", {}).get("privacyStatus", "?")
+
+
+def apuntar(spec, video_id):
+    ruta = RAIZ / "revision" / "redes.json"
+    if not ruta.exists():
+        return
+    reg = json.loads(ruta.read_text(encoding="utf-8"))
+    for p in reversed(reg.get("publicadas", [])):
+        if p.get("nombre") == spec.get("nombre") and p.get("fecha") == spec.get("fecha"):
+            p["youtube"] = video_id
+            break
+    ruta.write_text(json.dumps(reg, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def publicar(carpeta):
+    spec = json.loads((RAIZ / carpeta / "spec.json").read_text(encoding="utf-8"))
+    video = RAIZ / carpeta / "reel.mp4"
+    if not os.environ.get("YOUTUBE_REFRESH_TOKEN", "").strip():
+        print("Sin los secretos de YouTube: lo mando por Telegram para subirlo a mano.")
+        return telegram(carpeta)
+    try:
+        vid, estado = subir_youtube(spec, video)
+    except (RuntimeError, KeyError) as ex:
+        print("No se pudo subir a YouTube:", ex)
+        aviso(f"⚠️ No se pudo subir el Short a YouTube: {html.escape(str(ex))[:300]}\nTe lo mando para subirlo a mano.")
+        return telegram(carpeta)
+    apuntar(spec, vid)
+    url = f"https://youtube.com/shorts/{vid}"
+    print("Subido a YouTube:", url, estado)
+    if estado == "public":
+        aviso(f"▶️ Short subido a YouTube: {url}")
+    else:
+        aviso(f"▶️ Short subido a YouTube pero ha quedado <b>{html.escape(estado)}</b>: YouTube deja privados los vídeos subidos "
+              f"automáticamente hasta que Google apruebe la revisión de la API. Puedes ponerlo público tú en YouTube Studio: {url}")
+
+
 if __name__ == "__main__":
     if sys.argv[1:2] == ["telegram"] and len(sys.argv) > 2:
         telegram(sys.argv[2])
+    elif sys.argv[1:2] == ["publicar"] and len(sys.argv) > 2:
+        publicar(sys.argv[2])
     else:
         sys.exit(__doc__)
