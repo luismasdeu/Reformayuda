@@ -898,11 +898,10 @@ Este texto es tu lista de comprobación: no sirve como solicitud. La solicitud s
      <div class="frow">${cp.botones.map(([t,u],i)=>u.startsWith("#")?`<a class="btn alt" href="${u}" data-go="${u.slice(1)}">${esc(t)}</a>`:`<a class="btn ${i?"alt":"brand"}" ${i?"":'id="w-sede"'} data-oficial href="${esc(u)}" target="_blank" rel="noopener">${icon("ext","ico","width:18px;height:18px")}${esc(t)}</a>`).join("")}</div>
      <p class="muted" style="font-size:.85rem;margin-bottom:0">Tu lista de comprobación (para tenerla a mano mientras rellenas la solicitud; <b>no sirve como solicitud</b>):</p>
      <pre class="sum" id="w-sum">${esc(sum)}</pre>
-     <div class="frow">${sede?`<a class="btn brand" id="w-ir" data-oficial href="${esc(sede[1])}" target="_blank" rel="noopener">${icon("ext","ico","width:18px;height:18px")}Copiar la lista e ir a la sede</a>`:""}
+     <div class="frow">${sede?`<a class="btn brand" id="w-ir" data-oficial href="${esc(sede[1])}" target="_blank" rel="noopener">${icon("ext","ico","width:18px;height:18px")}${cp.modo==="renta"?"Ir a Renta Web":"Ir a la sede para presentarla"}</a>`:""}
        ${a.url&&!cp.botones.some(([,u])=>u===a.url)?`<a class="btn alt" data-oficial href="${esc(a.url)}" target="_blank" rel="noopener">${icon("doc","ico","width:18px;height:18px")}Ver la convocatoria oficial</a>`:""}
        <button class="btn alt" id="w-copy">${icon("copy","ico","width:18px;height:18px")}Copiar lista</button></div>
      <p class="muted" style="font-size:.85rem">Obrayuda no presenta la solicitud ni actúa en tu nombre. Te lo dejamos todo preparado y te llevamos a la sede del organismo; allí te identificas como te pida y la envías tú.</p>`;
-    if($("#w-ir"))$("#w-ir").addEventListener("click",()=>{try{navigator.clipboard?.writeText(sum).then(()=>toast("Lista copiada: pégala donde la necesites"),()=>{})}catch(e){}});
     $("#w-copy").onclick=()=>{navigator.clipboard?.writeText(sum).then(()=>toast("Lista copiada"),()=>{const r=document.createRange();r.selectNodeContents($("#w-sum"));getSelection().removeAllRanges();getSelection().addRange(r);toast("Selecciona y copia el texto")})};
   }
   body.insertAdjacentHTML("beforeend",`<div class="frow" style="justify-content:space-between;margin-top:6px">
