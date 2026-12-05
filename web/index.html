@@ -202,7 +202,7 @@ ol.steps li::before{content:counter(s);flex:none;width:26px;height:26px;border-r
 @media (max-width:560px){.form{grid-template-columns:1fr}}
 .progress{display:flex;align-items:center;gap:10px;font-weight:800}
 .progress .bar{flex:1;height:10px}
-pre.sum{white-space:pre-wrap;background:var(--bg);border-radius:12px;padding:12px;font-size:.85rem;margin:0;font-family:ui-monospace,Menlo,monospace;overflow-x:auto}
+pre.sum{white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;background:var(--bg);border-radius:12px;padding:12px;font-size:.85rem;margin:0;font-family:ui-monospace,Menlo,monospace;overflow-x:auto}
 .two{display:grid;grid-template-columns:1.2fr 1fr;gap:16px;align-items:start}
 @media (max-width:820px){.two{grid-template-columns:1fr}}
 
@@ -891,14 +891,18 @@ ${cp.modo==="renta"?"Cómo se pide: en la declaración de la Renta (Renta Web)":
 
 Este texto es tu lista de comprobación: no sirve como solicitud. La solicitud se rellena y se firma en la sede oficial.`;
     const ready=done[0]&&done[1];
+    const sede=cp.botones.find(([,u])=>!u.startsWith("#"));
     body.innerHTML=`<h2>${cp.modo==="renta"?"Cómo se aplica":"Presenta tu solicitud"}</h2>
      <div class="alert ${ready?"ok":"bad"}">${icon(ready?"check":"x","ico","width:18px;height:18px")}<span>${ready?"Todo listo.":"Aún faltan pasos marcados sin ✓. Revisa lo pendiente."}</span></div>
      <div class="alert info"><span>${cp.texto}</span></div>
      <div class="frow">${cp.botones.map(([t,u],i)=>u.startsWith("#")?`<a class="btn alt" href="${u}" data-go="${u.slice(1)}">${esc(t)}</a>`:`<a class="btn ${i?"alt":"brand"}" ${i?"":'id="w-sede"'} data-oficial href="${esc(u)}" target="_blank" rel="noopener">${icon("ext","ico","width:18px;height:18px")}${esc(t)}</a>`).join("")}</div>
      <p class="muted" style="font-size:.85rem;margin-bottom:0">Tu lista de comprobación (para tenerla a mano mientras rellenas la solicitud; <b>no sirve como solicitud</b>):</p>
      <pre class="sum" id="w-sum">${esc(sum)}</pre>
-     <div class="frow"><button class="btn alt" id="w-copy">${icon("copy","ico","width:18px;height:18px")}Copiar lista</button></div>
+     <div class="frow">${sede?`<a class="btn brand" id="w-ir" data-oficial href="${esc(sede[1])}" target="_blank" rel="noopener">${icon("ext","ico","width:18px;height:18px")}Copiar la lista e ir a la sede</a>`:""}
+       ${a.url&&!cp.botones.some(([,u])=>u===a.url)?`<a class="btn alt" data-oficial href="${esc(a.url)}" target="_blank" rel="noopener">${icon("doc","ico","width:18px;height:18px")}Ver la convocatoria oficial</a>`:""}
+       <button class="btn alt" id="w-copy">${icon("copy","ico","width:18px;height:18px")}Copiar lista</button></div>
      <p class="muted" style="font-size:.85rem">Obrayuda no presenta la solicitud ni actúa en tu nombre. Te lo dejamos todo preparado y te llevamos a la sede del organismo; allí te identificas como te pida y la envías tú.</p>`;
+    if($("#w-ir"))$("#w-ir").addEventListener("click",()=>{try{navigator.clipboard?.writeText(sum).then(()=>toast("Lista copiada: pégala donde la necesites"),()=>{})}catch(e){}});
     $("#w-copy").onclick=()=>{navigator.clipboard?.writeText(sum).then(()=>toast("Lista copiada"),()=>{const r=document.createRange();r.selectNodeContents($("#w-sum"));getSelection().removeAllRanges();getSelection().addRange(r);toast("Selecciona y copia el texto")})};
   }
   body.insertAdjacentHTML("beforeend",`<div class="frow" style="justify-content:space-between;margin-top:6px">
