@@ -87,7 +87,8 @@
   "bdns-946341",
   "bdns-946362",
   "bdns-946370",
-  "bdns-946627"
+  "bdns-946627",
+  "bdns-946951"
  ],
  "ia": [
   {
@@ -2803,6 +2804,56 @@
     ]
    },
    "muni": "Murcia"
+  },
+  {
+   "id": "bdns-946951",
+   "estado": "descartada",
+   "title": "PARROQUIA NTRA SRA DE LA ASUNCIÓN DE EL HITO SUBVENCIÓN MEJORA ACCESIBILIDAD-RAMPA",
+   "org": "DIPUTACIÓN PROV. DE CUENCA · DIPUTACIÓN PROVINCIAL DE CUENCA",
+   "scope": "provincial",
+   "ccaa": "Castilla-La Mancha",
+   "tipo": [
+    "accesibilidad"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-01-01",
+   "cierra": "2026-12-31",
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 946951",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/946951",
+   "resumen": "PARROQUIA NTRA SRA DE LA ASUNCIÓN DE EL HITO SUBVENCIÓN MEJORA ACCESIBILIDAD-RAMPA",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 11381.84,
+    "bases_reguladoras": "https://www.dipucuenca.es/documents/12423/560665/ORDENANZA+REGULADORA+DE+SUBVENCIONES.pdf",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "bases_no_corresponden": true,
+    "ia": {
+     "fecha": "2026-12-05",
+     "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (descartada con la pregunta rápida)",
+     "recomendacion": "descartar",
+     "motivo": "Es una concesión directa a un beneficiario concreto (una parroquia) para una rampa de accesibilidad en una iglesia, no abierta al público ni destinada a una vivienda o edificio de viviendas."
+    },
+    "confirmar": []
+   },
+   "prov": "Cuenca"
   }
  ]
 }
