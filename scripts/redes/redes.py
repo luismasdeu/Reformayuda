@@ -373,6 +373,18 @@ def esperar_contenedor(token, contenedor, intentos=60, pausa=10):
 
 
 def publicar_reel_instagram(token, ig, video, texto, prueba=False):
+    # Instagram a veces falla al procesar un vídeo sin motivo («ProcessingFailedError»): se reintenta con otra subida
+    for intento in range(3):
+        try:
+            return _subir_reel_instagram(token, ig, video, texto, prueba and intento == 0)
+        except RuntimeError as ex:
+            if intento == 2 or not re.search(r"ProcessingFailed|processing failed|no pudo procesar|retriable|tarda demasiado", str(ex), re.I):
+                raise
+            print(f"Instagram falló al procesar el vídeo (intento {intento + 1}), vuelvo a subirlo en 1 minuto:", str(ex)[:150])
+            time.sleep(60)
+
+
+def _subir_reel_instagram(token, ig, video, texto, prueba=False):
     base = dict(media_type="REELS", upload_type="resumable", caption=texto, share_to_feed="true", thumb_offset="300")
     datos = None
     if prueba:

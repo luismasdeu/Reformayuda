@@ -71,6 +71,13 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python scripts/redes/noticias.py avisar "${{ steps.plan.outputs.carpeta }}"
+      - name: Short de YouTube por Telegram
+        if: always() && steps.plan.outputs.carpeta != ''
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scripts/redes/shorts.py telegram "${{ steps.plan.outputs.carpeta }}"
+
       - name: Guardar el registro
         if: always() && steps.plan.outputs.carpeta != ''
         run: |
