@@ -78,6 +78,15 @@
    "tipo": "consejo",
    "instagram": "18082631174412719",
    "facebook": "1378134662059664_122107470675563035"
+  },
+  {
+   "fecha": "2026-12-05",
+   "formato": "reel",
+   "nombre": "irpf-ee",
+   "tipo": "ayuda",
+   "ayuda": "irpf-ee",
+   "facebook": "1152755387484734",
+   "error": "Instagram: subida del vídeo: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   }
  ],
  "borradas_por_error": [
