@@ -1,6 +1,6 @@
 {
  "_leeme": "Ayudas detectadas automáticamente en los boletines. Revísalas: pon \"estado\": \"aprobada\" o \"descartada\". Mira README.md.",
- "ultima_busqueda": "2026-12-04T05:59",
+ "ultima_busqueda": "2026-12-05T05:21",
  "candidatas": [
   {
    "id": "bdns-938584",
@@ -672,6 +672,134 @@
    "prov": "Las Palmas",
    "muni": "Aldea De San Nicolás, La",
    "sede": "https://laaldeadesannicolas.sedelectronica.es/"
+  },
+  {
+   "id": "bdns-946695",
+   "estado": "espera",
+   "title": "Reforma de viviendas en el centro histórico de Manresa (Línea 3)",
+   "org": "MANRESA · AYUNTAMIENTO DE MANRESA",
+   "scope": "municipal",
+   "ccaa": "Cataluña",
+   "tipo": [
+    "eficiencia",
+    "accesibilidad",
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 17500,
+   "imp": "Entre el 45 % y el 55 % del coste para personas físicas, más 5 % si estás en el eje prioritario. Puede llegar al 85 % según ingresos y situación. Máximo por tipo de obra: 17.500 € en habitabilidad, 8.800 € en accesibilidad y 8.800 € en eficiencia.",
+   "abre": "2026-12-05",
+   "cierra": "2026-12-31",
+   "plazo": "El plazo empieza al día siguiente de publicarse el extracto en el BOPB. Según la BDNS termina el 31/12/2026. Se resuelve por orden de llegada y hasta agotar el presupuesto (163.598,76 €).",
+   "irpf": false,
+   "fuente": "BDNS nº 946695",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/946695",
+   "resumen": "El Ayuntamiento de Manresa paga una parte de las obras en viviendas del área de atención especial del centro histórico. Cubre mejorar la habitabilidad, la accesibilidad dentro de la vivienda y la eficiencia energética. Las obras no pueden haber empezado antes del 2 de marzo de 2026. Las ayudas se dan por orden de llegada hasta agotar el dinero.",
+   "req": [
+    "Ser propietario de una vivienda en un edificio del área de atención especial del centro histórico de Manresa.",
+    "Puedes ser persona física o jurídica y promover tú las obras.",
+    "No haber empezado las obras antes del 2 de marzo de 2026.",
+    "Estar al corriente con Hacienda, la Seguridad Social y el Ayuntamiento.",
+    "Tener la cédula de habitabilidad vigente al terminar las obras.",
+    "Para eficiencia energética con instalaciones en zonas comunes, tener permiso de la comunidad de propietarios.",
+    "Las obras deben estar hechas, pagadas y justificadas antes de que acabe el programa del Plan de Barrios."
+   ],
+   "docs": [
+    "Copia del NIF/NIE (y documento de representación, si no pides tú).",
+    "Documento que acredite que eres propietario.",
+    "Documentación técnica de la obra o proyecto, si hace falta para la licencia.",
+    "Fotos de cómo estaba la vivienda antes de la obra.",
+    "Presupuesto detallado, separado por tipo de obra.",
+    "Declaración responsable y certificado de la cuenta bancaria.",
+    "Si hay copropietarios, acuerdo de todos; y documentos sociales o de ingresos si pides más porcentaje."
+   ],
+   "pasos": [
+    "Pide cita gratuita en la Oficina Local del Plan de Barrios (calle Santa Llúcia, 21).",
+    "Pide presupuesto detallado por tipo de obra y reúne la documentación.",
+    "Presenta la solicitud en la sede electrónica de Manresa (www.manresa.cat) o en persona en la Oficina.",
+    "Corrige lo que te pidan si falta algún documento.",
+    "Espera la resolución, que se da por orden de presentación.",
+    "Haz las obras, págalas y justifícalas con facturas dentro del plazo."
+   ],
+   "_revisar": {
+    "presupuesto_total": 163598.76,
+    "bases_reguladoras": "www.manresa.cat",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "ia": {
+     "fecha": "2026-12-05",
+     "documento": "sin enlace a las bases",
+     "recomendacion": "publicar",
+     "motivo": "Subvenciona obras de mejora, accesibilidad y eficiencia energética en viviendas del centro histórico de Manresa."
+    },
+    "confirmar": [
+     "No he podido leer el texto de la convocatoria de 2026 (solo las bases del BOPB de 5/10/2026, aprobadas inicialmente): comprueba que no cambia importes máximos ni porcentajes.",
+     "Comprueba la fecha de publicación del extracto en el BOPB (fecha de apertura) y que el cierre sea el 31/12/2026.",
+     "Los máximos por tipo de obra pueden ser del coste o de la subvención: revisa cómo se suman si combinas varias obras.",
+     "Confirma la ficha concreta del trámite en la sede electrónica y si las bases ya son definitivas."
+    ],
+    "espera": {
+     "desde": "2026-12-05",
+     "intentos": 1,
+     "proxima": "2026-12-08"
+    }
+   },
+   "prov": "Barcelona",
+   "muni": "Manresa",
+   "sede": "https://www.manresa.cat/seuelectronica/menu/8428-tramits"
+  },
+  {
+   "id": "bdns-946951",
+   "estado": "descartada",
+   "title": "PARROQUIA NTRA SRA DE LA ASUNCIÓN DE EL HITO SUBVENCIÓN MEJORA ACCESIBILIDAD-RAMPA",
+   "org": "DIPUTACIÓN PROV. DE CUENCA · DIPUTACIÓN PROVINCIAL DE CUENCA",
+   "scope": "provincial",
+   "ccaa": "Castilla-La Mancha",
+   "tipo": [
+    "accesibilidad"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-01-01",
+   "cierra": "2026-12-31",
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 946951",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/946951",
+   "resumen": "PARROQUIA NTRA SRA DE LA ASUNCIÓN DE EL HITO SUBVENCIÓN MEJORA ACCESIBILIDAD-RAMPA",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 11381.84,
+    "bases_reguladoras": "https://www.dipucuenca.es/documents/12423/560665/ORDENANZA+REGULADORA+DE+SUBVENCIONES.pdf",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "bases_no_corresponden": true,
+    "ia": {
+     "fecha": "2026-12-05",
+     "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (descartada con la pregunta rápida)",
+     "recomendacion": "descartar",
+     "motivo": "Es una concesión directa a un beneficiario concreto (una parroquia) para una rampa de accesibilidad en una iglesia, no abierta al público ni destinada a una vivienda o edificio de viviendas."
+    },
+    "confirmar": []
+   },
+   "prov": "Cuenca"
   }
  ],
  "boe": []

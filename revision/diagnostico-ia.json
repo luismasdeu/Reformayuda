@@ -1,10 +1,23 @@
 {
- "fecha": "2026-12-04T05:59",
+ "fecha": "2026-12-05T05:21",
  "modelo": "claude-sonnet-5-5",
- "procesadas": [],
+ "procesadas": [
+  {
+   "id": "bdns-946695",
+   "documento": "sin enlace a las bases",
+   "coste_usd": 0.5052,
+   "recomendacion": "publicar"
+  },
+  {
+   "id": "bdns-946951",
+   "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (descartada con la pregunta rápida)",
+   "coste_usd": 0.0057,
+   "recomendacion": "descartar"
+  }
+ ],
  "errores": [],
- "coste_usd": 0.0,
+ "coste_usd": 0.511,
  "pendientes_por_tope": 0,
- "gasto_mes_usd": 3.426,
+ "gasto_mes_usd": 3.955,
  "limite_mes_usd": 20.0
 }
