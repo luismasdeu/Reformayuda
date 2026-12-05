@@ -61,6 +61,15 @@
    "instagram": "17921181657550993",
    "prueba": false,
    "facebook": "1903298867463687"
+  },
+  {
+   "fecha": "2026-12-05",
+   "formato": "reel",
+   "nombre": "irpf-ee",
+   "tipo": "ayuda",
+   "ayuda": "irpf-ee",
+   "facebook": "1208309038295773",
+   "error": "Instagram: subida del vídeo: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   }
  ],
  "borradas_por_error": [
