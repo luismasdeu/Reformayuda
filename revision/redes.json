@@ -70,6 +70,14 @@
    "ayuda": "irpf-ee",
    "facebook": "1208309038295773",
    "error": "Instagram: subida del vídeo: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  },
+  {
+   "fecha": "2026-12-05",
+   "formato": "carrusel",
+   "nombre": "03-deduccion-irpf",
+   "tipo": "consejo",
+   "instagram": "18082631174412719",
+   "facebook": "1378134662059664_122107470675563035"
   }
  ],
  "borradas_por_error": [
