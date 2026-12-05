@@ -162,9 +162,26 @@ def publicar(carpeta):
               f"automáticamente hasta que Google apruebe la revisión de la API. Puedes ponerlo público tú en YouTube Studio: {url}")
 
 
+def comprobar():
+    """Solo comprueba que los secretos de YouTube funcionan (no sube nada)."""
+    faltan = [k for k in ("YOUTUBE_CLIENT_ID", "YOUTUBE_CLIENT_SECRET", "YOUTUBE_REFRESH_TOKEN") if not os.environ.get(k, "").strip()]
+    if faltan:
+        sys.exit("Faltan los secretos: " + ", ".join(faltan))
+    acceso = token_youtube()
+    with urllib.request.urlopen(f"https://oauth2.googleapis.com/tokeninfo?access_token={urllib.parse.quote(acceso)}", timeout=30) as r:
+        info = json.loads(r.read())
+    permisos = info.get("scope", "")
+    print("Permisos:", permisos)
+    if "youtube.upload" not in permisos and "auth/youtube" not in permisos:
+        sys.exit("El token no tiene permiso para subir vídeos (youtube.upload)")
+    print("OK: los secretos de YouTube funcionan y pueden subir vídeos.")
+
+
 if __name__ == "__main__":
     if sys.argv[1:2] == ["telegram"] and len(sys.argv) > 2:
         telegram(sys.argv[2])
+    elif sys.argv[1:2] == ["comprobar"]:
+        comprobar()
     elif sys.argv[1:2] == ["publicar"] and len(sys.argv) > 2:
         publicar(sys.argv[2])
     else:
