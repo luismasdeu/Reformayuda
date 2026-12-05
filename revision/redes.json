@@ -87,6 +87,16 @@
    "ayuda": "irpf-ee",
    "facebook": "1152755387484734",
    "error": "Instagram: subida del vídeo: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  },
+  {
+   "fecha": "2026-12-05",
+   "formato": "reel",
+   "nombre": "irpf-ee",
+   "tipo": "ayuda",
+   "ayuda": "irpf-ee",
+   "facebook": "1074764368956888",
+   "error": "Instagram: subida del vídeo: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+   "youtube": "QiWBRnBcN90"
   }
  ],
  "borradas_por_error": [
