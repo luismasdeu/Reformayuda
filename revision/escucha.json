@@ -1,5 +1,20 @@
 {
- "items": [],
+ "items": [
+  {
+   "id": "yt:UgwCEGn_T9MTaHqi-iF4AaABAg",
+   "fuente": "YouTube",
+   "sitio": "Deducciones IRPF 2026: Placas Solares y Aerotermia | Hasta el 60 %",
+   "url": "https://www.youtube.com/watch?v=eM3Df19RUqc&lc=UgwCEGn_T9MTaHqi-iF4AaABAg",
+   "titulo": "",
+   "texto": "Hola jo tambien queria saber si una casa de publo entra en el 40 o 60%?",
+   "autor": "@JuananBaladaMarti",
+   "fecha": "2026-12-04T15:17:45Z",
+   "borrador": "Buena pregunta. Depende de la comunidad autónoma y de la convocatoria concreta, así que no te puedo decir el porcentaje exacto sin mirar las bases. En general, las deducciones de IRPF afectan a la vivienda habitual o a la vivienda de la que eres propietario, y el tramo más alto suele depender de cumplir ciertos requisitos de eficiencia y de ingresos, así que revisa las condiciones en la Agencia Tributaria. Yo hice Obrayuda (punto es), gratis y sin registro, donde tengo reunidas las ayudas por comunidad, por si te sirve.",
+   "motivo": "Persona particular que pregunta si una casa de pueblo entra en el porcentaje de deducción de placas solares o aerotermia; es una duda sobre ayudas para obras en vivienda en España y Obrayuda le sería útil.",
+   "estado": "pendiente",
+   "encontrado": "2026-12-05T09:54+00:00"
+  }
+ ],
  "vistos": [
   "reddit:1y75fof",
   "reddit:1y7u4yw",
@@ -29,6 +44,7 @@
   "reddit:1ychtlj",
   "reddit:1ychu3e",
   "reddit:1yciw8o",
+  "yt:UgwCEGn_T9MTaHqi-iF4AaABAg",
   "yt:UgwGJdHOvTxiHfDihzt4AaABAg",
   "yt:UgwQG0ZW4Zl_C1Keweh4AaABAg",
   "yt:Ugwb6d1dpciUjpeusIB4AaABAg",
@@ -52,10 +68,10 @@
   "yt:UgzCfl6SjmTX-ulLg2N4AaABAg",
   "yt:UgzPkgLc1Gthqn6BzOp4AaABAg"
  ],
- "ultima": "2026-12-04T11:38+00:00",
+ "ultima": "2026-12-05T09:54+00:00",
  "fuentes": {
-  "reddit": "289 encontrados · errores: r/reformas: HTTP Error 404: Not Found … r/Spanish_Expats: 'subreddit'",
+  "reddit": "290 encontrados · errores: r/reformas: HTTP Error 404: Not Found … r/Spanish_Expats: 'subreddit'",
   "rss": "6 feeds · 1 encontrados",
-  "youtube": "77 vídeos · 525 comentarios"
+  "youtube": "78 vídeos · 450 comentarios"
  }
 }
