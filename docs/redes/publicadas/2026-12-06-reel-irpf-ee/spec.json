@@ -1,0 +1,48 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "escenas": [
+  {
+   "tipo": "golpe",
+   "meme": "fiesta",
+   "texto": "Cuando descubres que te pagan **parte de la obra**",
+   "abajo": "Hasta 9.000 €",
+   "voz": "¿Vas a mejorar el aislamiento? Hasta 9.000 € que mucha gente deja sin pedir."
+  },
+  {
+   "tipo": "cifra",
+   "texto": "Deducción IRPF por obras de eficiencia energética (20 %, 40 % y 60 %)",
+   "cifra": "Hasta 9.000 €",
+   "voz": "Deducción IRPF por obras de eficiencia energética (20 %, 40 % y 60 %). Hasta 9.000 €."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "✅",
+   "texto": "Vivienda habitual o en alquiler (20 % y 40 %); edificio residencial (60 %)",
+   "voz": "Vivienda habitual o en alquiler (20 % y 40 %); edificio residencial (60 %)."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "✅",
+   "texto": "Certificado de eficiencia energética antes y después de la obra",
+   "voz": "Certificado de eficiencia energética antes y después de la obra."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "📅",
+   "texto": "Plazo hasta el 31 de diciembre",
+   "voz": "Plazo hasta el 31 de diciembre. Mejor no esperes al último día."
+  },
+  {
+   "tipo": "cta",
+   "texto": "Comenta **AYUDA** y te paso el enlace oficial",
+   "palabra": "AYUDA",
+   "voz": "Comenta ayuda, y te paso el enlace oficial."
+  }
+ ],
+ "texto": "🏠 Deducción IRPF por obras de eficiencia energética (20 %, 40 % y 60 %)\n\n📍 Toda España\n💶 Hasta 9.000 € de deducción\n📅 Plazo hasta el 31 de diciembre\n\nDeducción en la declaración de la renta por reducir la demanda de calefacción y refrigeración (20 %), el consumo de energía primaria no renovable (40 %) o por obras en el edificio (60 %). Calcúlala en la pestaña IRPF.\n\n💬 Comenta AYUDA y te paso el enlace oficial.\n🔎 Más ayudas de tu zona: obrayuda.es (enlace en el perfil)\n\nFuente: BOE · DA 50.ª LIRPF y RDL 7/2026. Obrayuda no es un organismo público.\n\n#ayudasvivienda #subvenciones #eficienciaenergetica #reformas",
+ "formato": "reel",
+ "tipo": "ayuda",
+ "nombre": "irpf-ee",
+ "ayuda": "irpf-ee",
+ "fecha": "2026-12-06"
+}
