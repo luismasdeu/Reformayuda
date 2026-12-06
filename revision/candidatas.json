@@ -1,6 +1,6 @@
 {
  "_leeme": "Ayudas detectadas automáticamente en los boletines. Revísalas: pon \"estado\": \"aprobada\" o \"descartada\". Mira README.md.",
- "ultima_busqueda": "2026-12-05T14:25",
+ "ultima_busqueda": "2026-12-06T05:30",
  "candidatas": [
   {
    "id": "bdns-938584",
@@ -496,25 +496,27 @@
    "imp": "No consta en las fuentes oficiales leídas (presupuesto total de la convocatoria: 25.000 €)",
    "abre": "2026-11-26",
    "cierra": null,
-   "plazo": "Según la BDNS, empieza el día siguiente a la publicación en el BOB y dura 15 días hábiles desde ese día. No se ha visto la publicación en el BOB ni su fecha.",
+   "plazo": "15 días hábiles desde el día siguiente a la publicación del extracto en el BOB. Aún no consta la fecha de esa publicación.",
    "irpf": false,
    "fuente": "BDNS nº 945088",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/945088",
-   "resumen": "El Ayuntamiento de Iurreta convoca subvenciones para rehabilitar fachadas y cubiertas y quitar barreras arquitectónicas en edificios de viviendas del municipio. El presupuesto total es de 25.000 €. Las bases no se han podido leer, así que faltan los importes y los requisitos exactos.",
+   "resumen": "El Ayuntamiento de Iurreta da subvenciones para reformar fachadas y cubiertas y para quitar barreras arquitectónicas en edificios de viviendas del municipio. El presupuesto total es de 25.000 €. Se concede por concurrencia competitiva. Aún no se han podido leer las bases con los importes por edificio ni los requisitos.",
    "req": [
-    "Obras en edificios de uso residencial colectivo en el municipio de Iurreta.",
-    "Obras de rehabilitación de fachadas, cubiertas o supresión de barreras arquitectónicas.",
-    "Solicitante: persona física sin actividad económica (según la BDNS)."
+    "Que el edificio sea de uso residencial colectivo.",
+    "Que el edificio esté en el municipio de Iurreta.",
+    "Que las obras sean de fachadas, cubiertas o supresión de barreras arquitectónicas.",
+    "Resto de requisitos: consulta las bases del Decreto 1045-26."
    ],
    "docs": [
-    "Solicitud según el Anexo II publicado en la BDNS.",
-    "El resto de documentos hay que comprobarlos en las bases."
+    "Solicitud en el modelo oficial (Anexo II).",
+    "Resto de documentos: consulta las bases del Decreto 1045-26."
    ],
    "pasos": [
-    "Consulta las bases en la web del Ayuntamiento de Iurreta.",
-    "Espera a que se publique el anuncio en el BOB y comprueba la fecha.",
-    "Presenta el Anexo II de solicitud en la sede electrónica del Ayuntamiento dentro del plazo.",
-    "Justifica la obra realizada cuando lo piden las bases."
+    "Consulta las bases del Decreto de Alcaldía 1045-26 y su corrección 1090-26.",
+    "Comprueba la fecha de publicación del extracto en el BOB.",
+    "Rellena el Anexo II de solicitud.",
+    "Presenta la solicitud en la sede electrónica del Ayuntamiento dentro del plazo.",
+    "Justifica la obra cuando te lo pidan."
    ],
    "_revisar": {
     "presupuesto_total": 25000,
@@ -522,22 +524,22 @@
     "abierta_segun_bdns": false,
     "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
-    "referencia_bases": "Decreto de Alcaldía 1045-26, de 9 de noviembre, y corrección de errores Decreto 1090-26, de 19 de noviembre. Texto en la web municipal: https://www.iurreta.eus/es-ES/Ayuntamiento/Subvenciones/Paginas/Urbanismo.aspx. Anuncio en el BOB (sin número ni fecha confirmados).",
+    "referencia_bases": "Decreto de Alcaldía 1045-26, de 9 de noviembre, y corrección de errores Decreto 1090-26, de 19 de noviembre; el texto está en la web municipal (iurreta.eus, Subvenciones, Urbanismo) y el extracto en el BOB.",
     "ia": {
-     "fecha": "2026-12-01",
-     "documento": "no se pudo descargar (<urlopen error timed out>) (extracto; bases en Decreto de Alcaldía 1045-26, de 9 de noviembre, y corrección de errores Decreto 1090-26, de 19 de noviembre. Texto en la web municipal: https://www.iurreta.eus/es-ES/Ayuntamiento/Subvenciones/Paginas/Urbanismo.aspx. Anuncio en el BOB (sin número ni fecha confirmados).)",
+     "fecha": "2026-12-06",
+     "documento": "no se pudo descargar (<urlopen error timed out>) (extracto; bases en Decreto de Alcaldía 1045-26, de 9 de noviembre, y corrección de errores Decreto 1090-26, de 19 de noviembre; el texto está en la web municipal (iurreta.eus, Subvenciones, Urbanismo) y el extracto en el BOB.)",
      "recomendacion": "publicar",
-     "motivo": "Subvenciona obras de fachadas, cubiertas y supresión de barreras arquitectónicas en edificios de viviendas (uso residencial colectivo) de Iurreta."
+     "motivo": "Subvenciona obras de rehabilitación de fachadas y cubiertas y de supresión de barreras arquitectónicas en edificios de viviendas (uso residencial colectivo) de Iurreta."
     },
     "confirmar": [
-     "No se han podido leer las bases (Decretos 1045-26 y 1090-26): faltan importe por vivienda o porcentaje, requisitos y documentación.",
-     "Comprueba la fecha de publicación en el BOB, de la que depende la apertura y el cierre del plazo.",
-     "Una noticia de prensa de 2021 menciona edificios de más de 30 años en convocatorias anteriores. No es oficial y no se ha usado; verifícalo en las bases."
+     "No se han podido leer las bases: faltan importe por edificio o porcentaje, requisitos y documentos.",
+     "Comprueba la fecha de publicación en el BOB, de la que depende el plazo de 15 días hábiles.",
+     "Comprueba quién puede pedirla: la BDNS indica personas físicas, pero el destino son comunidades de propietarios."
     ],
     "espera": {
      "desde": "2026-11-27",
-     "intentos": 2,
-     "proxima": "2026-12-06"
+     "intentos": 3,
+     "proxima": "2026-12-13"
     }
    },
    "prov": "Bizkaia",
@@ -561,27 +563,26 @@
    "imp": "No consta el importe por vivienda. Presupuesto total de la convocatoria: 6.000 €.",
    "abre": "2026-11-27",
    "cierra": null,
-   "plazo": "Según la BDNS, empieza al día siguiente de la publicación en el BOB y dura 15 días hábiles. No se ha visto la publicación en el BOB, así que no se conocen las fechas exactas.",
+   "plazo": "Según la ficha de la BDNS, el plazo empieza al día siguiente de la publicación en el BOB y dura 15 días hábiles. No he visto esa publicación ni su fecha.",
    "irpf": false,
    "fuente": "BDNS nº 945337",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/945337",
-   "resumen": "El Ayuntamiento de Iurreta convoca para 2026 subvenciones para instalar y reformar pozos sépticos en viviendas del municipio. Van dirigidas a personas físicas sin actividad económica. El presupuesto total es de 6.000 €. No se han podido consultar las bases, así que faltan importe por vivienda y requisitos.",
+   "resumen": "El Ayuntamiento de Iurreta da subvenciones a particulares para instalar o reformar pozos sépticos en viviendas del municipio. La convocatoria es de 2026 y el presupuesto total es de 6.000 €. No he podido leer las bases, así que faltan el importe por vivienda y los requisitos.",
    "req": [
-    "Ser persona física sin actividad económica.",
+    "Ser persona física que no desarrolla actividad económica.",
     "Tener una vivienda en el término municipal de Iurreta.",
     "Instalar o reformar un pozo séptico en esa vivienda.",
-    "Consulta las bases en la web del Ayuntamiento para ver el resto de requisitos."
+    "Consulta las bases para ver el resto de requisitos."
    ],
    "docs": [
-    "Solicitud (Anexo II) firmada.",
-    "Consulta en las bases la documentación que falta."
+    "Solicitud según el modelo del Anexo II del Ayuntamiento.",
+    "Consulta las bases para ver el resto de documentos."
    ],
    "pasos": [
-    "Espera a que se publique el extracto en el BOB.",
-    "Lee las bases en la web del Ayuntamiento de Iurreta.",
-    "Rellena el Anexo II de solicitud.",
-    "Preséntalo en la sede electrónica del Ayuntamiento dentro de los 15 días hábiles.",
-    "Justifica la obra cuando te lo pidan."
+    "Espera a que el BOB publique el extracto de la convocatoria.",
+    "Descarga las bases y el Anexo II de solicitud.",
+    "Presenta la solicitud en la sede electrónica del Ayuntamiento dentro de los 15 días hábiles.",
+    "Haz la obra y justifícala según indiquen las bases."
    ],
    "_revisar": {
     "presupuesto_total": 6000,
@@ -589,22 +590,22 @@
     "abierta_segun_bdns": false,
     "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
-    "referencia_bases": "Decretos 1044-26 y 1087-26 del Ayuntamiento de Iurreta; extracto pendiente de publicar en el BOB. Bases en https://www.iurreta.eus/es-ES/Ayuntamiento/Subvenciones/Paginas/Urbanismo.aspx",
+    "referencia_bases": "Bases reguladoras en la web del Ayuntamiento de Iurreta (apartado Subvenciones - Urbanismo); convocatoria en los Decretos 1044-26 y 1087-26 y en el BOB, cuyo número y fecha no he podido ver.",
     "ia": {
-     "fecha": "2026-12-01",
-     "documento": "no se pudo descargar (<urlopen error timed out>) (extracto; bases en Decretos 1044-26 y 1087-26 del Ayuntamiento de Iurreta; extracto pendiente de publicar en el BOB. Bases en https://www.iurreta.eus/es-ES/Ayuntamiento/Subvenciones/Paginas/Urbanismo.aspx)",
+     "fecha": "2026-12-06",
+     "documento": "no se pudo descargar (<urlopen error timed out>) (extracto; bases en Bases reguladoras en la web del Ayuntamiento de Iurreta (apartado Subvenciones - Urbanismo); convocatoria en los Decretos 1044-26 y 1087-26 y en el BOB, cuyo número y fecha no he podido ver.)",
      "recomendacion": "publicar",
-     "motivo": "Subvenciona obras de instalación y reforma de pozos sépticos en viviendas de Iurreta, abierta a particulares. Las bases no se han podido leer."
+     "motivo": "Subvenciona instalar y reformar pozos sépticos en viviendas de Iurreta, que son obras en la vivienda. No he podido leer las bases."
     },
     "confirmar": [
-     "No se han leído las bases: faltan importe por vivienda, porcentaje, requisitos y documentación.",
-     "Comprobar la fecha de publicación en el BOB y el plazo real de solicitud.",
-     "El decreto 1044-26 tiene corrección de errores (decreto 1087-26): revisar qué cambia."
+     "No he podido leer las bases ni el decreto: faltan el importe por vivienda, el porcentaje, los requisitos y los documentos.",
+     "Comprueba la fecha de publicación en el BOB, porque de ella depende la apertura del plazo.",
+     "Comprueba si el presupuesto de 6.000 € se reparte por orden de solicitud o por puntuación."
     ],
     "espera": {
      "desde": "2026-11-28",
-     "intentos": 2,
-     "proxima": "2026-12-06"
+     "intentos": 3,
+     "proxima": "2026-12-13"
     }
    },
    "prov": "Bizkaia",

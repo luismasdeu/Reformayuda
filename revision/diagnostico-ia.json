@@ -1,10 +1,23 @@
 {
- "fecha": "2026-12-05T14:25",
+ "fecha": "2026-12-06T05:30",
  "modelo": "claude-sonnet-5-5",
- "procesadas": [],
+ "procesadas": [
+  {
+   "id": "bdns-945088",
+   "documento": "no se pudo descargar (<urlopen error timed out>) (extracto; bases en Decreto de Alcaldía 1045-26, de 9 de noviembre, y corrección de errores Decreto 1090-26, de 19 de noviembre; el texto está en la web municipal (iurreta.eus, Subvenciones, Urbanismo) y el extracto en el BOB.)",
+   "coste_usd": 0.4377,
+   "recomendacion": "publicar"
+  },
+  {
+   "id": "bdns-945337",
+   "documento": "no se pudo descargar (<urlopen error timed out>) (extracto; bases en Bases reguladoras en la web del Ayuntamiento de Iurreta (apartado Subvenciones - Urbanismo); convocatoria en los Decretos 1044-26 y 1087-26 y en el BOB, cuyo número y fecha no he podido ver.)",
+   "coste_usd": 0.4297,
+   "recomendacion": "publicar"
+  }
+ ],
  "errores": [],
- "coste_usd": 0.0,
+ "coste_usd": 0.867,
  "pendientes_por_tope": 0,
- "gasto_mes_usd": 3.957,
+ "gasto_mes_usd": 4.824,
  "limite_mes_usd": 20.0
 }
