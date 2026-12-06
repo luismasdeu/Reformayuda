@@ -1,0 +1,43 @@
+{
+ "escenas": [
+  {
+   "tipo": "golpe",
+   "meme": "boletines",
+   "texto": "Yo buscando **ayudas** para mi obra",
+   "abajo": "en 70 boletines distintos",
+   "voz": "Así es buscar ayudas para tu obra: el Estado, tu comunidad, tu provincia y tu ayuntamiento publican cada uno en su boletín."
+  },
+  {
+   "tipo": "punto",
+   "texto": "Cada una con **su plazo**, sus requisitos y su web",
+   "voz": "Cada una con su plazo, sus requisitos y su página web."
+  },
+  {
+   "tipo": "golpe",
+   "meme": "congelado",
+   "texto": "Cuando por fin la encuentras…",
+   "abajo": "cerró hace una semana",
+   "voz": "Y cuando por fin la encuentras… cerró hace una semana."
+  },
+  {
+   "tipo": "punto",
+   "texto": "Obrayuda revisa **todos los boletines** cada mañana",
+   "voz": "Por eso hicimos Obrayuda: revisamos todos los boletines cada mañana y te enseñamos solo las de tu zona. Gratis.",
+   "visual": "telegram"
+  },
+  {
+   "tipo": "cta",
+   "texto": "Comenta **AYUDA** y te digo las de tu provincia",
+   "voz": "Comenta ayuda, y te digo las de tu provincia.",
+   "palabra": "AYUDA",
+   "visual": "movil-comenta"
+  }
+ ],
+ "texto": "Buscar ayudas para tu obra no debería ser un trabajo a tiempo completo 😅\n\nEl Estado, tu comunidad, tu diputación y tu ayuntamiento publican cada uno en su boletín, con su plazo y sus requisitos. Cuando te enteras, muchas ya han cerrado.\n\nObrayuda los revisa todos cada mañana y te enseña solo las de tu zona. Gratis y sin registro.\n\n💬 Comenta AYUDA y tu provincia y te digo cuáles hay.\n🔎 obrayuda.es (enlace en el perfil)\n\n#ayudasvivienda #subvenciones #reformas #reformacasa #obrayuda",
+ "voz": "es-ES-XimenaNeural",
+ "formato": "reel",
+ "tipo": "guion",
+ "nombre": "00a-buscar-ayudas-70-boletines",
+ "ayuda": null,
+ "fecha": "2026-12-06"
+}
