@@ -1,8 +1,4 @@
 {
- "2026-11-29": {
-  "buscar": "06:29",
-  "reel": "ya publicado"
- },
  "2026-11-30": {
   "buscar": "06:18",
   "generar": "07:33",
@@ -54,5 +50,6 @@
   "reel-prueba": "ya publicado",
   "noticia": "16:56",
   "reel": "19:44"
- }
+ },
+ "2026-12-07": {}
 }
