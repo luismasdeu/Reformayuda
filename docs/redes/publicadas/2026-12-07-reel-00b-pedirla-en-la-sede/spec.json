@@ -1,0 +1,42 @@
+{
+ "escenas": [
+  {
+   "tipo": "golpe",
+   "meme": "pantalla",
+   "texto": "Pedir una ayuda en la **web oficial**",
+   "abajo": "Error en el paso 7 de 8",
+   "voz": "Pedir una subvención en la web oficial es toda una aventura."
+  },
+  {
+   "tipo": "punto",
+   "texto": "Cl@ve, certificado digital y **formularios eternos**",
+   "voz": "Te piden Cl@ve o certificado digital, formularios eternos y documentos que no sabías ni que existían."
+  },
+  {
+   "tipo": "golpe",
+   "meme": "papeleo",
+   "texto": "Los papeles que te piden",
+   "abajo": "para una ayuda de 1.500 €",
+   "voz": "Y una lista de papeles que no se acaba nunca."
+  },
+  {
+   "tipo": "punto",
+   "texto": "En Obrayuda tienes **requisitos y papeles** de cada ayuda",
+   "voz": "En Obrayuda tienes, para cada ayuda, qué requisitos piden, qué papeles necesitas y el enlace directo a la sede. Lo preparas con calma y llegas con todo listo.",
+   "visual": "lista"
+  },
+  {
+   "tipo": "cta",
+   "comentario": true,
+   "texto": "¿Has intentado pedir alguna ayuda en una web oficial? **Cuéntame qué tal**",
+   "voz": "¿Has intentado pedir alguna ayuda en una web oficial? Cuéntame qué tal te fue."
+  }
+ ],
+ "texto": "Pedir una subvención en la web oficial: Cl@ve, certificado digital, formularios de mil pasos… y error en el último 🙃\n\nEn Obrayuda tienes, para cada ayuda, los requisitos, la lista de papeles y el enlace directo a la sede oficial. Lo preparas con calma y llegas con todo listo.\n\nObrayuda no presenta nada por ti: te lo deja preparado para que lo hagas tú.\n\n💬 ¿Has intentado pedir alguna ayuda en una web oficial? Cuéntame qué tal te fue.\n🔎 obrayuda.es (enlace en el perfil)\n\n#ayudasvivienda #subvenciones #reformas #reformacasa #obrayuda",
+ "voz": "es-ES-XimenaNeural",
+ "formato": "reel",
+ "tipo": "guion",
+ "nombre": "00b-pedirla-en-la-sede",
+ "ayuda": null,
+ "fecha": "2026-12-07"
+}
