@@ -1,0 +1,46 @@
+{
+ "slides": [
+  {
+   "tipo": "portada",
+   "ceja": "Ayuda abierta · Toda España",
+   "titulo": "Deducción IRPF por obras de eficiencia energética (20 %, 40 % y 60 %)",
+   "sub": "Plazo hasta el 31 de diciembre",
+   "cifra": "Hasta 9.000 €"
+  },
+  {
+   "tipo": "lista",
+   "ceja": "Quién puede pedirla",
+   "titulo": "Requisitos",
+   "marcas": "check",
+   "puntos": [
+    "Vivienda habitual o en alquiler (20 % y 40 %); edificio residencial (60 %)",
+    "Certificado de eficiencia energética antes y después de la obra",
+    "Pago con tarjeta, transferencia o cheque nominativo, nunca en efectivo",
+    "Facturas a nombre del contribuyente"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "ceja": "Cómo pedirla",
+   "titulo": "Paso a paso",
+   "puntos": [
+    "Pide el certificado energético antes de empezar",
+    "Haz la obra y guarda facturas y justificantes",
+    "Registra el certificado final en tu comunidad",
+    "Aplica la deducción en Renta Web el año en que se expide el certificado final"
+   ],
+   "nota": "Fuente: BOE · DA 50.ª LIRPF y RDL 7/2026. Obrayuda no es un organismo público."
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Comenta **AYUDA**\ny te paso el enlace oficial",
+   "sub": "Compártelo con quien vaya a hacer obra."
+  }
+ ],
+ "texto": "🏠 Deducción IRPF por obras de eficiencia energética (20 %, 40 % y 60 %)\n\n📍 Toda España\n💶 Hasta 9.000 € de deducción\n📅 Plazo hasta el 31 de diciembre\n\nDeducción en la declaración de la renta por reducir la demanda de calefacción y refrigeración (20 %), el consumo de energía primaria no renovable (40 %) o por obras en el edificio (60 %). Calcúlala en la pestaña IRPF.\n\n💬 Comenta AYUDA y te paso el enlace oficial.\n🔎 Más ayudas de tu zona: obrayuda.es (enlace en el perfil)\n\nFuente: BOE · DA 50.ª LIRPF y RDL 7/2026. Obrayuda no es un organismo público.\n\n#ayudasvivienda #subvenciones #eficienciaenergetica #reformas",
+ "formato": "carrusel",
+ "tipo": "ayuda",
+ "nombre": "irpf-ee",
+ "ayuda": "irpf-ee",
+ "fecha": "2026-12-07"
+}
