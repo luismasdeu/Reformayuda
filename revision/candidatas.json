@@ -1,6 +1,6 @@
 {
  "_leeme": "Ayudas detectadas automáticamente en los boletines. Revísalas: pon \"estado\": \"aprobada\" o \"descartada\". Mira README.md.",
- "ultima_busqueda": "2026-12-06T14:27",
+ "ultima_busqueda": "2026-12-07T05:27",
  "candidatas": [
   {
    "id": "bdns-938584",
@@ -629,21 +629,27 @@
    "imp": "Consulta la convocatoria",
    "abre": "2026-12-03",
    "cierra": null,
-   "plazo": "15 días hábiles desde el día siguiente a la publicación en el Boletín Oficial de la Provincia (BOP de Las Palmas). No he visto esa publicación, así que no se sabe la fecha exacta de apertura.",
+   "plazo": "15 días hábiles a contar desde el día siguiente a la publicación del extracto en el BOP de Las Palmas. No se ha visto esa publicación ni su fecha.",
    "irpf": false,
    "fuente": "BDNS nº 946826",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/946826",
-   "resumen": "El Ayuntamiento de La Aldea de San Nicolás ofrece ayudas para rehabilitar viviendas de propiedad privada. Forman parte del programa para combatir la despoblación en el medio rural del Plan de Vivienda de Canarias (anualidad 2024). El presupuesto total es de 163.175,81 €. No he podido leer las bases, así que faltan importe por vivienda y requisitos.",
+   "resumen": "El Ayuntamiento de La Aldea de San Nicolás da ayudas para rehabilitar viviendas de titularidad privada. Entran en el programa para combatir la despoblación en el medio rural del Plan de Vivienda de Canarias (anualidad 2024). El presupuesto total es de 163.175,81 €. Las bases completas no se han podido leer, así que faltan importes y requisitos.",
    "req": [
-    "Consulta los requisitos en la convocatoria oficial"
+    "Ser persona física sin actividad económica.",
+    "La vivienda debe estar en La Aldea de San Nicolás y ser de titularidad privada.",
+    "Los demás requisitos están en las bases, que no se han podido leer."
    ],
    "docs": [
-    "Consulta la documentación en la convocatoria oficial"
+    "Solicitud (Anexo I).",
+    "Otros anexos (II a VIII) que piden las bases.",
+    "La lista completa de documentos está en las bases, que no se han podido leer."
    ],
    "pasos": [
-    "Lee la convocatoria oficial",
-    "Prepara la documentación",
-    "Presenta la solicitud en la sede del organismo"
+    "Consulta las bases en la sede electrónica del Ayuntamiento.",
+    "Comprueba la fecha de publicación del extracto en el BOP de Las Palmas.",
+    "Rellena la solicitud (Anexo I) y los anexos que pidan las bases.",
+    "Preséntala por la sede electrónica dentro del plazo.",
+    "Justifica la obra cuando las bases lo indiquen."
    ],
    "_revisar": {
     "presupuesto_total": 163175.81,
@@ -652,22 +658,22 @@
     "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "bases_no_corresponden": true,
-    "referencia_bases": "Bases y convocatoria en la sede electrónica del Ayuntamiento (https://laaldeadesannicolas.sedelectronica.es/info.0) y en la BDNS (convocatoria 946826). Falta localizar el anuncio en el BOP de Las Palmas.",
+    "referencia_bases": "Bases y convocatoria en la sede electrónica de La Aldea de San Nicolás (laaldeadesannicolas.sedelectronica.es). Falta el número y la fecha del BOP de Las Palmas.",
     "ia": {
-     "fecha": "2026-12-04",
-     "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (extracto; bases en Bases y convocatoria en la sede electrónica del Ayuntamiento (https://laaldeadesannicolas.sedelectronica.es/info.0) y en la BDNS (convocatoria 946826). Falta localizar el anuncio en el BOP de Las Palmas.)",
+     "fecha": "2026-12-07",
+     "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (extracto; bases en Bases y convocatoria en la sede electrónica de La Aldea de San Nicolás (laaldeadesannicolas.sedelectronica.es). Falta el número y la fecha del BOP de Las Palmas.)",
      "recomendacion": "publicar",
-     "motivo": "Son ayudas del Ayuntamiento para rehabilitar viviendas privadas dentro del programa contra la despoblación rural del Plan de Vivienda de Canarias."
+     "motivo": "Son ayudas del Ayuntamiento para rehabilitar viviendas privadas en La Aldea de San Nicolás, dentro del programa contra la despoblación rural."
     },
     "confirmar": [
-     "No se han podido leer las bases: faltan importe por vivienda, porcentaje, requisitos y documentación.",
-     "Falta localizar el anuncio en el BOP de Las Palmas y su fecha, que marca el inicio del plazo de 15 días hábiles.",
-     "Comprueba si hay requisitos de edad, de empadronamiento o de ingresos, y qué obras se pagan."
+     "No se han podido leer las bases: faltan importe por vivienda, porcentaje, requisitos y documentos.",
+     "Falta el número y la fecha del BOP de Las Palmas, así que no se sabe cuándo abre el plazo.",
+     "Solo se han encontrado noticias municipales sobre una convocatoria distinta de 2025, y no se han usado."
     ],
     "espera": {
      "desde": "2026-12-04",
-     "intentos": 1,
-     "proxima": "2026-12-07"
+     "intentos": 2,
+     "proxima": "2026-12-12"
     }
    },
    "prov": "Las Palmas",

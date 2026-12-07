@@ -1135,46 +1135,50 @@
     "vivienda"
    ],
    "importe": 0,
-   "imp": "Importe pendiente de publicar en las bases",
+   "imp": "No consta el importe por vivienda en el texto leído. El crédito total de la convocatoria es de 155.000 €.",
    "abre": "2026-11-27",
    "cierra": "2026-12-31",
-   "plazo": "Según la ficha de la BDNS, del 27/11/2026 al 31/12/2026. No he leído la convocatoria específica que lo confirme.",
+   "plazo": "Del 27/11/2026 al 31/12/2026, según la ficha de la BDNS. Falta comprobarlo en el texto de la convocatoria.",
    "irpf": false,
    "fuente": "BDNS nº 946358",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/946358",
    "resumen": "El Ayuntamiento de Granadilla de Abona da ayudas para reformar la vivienda habitual de personas en situación de vulnerabilidad social. Se pagan obras de habitabilidad, seguridad, salubridad y accesibilidad. Se conceden por concurrencia competitiva. El presupuesto total de la convocatoria es de 155.000 €. No he podido leer la convocatoria específica, solo las bases generales de 2024.",
    "req": [
-    "Ser propietario/a, copropietario/a o usufructuario/a de la vivienda.",
+    "Ser dueño, copropietario o usufructuario de la vivienda donde se harán las obras.",
     "Que sea tu vivienda única y habitual, y que nadie de tu unidad familiar tenga otra vivienda.",
-    "Estar empadronado/a en Granadilla de Abona y vivir en esa vivienda al menos 3 años seguidos antes de la solicitud.",
-    "No superar el límite de ingresos de tu unidad familiar (según el IPREM, fijado en la convocatoria).",
-    "Estar al corriente con la Hacienda municipal y sin expediente urbanístico disciplinario abierto.",
-    "No haber dejado sin justificar ayudas anteriores."
+    "Estar empadronado en Granadilla de Abona y vivir en esa vivienda de forma seguida al menos 3 años antes de la solicitud.",
+    "Que los ingresos de tu unidad familiar no superen el límite fijado en la convocatoria, según el IPREM y el número de miembros.",
+    "Estar al corriente de tus obligaciones con la Hacienda municipal y haber justificado ayudas anteriores.",
+    "No tener un expediente urbanístico disciplinario abierto.",
+    "Las obras no pueden ser solo de adorno ni contrarias al PGOU."
    ],
    "docs": [
-    "DNI/NIE de quien solicita o de su representante.",
-    "Certificado de empadronamiento de la unidad familiar en la vivienda.",
-    "Título de propiedad, copropiedad o usufructo de la vivienda.",
-    "Certificación catastral de los miembros de la unidad familiar (o autorización al Ayuntamiento).",
-    "Autorización de pago por endoso a la empresa que hará las obras."
+    "DNI o NIE de la persona solicitante, y documento de representación si procede.",
+    "Certificado de empadronamiento de la unidad familiar en el municipio y en la vivienda.",
+    "Título que acredite que eres propietario, copropietario o usufructuario.",
+    "Certificación catastral de todos los miembros de la unidad familiar, o autorización para que el Ayuntamiento la consulte.",
+    "Autorización de pago por endoso a la empresa que ejecute las obras.",
+    "Modelo oficial de solicitud del Ayuntamiento."
    ],
    "pasos": [
-    "Recoge el modelo oficial de solicitud en el Servicio de Atención a la Ciudadanía o en la sede electrónica.",
-    "Reúne la documentación exigida.",
-    "Presenta la solicitud en el Registro General del Ayuntamiento o en otro registro de la Ley 39/2015.",
-    "Revisa el listado de excluidos en el tablón de anuncios: tienes 10 días naturales para reclamar.",
-    "La Oficina Técnica visitará tu vivienda y emitirá un informe sobre la obra.",
-    "Haz la obra y justifica el gasto: la ayuda se paga solo después de justificarla."
+    "Consulta el texto de la convocatoria específica y comprueba que cumples los requisitos.",
+    "Reúne la documentación que se pide.",
+    "Rellena el modelo oficial de solicitud, que está en las oficinas de Atención a la Ciudadanía y en la sede electrónica.",
+    "Preséntala en el Registro General del Ayuntamiento, en un registro auxiliar o por cualquier medio de la Ley 39/2015, entre el 27/11/2026 y el 31/12/2026.",
+    "Revisa el listado de admitidos y excluidos en el tablón del Ayuntamiento. Tienes 10 días naturales para reclamar.",
+    "La Oficina Técnica visitará tu vivienda y emitirá un informe sobre las obras.",
+    "Cuando termines la obra, justifícala dentro del plazo de la convocatoria. El pago se hace después de justificarla."
    ],
    "prov": "Santa Cruz de Tenerife",
    "muni": "Granadilla De Abona",
    "sede": "https://sede.granadilladeabona.es",
    "pendiente_bases": {
-    "intentos": 1,
-    "proxima": "2026-12-07"
+    "intentos": 2,
+    "proxima": "2026-12-14"
    },
    "revisada": "2026-12-03",
-   "auto": "2026-12-03"
+   "auto": "2026-12-03",
+   "ia": "2026-12-07"
   },
   {
    "id": "bdns-946085",

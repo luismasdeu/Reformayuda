@@ -1,10 +1,23 @@
 {
- "fecha": "2026-12-06T14:27",
+ "fecha": "2026-12-07T05:27",
  "modelo": "claude-sonnet-5-5",
- "procesadas": [],
+ "procesadas": [
+  {
+   "id": "bdns-946358",
+   "documento": "12 de 341 páginas (extracto; bases en BOP Santa Cruz de Tenerife nº 72, de 14 de junio de 2024 (bases generales, págs. 16874-16884))",
+   "coste_usd": 0.1359,
+   "recomendacion": "corregida"
+  },
+  {
+   "id": "bdns-946826",
+   "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (extracto; bases en Bases y convocatoria en la sede electrónica de La Aldea de San Nicolás (laaldeadesannicolas.sedelectronica.es). Falta el número y la fecha del BOP de Las Palmas.)",
+   "coste_usd": 0.3637,
+   "recomendacion": "publicar"
+  }
+ ],
  "errores": [],
- "coste_usd": 0.0,
+ "coste_usd": 0.5,
  "pendientes_por_tope": 0,
- "gasto_mes_usd": 4.825,
+ "gasto_mes_usd": 5.327,
  "limite_mes_usd": 20.0
 }
