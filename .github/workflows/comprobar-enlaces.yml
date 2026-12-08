@@ -1,0 +1,20 @@
+# Comprueba a mano una lista de enlaces (estado, adónde redirige y título de la página). No publica nada.
+name: Comprobar enlaces
+on:
+  workflow_dispatch:
+    inputs:
+      lista:
+        description: "Archivo con líneas «nombre|url»"
+        default: scripts/datos/sedes-ibi-candidatas.txt
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          while IFS='|' read -r n u; do
+            [ -z "$u" ] && continue
+            r=$(curl -sL -m 20 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124" -o /tmp/p.html -w "%{http_code} %{url_effective}" "$u")
+            t=$(grep -io '<title[^>]*>[^<]*' /tmp/p.html | head -1 | sed 's/<title[^>]*>//' | tr -s ' \n\r\t' ' ' | cut -c1-90)
+            echo "RES|$n|$u|$r|$t"
+          done < "${{ inputs.lista }}"

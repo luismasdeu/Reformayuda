@@ -1,0 +1,64 @@
+Málaga|https://www.prpmalaga.es
+Sevilla|https://www.opaef.es
+Cádiz|https://www.sprygt.es
+Cádiz|https://sprygt.dipucadiz.es
+Córdoba|https://www.haciendalocal.es
+Córdoba|https://www.ichl.es
+Granada|https://www.dipgra.es/servicio-provincial-tributario
+Granada|https://sede.dipgra.es
+Huelva|https://www.sgtributaria.es
+Huelva|https://www.diphuelva.es
+Jaén|https://www.sgtrj.es
+Jaén|https://www.dipujaen.es
+Almería|https://www.dipalme.org
+Almería|https://recaudacion.dipalme.org
+Alicante|https://www.suma.es
+Valencia|https://www.dival.es/es/gestion-tributaria
+Valencia|https://gestiontributaria.dival.es
+Castellón|https://www.dipcas.es
+Barcelona|https://orgt.diba.cat
+Tarragona|https://www.base.cat
+Girona|https://www.xaloc.cat
+Lleida|https://www.oagrt.diputaciolleida.cat
+Lleida|https://oagrt.diputaciolleida.cat
+Murcia|https://agenciatributaria.carm.es
+Badajoz|https://www.oar.dip-badajoz.es
+Badajoz|https://oar.dip-badajoz.es
+Cáceres|https://www.oargt.dip-caceres.es
+Cáceres|https://oargt.dip-caceres.es
+Toledo|https://www.oapgt.es
+Ciudad Real|https://www.dipucr.es
+Ciudad Real|https://sede.dipucr.es
+Albacete|https://www.dipualba.es
+Cuenca|https://www.dipucuenca.es
+Guadalajara|https://www.dguadalajara.es
+Salamanca|https://www.regtsa.es
+Valladolid|https://www.diputaciondevalladolid.es
+Zamora|https://www.diputaciondezamora.es
+Ávila|https://www.diputacionavila.es
+Segovia|https://www.dipsegovia.es
+León|https://www.dipuleon.es
+Burgos|https://www.diputaciondeburgos.es
+Palencia|https://www.diputaciondepalencia.es
+Soria|https://www.dipsoria.es
+Illes Balears|https://www.atib.es
+Las Palmas|https://www.valoragt.com
+Santa Cruz de Tenerife|https://www.tributostenerife.es
+A Coruña|https://www.dacoruna.gal
+Lugo|https://www.deputacionlugo.gal
+Ourense|https://www.depourense.es
+Pontevedra|https://www.depo.gal
+Pontevedra|https://oral.depo.gal
+Huesca|https://www.dphuesca.es
+Teruel|https://www.dpteruel.es
+Zaragoza|https://www.dpz.es
+Asturias|https://www.tributasenasturias.es
+Cantabria|https://www.agenciacantabradeadministraciontributaria.es
+La Rioja|https://www.larioja.org
+Navarra|https://hacienda.navarra.es
+Madrid|https://sede.madrid.es
+Barcelona-ciudad|https://seuelectronica.ajuntament.barcelona.cat
+Valencia-ciudad|https://sede.valencia.es
+Sevilla-ciudad|https://sede.sevilla.org
+Málaga-ciudad|https://gestrisam.malaga.eu
+Zaragoza-ciudad|https://www.zaragoza.es/sede
