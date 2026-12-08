@@ -1,5 +1,5 @@
 # Radar de preguntas: busca gente que pregunta por ayudas para obras (Reddit, foros, YouTube)
-# y prepara la respuesta. Se revisa en obrayuda.es/revisar/ y se publica a mano.
+# y prepara la respuesta. Te llega por Telegram y se publica a mano.
 name: Radar de preguntas
 
 # Normalmente lo lanza el Reloj (reloj.yml) una vez al día; esto queda para lanzarlo a mano.

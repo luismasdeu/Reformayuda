@@ -11,7 +11,7 @@ Lo lanza .github/workflows/escucha.yml una vez al día (desde el Reloj).
    temas que no son obras en vivienda…).
 3. A cada pregunta que encaja le prepara una respuesta: primero resuelve la duda y al final menciona
    Obrayuda diciendo que es un proyecto propio.
-4. Lo deja en revision/escucha.json y te avisa al móvil. Lo revisas en obrayuda.es/revisar/: abres
+4. Lo deja en revision/escucha.json y te lo manda por Telegram: abres
    el enlace, copias la respuesta, la retocas y la publicas TÚ. Nada se publica solo.
 
 Necesita ANTHROPIC_API_KEY. Opcional: REDDIT_CLIENT_ID y REDDIT_CLIENT_SECRET, YOUTUBE_API_KEY, FIREBASE_SERVICE_ACCOUNT (aviso al móvil).
@@ -425,7 +425,7 @@ def main():
     print(f"{len(nuevos)} preguntas nuevas para contestar")
     for x in nuevos:
         print(f"  · {x['fuente']} {x['sitio']}: {x['titulo'] or x['texto'][:80]}")
-    avisar(len(nuevos))
+    # El aviso va solo por Telegram (con la respuesta lista para copiar); ya no por obrayuda.es/revisar
     if os.environ.get("RADAR_PRUEBA") and not nuevos:  # prueba: reenvía las pendientes para ver cómo llegan
         nuevos = [x for x in datos["items"] if x.get("estado") == "pendiente"][:2]
         if not nuevos:
