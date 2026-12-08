@@ -1,6 +1,6 @@
 {
  "_leeme": "Ayudas detectadas automáticamente en los boletines. Revísalas: pon \"estado\": \"aprobada\" o \"descartada\". Mira README.md.",
- "ultima_busqueda": "2026-12-07T17:03",
+ "ultima_busqueda": "2026-12-08T05:20",
  "candidatas": [
   {
    "id": "bdns-938584",
@@ -294,28 +294,33 @@
     "vivienda"
    ],
    "importe": 0,
-   "imp": "No consta la cuantía por vivienda; el presupuesto total de la convocatoria es de 12.000 €",
+   "imp": "No consta el importe de 2026. En la convocatoria de 2025 fueron 700 € por persona (dato de la web municipal, sin confirmar en las bases de 2026).",
    "abre": "2026-11-19",
    "cierra": null,
-   "plazo": "Empieza el día siguiente a la publicación del extracto en el BOP de Granada y dura 10 días hábiles. Ese extracto aún no consta publicado.",
+   "plazo": "Empieza el día siguiente a publicar el extracto en el BOP de Granada y dura 10 días hábiles. No he visto esa publicación, así que no se sabe la fecha exacta.",
    "irpf": false,
    "fuente": "BDNS nº 943447",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/943447",
-   "resumen": "El Ayuntamiento de Peligros (Granada) convoca ayudas para cambiar la bañera por un plato de ducha en viviendas del municipio. Van dirigidas a personas mayores y a personas con discapacidad. El presupuesto total es de 12.000 €. No he podido leer las bases oficiales, así que faltan los detalles.",
+   "resumen": "El Ayuntamiento de Peligros da una subvención para cambiar la bañera por un plato de ducha en tu vivienda. Es para personas mayores y personas con discapacidad. El presupuesto total de la convocatoria 2026 es de 12.000 €. El plazo empieza el día siguiente a publicar el extracto en el BOP de Granada y dura 10 días hábiles. No he podido leer las bases de 2026, así que faltan datos por confirmar.",
    "req": [
-    "Ser persona mayor o persona con discapacidad.",
+    "Ser persona mayor o con discapacidad (edad y grado exactos por confirmar en las bases).",
     "Vivir en una vivienda situada en Peligros.",
-    "Consulta en las bases el resto de requisitos (edad, grado de discapacidad, ingresos)."
+    "Que la vivienda sea tu residencia habitual (según la convocatoria de 2025, con empadronamiento previo de al menos dos años).",
+    "Ser propietario, usufructuario o arrendatario de la vivienda (según la convocatoria de 2025)."
    ],
    "docs": [
-    "Solicitud en la sede electrónica del Ayuntamiento de Peligros.",
-    "Documentación que piden las bases (por confirmar)."
+    "Solicitud en el modelo de la sede electrónica del Ayuntamiento.",
+    "Documento de identidad (DNI o NIE).",
+    "Certificado de empadronamiento.",
+    "Justificante de edad o de discapacidad.",
+    "Presupuesto o factura de la obra."
    ],
    "pasos": [
-    "Espera a que se publique el extracto en el BOP de Granada.",
-    "Lee las bases en la sede electrónica del Ayuntamiento de Peligros.",
-    "Presenta la solicitud por la sede electrónica dentro de los 10 días hábiles.",
-    "Justifica la obra cuando las bases lo pidan."
+    "Espera a que el extracto se publique en el BOP de Granada.",
+    "Lee las bases completas en la sede electrónica del Ayuntamiento de Peligros.",
+    "Reúne la documentación que piden las bases.",
+    "Presenta la solicitud en la sede electrónica o en el Registro del Ayuntamiento dentro de los 10 días hábiles.",
+    "Haz la obra y justifícala con las facturas y pagos, como pidan las bases."
    ],
    "_revisar": {
     "presupuesto_total": 12000,
@@ -324,22 +329,23 @@
     "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "bases_no_corresponden": true,
-    "referencia_bases": "Bases en la sede electrónica del Ayuntamiento de Peligros (https://peligros.sedelectronica.es/info.0); extracto pendiente de publicar en el BOP de Granada.",
+    "referencia_bases": "Bases y extracto en la sede electrónica del Ayuntamiento de Peligros y en el BOP de Granada (número y fecha por confirmar).",
     "ia": {
-     "fecha": "2026-12-01",
-     "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (extracto; bases en Bases en la sede electrónica del Ayuntamiento de Peligros (https://peligros.sedelectronica.es/info.0); extracto pendiente de publicar en el BOP de Granada.)",
+     "fecha": "2026-12-08",
+     "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (extracto; bases en Bases y extracto en la sede electrónica del Ayuntamiento de Peligros y en el BOP de Granada (número y fecha por confirmar).)",
      "recomendacion": "publicar",
-     "motivo": "Paga la sustitución de la bañera por un plato de ducha (obra de accesibilidad) en viviendas de Peligros para personas mayores o con discapacidad."
+     "motivo": "Paga el cambio de bañera por plato de ducha, una obra de accesibilidad en la vivienda habitual de personas mayores o con discapacidad."
     },
     "confirmar": [
-     "No se han podido leer las bases: faltan importe por vivienda, porcentaje, requisitos y documentos.",
-     "Comprobar la edad mínima y el grado de discapacidad exigidos.",
-     "Comprobar la fecha de publicación del extracto en el BOP de Granada, que fija la apertura del plazo."
+     "No he podido leer las bases de 2026: comprueba el importe por persona, la edad mínima y el grado de discapacidad exigidos.",
+     "Comprueba el número y la fecha del BOP de Granada con el extracto, para fijar el día de apertura.",
+     "Comprueba si la obra debe hacerse antes o después de pedir la ayuda, y los documentos exactos que se piden.",
+     "El importe de 700 € y los requisitos de empadronamiento vienen de la web municipal sobre la edición de 2025, no de las bases de 2026."
     ],
     "espera": {
      "desde": "2026-11-20",
-     "intentos": 3,
-     "proxima": "2026-12-08"
+     "intentos": 4,
+     "proxima": "2026-12-18"
     }
    },
    "muni": "Peligros",
@@ -683,12 +689,13 @@
   {
    "id": "bdns-946695",
    "estado": "espera",
-   "title": "Reforma de viviendas en el centro histórico de Manresa (Línea 3)",
+   "title": "Reforma de viviendas en el centro histórico de Manresa",
    "org": "MANRESA · AYUNTAMIENTO DE MANRESA",
    "scope": "municipal",
    "ccaa": "Cataluña",
    "tipo": [
     "eficiencia",
+    "solar",
     "accesibilidad",
     "rehabilitacion"
    ],
@@ -696,39 +703,38 @@
     "vivienda"
    ],
    "importe": 17500,
-   "imp": "Entre el 45 % y el 55 % del coste para personas físicas, más 5 % si estás en el eje prioritario. Puede llegar al 85 % según ingresos y situación. Máximo por tipo de obra: 17.500 € en habitabilidad, 8.800 € en accesibilidad y 8.800 € en eficiencia.",
+   "imp": "Entre el 45 % y el 55 % de la obra para personas físicas, con un máximo de 17.500 € en habitabilidad, 8.800 € en accesibilidad, 8.800 € en eficiencia energética y 12.300 € en locales vacíos. Puede subir hasta el 85 % según ingresos y circunstancias.",
    "abre": "2026-12-05",
    "cierra": "2026-12-31",
-   "plazo": "El plazo empieza al día siguiente de publicarse el extracto en el BOPB. Según la BDNS termina el 31/12/2026. Se resuelve por orden de llegada y hasta agotar el presupuesto (163.598,76 €).",
+   "plazo": "Según la BDNS, el plazo empieza el día siguiente a publicarse el extracto en el BOPB y acaba el 31 de diciembre de 2026. Las bases dicen que es convocatoria abierta hasta agotar el presupuesto.",
    "irpf": false,
    "fuente": "BDNS nº 946695",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/946695",
-   "resumen": "El Ayuntamiento de Manresa paga una parte de las obras en viviendas del área de atención especial del centro histórico. Cubre mejorar la habitabilidad, la accesibilidad dentro de la vivienda y la eficiencia energética. Las obras no pueden haber empezado antes del 2 de marzo de 2026. Las ayudas se dan por orden de llegada hasta agotar el dinero.",
+   "resumen": "El Ayuntamiento de Manresa da ayudas a propietarios para reformar viviendas del centro histórico (Plan de Barrios, Línea 3). Cubren obras de habitabilidad, accesibilidad dentro de la vivienda, eficiencia energética y adecuación de locales vacíos de planta baja. Las obras no pueden haber empezado antes del 2 de marzo de 2026. Las solicitudes se resuelven por orden de entrada hasta agotar el presupuesto.",
    "req": [
-    "Ser propietario de una vivienda en un edificio del área de atención especial del centro histórico de Manresa.",
-    "Puedes ser persona física o jurídica y promover tú las obras.",
+    "Ser propietario (persona física o jurídica) de una vivienda o local en la zona de atención especial del centro histórico de Manresa.",
+    "La vivienda debe estar en un edificio residencial de esa zona delimitada en el plano de las bases.",
     "No haber empezado las obras antes del 2 de marzo de 2026.",
     "Estar al corriente con Hacienda, la Seguridad Social y el Ayuntamiento.",
-    "Tener la cédula de habitabilidad vigente al terminar las obras.",
-    "Para eficiencia energética con instalaciones en zonas comunes, tener permiso de la comunidad de propietarios.",
-    "Las obras deben estar hechas, pagadas y justificadas antes de que acabe el programa del Plan de Barrios."
+    "Tener la cédula de habitabilidad vigente al terminar las obras (habitabilidad, accesibilidad y eficiencia).",
+    "Para locales: estar en planta baja o con acceso directo a la calle, y vacío y sin actividad."
    ],
    "docs": [
-    "Copia del NIF/NIE (y documento de representación, si no pides tú).",
+    "Copia del NIF/NIE (y la representación, si pides a través de otra persona).",
     "Documento que acredite que eres propietario.",
-    "Documentación técnica de la obra o proyecto, si hace falta para la licencia.",
-    "Fotos de cómo estaba la vivienda antes de la obra.",
-    "Presupuesto detallado, separado por tipo de obra.",
+    "Documentación técnica de la obra o proyecto, si hace falta.",
+    "Fotos del estado previo a la obra.",
+    "Presupuesto detallado, desglosado por tipo de actuación.",
     "Declaración responsable y certificado de la cuenta bancaria.",
-    "Si hay copropietarios, acuerdo de todos; y documentos sociales o de ingresos si pides más porcentaje."
+    "Documentos que acrediten tus circunstancias sociales o ingresos, si pides el porcentaje mayor (padrón, discapacidad, etc.)."
    ],
    "pasos": [
-    "Pide cita gratuita en la Oficina Local del Plan de Barrios (calle Santa Llúcia, 21).",
-    "Pide presupuesto detallado por tipo de obra y reúne la documentación.",
-    "Presenta la solicitud en la sede electrónica de Manresa (www.manresa.cat) o en persona en la Oficina.",
-    "Corrige lo que te pidan si falta algún documento.",
-    "Espera la resolución, que se da por orden de presentación.",
-    "Haz las obras, págalas y justifícalas con facturas dentro del plazo."
+    "Pide cita gratuita en la Oficina Local del Plan de Barrios (calle Santa Llúcia, 21) para que te asesoren.",
+    "Reúne el presupuesto detallado y la documentación.",
+    "Presenta la solicitud en la sede electrónica del Ayuntamiento (www.manresa.cat) o en las oficinas municipales.",
+    "Si te la conceden, entrega la licencia o comunicación de obras, el contratista y la declaración de que puedes pagar el resto de la obra.",
+    "Cobra el 50 % como anticipo y pide, si quieres, otro 30 % cuando la obra esté al 50 %.",
+    "Justifica la obra terminada y los pagos para cobrar el resto."
    ],
    "_revisar": {
     "presupuesto_total": 163598.76,
@@ -737,26 +743,27 @@
     "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "ia": {
-     "fecha": "2026-12-05",
-     "documento": "sin enlace a las bases",
+     "fecha": "2026-12-08",
+     "documento": "sin enlace a las bases (extracto; bases en Bases aprobadas inicialmente en el BOPB el 05/10/2026 (según CIDO de la Diputación de Barcelona, expediente SUB.BCO2026000020). Convocatoria que sale en el BOPB.)",
      "recomendacion": "publicar",
-     "motivo": "Subvenciona obras de mejora, accesibilidad y eficiencia energética en viviendas del centro histórico de Manresa."
+     "motivo": "Paga obras de mejora, accesibilidad y eficiencia energética en viviendas del centro histórico de Manresa."
     },
     "confirmar": [
-     "No he podido leer el texto de la convocatoria de 2026 (solo las bases del BOPB de 5/10/2026, aprobadas inicialmente): comprueba que no cambia importes máximos ni porcentajes.",
-     "Comprueba la fecha de publicación del extracto en el BOPB (fecha de apertura) y que el cierre sea el 31/12/2026.",
-     "Los máximos por tipo de obra pueden ser del coste o de la subvención: revisa cómo se suman si combinas varias obras.",
-     "Confirma la ficha concreta del trámite en la sede electrónica y si las bases ya son definitivas."
+     "Las bases leídas (BOPB 05/10/2026) son la aprobación inicial; hay que comprobar que ya son definitivas y no han cambiado.",
+     "No he podido leer la convocatoria 2026: faltan la fecha exacta de apertura (BOPB) y el reparto del presupuesto de 163.598,76 €.",
+     "El importe máximo por línea: las bases lo llaman máximo de subvención, pero la web municipal habla de coste subvencionable. Hay que comprobarlo.",
+     "Falta la página concreta del trámite en la sede electrónica."
     ],
     "espera": {
      "desde": "2026-12-05",
-     "intentos": 1,
-     "proxima": "2026-12-08"
-    }
+     "intentos": 2,
+     "proxima": "2026-12-13"
+    },
+    "referencia_bases": "Bases aprobadas inicialmente en el BOPB el 05/10/2026 (según CIDO de la Diputación de Barcelona, expediente SUB.BCO2026000020). Convocatoria que sale en el BOPB."
    },
    "prov": "Barcelona",
    "muni": "Manresa",
-   "sede": "https://www.manresa.cat/seuelectronica/menu/8428-tramits"
+   "sede": "https://www.manresa.cat"
   }
  ],
  "boe": []

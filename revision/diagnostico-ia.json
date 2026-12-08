@@ -1,10 +1,23 @@
 {
- "fecha": "2026-12-07T17:03",
+ "fecha": "2026-12-08T05:20",
  "modelo": "claude-sonnet-5-5",
- "procesadas": [],
+ "procesadas": [
+  {
+   "id": "bdns-943447",
+   "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (extracto; bases en Bases y extracto en la sede electrónica del Ayuntamiento de Peligros y en el BOP de Granada (número y fecha por confirmar).)",
+   "coste_usd": 0.4657,
+   "recomendacion": "publicar"
+  },
+  {
+   "id": "bdns-946695",
+   "documento": "sin enlace a las bases (extracto; bases en Bases aprobadas inicialmente en el BOPB el 05/10/2026 (según CIDO de la Diputación de Barcelona, expediente SUB.BCO2026000020). Convocatoria que sale en el BOPB.)",
+   "coste_usd": 0.8235,
+   "recomendacion": "publicar"
+  }
+ ],
  "errores": [],
- "coste_usd": 0.0,
+ "coste_usd": 1.289,
  "pendientes_por_tope": 0,
- "gasto_mes_usd": 5.328,
+ "gasto_mes_usd": 6.617,
  "limite_mes_usd": 20.0
 }
