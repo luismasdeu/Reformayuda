@@ -2,10 +2,9 @@
 # un carrusel a mediodía (lunes a sábado) y un reel por la tarde (todos los días).
 name: Redes sociales
 
+# Lo lanza scripts/reloj.py a su hora (el cron de GitHub llegaba con horas de retraso
+# y publicaba reels de más de madrugada, que además se subían repetidos a YouTube).
 on:
-  schedule:
-    - cron: "17 11 * * *"   # carrusel · 12:17 en invierno / 13:17 en verano (hora de España)
-    - cron: "43 18 * * *"   # reel     · 19:43 en invierno / 20:43 en verano
   workflow_dispatch:
     inputs:
       formato:

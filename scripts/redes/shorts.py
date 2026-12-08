@@ -140,9 +140,25 @@ def apuntar(spec, video_id):
     ruta.write_text(json.dumps(reg, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
+def ya_en_youtube(spec):
+    """El mismo reel (mismo nombre) ya se subió a YouTube otro día: no repetirlo."""
+    ruta = RAIZ / "revision" / "redes.json"
+    if not ruta.exists():
+        return None
+    reg = json.loads(ruta.read_text(encoding="utf-8"))
+    for p in reg.get("publicadas", []):
+        if p.get("nombre") == spec.get("nombre") and p.get("youtube"):
+            return p["youtube"]
+    return None
+
+
 def publicar(carpeta):
     spec = json.loads((RAIZ / carpeta / "spec.json").read_text(encoding="utf-8"))
     video = RAIZ / carpeta / "reel.mp4"
+    previo = ya_en_youtube(spec)
+    if previo:
+        print(f"Este reel ya está en YouTube ({previo}): no lo vuelvo a subir.")
+        return
     if not os.environ.get("YOUTUBE_REFRESH_TOKEN", "").strip():
         print("Sin los secretos de YouTube: lo mando por Telegram para subirlo a mano.")
         return telegram(carpeta)
