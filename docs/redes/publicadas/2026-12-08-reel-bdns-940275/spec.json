@@ -1,0 +1,48 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "escenas": [
+  {
+   "tipo": "golpe",
+   "meme": "impacto",
+   "texto": "Tu cara al saber que te dan **hasta 100.000 €**",
+   "abajo": "por reformar tu casa",
+   "voz": "Antes de reformar tu casa en Madrid, para un momento. Te pueden dar hasta 100.000 €."
+  },
+  {
+   "tipo": "cifra",
+   "texto": "Reparar viviendas dañadas por incendios en la Sierra Oeste de Madrid",
+   "cifra": "Hasta 100.000 €",
+   "voz": "Reparar viviendas dañadas por incendios en la Sierra Oeste de Madrid. Hasta 100.000 €."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "✅",
+   "texto": "Ser mayor de edad y tener nacionalidad española, de la UE, del EEE o suiza, o residencia…",
+   "voz": "Ser mayor de edad y tener nacionalidad española, de la UE, del EEE o suiza, o residencia regular en España."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "✅",
+   "texto": "La vivienda era tu residencia habitual y permanente cuando ocurrieron los incendios de julio…",
+   "voz": "La vivienda era tu residencia habitual y permanente cuando ocurrieron los incendios de julio de 2026."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "📅",
+   "texto": "Plazo hasta el 11 de enero",
+   "voz": "Plazo hasta el 11 de enero. Mejor no esperes al último día."
+  },
+  {
+   "tipo": "cta",
+   "texto": "Comenta **AYUDA** y te paso el enlace oficial",
+   "palabra": "AYUDA",
+   "voz": "Comenta ayuda, y te paso el enlace oficial."
+  }
+ ],
+ "texto": "🏠 Reparar viviendas dañadas por incendios en la Sierra Oeste de Madrid\n\n📍 Provincia de Madrid\n💶 El 80 % del coste de la obra, hasta 100.000 € por vivienda. Anticipo fijo de 6.000 € al conceder la ayuda.\n📅 Plazo hasta el 11 de enero\n\nAyuda urgente de la Comunidad de Madrid para reparar tu vivienda habitual si los incendios forestales de julio de 2026 la dañaron. Cubre el 80 % de la obra. Al conceder la ayuda se paga un anticipo de 6.000 € y el resto al justificar las obras.\n\n💬 Comenta AYUDA y te paso el enlace oficial.\n🔎 Más ayudas de tu zona: obrayuda.es (enlace en el perfil)\n\nFuente: BDNS nº 940275. Obrayuda no es un organismo público.\n\n#ayudasvivienda #subvenciones #rehabilitacion #madrid #reformas",
+ "formato": "reel",
+ "tipo": "ayuda",
+ "nombre": "bdns-940275",
+ "ayuda": "bdns-940275",
+ "fecha": "2026-12-08"
+}
