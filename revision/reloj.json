@@ -1,9 +1,4 @@
 {
- "2026-12-01": {
-  "buscar": "06:23",
-  "carrusel": "ya publicado",
-  "reel": "ya publicado"
- },
  "2026-12-02": {
   "buscar": "06:18",
   "carrusel": "ya publicado",
@@ -65,5 +60,6 @@
   "reel-prueba": "ya publicado",
   "noticia": "16:48",
   "reel": "19:53"
- }
+ },
+ "2026-12-09": {}
 }
