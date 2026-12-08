@@ -11,10 +11,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: |
+      - shell: bash {0}
+        run: |
           while IFS='|' read -r n u; do
             [ -z "$u" ] && continue
-            r=$(curl -sL -m 20 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124" -o /tmp/p.html -w "%{http_code} %{url_effective}" "$u")
+            r=$(curl -sL -m 20 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124" -o /tmp/p.html -w "%{http_code} %{url_effective}" "$u" || echo "000 fallo")
             t=$(grep -io '<title[^>]*>[^<]*' /tmp/p.html | head -1 | sed 's/<title[^>]*>//' | tr -s ' \n\r\t' ' ' | cut -c1-90)
             echo "RES|$n|$u|$r|$t"
           done < "${{ inputs.lista }}"
