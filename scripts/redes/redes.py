@@ -207,6 +207,19 @@ def planificar():
 
 # ---------- reels ----------
 
+def memes_de_inicio():
+    """Escena del meme con el que empezó cada reel publicado (de más antiguo a más reciente)."""
+    out = []
+    for f in sorted((RAIZ / "docs" / "redes" / "publicadas").glob("*reel*/spec.json")):
+        try:
+            e = (json.loads(f.read_text(encoding="utf-8")).get("escenas") or [{}])[0]
+        except (ValueError, OSError):
+            continue
+        if e.get("meme"):
+            out.append(e["meme"])
+    return out
+
+
 def reel_de_ayuda(a, d):
     """Reel corto hecho solo con los datos de una ayuda."""
     zona = a.get("muni") or a.get("prov") or ("España" if a["ccaa"] == "all" else a["ccaa"])
@@ -233,8 +246,18 @@ def reel_de_ayuda(a, d):
              {"meme": "lupa", "texto": f"Yo buscando ayudas para **{que}**", "abajo": f"y{en or ' en España'} hay una abierta",
               "voz": f"{pregunta} Pues ahora mismo{en} hay una ayuda abierta."},
              {"meme": "fiesta", "texto": f"Cuando descubres que te pagan **parte de la obra**", "abajo": f"{c0}" if c0 else "y aún está abierta",
-              "voz": f"{pregunta} {golpe.replace('**', '')}."}]
-    escenas = [{"tipo": "golpe", **memes[sum(map(ord, a["id"])) % len(memes)]}]
+              "voz": f"{pregunta} {golpe.replace('**', '')}."},
+             {"meme": "brindis", "texto": f"Yo, que pedí la ayuda **antes** de la obra", "abajo": f"para {que}",
+              "voz": f"{pregunta} {golpe.replace('**', '')}."},
+             {"meme": "boletines", "texto": f"Buscando ayudas para **{que}** boletín a boletín", "abajo": "o mirarlo en un solo sitio",
+              "voz": f"{pregunta} Pues ahora mismo{en} hay una ayuda abierta."}]
+    # Sin repetir el meme con el que empezaron los últimos reels; y aunque se repita la escena otro día,
+    # el dibujo cambia (variante: colores, postura, accesorios)
+    recientes = memes_de_inicio()
+    orden = sorted(range(len(memes)), key=lambda k: (memes[k]["meme"] in recientes[-4:], (k - sum(map(ord, a["id"]))) % len(memes)))
+    gancho = dict(memes[orden[0]])
+    gancho["variante"] = recientes.count(gancho["meme"]) + 1
+    escenas = [{"tipo": "golpe", **gancho}]
     c = cifra(a)
     if c:
         escenas.append({"tipo": "cifra", "texto": a["title"], "cifra": c,

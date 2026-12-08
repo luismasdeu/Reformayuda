@@ -48,15 +48,19 @@ def guardar(r):
 def planificar():
     memes = json.loads(MEMES.read_text(encoding="utf-8"))["obri"]
     r = registro()
+    escena_de = {m["id"]: m["escena"] for m in memes}
     elegido = os.environ.get("MEME", "").strip()
     if elegido:
         meme = next(m for m in memes if m["id"] == elegido)
     else:
-        # El que hace más tiempo que no sale (los que nunca han salido, primero y en orden)
+        # El que hace más tiempo que no sale, sin repetir dibujo (escena) de las últimas historias
         ultima = {}
         for i, p in enumerate(r["publicadas"]):
             ultima[p["id"]] = i
-        meme = min(memes, key=lambda m: (ultima.get(m["id"], -1), memes.index(m)))
+        recientes = {escena_de.get(p["id"]) for p in r["publicadas"][-6:]}
+        meme = min(memes, key=lambda m: (m["escena"] in recientes, ultima.get(m["id"], -1), memes.index(m)))
+    # Cada vez que se repite una escena, el dibujo cambia (colores, postura, accesorios): nunca dos iguales
+    meme = dict(meme, variante=sum(1 for p in r["publicadas"] if escena_de.get(p["id"]) == meme["escena"]))
     carpeta = CARPETA / f"{hoy().isoformat()}-{meme['id']}"
     carpeta.mkdir(parents=True, exist_ok=True)
     (carpeta / "meme.json").write_text(json.dumps(meme, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

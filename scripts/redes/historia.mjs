@@ -7,7 +7,7 @@ const { chromium } = createRequire(import.meta.url)("playwright");
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { ESCENAS, obriPosado } from "./memes_obri.mjs";
+import { ESCENAS, obriPosado, variar } from "./memes_obri.mjs";
 const T = "#11302A";
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
@@ -17,9 +17,10 @@ const esc = (s = "") => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").r
 function html(m) {
   const e = ESCENAS[m.escena];
   if (!e) throw new Error(`Escena desconocida: ${m.escena}`);
-  const escala = e.escala || 1.75, suelo = e.suelo || 1385;
+  const V = variar(m.escena, m.variante || 0);  // cada vez que se repite la escena, un dibujo distinto
+  const escala = (e.escala || 1.75) * V.mul, suelo = e.suelo || 1385;
   // Obri mide 300x350 en sus coordenadas (pies en y=350): centrado en x y con los pies en el suelo
-  const tx = 540 - 150 * escala, ty = suelo - 350 * escala;
+  const tx = 540 - 150 * escala + V.dx, ty = suelo - 350 * escala;
   return `<html><head><meta charset="utf-8"><style>
 @font-face{font-family:B;src:url(${fuente("bricolage-grotesque.woff2")})}
 @font-face{font-family:N;src:url(${fuente("nunito-sans.woff2")})}
@@ -32,8 +33,8 @@ svg.e{position:absolute;inset:0}
 .pie{position:absolute;left:0;right:0;bottom:270px;margin:auto;width:max-content;padding:10px 26px 10px 12px;border-radius:999px;background:rgba(17,48,42,.82);display:flex;justify-content:center;align-items:center;gap:16px;font-weight:800;font-size:34px;color:#fff}
 .pie svg{width:58px;height:58px;border-radius:14px;box-shadow:0 0 0 3px #fff}
 </style></head><body>
-<svg class="e" viewBox="0 0 1080 1920" width="1080" height="1920">${e.fondo}
-  <g transform="translate(${tx} ${ty}) scale(${escala})">${obriPosado(m.escena)}</g>${e.delante || ""}</svg>
+<svg class="e" viewBox="0 0 1080 1920" width="1080" height="1920">${V.fondo}
+  <g transform="translate(${tx} ${ty}) scale(${escala})">${obriPosado(m.escena, "", V.extra)}</g>${e.delante || ""}</svg>
 <div class="t arriba">${esc(m.arriba)}</div>
 <div class="t abajo">${esc(m.abajo || "")}</div>
 <div class="pie">${ICONO}<span>@obrayuda · obrayuda.es</span></div>

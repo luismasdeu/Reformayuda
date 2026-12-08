@@ -26,7 +26,7 @@ export const ESCENAS = {
       ${Array.from({ length: 28 }, (_, k) => { const a = (k / 28) * Math.PI * 2, b = a + Math.PI / 40; return `<path d="M540 1000 L${540 + Math.cos(a) * 1600} ${1000 + Math.sin(a) * 1600} L${540 + Math.cos(b) * 1600} ${1000 + Math.sin(b) * 1600} Z" fill="#FF6B4A" opacity=".55"/>`; }).join("")}`,
     pose: { ...G.sorpresa, b: [24, -100, -24, 100] },
     encima: `<text x="276" y="96" font-family="B" font-weight="800" font-size="90" fill="${T}" transform="rotate(14 276 96)">!!</text>`,
-    escala: 2.25,
+    escala: 2.25, extras: ["sudor"],
   },
   fiesta: {
     fondo: `<rect width="1080" height="1920" fill="#2A1450"/>
@@ -34,7 +34,7 @@ export const ESCENAS = {
       <line x1="540" y1="0" x2="540" y2="560" stroke="#999" stroke-width="6"/>
       <circle cx="540" cy="620" r="70" fill="#C9CED6"/>${Array.from({ length: 30 }, (_, k) => `<rect x="${490 + (k % 6) * 17}" y="${565 + Math.floor(k / 6) * 22}" width="14" height="18" fill="${k % 3 ? "#fff" : "#8B93A1"}" opacity=".85"/>`).join("")}
       ${confeti(90)}`,
-    pose: { ...G.celebra },
+    pose: { ...G.celebra }, extras: ["gorro", "cadena", "cadena+gorro"],
     encima: `<g transform="translate(150 226)"><path d="M-74 -12 H74" stroke="#000" stroke-width="10" stroke-linecap="round"/>
       <path d="M-70 -14 H-8 Q-8 26 -40 26 Q-70 26 -70 -14 Z M8 -14 H70 Q70 26 40 26 Q8 26 8 -14 Z" fill="#000"/>
       <path d="M-58 -6 L-44 -6 M20 -6 L34 -6" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".8"/></g>`,
@@ -45,6 +45,7 @@ export const ESCENAS = {
       <rect x="780" y="620" width="220" height="300" rx="12" fill="#fff" stroke="${T}" stroke-width="8"/><rect x="805" y="645" width="170" height="250" fill="#9BD4C5"/>
       <rect x="60" y="960" width="960" height="400" rx="70" fill="#0D7A63"/><rect x="40" y="1100" width="1000" height="300" rx="60" fill="#0B6553"/>`,
     pose: { ...G.reposo, b: [12, -8, -70, -96], boca: "ladeada", ojos: "normal", cejas: [0, 0, -10, -8], mirar: [-6, 0] },
+    extras: ["gorro", "cadena"],
     mano: `<g transform="translate(0 30) rotate(-10)"><path d="M-22 -52 H22 L16 6 Q0 18 -16 6 Z" fill="#FFF4E0" fill-opacity=".7" stroke="${T}" stroke-width="5"/>
       <path d="M-19 -30 H19 L15 4 Q0 14 -15 4 Z" fill="#FFC23D"/><path d="M0 14 V46 M-16 48 H16" stroke="${T}" stroke-width="6" stroke-linecap="round"/></g>`,
   },
@@ -137,10 +138,44 @@ function telarana(x, y, dir, s = 1) {
   return `<g transform="translate(${x} ${y}) scale(${dir * s} ${s})" stroke="#fff" stroke-width="${3 / s}" fill="none" opacity=".85">${rayos}${arcos}</g>`;
 }
 
+// ---------- Variantes: la misma escena, pero que no salga nunca dos veces igual ----------
+// v = 0 es el dibujo original; cada v > 0 cambia los colores del fondo, lo voltea si no tiene letras,
+// mueve y escala a Obri, añade adornos al fondo y, si la escena tiene, un accesorio (gorro, cadena…).
+const ACCESORIOS = {
+  gorro: `<g transform="rotate(-14 150 60)"><path d="M122 54 L150 -46 L178 54 Z" fill="#FF6B4A" stroke="${T}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M131 22 L169 22 M139 -6 L161 -6" stroke="#FFC23D" stroke-width="9"/><circle cx="150" cy="-50" r="13" fill="#4FB3E8" stroke="${T}" stroke-width="4"/></g>`,
+  cadena: `<path d="M104 290 Q150 336 196 290" fill="none" stroke="#FFC23D" stroke-width="9" stroke-dasharray="11 5"/>
+    <circle cx="150" cy="322" r="20" fill="#FFC23D" stroke="${T}" stroke-width="4"/><text x="150" y="331" text-anchor="middle" font-family="B" font-weight="800" font-size="26" fill="${T}">€</text>`,
+  sudor: `<path d="M222 118 Q236 140 228 152 Q214 158 210 144 Q212 132 222 118 Z" fill="#4FB3E8" stroke="${T}" stroke-width="3"/>`,
+};
+const TONOS = [0, 32, -32, 62, -62, 150, 105, -105];
+function semilla(n) { let x = (n * 2654435761) >>> 0; return () => ((x = (x * 1664525 + 1013904223) >>> 0) / 4294967296); }
+function adornos(v) {
+  if (!v) return "";
+  const r = semilla(v), tipo = v % 3, col = ["#FFC23D", "#FF6B4A", "#43D17A", "#4FB3E8", "#fff"];
+  return Array.from({ length: 14 }, (_, k) => {
+    const x = (r() * 1080).toFixed(0), y = (r() < 0.5 ? 60 + r() * 380 : 1500 + r() * 380).toFixed(0), c = col[k % 5], t = (14 + r() * 22).toFixed(0);
+    return tipo === 0 ? `<path d="M${x} ${y - t} L${+x + t * 0.3} ${y - t * 0.3} L${+x + +t} ${y} L${+x + t * 0.3} ${+y + t * 0.3} L${x} ${+y + +t} L${x - t * 0.3} ${+y + t * 0.3} L${x - t} ${y} L${x - t * 0.3} ${y - t * 0.3} Z" fill="${c}" opacity=".75"/>`
+      : tipo === 1 ? `<circle cx="${x}" cy="${y}" r="${t / 2}" fill="none" stroke="${c}" stroke-width="5" opacity=".6"/>`
+        : `<rect x="${x}" y="${y}" width="${t / 2}" height="${t}" rx="3" fill="${c}" opacity=".7" transform="rotate(${(r() * 180).toFixed(0)} ${x} ${y})"/>`;
+  }).join("");
+}
+export function variar(escena, v = 0, prefijo = "") {
+  const e = ESCENAS[escena];
+  v = Math.abs(Math.floor(Number(v) || 0));
+  let fondo = e.fondo;
+  if (prefijo) fondo = fondo.replace(/id="f"/g, `id="${prefijo}f"`).replace(/url\(#f\)/g, `url(#${prefijo}f)`);
+  if (!v) return { fondo, dx: 0, mul: 1, extra: "" };
+  const tono = TONOS[v % TONOS.length], espejo = v % 2 === 1 && !/<text/.test(e.fondo);
+  fondo = `<g style="filter:hue-rotate(${tono}deg)"${espejo ? ' transform="translate(1080 0) scale(-1 1)"' : ""}>${fondo}</g>${adornos(v)}`;
+  const ex = e.extras || [], nom = ex.length ? (Math.floor(v / 2) % (ex.length + 1) ? ex[(Math.floor(v / 2) % (ex.length + 1)) - 1] : "") : "";
+  return { fondo, dx: e.delante ? 0 : [0, -100, 100, -55, 55][v % 5], mul: [1, 0.92, 1.07, 0.96][v % 4],
+           extra: nom.split("+").map((k) => ACCESORIOS[k] || "").join("") };
+}
 
 // Obri ya colocado en la pose de la escena (SVG en sus coordenadas, unos 300x350, pies en y=350).
 // prefijo: cambia los ids para poder tener a otro Obri en la misma página (el que pasea en los reels).
-export function obriPosado(escena, prefijo = "") {
+export function obriPosado(escena, prefijo = "", extra = "") {
   const e = ESCENAS[escena], p = e.pose;
   let s = obriSVG();
   ["ls", "le", "rs", "re"].forEach((k, n) => { s = s.replace(new RegExp(`id="o-${k}" transform="rotate\\([^)]*\\)"`), `id="o-${k}" transform="rotate(${p.b[n]})"`); });
@@ -152,6 +187,6 @@ export function obriPosado(escena, prefijo = "") {
   s = s.replace(/id="o-cd" transform="[^"]*"/, `id="o-cd" transform="translate(0 ${p.cejas[2]}) rotate(${p.cejas[3]} 178 198)"`);
   s = s.replace('<g id="o-pupilas">', `<g id="o-pupilas" transform="translate(${p.mirar[0]} ${p.mirar[1]})">`);
   if (e.mano) s = s.replace(/(<g id="o-re" transform="[^"]*">)/, `$1<g transform="translate(0 46)"><g id="o-mano">${e.mano}</g></g>`);
-  s = `<g style="filter:${e.filtro || "none"}">${s}</g><g id="o-encima">${e.encima || ""}</g>`;
+  s = `<g style="filter:${e.filtro || "none"}">${s}</g><g id="o-encima">${e.encima || ""}${extra}</g>`;
   return prefijo ? s.replace(/id="o-/g, `id="${prefijo}o-`) : s;
 }

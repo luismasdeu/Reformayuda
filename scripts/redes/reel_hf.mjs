@@ -9,7 +9,7 @@ import { fileURLToPath } from "node:url";
 import { VISUALES as BASE } from "./visuales.mjs";
 import { EXTRA, elegirVisual } from "./visuales_extra.mjs";
 import { animarMascota } from "./mascota.mjs";
-import { ESCENAS as MEMES, obriPosado } from "./memes_obri.mjs";
+import { ESCENAS as MEMES, obriPosado, variar } from "./memes_obri.mjs";
 const VISUALES = { ...BASE, ...EXTRA };
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
@@ -171,13 +171,16 @@ let html = "";
 // Escena de meme: dibujo a pantalla completa con Obri en grande y el texto arriba y abajo, al estilo de los memes
 function escenaMeme(e) {
   const { s, i, ini, d } = e, id = `s${i}`, p = `m${i}-`, M = MEMES[s.meme];
-  const sc = (M.escala || 1.75) * 1.05, tx = 540 - 150 * sc, ty = (M.suelo ? M.suelo + 15 : 1400) - 350 * sc;
-  const fondo = M.fondo.replace(/id="f"/g, `id="${p}f"`).replace(/url\(#f\)/g, `url(#${p}f)`);
+  // Variante: si el guion no la trae, sale del texto, así dos reels con el mismo meme no tienen el mismo dibujo
+  const v = s.variante ?? [...String(s.texto) + (guion.titulo || "")].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7) % 997 + 1;
+  const V = variar(s.meme, v, p);
+  const sc = (M.escala || 1.75) * 1.05 * V.mul, tx = 540 - 150 * sc + V.dx, ty = (M.suelo ? M.suelo + 15 : 1400) - 350 * sc;
+  const fondo = V.fondo;
   const trozos = String(s.texto).split(/(\*\*[^*]+\*\*)/).flatMap((tro) => limpio(tro).split(/\s+/).filter(Boolean).map((w) => ({ w, fuerte: tro.startsWith("**") })));
   const largo = limpio(s.texto).length > 40;
   html += `<div id="${id}" class="clip escena" data-start="${ini}" data-duration="${d}" data-track-index="1" style="z-index:${2 + i}"><div class="capa" id="${id}-capa">
   <svg class="meme-svg" viewBox="0 0 1080 1920"><g id="${p}fondo">${fondo}</g></svg>
-  <div class="meme-obri" id="${p}obri" style="left:${r3(tx)}px;top:${r3(ty)}px;width:${r3(300 * sc)}px;height:${r3(350 * sc)}px"><svg viewBox="0 0 300 350" width="100%" height="100%" style="overflow:visible">${obriPosado(s.meme, p)}</svg></div>
+  <div class="meme-obri" id="${p}obri" style="left:${r3(tx)}px;top:${r3(ty)}px;width:${r3(300 * sc)}px;height:${r3(350 * sc)}px"><svg viewBox="0 0 300 350" width="100%" height="100%" style="overflow:visible">${obriPosado(s.meme, p, V.extra)}</svg></div>
   ${M.delante ? `<svg class="meme-svg" viewBox="0 0 1080 1920">${M.delante}</svg>` : ""}
   <div class="meme-t arriba ${largo ? "largo" : ""}">${trozos.map((w, k) => `<span id="${id}-w${k}" class="${w.fuerte ? "fuerte" : ""}">${esc(w.w)}</span>`).join(" ")}</div>
   ${s.abajo ? `<div class="meme-t abajo" id="${id}-ab">${esc(limpio(s.abajo))}</div>` : ""}

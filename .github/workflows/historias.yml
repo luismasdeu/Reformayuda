@@ -1,5 +1,4 @@
-# Historia diaria (ver scripts/redes/historias.py): un meme de Obri publicado solo en Instagram y Facebook,
-# y por Telegram una idea de meme de película para subirla a mano si te apetece.
+# Historia diaria (ver scripts/redes/historias.py): un meme de Obri publicado solo en Instagram y Facebook.
 name: Historias
 
 # Normalmente lo lanza el Reloj (reloj.yml) una vez al día; esto queda para lanzarlo a mano.
@@ -54,13 +53,6 @@ jobs:
           TZ: Europe/Madrid
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
         run: python scripts/redes/historias.py publicar "${{ steps.plan.outputs.carpeta }}"
-      - name: Idea de meme por Telegram
-        if: always()
-        env:
-          TZ: Europe/Madrid
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python scripts/redes/historias.py idea
       - name: Guardar el registro
         if: always()
         run: |

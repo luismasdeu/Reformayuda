@@ -195,8 +195,9 @@ def feeds():
             for x in leer_feed(bajar(url)):
                 sitio = urllib.parse.urlparse(x["url"]).netloc.replace("www.", "")
                 out.append(dict(x, id="web:" + x["url"], fuente="Web", sitio=sitio, _conocido=True))
-        except Exception:  # noqa: BLE001
+        except Exception as e:  # noqa: BLE001
             errores += 1
+            print("  feed con error:", urllib.parse.urlparse(url).netloc, str(e)[:80])
     estado_fuentes["rss"] = f"{len(lista)} feeds · {len(out)} encontrados" + (f" · {errores} con error" if errores else "")
     return out
 
@@ -210,11 +211,15 @@ def youtube():
     api = "https://www.googleapis.com/youtube/v3/"
     out, videos = [], {}
     try:
-        for q in yt["busquedas"]:  # 100 unidades cada búsqueda (hay 10.000 gratis al día)
+        # Los más vistos del año (relevance) y, aparte, los vídeos nuevos (date): ahí es donde la gente
+        # pregunta ahora y a un comentario reciente aún le llega la respuesta
+        pasadas = [(q, "relevance", yt.get("dias_videos", 365)) for q in yt["busquedas"]] + \
+                  [(q, "date", yt.get("dias_recientes", 45)) for q in yt.get("busquedas_recientes", [])]
+        for q, orden, dias in pasadas:  # 100 unidades cada búsqueda (hay 10.000 gratis al día)
             r = json.loads(bajar(api + "search?" + urllib.parse.urlencode({
                 "part": "snippet", "q": q, "type": "video", "regionCode": "ES", "relevanceLanguage": "es",
-                "publishedAfter": (AHORA - dt.timedelta(days=int(yt.get("dias_videos", 365)))).isoformat(timespec="seconds").replace("+00:00", "Z"),
-                "order": "relevance", "maxResults": yt.get("videos_por_busqueda", 6), "key": clave})))
+                "publishedAfter": (AHORA - dt.timedelta(days=int(dias))).isoformat(timespec="seconds").replace("+00:00", "Z"),
+                "order": orden, "maxResults": yt.get("videos_por_busqueda", 6), "key": clave})))
             for v in r.get("items", []):
                 videos[v["id"]["videoId"]] = limpio(v["snippet"]["title"], 200)
         for vid, titulo in videos.items():  # 1 unidad cada vídeo

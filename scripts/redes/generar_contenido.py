@@ -198,6 +198,22 @@ def a_carrusel(c):
     return {"slides": s, "texto": c["texto_publicacion"]}
 
 
+def memes_recientes():
+    """Para que el meme del principio no se repita de un reel al siguiente."""
+    usados = []
+    for f in sorted((RAIZ / "docs" / "redes" / "publicadas").glob("*reel*/spec.json"))[-6:]:
+        try:
+            e = (json.loads(f.read_text(encoding="utf-8")).get("escenas") or [{}])[0]
+        except (ValueError, OSError):
+            continue
+        if e.get("meme"):
+            usados.append(e["meme"])
+    if not usados:
+        return ""
+    return ("Los últimos reels empezaron con estos memes: " + ", ".join(usados) +
+            ". No uses esas escenas como «meme_gancho» y no pongas la misma escena de gancho en dos reels de esta tanda.\n\n")
+
+
 def preocupaciones():
     """Preguntas reales recientes (las guarda el radar, scripts/escucha.py) para que los reels respondan a dudas de verdad."""
     ruta = RAIZ / "revision" / "preocupaciones.json"
@@ -235,7 +251,7 @@ def main():
     pedir_r = TANDA_REELS if n_reels < MIN_REELS or forzar else 0
     pedir_c = TANDA_CARRUSELES if n_carr < MIN_CARRUSELES or forzar else 0
     peticion = (f"Escribe {pedir_r} reels y {pedir_c} carruseles nuevos.\n\n" + preocupaciones() +
-                "Ya publicados o preparados (no repitas tema ni gancho):\n" + "\n".join(existentes()) +
+                memes_recientes() + "Ya publicados o preparados (no repitas tema ni gancho):\n" + "\n".join(existentes()) +
                 "\n\n" + resumen_metricas(ms) +
                 "\n\nDatos fiables que puedes usar: deducción del IRPF por obras de eficiencia energética en vivienda del 20 % "
                 "(hasta 1.000 € al año) o del 40 % (hasta 3.000 € al año), y del 60 % en obras del edificio (hasta 9.000 € en total); "

@@ -51,7 +51,13 @@
   "GoingToSpain",
   "Spanish_Expats"
  ],
- "rss": [],
+ "rss": [
+  "https://www.solarweb.net/forosolar/external.php?type=RSS2",
+  "https://www.burbuja.info/inmobiliaria/forums/-/index.rss",
+  "https://www.forocoches.com/foro/external.php?type=RSS2&forumids=2",
+  "https://www.rankia.com/foros/fiscalidad/rss",
+  "https://www.mediavida.com/foro/rss"
+ ],
  "youtube": {
   "busquedas": [
    "ayudas reforma vivienda 2026",
@@ -65,7 +71,15 @@
   ],
   "videos_por_busqueda": 12,
   "dias_videos": 400,
-  "dias_comentarios": 30
+  "dias_comentarios": 45,
+  "busquedas_recientes": [
+   "ayudas reforma 2026",
+   "subvención placas solares",
+   "ayudas ventanas 2026",
+   "ayudas aerotermia",
+   "certificado energético ayudas",
+   "plan rehabilitación vivienda"
+  ]
  },
  "dias": 7,
  "max_por_dia": 8,
