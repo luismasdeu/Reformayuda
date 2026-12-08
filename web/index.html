@@ -508,21 +508,42 @@ const TIPOS = {
 const RENTA_WEB="https://sede.agenciatributaria.gob.es/Sede/Renta.html";
 const sedeGenerica=u=>{try{const x=new URL(u);return /^\/?(info\.0|eAdmin\/Sede|es\/?|sede\/?)?$/i.test(x.pathname.replace(/\/$/,""))||x.pathname==="/"}catch(e){return true}};
 const buscarSede=(...t)=>"https://www.google.com/search?q="+encodeURIComponent(t.filter(Boolean).join(" "));
+/* Ir directo al primer resultado (DuckDuckGo «\»): suele ser la sede oficial, sin pasar por anuncios ni resúmenes */
+const irSede=(...t)=>"https://duckduckgo.com/?q="+encodeURIComponent("\\ "+t.filter(Boolean).join(" "));
+/* Quién cobra el IBI: en muchas provincias lo gestiona un organismo de la Diputación para casi todos los
+   municipios; las grandes ciudades lo cobran ellas mismas. Solo enlaces comprobados. */
+const IBI_CIUDAD={"Madrid":["Ayuntamiento de Madrid","https://sede.madrid.es/"],"Barcelona":["Ajuntament de Barcelona","https://seuelectronica.ajuntament.barcelona.cat/"],
+  "Valencia":["Ayuntamiento de València","https://sede.valencia.es/sede/"],"València":["Ayuntamiento de València","https://sede.valencia.es/sede/"],
+  "Sevilla":["Ayuntamiento de Sevilla","https://sede.sevilla.org/"],"Málaga":["Gestrisam (Ayuntamiento de Málaga)","https://gestrisam.malaga.eu/"],
+  "Zaragoza":["Ayuntamiento de Zaragoza","https://www.zaragoza.es/sede"]};
+const IBI_PROV={"Málaga":["Patronato de Recaudación Provincial de Málaga","https://www.prpmalaga.es/"],"Sevilla":["OPAEF (Diputación de Sevilla)","https://www.opaef.es/"],
+  "Cádiz":["Servicio Provincial de Recaudación de Cádiz","https://sprygt.dipucadiz.es/"],"Córdoba":["Hacienda Local (Diputación de Córdoba)","https://www.haciendalocal.es/"],
+  "Granada":["Diputación de Granada (Servicio Provincial Tributario)","https://sede.dipgra.es/"],"Almería":["Oficina Virtual Tributaria (Diputación de Almería)","https://recaudacion.dipalme.org/"],
+  "Alicante":["SUMA Gestión Tributaria","https://www.suma.es/"],"Barcelona":["ORGT (Diputació de Barcelona)","https://orgt.diba.cat/"],
+  "Tarragona":["BASE Gestió d'Ingressos","https://www.base.cat/"],"Girona":["XALOC (Diputació de Girona)","https://www.xaloc.cat/"],
+  "Murcia":["Agencia Tributaria de la Región de Murcia","https://agenciatributaria.carm.es/"],"Badajoz":["OAR (Diputación de Badajoz)","https://oar.dip-badajoz.es/"],
+  "Toledo":["OAPGT (Diputación de Toledo)","https://oapgt.es/"],"Salamanca":["REGTSA (Diputación de Salamanca)","https://regtsa.es/"],
+  "Illes Balears":["ATIB (Agència Tributària de les Illes Balears)","https://www.atib.es/"],"Las Palmas":["Valora Gestión Tributaria","https://www.valoragt.com/"],
+  "Santa Cruz de Tenerife":["Consorcio de Tributos de Tenerife","https://www.tributostenerife.es/"],"Asturias":["Servicios Tributarios del Principado de Asturias","https://sede.tributasenasturias.es/"]};
 function comoPedir(a){
   if(a.id==="irpf-ee"||a.como==="renta")return{modo:"renta",
     texto:"Esta ayuda <b>no se solicita</b>: es una deducción que aplicas tú al hacer la <b>declaración de la Renta</b> del año en que pagaste la obra (se presenta de abril a junio del año siguiente). En Renta Web, ve al apartado de deducciones por obras de mejora de la eficiencia energética en vivienda e indica el importe, la referencia catastral y los datos de los certificados energéticos.",
     botones:[["Abrir Renta Web (Agencia Tributaria)",RENTA_WEB],["Calcular mi deducción","#irpf"]]};
   if(a.id==="mun-ibi"||a.id==="mun-icio"||a.como==="ayuntamiento"){const m=S.muni||"tu municipio";return{modo:"ayto",
     texto:a.id==="mun-icio"?`Se pide en el <b>Ayuntamiento de ${esc(m)}</b>, normalmente <b>a la vez que la licencia o la declaración responsable</b> de la obra. Comprueba antes en su ordenanza fiscal si existe y qué porcentaje aplica.`
-      :`Se pide en el <b>Ayuntamiento de ${esc(m)}</b> (o en el organismo que cobra el IBI en tu provincia) <b>después de instalar y legalizar</b> las placas. Comprueba en su ordenanza fiscal si existe, el porcentaje y el plazo.`,
-    botones:[["Buscar el trámite en la sede de mi ayuntamiento",buscarSede("sede electrónica ayuntamiento",S.muni,a.id==="mun-icio"?"bonificación ICIO":"bonificación IBI placas solares")]]}}
+      :(()=>{const g=IBI_CIUDAD[S.muni]||IBI_PROV[S.prov];return g&&!IBI_CIUDAD[S.muni]
+        ?`En la provincia de ${esc(S.prov)} el IBI de casi todos los municipios lo cobra el <b>${esc(g[0])}</b>: la bonificación se pide allí (en su sede electrónica o en su oficina), <b>después de instalar y legalizar</b> las placas. Si tu ayuntamiento cobra el IBI él mismo, se pide en el <b>Ayuntamiento de ${esc(m)}</b>. Comprueba en la ordenanza fiscal si existe, el porcentaje y el plazo.`
+        :`Se pide en el <b>${esc(g?g[0]:"Ayuntamiento de "+m)}</b> (o en el organismo que cobra el IBI en tu provincia) <b>después de instalar y legalizar</b> las placas. Comprueba en su ordenanza fiscal si existe, el porcentaje y el plazo.`})(),
+    botones:(()=>{const ay=["Ir a la sede de mi ayuntamiento",irSede("sede electrónica Ayuntamiento de",S.muni||S.prov)];
+      if(a.id==="mun-icio")return [IBI_CIUDAD[S.muni]?["Ir a la sede: "+IBI_CIUDAD[S.muni][0],IBI_CIUDAD[S.muni][1]]:ay];
+      const g=IBI_CIUDAD[S.muni]||IBI_PROV[S.prov];return g?[["Ir a la sede: "+g[0],g[1]],...(IBI_CIUDAD[S.muni]?[]:[ay])]:[ay]})()}}
   if(/gestiona tu comunidad/i.test(a.org))return{modo:"sede",
     texto:`El Estado pone el dinero, pero <b>la convocatoria y la solicitud son de tu comunidad autónoma</b> (${esc(S.ccaa)}). Busca en su sede electrónica la convocatoria de ayudas a la rehabilitación del Plan Estatal de Vivienda, o activa los avisos y te diremos cuándo sale. Te pedirá identificarte con <b>Cl@ve, certificado digital o DNI electrónico</b>.`,
     botones:[["Buscar la convocatoria de mi comunidad",buscarSede(S.ccaa,"sede electrónica convocatoria ayudas rehabilitación Plan Estatal de Vivienda")],["Leer el plan en el BOE",a.url]]};
   const generica=!a.sede||sedeGenerica(a.sede);
   return{modo:"sede",generica,
     texto:`Se presenta en la <b>sede electrónica</b> de ${esc(a.org.split("·")[0].trim())}. ${generica?`El enlace lleva a la portada de la sede: allí <b>busca el trámite</b> «${esc(a.title)}» o «subvención» del año.`:"El enlace lleva al trámite."} Te pedirá identificarte con <b>Cl@ve, certificado digital o DNI electrónico</b>.${a.scope==="municipal"?" Muchos ayuntamientos también la admiten en papel en su registro.":""}`,
-    botones:[[a.sede?"Ir a la sede para presentarla":"Buscar la sede para presentarla",a.sede||buscarSede(a.org.split("·")[0],"sede electrónica",a.title)],["Leer la convocatoria oficial",a.url]]};
+    botones:[[a.sede?"Ir a la sede para presentarla":"Buscar la sede para presentarla",a.sede||irSede("sede electrónica",a.org.split("·")[0])],["Leer la convocatoria oficial",a.url]]};
 }
 const PERM={
   dr:{l:"Declaración responsable",c:"ok",d:"Presentas un papel en el ayuntamiento y puedes empezar"},
