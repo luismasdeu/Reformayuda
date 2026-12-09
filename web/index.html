@@ -540,9 +540,9 @@ function comoPedir(a){
   if(/gestiona tu comunidad/i.test(a.org))return{modo:"sede",
     texto:`El Estado pone el dinero, pero <b>la convocatoria y la solicitud son de tu comunidad autónoma</b> (${esc(S.ccaa)}). Busca en su sede electrónica la convocatoria de ayudas a la rehabilitación del Plan Estatal de Vivienda, o activa los avisos y te diremos cuándo sale. Te pedirá identificarte con <b>Cl@ve, certificado digital o DNI electrónico</b>.`,
     botones:[["Buscar la convocatoria de mi comunidad",buscarSede(S.ccaa,"sede electrónica convocatoria ayudas rehabilitación Plan Estatal de Vivienda")],["Leer el plan en el BOE",a.url]]};
-  const generica=!a.sede||sedeGenerica(a.sede);
+  const generica=!a.sede||a.sedeTipo==="portada"||(a.sedeTipo!=="catalogo"&&a.sedeTipo!=="tramite"&&sedeGenerica(a.sede));
   return{modo:"sede",generica,
-    texto:`Se presenta en la <b>sede electrónica</b> de ${esc(a.org.split("·")[0].trim())}. ${generica?`El enlace lleva a la portada de la sede: allí <b>busca el trámite</b> «${esc(a.title)}» o «subvención» del año.`:"El enlace lleva al trámite."} Te pedirá identificarte con <b>Cl@ve, certificado digital o DNI electrónico</b>.${a.scope==="municipal"?" Muchos ayuntamientos también la admiten en papel en su registro.":""}`,
+    texto:`Se presenta en la <b>sede electrónica</b> de ${esc(a.org.split("·")[0].trim())}. ${a.sedeTipo==="catalogo"?`El enlace lleva al <b>catálogo de trámites</b> de la sede: busca «${esc(a.title)}», «subvención» o «solicitud general».`:generica||a.sedeTipo==="portada"?`El enlace lleva a la portada de la sede: allí <b>busca el trámite</b> «${esc(a.title)}» o «subvención» del año.`:"El enlace lleva <b>directo al trámite</b>."} Te pedirá identificarte con <b>Cl@ve, certificado digital o DNI electrónico</b>.${a.scope==="municipal"?" Muchos ayuntamientos también la admiten en papel en su registro.":""}`,
     botones:[[a.sede?"Ir a la sede para presentarla":"Buscar la sede para presentarla",a.sede||irSede("sede electrónica",a.org.split("·")[0])],["Leer la convocatoria oficial",a.url]]};
 }
 const PERM={

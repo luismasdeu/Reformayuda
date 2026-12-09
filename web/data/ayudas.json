@@ -215,9 +215,11 @@
     "Justifica la obra con facturas y comprobantes de pago para cobrar la ayuda."
    ],
    "revisada": "2026-10-28",
-   "sede": "https://www.jccm.es",
+   "sede": "https://www.jccm.es/sede/tramite/S020",
    "ia": "2026-10-28",
-   "programa": "rehabilitacion-eficiencia-castilla-la-mancha"
+   "programa": "rehabilitacion-eficiencia-castilla-la-mancha",
+   "sedeTipo": "tramite",
+   "sedeOk": true
   },
   {
    "id": "bdns-937189",
@@ -267,8 +269,10 @@
    "prov": "Girona",
    "muni": "Navata",
    "revisada": "2026-10-28",
-   "sede": "https://www.navata.cat/",
-   "ia": "2026-10-28"
+   "sede": "https://seu-e.cat/ca/web/navata/tramits-i-gestions",
+   "ia": "2026-10-28",
+   "sedeTipo": "catalogo",
+   "sedeOk": true
   },
   {
    "id": "bdns-934548",
@@ -732,9 +736,11 @@
    ],
    "prov": "Navarra",
    "muni": "Galar",
-   "sede": "https://sedeelectronica.cendeadegalar.es",
+   "sede": "https://sedeelectronica.cendeadegalar.es/catalogoservicios.aspx",
    "revisada": "2026-10-28",
-   "ia": "2026-10-29"
+   "ia": "2026-10-29",
+   "sedeTipo": "catalogo",
+   "sedeOk": true
   },
   {
    "id": "bdns-933040",
@@ -925,9 +931,11 @@
    "edad": {
     "min": 18
    },
-   "sede": "https://sede.comunidad.madrid/",
+   "sede": "https://sede.comunidad.madrid/ayudas-becas-subvenciones/ayudas-rehabilitacion-vivienda-incendios",
    "prov": "Madrid",
-   "revisada": "2026-11-15"
+   "revisada": "2026-11-15",
+   "sedeTipo": "tramite",
+   "sedeOk": true
   },
   {
    "id": "bdns-942439",
@@ -969,7 +977,10 @@
    "muni": "Tacoronte",
    "revisada": "2026-11-20",
    "auto": "2026-11-20",
-   "ia": "2026-11-28"
+   "ia": "2026-11-28",
+   "sede": "https://tacoronte.sedelectronica.es/info.0",
+   "sedeTipo": "portada",
+   "sedeOk": true
   },
   {
    "id": "bdns-941340",
@@ -1118,8 +1129,10 @@
    ],
    "prov": "Valencia",
    "muni": "Xirivella",
-   "sede": "https://sede.xirivella.es",
-   "revisada": "2026-12-02"
+   "sede": "https://sede.xirivella.es/catalogoservicios.aspx",
+   "revisada": "2026-12-02",
+   "sedeTipo": "catalogo",
+   "sedeOk": true
   },
   {
    "id": "bdns-946358",

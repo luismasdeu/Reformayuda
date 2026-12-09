@@ -284,7 +284,7 @@ def aplicar(c, d, completa):
         c["edad"] = edad
     if d.get("max_habitantes"):
         c["maxHab"] = int(d["max_habitantes"])
-    if d.get("url_solicitud", "").startswith("http"):
+    if d.get("url_solicitud", "").startswith("http") and not c.get("sedeOk"):  # sedeOk: enlace comprobado a mano
         c["sede"] = d["url_solicitud"]
 
 
