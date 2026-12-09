@@ -769,62 +769,6 @@
    "prov": "Barcelona",
    "muni": "Manresa",
    "sede": "https://www.manresa.cat"
-  },
-  {
-   "id": "bdns-947477",
-   "estado": "descartada",
-   "title": "BASES ESPECÍFICAS CONVOCATORIA AYUDAS MUNICIPALES DESTINADAS A FACILITAR EL ACCESO A LA VIVIENDA EN RÉGIMEN DE ARRENDAMIENTO PARA PERSONAS JÓVENES DEL MUNICIPIO",
-   "org": "TORREVIEJA · AYUNTAMIENTO DE TORREVIEJA",
-   "scope": "municipal",
-   "ccaa": "Comunitat Valenciana",
-   "tipo": [
-    "rehabilitacion"
-   ],
-   "dest": [
-    "vivienda"
-   ],
-   "importe": 0,
-   "imp": "Consulta la convocatoria",
-   "abre": "2026-12-15",
-   "cierra": "2027-01-31",
-   "plazo": "Consulta el plazo en la convocatoria",
-   "irpf": false,
-   "fuente": "BDNS nº 947477",
-   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947477",
-   "resumen": "BASES ESPECÍFICAS CONVOCATORIA AYUDAS MUNICIPALES DESTINADAS A FACILITAR EL ACCESO A LA VIVIENDA EN RÉGIMEN DE ARRENDAMIENTO PARA PERSONAS JÓVENES DEL MUNICIPIO DE TORREVIEJA, EJERCICIO 2026",
-   "req": [
-    "Consulta los requisitos en la convocatoria oficial"
-   ],
-   "docs": [
-    "Consulta la documentación en la convocatoria oficial"
-   ],
-   "pasos": [
-    "Lee la convocatoria oficial",
-    "Prepara la documentación",
-    "Presenta la solicitud en la sede del organismo"
-   ],
-   "_revisar": {
-    "presupuesto_total": 200000,
-    "bases_reguladoras": "https://torrevieja.es/es/ayuntamiento/ayudas-subvenciones",
-    "abierta_segun_bdns": false,
-    "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
-    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
-    "ia": {
-     "fecha": "2026-12-09",
-     "documento": "página web",
-     "recomendacion": "descartar",
-     "motivo": "Es una ayuda para pagar el alquiler de jóvenes, no para hacer obras en una vivienda; además, el documento adjunto no trata esta convocatoria."
-    },
-    "confirmar": [
-     "El texto de la web municipal no contiene las bases de esta ayuda al alquiler para jóvenes.",
-     "No se han podido leer las bases ni el extracto de la convocatoria."
-    ]
-   },
-   "prov": "Alicante",
-   "muni": "Torrevieja",
-   "edad": {
-    "max": 35
-   }
   }
  ],
  "boe": []
