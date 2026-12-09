@@ -1,34 +1,6 @@
 {
  "items": [
   {
-   "id": "yt:Ugx9pr7-MWLARC7qD4d4AaABAg",
-   "fuente": "YouTube",
-   "sitio": "Deducciones IRPF 2026: Placas Solares y Aerotermia | Hasta el 60 %",
-   "url": "https://www.youtube.com/watch?v=eM3Df19RUqc&lc=Ugx9pr7-MWLARC7qD4d4AaABAg",
-   "titulo": "",
-   "texto": "gracias por la explicación. En una obra nueva, es mejor pedir la celula de habirabilidad, certificado de eficiencia energética e instalar las placas y el inversor a posteriori, o se puede instalar durante la construcción? en este caso, el certificado de eficiencia previo seria un \"teorico\"",
-   "autor": "@FrancescPinedaMunne",
-   "fecha": "2026-10-28T16:44:16Z",
-   "borrador": "En general, muchas ayudas para placas solares piden la solicitud antes de empezar la instalación o de firmar los contratos, así que lo más seguro es revisar las bases de la convocatoria de tu comunidad autónoma antes de decidir el orden. Lo del certificado de eficiencia previo a la obra también puede depender de lo que pida cada ayuda, así que pregunta al técnico o instalador. Yo hice una web gratuita y sin registro donde tengo reunidas las ayudas por comunidad, búscala como Obrayuda (punto es), por si te sirve.",
-   "motivo": "Persona particular que pregunta por el orden de obra nueva, placas solares y certificado de eficiencia energética en vivienda. Es una duda útil para una ayuda de energía, aunque la respuesta exacta es técnica.",
-   "estado": "pendiente",
-   "encontrado": "2026-12-08T15:27+00:00"
-  },
-  {
-   "id": "yt:Ugy7b82xcF6iNwLx4Z94AaABAg",
-   "fuente": "YouTube",
-   "sitio": "NUEVAS AYUDAS POR DISCAPACIDAD: lo que es VERDAD y lo que es BULO",
-   "url": "https://www.youtube.com/watch?v=c3s6iIc7geA&lc=Ugy7b82xcF6iNwLx4Z94AaABAg",
-   "titulo": "",
-   "texto": "Buenas noches ,si una persona con un grado de minusvalía del 53% tiene ascensor en el bloque pero solo llega hasta el octavo,Esta persona vive en el ultimo piso donde tienen dos tramos de escaleras osea 16 escalones ,va con muletas y andador y en él ático solo hay uno el las 8 plantas restantes tienen 4 viviendas por piso,quien tiene que pagar el salvaescalera,ka comunidad o el vecino,o algún tipo de ayuda? Gracias .",
-   "autor": "@Ana-e9n9q",
-   "fecha": "2026-10-28T01:39:45Z",
-   "borrador": "Por lo general, la instalación de un salvaescaleras en un bloque sin ascensor completo puede tener ayudas de accesibilidad de la comunidad autónoma o del ayuntamiento, que suelen pedirse antes de empezar la obra. Con un grado de discapacidad reconocido puedes preguntar en servicios sociales de tu ayuntamiento y en la comunidad de propietarios, que suele tener que aprobar la obra en junta. Búscala como Obrayuda (punto es), es un proyecto mío gratuito sin registro donde reúno ayudas por comunidad.",
-   "motivo": "Persona con discapacidad en vivienda sin ascensor completo que pregunta quién paga un salvaescaleras y si hay ayudas. Es accesibilidad en un edificio de España, tema que cubre Obrayuda.",
-   "estado": "pendiente",
-   "encontrado": "2026-12-08T15:27+00:00"
-  },
-  {
    "id": "yt:UgwCEGn_T9MTaHqi-iF4AaABAg",
    "fuente": "YouTube",
    "sitio": "Deducciones IRPF 2026: Placas Solares y Aerotermia | Hasta el 60 %",
@@ -73,11 +45,14 @@
   "reddit:1ychu3e",
   "reddit:1yciw8o",
   "reddit:1yfdhfx",
+  "reddit:1yg04w0",
+  "reddit:1yglm70",
   "yt:Ugw1BR4GBw_kSp1tkMF4AaABAg",
   "yt:Ugw9y9z-4BA1fDdvtl54AaABAg",
   "yt:UgwCEGn_T9MTaHqi-iF4AaABAg",
   "yt:UgwGJdHOvTxiHfDihzt4AaABAg",
   "yt:UgwQG0ZW4Zl_C1Keweh4AaABAg",
+  "yt:UgwRK3NK29hEtQuHDqJ4AaABAg",
   "yt:Ugwb6d1dpciUjpeusIB4AaABAg",
   "yt:Ugwe38eLYVOPeuswvtt4AaABAg",
   "yt:Ugwl7AI2zx4d4c-U5Sd4AaABAg",
@@ -110,12 +85,14 @@
   "yt:UgzCU3Lg5EAslwGv-A14AaABAg",
   "yt:UgzCfl6SjmTX-ulLg2N4AaABAg",
   "yt:UgzPkgLc1Gthqn6BzOp4AaABAg",
+  "yt:UgzXYPVbusR0v__znAJ4AaABAg",
+  "yt:UgzZpIN5nZ91lG_oZw94AaABAg",
   "yt:UgzmnvTnuWgixJ1Kl_p4AaABAg"
  ],
- "ultima": "2026-12-08T15:27+00:00",
+ "ultima": "2026-12-09T09:46+00:00",
  "fuentes": {
-  "reddit": "304 encontrados · errores: r/reformas: HTTP Error 404: Not Found … r/Spanish_Expats: 'subreddit'",
-  "rss": "11 feeds · 1 encontrados · 4 con error",
-  "youtube": "103 vídeos · 550 comentarios"
+  "reddit": "294 encontrados · errores: r/reformas: HTTP Error 404: Not Found … r/Spanish_Expats: 'subreddit'",
+  "rss": "5 feeds · 1 encontrados",
+  "youtube": "107 vídeos · 732 comentarios"
  }
 }
