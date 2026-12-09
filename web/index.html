@@ -225,6 +225,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .kv{display:flex;justify-content:space-between;gap:10px;font-size:.9rem;font-variant-numeric:tabular-nums}
 .alert{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border-radius:12px;font-size:.88rem}
 .alert.bad{background:var(--bad-bg)} .alert.ok{background:var(--ok-bg)} .alert.info{background:var(--info-bg)}
+.alert.warn{background:var(--warn-bg)}
 .drop{border:2px dashed var(--brand);border-radius:16px;padding:18px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--bg)}
 .drop.over{background:var(--ok-bg)}
 
@@ -540,10 +541,13 @@ function comoPedir(a){
   if(/gestiona tu comunidad/i.test(a.org))return{modo:"sede",
     texto:`El Estado pone el dinero, pero <b>la convocatoria y la solicitud son de tu comunidad autónoma</b> (${esc(S.ccaa)}). Busca en su sede electrónica la convocatoria de ayudas a la rehabilitación del Plan Estatal de Vivienda, o activa los avisos y te diremos cuándo sale. Te pedirá identificarte con <b>Cl@ve, certificado digital o DNI electrónico</b>.`,
     botones:[["Buscar la convocatoria de mi comunidad",buscarSede(S.ccaa,"sede electrónica convocatoria ayudas rehabilitación Plan Estatal de Vivienda")],["Leer el plan en el BOE",a.url]]};
-  const generica=!a.sede||a.sedeTipo==="portada"||(a.sedeTipo!=="catalogo"&&a.sedeTipo!=="tramite"&&sedeGenerica(a.sede));
-  return{modo:"sede",generica,
-    texto:`Se presenta en la <b>sede electrónica</b> de ${esc(a.org.split("·")[0].trim())}. ${a.sedeTipo==="catalogo"?`El enlace lleva al <b>catálogo de trámites</b> de la sede: busca «${esc(a.title)}», «subvención» o «solicitud general».`:generica||a.sedeTipo==="portada"?`El enlace lleva a la portada de la sede: allí <b>busca el trámite</b> «${esc(a.title)}» o «subvención» del año.`:"El enlace lleva <b>directo al trámite</b>."} Te pedirá identificarte con <b>Cl@ve, certificado digital o DNI electrónico</b>.${a.scope==="municipal"?" Muchos ayuntamientos también la admiten en papel en su registro.":""}`,
-    botones:[[a.sede?"Ir a la sede para presentarla":"Buscar la sede para presentarla",a.sede||irSede("sede electrónica",a.org.split("·")[0])],["Leer la convocatoria oficial",a.url]]};
+  /* Qué tenemos para presentarla: el trámite directo, el catálogo de trámites de la sede, su portada o nada */
+  const tipo=!a.sede?"ninguna":a.sedeTipo||(sedeGenerica(a.sede)?"portada":"tramite");
+  const generica=tipo!=="tramite", org=a.org.split("·")[0].trim();
+  const aviso=tipo==="tramite"?"":`<b>No hemos encontrado el enlace directo a esta solicitud.</b> ${tipo==="catalogo"?"El botón te lleva al <b>catálogo de trámites</b> de la sede":tipo==="portada"?"El botón te lleva a la <b>portada de la sede</b>":"El botón busca la <b>sede de "+esc(org)+"</b>"}: allí busca «${esc(a.title)}» o, si no aparece, «solicitud de subvención» o «instancia general». Si te lías, llama al organismo y te dicen dónde está.`;
+  return{modo:"sede",generica,tipo,aviso,
+    texto:`Se presenta en la <b>sede electrónica</b> de ${esc(org)}. ${tipo==="tramite"?"El botón te lleva <b>directo al trámite</b>.":""} Te pedirá identificarte con <b>Cl@ve, certificado digital o DNI electrónico</b>.${a.scope==="municipal"?" Muchos ayuntamientos también la admiten en papel en su registro.":""}`,
+    botones:[[tipo==="tramite"?"Ir al trámite para presentarla":tipo==="catalogo"?"Ir al catálogo de trámites de la sede":tipo==="portada"?"Ir a la sede (busca allí el trámite)":"Buscar la sede para presentarla",a.sede||irSede("sede electrónica",org)],["Leer la convocatoria oficial",a.url]]};
 }
 const PERM={
   dr:{l:"Declaración responsable",c:"ok",d:"Presentas un papel en el ayuntamiento y puedes empezar"},
@@ -908,7 +912,7 @@ Documentos:
 ${a.docs.map((d,i)=>`  ${w.docs[i]?"[x]":"[ ]"} ${d}${typeof w.docs[i]==="string"?" ("+w.docs[i]+")":""}`).join("\n")}
 
 Convocatoria oficial: ${a.url}
-${cp.modo==="renta"?"Cómo se pide: en la declaración de la Renta (Renta Web)":cp.modo==="ayto"?"Dónde se pide: en el ayuntamiento":"Dónde se presenta: "+cp.botones[0][1]}
+${cp.modo==="renta"?"Cómo se pide: en la declaración de la Renta (Renta Web)":cp.modo==="ayto"?"Dónde se pide: en el ayuntamiento":"Dónde se presenta: "+cp.botones[0][1]+(cp.tipo==="tramite"?" (enlace directo al trámite)":"\nAVISO: no es el enlace directo a la solicitud. En la sede busca «"+a.title+"», «solicitud de subvención» o «instancia general».")}
 
 Este texto es tu lista de comprobación: no sirve como solicitud. La solicitud se rellena y se firma en la sede oficial.`;
     const ready=done[0]&&done[1];
@@ -916,10 +920,11 @@ Este texto es tu lista de comprobación: no sirve como solicitud. La solicitud s
     body.innerHTML=`<h2>${cp.modo==="renta"?"Cómo se aplica":"Presenta tu solicitud"}</h2>
      <div class="alert ${ready?"ok":"bad"}">${icon(ready?"check":"x","ico","width:18px;height:18px")}<span>${ready?"Todo listo.":"Aún faltan pasos marcados sin ✓. Revisa lo pendiente."}</span></div>
      <div class="alert info"><span>${cp.texto}</span></div>
+     ${cp.aviso?`<div class="alert warn">${icon("clock","ico","width:18px;height:18px;flex:none")}<span>${cp.aviso}</span></div>`:""}
      <div class="frow">${cp.botones.map(([t,u],i)=>u.startsWith("#")?`<a class="btn alt" href="${u}" data-go="${u.slice(1)}">${esc(t)}</a>`:`<a class="btn ${i?"alt":"brand"}" ${i?"":'id="w-sede"'} data-oficial href="${esc(u)}" target="_blank" rel="noopener">${icon("ext","ico","width:18px;height:18px")}${esc(t)}</a>`).join("")}</div>
      <p class="muted" style="font-size:.85rem;margin-bottom:0">Tu lista de comprobación (para tenerla a mano mientras rellenas la solicitud; <b>no sirve como solicitud</b>):</p>
      <pre class="sum" id="w-sum">${esc(sum)}</pre>
-     <div class="frow">${sede?`<a class="btn brand" id="w-ir" data-oficial href="${esc(sede[1])}" target="_blank" rel="noopener">${icon("ext","ico","width:18px;height:18px")}${cp.modo==="renta"?"Ir a Renta Web":"Ir a la sede para presentarla"}</a>`:""}
+     <div class="frow">${sede?`<a class="btn brand" id="w-ir" data-oficial href="${esc(sede[1])}" target="_blank" rel="noopener">${icon("ext","ico","width:18px;height:18px")}${cp.modo==="renta"?"Ir a Renta Web":cp.tipo&&cp.tipo!=="tramite"?esc(sede[0]):"Ir al trámite para presentarla"}</a>`:""}
        ${a.url&&!cp.botones.some(([,u])=>u===a.url)?`<a class="btn alt" data-oficial href="${esc(a.url)}" target="_blank" rel="noopener">${icon("doc","ico","width:18px;height:18px")}Ver la convocatoria oficial</a>`:""}
        <button class="btn alt" id="w-copy">${icon("copy","ico","width:18px;height:18px")}Copiar lista</button></div>
      <p class="muted" style="font-size:.85rem">Obrayuda no presenta la solicitud ni actúa en tu nombre. Te lo dejamos todo preparado y te llevamos a la sede del organismo; allí te identificas como te pida y la envías tú.</p>`;

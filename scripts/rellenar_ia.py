@@ -22,6 +22,7 @@ import json
 import os
 import re
 import sys
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -53,7 +54,8 @@ Extrae los datos para una ficha que leerán particulares sin conocimientos legal
 - «req», «docs», «pasos»: listas de 3 a 7 frases cortas. En «pasos», el último suele ser justificar la obra.
 - «tipo»: elige entre """ + ", ".join(TIPOS) + """. «dest»: «vivienda» (particulares), «edificio» (comunidades de propietarios) o ambos.
 - «edad_min», «edad_max», «max_habitantes»: 0 si no hay límite.
-- «url_solicitud»: dirección de la página concreta del trámite en la sede electrónica (la ficha del procedimiento donde se inicia la solicitud), no la portada de la sede ni la de la BDNS. Si solo encuentras la portada de la sede, ponla. Solo si aparece en fuentes oficiales.
+- «url_solicitud»: lo más importante para quien la pide: la dirección para SOLICITARLA directamente. Busca, por este orden: 1) la página concreta del trámite en la sede electrónica (la ficha del procedimiento o el formulario donde se inicia la solicitud de ESTA ayuda); 2) si el organismo no tiene trámite propio para ella, el trámite general de «solicitud de subvención» o «instancia general» de esa sede; 3) el catálogo de trámites de la sede; 4) solo si no hay nada de eso, la portada de la sede. Nunca la BDNS ni el boletín. Solo de fuentes oficiales; si no la encuentras, vacío.
+- «tipo_url_solicitud»: qué es esa dirección: «tramite» (1 o 2), «catalogo» (3), «portada» (4) o «ninguna» (vacía).
 - «dudas»: lo que la persona que revisa debe comprobar en las bases (máximo 4 frases).
 - «referencia_bases»: si el documento es solo un extracto que remite a las bases publicadas en otro sitio (p. ej. «texto íntegro en el BOP nº 126 de 16/10/2026»), escribe dónde están (boletín, número y fecha). Si no, vacío.
 - «datos_no_oficiales»: true si algún dato de la ficha (importe, plazo, requisitos…) lo has sacado de prensa, blogs o webs no oficiales, o si solo lo has encontrado ahí.
@@ -90,6 +92,7 @@ ESQUEMA = {
         "max_habitantes": {"type": "integer"},
         "irpf": {"type": "boolean"},
         "url_solicitud": {"type": "string"},
+        "tipo_url_solicitud": {"type": "string", "enum": ["tramite", "catalogo", "portada", "ninguna"]},
         "dudas": {"type": "array", "items": {"type": "string"}},
         "claridad": {"type": "string", "enum": ["clara", "dudosa"]},
         "pendiente_publicacion": {"type": "boolean"},
@@ -100,7 +103,7 @@ ESQUEMA = {
     },
     "required": ["es_ayuda_para_obras_en_vivienda", "motivo", "title", "resumen", "imp", "importe", "abre", "cierra",
                  "plazo", "req", "docs", "pasos", "tipo", "dest", "edad_min", "edad_max", "max_habitantes", "irpf",
-                 "url_solicitud", "dudas", "claridad", "documento_corresponde", "referencia_bases", "pendiente_publicacion", "datos_no_oficiales", "programa"],
+                 "url_solicitud", "tipo_url_solicitud", "dudas", "claridad", "documento_corresponde", "referencia_bases", "pendiente_publicacion", "datos_no_oficiales", "programa"],
     "additionalProperties": False,
 }
 
@@ -129,6 +132,21 @@ def enlace_generico(url):
     from urllib.parse import urlparse
     u = urlparse(url or "")
     return bool(GENERICOS.search(url or "")) or u.path.strip("/") == ""
+
+
+def enlace_roto(url):
+    """True solo si la página no existe (404/410) o el dominio no responde. Si bloquea a los robots
+    (403, tiempo de espera desde fuera de España…) se da por buena: no sabemos que esté mal."""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124"})
+        with urllib.request.urlopen(req, timeout=20):
+            return False
+    except urllib.error.HTTPError as e:
+        return e.code in (404, 410)
+    except urllib.error.URLError as e:
+        return "Name or service not known" in str(e.reason) or "nodename" in str(e.reason)
+    except Exception:  # noqa: BLE001
+        return False
 
 
 def bloques_documento(url, pistas):
@@ -284,8 +302,16 @@ def aplicar(c, d, completa):
         c["edad"] = edad
     if d.get("max_habitantes"):
         c["maxHab"] = int(d["max_habitantes"])
-    if d.get("url_solicitud", "").startswith("http") and not c.get("sedeOk"):  # sedeOk: enlace comprobado a mano
-        c["sede"] = d["url_solicitud"]
+    if not c.get("sedeOk"):  # sedeOk: enlace comprobado a mano, no se toca
+        url = (d.get("url_solicitud") or "").strip()
+        if url.startswith("http") and enlace_roto(url):
+            url = ""
+        if url.startswith("http"):
+            c["sede"] = url
+            tipo = d.get("tipo_url_solicitud") or "tramite"
+            c["sedeTipo"] = "portada" if enlace_generico(url) else ("tramite" if tipo == "ninguna" else tipo)
+        elif not c.get("sede"):
+            c["sedeTipo"] = "ninguna"
 
 
 # «Esperando al boletín»: convocatorias registradas en la BDNS cuyo plazo empieza cuando se publique el
