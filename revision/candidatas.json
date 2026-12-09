@@ -1,6 +1,6 @@
 {
  "_leeme": "Ayudas detectadas automáticamente en los boletines. Revísalas: pon \"estado\": \"aprobada\" o \"descartada\". Mira README.md.",
- "ultima_busqueda": "2026-12-08T16:46",
+ "ultima_busqueda": "2026-12-09T05:24",
  "candidatas": [
   {
    "id": "bdns-938584",
@@ -19,21 +19,26 @@
    "imp": "Consulta la convocatoria",
    "abre": "2026-11-05",
    "cierra": "2026-12-31",
-   "plazo": "Según la BDNS, el plazo son 20 días desde la publicación en el BOPMA. El BOPMA publicó el edicto 4244/2026 el 5 de noviembre de 2026. La BDNS también indica fin de consignación presupuestaria y fecha final el 31 de diciembre de 2026. Hay que comprobar cuál se aplica.",
+   "plazo": "Según la BDNS, el plazo empieza 20 días desde la publicación en el BOP de Málaga (edicto 4244/2026, sumario del 5 de noviembre de 2026) y termina el 31 de diciembre de 2026 o al agotarse el dinero.",
    "irpf": false,
    "fuente": "BDNS nº 938584",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/938584",
-   "resumen": "El Ayuntamiento de Villanueva de Algaidas (Málaga) convoca ayudas para recuperar y adecuar viviendas antiguas. Las pueden pedir personas físicas. El presupuesto total es de 14.000 €. No he podido leer las bases, así que faltan los importes por vivienda y los requisitos.",
+   "resumen": "El Ayuntamiento de Villanueva de Algaidas (Málaga) da ayudas a particulares para recuperar y adecuar viviendas antiguas. Hay 14.000 € de presupuesto total. No he podido leer las bases, así que faltan importe por vivienda y requisitos.",
    "req": [
-    "Consulta los requisitos en la convocatoria oficial"
+    "Ser persona física sin actividad económica.",
+    "Tener una vivienda antigua en Villanueva de Algaidas.",
+    "Hacer obras de recuperación o adecuación de la vivienda.",
+    "Consulta en las bases el resto de requisitos."
    ],
    "docs": [
-    "Consulta la documentación en la convocatoria oficial"
+    "Modelo de solicitud de la subvención (publicado en la BDNS).",
+    "Consulta en las bases la documentación que debes añadir."
    ],
    "pasos": [
-    "Lee la convocatoria oficial",
-    "Prepara la documentación",
-    "Presenta la solicitud en la sede del organismo"
+    "Lee las bases en el BOP de Málaga (edicto 4244/2026) o en la sede electrónica.",
+    "Rellena el modelo de solicitud.",
+    "Preséntalo en la sede electrónica del Ayuntamiento dentro del plazo.",
+    "Justifica la obra cuando el Ayuntamiento te lo pida."
    ],
    "_revisar": {
     "presupuesto_total": 14000,
@@ -42,23 +47,23 @@
     "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "bases_no_corresponden": true,
-    "referencia_bases": "BOPMA (Boletín Oficial de la Provincia de Málaga) de 5 de noviembre de 2026, edicto 4244/2026, convocatoria de ayudas para la recuperación y adecuación de viviendas antiguas.",
+    "referencia_bases": "BOP de Málaga, edicto 4244/2026, publicado el 5 de noviembre de 2026",
     "ia": {
-     "fecha": "2026-11-25",
-     "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (extracto; bases en BOPMA (Boletín Oficial de la Provincia de Málaga) de 5 de noviembre de 2026, edicto 4244/2026, convocatoria de ayudas para la recuperación y adecuación de viviendas antiguas.)",
+     "fecha": "2026-12-09",
+     "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (extracto; bases en BOP de Málaga, edicto 4244/2026, publicado el 5 de noviembre de 2026)",
      "recomendacion": "publicar",
-     "motivo": "Son ayudas del Ayuntamiento para recuperar y adecuar viviendas antiguas, es decir, para obras de rehabilitación en viviendas. Solo he podido confirmar el título de la convocatoria, no el contenido de las bases."
+     "motivo": "Son ayudas del Ayuntamiento para recuperar y adecuar viviendas antiguas, es decir, obras de rehabilitación en vivienda. No he podido leer las bases para confirmarlo."
     },
     "confirmar": [
-     "No he podido leer las bases ni el edicto 4244/2026 del BOPMA: faltan importe por vivienda, porcentaje, requisitos y documentos.",
-     "Comprueba el plazo: la BDNS dice 20 días desde el BOPMA (5-11-2026), pero también fin de consignación y fecha final 2026-12-31.",
-     "Comprueba qué obras se subvencionan y si hay límites de antigüedad de la vivienda o de ingresos.",
-     "Falta la página concreta del trámite en la sede electrónica."
+     "No he podido leer las bases ni el extracto: faltan importe por vivienda, porcentaje, requisitos y documentos.",
+     "Comprueba la fecha exacta de apertura: la BDNS dice 20 días desde la publicación en el BOPMA y no consta fecha de inicio.",
+     "Comprueba si el plazo termina el 31-12-2026 o al agotarse el presupuesto (14.000 €).",
+     "Comprueba qué obras y qué antigüedad de vivienda se admiten."
     ],
     "espera": {
      "desde": "2026-10-29",
-     "intentos": 5,
-     "proxima": "2026-12-09"
+     "intentos": 6,
+     "proxima": "2026-12-30"
     }
    },
    "prov": "Málaga",
