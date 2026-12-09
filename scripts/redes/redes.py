@@ -258,20 +258,45 @@ def reel_de_ayuda(a, d):
     gancho = dict(memes[orden[0]])
     gancho["variante"] = recientes.count(gancho["meme"]) + 1
     escenas = [{"tipo": "golpe", **gancho}]
+    # A partir de aquí también cambia de un reel a otro: iconos, cómo se cuenta el plazo, si hay meme
+    # en medio y con qué se cierra (todo según la ayuda, para que dos reels no salgan iguales)
+    h = sum((k + 1) * ord(ch) for k, ch in enumerate(a["id"]))
+    tipos = a.get("tipo", [])
+    palabra = ("PLACAS" if "solar" in tipos else "VENTANAS" if "ventanas" in tipos else
+               "EDIFICIO" if a.get("dest") == "edificio" else "AYUDA")
     c = cifra(a)
     if c:
         escenas.append({"tipo": "cifra", "texto": a["title"], "cifra": c,
                         "voz": f"{a['title']}. {c.replace('Hasta', 'Hasta')}."})
     else:
-        escenas.append({"tipo": "punto", "emoji": "💶", "texto": a["title"], "voz": a["title"] + "."})
-    for r in [r for r in a.get("req", []) if not GENERICO.match(r)][:2]:
-        escenas.append({"tipo": "punto", "emoji": "✅", "texto": corta(r, 95), "voz": corta(r, 160) + "."})
+        escenas.append({"tipo": "punto", "emoji": ["💶", "💰", "🏦"][h % 3], "texto": a["title"], "voz": a["title"] + "."})
+    iconos = ["✅", "📌", "👉", "☑️", "🏠", "🔎"]
+    reqs = [r for r in a.get("req", []) if not GENERICO.match(r)][:2 if h % 4 else 1]
+    for k, r in enumerate(reqs):
+        escenas.append({"tipo": "punto", "emoji": iconos[(h + k) % len(iconos)], "texto": corta(r, 95), "voz": corta(r, 160) + "."})
+    papeles = bool(a.get("docs")) and h % 3 == 0
+    if papeles:  # a veces, los papeles con Obri sepultado
+        escenas.append({"tipo": "golpe", "meme": "papeleo", "variante": h % 50 + 1, "texto": f"Los papeles: **{len(a['docs'])} documentos**",
+                        "abajo": "prepáralos antes de empezar", "voz": f"Te pedirán {len(a['docs'])} documentos: prepáralos antes de empezar la obra."})
     if a.get("cierra"):
-        escenas.append({"tipo": "punto", "emoji": "📅", "texto": plazo_texto(a, d),
-                        "voz": plazo_texto(a, d) + ". Mejor no esperes al último día."})
-    escenas.append({"tipo": "cta", "texto": "Comenta **AYUDA** y te paso el enlace oficial", "palabra": "AYUDA",
-                    "voz": "Comenta ayuda, y te paso el enlace oficial."})
-    return {"voz": "es-ES-XimenaNeural", "escenas": escenas, "texto": spec_de_ayuda(a, d)["texto"]}
+        pt = plazo_texto(a, d)
+        forma = 2 if papeles else h % 3  # nunca dos memes seguidos en medio
+        if forma == 0:
+            escenas.append({"tipo": "golpe", "meme": "espera", "variante": h % 40 + 1, "texto": pt, "abajo": "no lo dejes para el último día",
+                            "voz": pt + ". No lo dejes para el último día."})
+        elif forma == 1:
+            escenas.append({"tipo": "golpe", "meme": "congelado", "variante": h % 40 + 1, "texto": "Tú si te enteras **tarde**", "abajo": pt,
+                            "voz": pt + ". Que no te pille tarde."})
+        else:
+            escenas.append({"tipo": "punto", "emoji": ["📅", "⏳", "🗓️"][h % 3], "texto": pt, "voz": pt + ". Mejor no esperes al último día."})
+    cta = {"tipo": "cta", "texto": f"Comenta **{palabra}** y te paso el enlace oficial", "palabra": palabra,
+           "voz": f"Comenta {palabra.lower()}, y te paso el enlace oficial."}
+    if h % 3 == 1:  # a veces se cierra con Obri en vez del móvil
+        cta.update({"meme": ["brindis", "fiesta", "telediario"][h % 2 if h % 5 else 2], "variante": h % 30 + 1,
+                    "texto": f"Comenta **{palabra}**", "abajo": "y te paso el enlace oficial"})
+    escenas.append(cta)
+    texto = spec_de_ayuda(a, d)["texto"].replace("Comenta AYUDA", f"Comenta {palabra}")
+    return {"voz": "es-ES-XimenaNeural", "escenas": escenas, "texto": texto}
 
 
 def planificar_reel():
@@ -501,9 +526,15 @@ def publicar(carpeta):
     else:
         errores.append("Instagram: la página no tiene una cuenta de Instagram vinculada")
     try:
+        if es_reel and entrada.get("prueba"):
+            # El reel de prueba de Instagram solo lo ve quien no te sigue; en Facebook saldría a los seguidores
+            # como un segundo reel del día, así que allí no se publica
+            raise LookupError
         entrada["facebook"] = (publicar_video_facebook(token, pagina, video, spec["texto"]) if es_reel
                                else publicar_facebook(token, pagina, urls, spec["texto"], textos_alternativos(spec)))
         print("Publicado en Facebook:", entrada["facebook"])
+    except LookupError:
+        print("Reel de prueba: solo en Instagram (no en Facebook)")
     except RuntimeError as ex:
         errores.append(f"Facebook: {ex}")
     if errores:
