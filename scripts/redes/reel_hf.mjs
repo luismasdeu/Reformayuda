@@ -121,15 +121,16 @@ function historial() {
   const listas = [];
   for (const d of dirs) {
     const dir = path.join(PUBLICADAS, d);
-    if (path.resolve(dir) === aqui || listas.length >= 6) continue;
+    if (path.resolve(dir) === aqui || listas.length >= 12) continue;
     try { listas.push(JSON.parse(fs.readFileSync(path.join(dir, "visuales.json"), "utf8"))); continue; } catch { /* reel antiguo */ }
     try { // reel antiguo sin visuales.json: se reconstruye cómo se eligieron
       const g = JSON.parse(fs.readFileSync(path.join(dir, "spec.json"), "utf8")), u = new Set();
       listas.push(g.escenas.map((s) => { const v = s.visual || elegirVisual(s, u, VISUALES); if (v) u.add(v); return v || null; }));
     } catch { /* sin spec */ }
   }
-  return { evitar: new Set(listas.slice(0, 3).flat().filter((v) => v && v !== "movil-comenta" && v !== "telegram")),
-           inicios: new Set(listas.map((l) => l.find(Boolean)).filter(Boolean)) };
+  // Con la biblioteca grande se puede evitar todo lo de los 12 últimos reels
+  return { evitar: new Set(listas.slice(0, 12).flat().filter((v) => v && v !== "movil-comenta" && v !== "telegram")),
+           inicios: new Set(listas.slice(0, 6).map((l) => l.find(Boolean)).filter(Boolean)) };
 }
 // Semilla del reel: cambia el color de fondo y cómo entra Obri de un reel a otro
 const semilla = [...(guion.nombre || path.basename(guionArchivo))].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);

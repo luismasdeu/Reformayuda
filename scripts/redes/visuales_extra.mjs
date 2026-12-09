@@ -2,6 +2,7 @@
 // Mismas reglas que visuales.mjs: todo opaco y nítido, texto siempre sobre placa sólida.
 // Cada escena: ({ id, a, d, en, s }) -> { svg, tl, sfx }  (lienzo 900x620)
 import { C, r3, documento, moneda, cruz, check, pop } from "./visuales.mjs";
+import { GEN, generadasPara } from "./visuales_gen.mjs";
 
 // ---------- piezas ----------
 // Placa con texto centrada en (x, y): fondo sólido, borde y sombra
@@ -30,6 +31,7 @@ const cifraDe = (s) => {
 };
 
 export const EXTRA = {
+  ...GEN,
   // Ventana vieja con corriente de frío → se cambia por una nueva y entra el sol
   "ventana": ({ id, a, d, en }) => {
     const t = en(/nueva|cambi|ventan/i, 0.4);
@@ -411,13 +413,19 @@ export function elegirVisual(s, usadas, disponibles, evitar = new Set(), primera
     return usadas.has(v) ? (usadas.has("movil-comenta") ? null : "movil-comenta") : v;
   }
   const txt = `${s.texto || ""} ${s.voz || ""}`.replace(/\*\*/g, "");
-  const ok = (v, estricto) => disponibles[v] && !usadas.has(v) && !(primera && inicios.has(v)) && !(estricto && evitar.has(v));
+  const coreo = (v) => (v.startsWith("gen-") ? v.split("-").pop() : v);
+  const coreosUsadas = new Set([...usadas].map(coreo));
+  const ok = (v, estricto) => disponibles[v] && !usadas.has(v) && !(primera && inicios.has(v)) && !(estricto && evitar.has(v))
+    && !(estricto && v.startsWith("gen-") && coreosUsadas.has(coreo(v)));  // en un mismo reel, coreografías distintas
+  // Candidatas: las hechas a mano que encajan con lo que se dice + las de la biblioteca grande de esos temas.
+  // Se baraja según el reel, así que cada vez sale otra aunque el texto se parezca.
   const reglas = REGLAS.filter(([, re]) => re.test(txt)).map(([v]) => v);
-  const base = COMODINES[s.tipo] || COMODINES.punto, g = giro % base.length;
-  const comodines = [...base.slice(g), ...base.slice(0, g)];  // el orden cambia de un reel a otro
-  // Primero lo que encaja con el texto y no salió en los últimos reels; luego lo que encaja (salvo en el gancho);
-  // luego un comodín nuevo; y si no queda otra, cualquiera que no se repita dentro del reel
-  const pasos = [[reglas, true], ...(primera ? [] : [[reglas, false]]), [comodines, true], [reglas, false], [comodines, false]];
+  const gen = generadasPara(txt);
+  const base = COMODINES[s.tipo] || COMODINES.punto;
+  const comodines = [...base, ...generadasPara("obra dinero casa papeles tiempo buscar")];
+  const barajar = (l) => l.map((v, k) => [v, ((k + 1) * 2654435761 + giro * 40503) % 1000003]).sort((x, y) => x[1] - y[1]).map(([v]) => v);
+  const encajan = barajar([...new Set([...reglas, ...gen])]);
+  const pasos = [[encajan, true], [barajar(comodines), true], ...(primera ? [] : [[encajan, false]]), [comodines, false]];
   for (const [lista, estricto] of pasos) for (const v of lista) if (ok(v, estricto)) return v;
   return null;
 }
