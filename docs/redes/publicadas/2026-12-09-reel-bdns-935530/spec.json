@@ -1,0 +1,49 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "escenas": [
+  {
+   "tipo": "golpe",
+   "meme": "lupa",
+   "texto": "Yo buscando ayudas para **adaptar tu casa**",
+   "abajo": "y en Comunitat Valenciana hay una abierta",
+   "voz": "Si vas a adaptar tu casa en Comunitat Valenciana, mira esto. Pues ahora mismo en Comunitat Valenciana hay una ayuda abierta.",
+   "variante": 1
+  },
+  {
+   "tipo": "cifra",
+   "texto": "Reparación o sustitución de ascensores dañados por la DANA (C. Valenciana)",
+   "cifra": "Hasta 50.000 €",
+   "voz": "Reparación o sustitución de ascensores dañados por la DANA (C. Valenciana). Hasta 50.000 €."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "✅",
+   "texto": "Que el ascensor esté en un edificio residencial de un municipio incluido en los anexos III y…",
+   "voz": "Que el ascensor esté en un edificio residencial de un municipio incluido en los anexos III y IV de las bases."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "✅",
+   "texto": "Que el ascensor se dañara por el temporal de viento y lluvias iniciado el 29 de octubre de 2024",
+   "voz": "Que el ascensor se dañara por el temporal de viento y lluvias iniciado el 29 de octubre de 2024."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "📅",
+   "texto": "Plazo hasta el 22 de diciembre",
+   "voz": "Plazo hasta el 22 de diciembre. Mejor no esperes al último día."
+  },
+  {
+   "tipo": "cta",
+   "texto": "Comenta **AYUDA** y te paso el enlace oficial",
+   "palabra": "AYUDA",
+   "voz": "Comenta ayuda, y te paso el enlace oficial."
+  }
+ ],
+ "texto": "🏠 Reparación o sustitución de ascensores dañados por la DANA (C. Valenciana)\n\n📍 Comunitat Valenciana\n💶 Hasta el 100 % del coste subvencionable, con un máximo de 50.000 € por ascensor (mínimo 300 € por actuación)\n📅 Plazo hasta el 22 de diciembre\n\nLa Generalitat Valenciana paga la reparación o sustitución de ascensores de edificios de viviendas dañados por el temporal de viento y lluvias que empezó el 29 de octubre de 2024. Solo vale para municipios incluidos en los anexos III y IV de las bases. Las solicitudes se resuelven por orden de entrada hasta agotar los 4.000.000 € de presupuesto.\n\n💬 Comenta AYUDA y te paso el enlace oficial.\n🔎 Más ayudas de tu zona: obrayuda.es (enlace en el perfil)\n\nFuente: BDNS nº 935530. Obrayuda no es un organismo público.\n\n#ayudasvivienda #subvenciones #accesibilidad #comunitatvalenciana #reformas",
+ "formato": "reel",
+ "tipo": "ayuda",
+ "nombre": "bdns-935530",
+ "ayuda": "bdns-935530",
+ "fecha": "2026-12-09"
+}
