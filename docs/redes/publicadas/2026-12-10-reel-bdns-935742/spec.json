@@ -1,0 +1,43 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "escenas": [
+  {
+   "tipo": "golpe",
+   "meme": "fiesta",
+   "texto": "Cuando descubres que te pagan **parte de la obra**",
+   "abajo": "Hasta 8.000 €",
+   "voz": "Si vas a adaptar tu casa en Logroño, mira esto. Te pueden dar hasta 8.000 €.",
+   "variante": 4
+  },
+  {
+   "tipo": "cifra",
+   "texto": "Accesibilidad en el interior de viviendas en Logroño",
+   "cifra": "Hasta 8.000 €",
+   "voz": "Accesibilidad en el interior de viviendas en Logroño. Hasta 8.000 €."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🔎",
+   "texto": "Vivir en Logroño y estar empadronado en la vivienda donde harás las obras",
+   "voz": "Vivir en Logroño y estar empadronado en la vivienda donde harás las obras."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "✅",
+   "texto": "Tener reconocido un grado de discapacidad, ser mayor de 70 años o convivir con una persona así",
+   "voz": "Tener reconocido un grado de discapacidad, ser mayor de 70 años o convivir con una persona así."
+  },
+  {
+   "tipo": "cta",
+   "texto": "Comenta **AYUDA** y te paso el enlace oficial",
+   "palabra": "AYUDA",
+   "voz": "Comenta ayuda, y te paso el enlace oficial."
+  }
+ ],
+ "texto": "🏠 Accesibilidad en el interior de viviendas en Logroño\n\n📍 Logroño\n💶 Hasta 8.000 € por vivienda. La ayuda es un porcentaje del presupuesto de la obra, sin IVA ni tasas.\n📅 Plazo abierto\n\nEl Ayuntamiento de Logroño subvenciona obras para adaptar el interior de tu vivienda y hacerla más accesible. Pueden pedirla personas con discapacidad reconocida y mayores de 70 años empadronados en esa vivienda. Hay 140.000 € de presupuesto y se concede por concurrencia competitiva.\n\n💬 Comenta AYUDA y te paso el enlace oficial.\n🔎 Más ayudas de tu zona: obrayuda.es (enlace en el perfil)\n\nFuente: BDNS nº 935742. Obrayuda no es un organismo público.\n\n#ayudasvivienda #subvenciones #accesibilidad #logrono #reformas",
+ "formato": "reel",
+ "tipo": "ayuda",
+ "nombre": "bdns-935742",
+ "ayuda": "bdns-935742",
+ "fecha": "2026-12-10"
+}
