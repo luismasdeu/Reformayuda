@@ -1,0 +1,40 @@
+{
+ "escenas": [
+  {
+   "tipo": "golpe",
+   "meme": "impacto",
+   "texto": "Cuando te enteras de que el vecino **cobró 3.000 €**",
+   "abajo": "por las mismas ventanas",
+   "voz": "Cuando te enteras de que tu vecino cobró tres mil euros por cambiar las mismas ventanas que tú."
+  },
+  {
+   "tipo": "punto",
+   "texto": "No es suerte: **se enteró a tiempo**",
+   "voz": "No es suerte. Simplemente se enteró a tiempo."
+  },
+  {
+   "tipo": "punto",
+   "texto": "Las ayudas salen y cierran **en pocas semanas**",
+   "voz": "Las ayudas salen sin avisar y muchas cierran en pocas semanas, o cuando se acaba el dinero."
+  },
+  {
+   "tipo": "punto",
+   "texto": "Con Obrayuda **te enteras el primero**",
+   "voz": "Con Obrayuda te enteras el primero: activa los avisos y te llega cada ayuda nueva de tu zona.",
+   "visual": "telegram"
+  },
+  {
+   "tipo": "cta",
+   "comentario": true,
+   "texto": "¿Qué obra tienes pendiente en casa?",
+   "voz": "¿Y tú, qué obra tienes pendiente en casa? Cuéntamelo y te digo si hay ayuda."
+  }
+ ],
+ "texto": "Tu vecino no tuvo suerte: se enteró a tiempo 👀\n\nLas ayudas para ventanas, aislamiento, placas o baño salen sin avisar y muchas cierran en semanas o cuando se acaba el dinero.\n\nActiva los avisos de Obrayuda y te enteras el primero. Gratis.\n\n💬 ¿Y tú, qué obra tienes pendiente en casa? Cuéntamelo y te digo si hay ayuda.\n🔔 t.me/obrayuda\n\n#ayudasvivienda #subvenciones #reformas #reformacasa #obrayuda",
+ "voz": "es-ES-XimenaNeural",
+ "formato": "reel",
+ "tipo": "guion",
+ "nombre": "00e-el-vecino-cobro",
+ "ayuda": null,
+ "fecha": "2026-12-10"
+}
