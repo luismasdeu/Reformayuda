@@ -1,6 +1,6 @@
 {
  "_leeme": "Ayudas detectadas automáticamente en los boletines. Revísalas: pon \"estado\": \"aprobada\" o \"descartada\". Mira README.md.",
- "ultima_busqueda": "2026-12-09T18:59",
+ "ultima_busqueda": "2026-12-10T05:29",
  "candidatas": [
   {
    "id": "bdns-938584",
@@ -377,28 +377,25 @@
    "imp": "No consta en las fuentes oficiales leídas el importe por vivienda; revisa las bases.",
    "abre": "2026-11-23",
    "cierra": null,
-   "plazo": "20 días hábiles desde el día siguiente a la publicación del extracto en el Boletín de la Comunidad de Madrid (BOCM). No he visto esa publicación ni su fecha.",
+   "plazo": "20 días hábiles a partir del día siguiente a la publicación en el Boletín de la Comunidad de Madrid (BOCM). Aún no consta esa publicación.",
    "irpf": false,
    "fuente": "BDNS nº 943945",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/943945",
-   "resumen": "El Ayuntamiento de Getafe ayuda a pagar el cambio de ventanas y los trasdosados (aislamiento interior de paredes) en viviendas del municipio. Esta segunda convocatoria tiene 650.000 € de presupuesto. Se dirige a vecinos que no pidieron la ayuda en la primera y a los que la recibieron reducida. No he podido leer las bases, así que faltan importes, requisitos y documentos.",
+   "resumen": "El Ayuntamiento de Getafe subvenciona obras de eficiencia energética en viviendas del municipio, como cambiar ventanas y colocar aislamiento. Es la segunda convocatoria y tiene 650.000 € de presupuesto. No he podido leer las bases oficiales, así que los detalles están por confirmar.",
    "req": [
     "Ser persona física sin actividad económica.",
-    "La vivienda debe estar en Getafe.",
-    "Las obras son de cambio de ventanas o de trasdosados.",
-    "Los demás requisitos (renta, antigüedad, etc.) constan en las bases, que no he podido leer."
+    "Hacer las obras en una vivienda del término municipal de Getafe.",
+    "Cumplir los demás requisitos de las bases (por confirmar)."
    ],
    "docs": [
-    "La lista de documentos consta en los anexos de las bases, que no he podido leer.",
-    "Solicitud normalizada (anexo de la convocatoria).",
-    "Justificación de la obra (facturas y pagos), según las bases."
+    "Solicitud y anexos de la convocatoria (por confirmar).",
+    "Documentación de la vivienda y de la obra (por confirmar)."
    ],
    "pasos": [
-    "Consulta las bases y anexos de la convocatoria en la BDNS o en la sede electrónica de Getafe.",
-    "Comprueba la fecha de publicación en el BOCM para saber cuándo empieza el plazo.",
-    "Prepara los documentos que piden las bases.",
-    "Presenta la solicitud en la sede electrónica del Ayuntamiento de Getafe dentro del plazo.",
-    "Justifica la obra como indican las bases."
+    "Espera a que se publique el extracto en el BOCM.",
+    "Lee las bases y los anexos en la web del Ayuntamiento de Getafe.",
+    "Presenta la solicitud en el plazo de 20 días hábiles.",
+    "Justifica la obra cuando la termines, según indiquen las bases."
    ],
    "_revisar": {
     "presupuesto_total": 650000,
@@ -408,20 +405,21 @@
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "referencia_bases": "Bases y anexos de la 2ª convocatoria adjuntos a la ficha BDNS 943945; extracto pendiente de publicación en el BOCM.",
     "ia": {
-     "fecha": "2026-12-03",
-     "documento": "no se pudo descargar (HTTP Error 404: Not Found) (extracto; bases en Bases y anexos de la 2ª convocatoria adjuntos a la ficha BDNS 943945; extracto pendiente de publicación en el BOCM.)",
+     "fecha": "2026-12-10",
+     "documento": "no se pudo descargar (HTTP Error 404: Not Found)",
      "recomendacion": "publicar",
-     "motivo": "Subvención municipal de Getafe para cambiar ventanas y mejorar el aislamiento (trasdosados) en viviendas, es decir, obras de eficiencia energética."
+     "motivo": "Subvención municipal para mejorar la eficiencia energética (ventanas y aislamiento) en viviendas de Getafe, abierta a particulares."
     },
     "confirmar": [
-     "No se han podido leer las bases: faltan importe máximo por vivienda, porcentaje, requisitos y documentos.",
-     "Comprobar la fecha de publicación en el BOCM y las fechas exactas de apertura y cierre (20 días hábiles).",
-     "Comprobar si los beneficiarios de la primera convocatoria deben presentar una solicitud complementaria y qué plazos de obra se aplican."
+     "No se han podido leer las bases oficiales: faltan importe por vivienda, requisitos, documentación y obras subvencionables.",
+     "Comprobar la fecha de publicación en el BOCM y el plazo real de solicitud.",
+     "Solo se ha encontrado información adicional en prensa especializada, que no se usa.",
+     "Buscar la página del trámite en la sede electrónica de Getafe."
     ],
     "espera": {
      "desde": "2026-11-25",
-     "intentos": 3,
-     "proxima": "2026-12-10"
+     "intentos": 4,
+     "proxima": "2026-12-20"
     }
    },
    "muni": "Getafe",
