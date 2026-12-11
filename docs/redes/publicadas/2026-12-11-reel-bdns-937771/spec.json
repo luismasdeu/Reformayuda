@@ -1,0 +1,40 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "escenas": [
+  {
+   "tipo": "golpe",
+   "meme": "brindis",
+   "texto": "Yo, que pedí la ayuda **antes** de la obra",
+   "abajo": "para construir tu casa",
+   "voz": "¿Vives en Barlovento y vas a construir tu casa? Hasta 3.000 € para tu obra.",
+   "variante": 1
+  },
+  {
+   "tipo": "cifra",
+   "texto": "Proyectos de autoconstrucción de primera vivienda en Barlovento",
+   "cifra": "Hasta 3.000 €",
+   "voz": "Proyectos de autoconstrucción de primera vivienda en Barlovento. Hasta 3.000 €."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🏠",
+   "texto": "Que sea tu primera vivienda y una construcción nueva",
+   "voz": "Que sea tu primera vivienda y una construcción nueva."
+  },
+  {
+   "tipo": "cta",
+   "texto": "Comenta **AYUDA**",
+   "palabra": "AYUDA",
+   "voz": "Comenta ayuda, y te paso el enlace oficial.",
+   "meme": "brindis",
+   "variante": 17,
+   "abajo": "y te paso el enlace oficial"
+  }
+ ],
+ "texto": "🏠 Proyectos de autoconstrucción de primera vivienda en Barlovento\n\n📍 Barlovento (Santa Cruz de Tenerife)\n💶 Hasta el 75 % de los honorarios del proyecto, con un límite de 3.000 €, 5.000 € o 7.000 € según lo que cueste el proyecto (según las bases de 2023)\n📅 Plazo abierto\n\nEl Ayuntamiento de Barlovento (La Palma) paga hasta el 75 % de los honorarios del proyecto técnico para autoconstruir tu primera vivienda. Presupuesto total de la convocatoria: 8.000 €.\n\n💬 Comenta AYUDA y te paso el enlace oficial.\n🔎 Más ayudas de tu zona: obrayuda.es (enlace en el perfil)\n\nFuente: BDNS nº 937771. Obrayuda no es un organismo público.\n\n#ayudasvivienda #subvenciones #barlovento #reformas",
+ "formato": "reel",
+ "tipo": "ayuda",
+ "nombre": "bdns-937771",
+ "ayuda": "bdns-937771",
+ "fecha": "2026-12-11"
+}
