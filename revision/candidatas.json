@@ -1,6 +1,6 @@
 {
  "_leeme": "Ayudas detectadas automáticamente en los boletines. Revísalas: pon \"estado\": \"aprobada\" o \"descartada\". Mira README.md.",
- "ultima_busqueda": "2026-12-10T20:55",
+ "ultima_busqueda": "2026-12-11T05:19",
  "candidatas": [
   {
    "id": "bdns-938584",
@@ -442,11 +442,11 @@
    "imp": "Consulta la convocatoria",
    "abre": "2026-11-25",
    "cierra": null,
-   "plazo": "20 días hábiles desde el día siguiente a la publicación de la convocatoria en el BOP de Las Palmas. No he visto esa publicación ni su fecha.",
+   "plazo": "20 días hábiles desde el día siguiente a la publicación en el BOP. Aún no se ha visto esa publicación ni su fecha.",
    "irpf": false,
    "fuente": "BDNS nº 944688",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/944688",
-   "resumen": "El Ayuntamiento de Valsequillo de Gran Canaria convoca ayudas para rehabilitar viviendas de titularidad privada del municipio. Forman parte del Programa para Combatir la Despoblación en el Medio Rural del Plan de Vivienda de Canarias 2020-2025. El presupuesto total es de 154.421,02 €. No he podido leer las bases, así que faltan los detalles.",
+   "resumen": "El Ayuntamiento de Valsequillo de Gran Canaria da ayudas a particulares para rehabilitar viviendas privadas. Forman parte del Programa para Combatir la Despoblación en el Medio Rural del Plan de Vivienda de Canarias 2020-2025. Se conceden por concurrencia competitiva, con un presupuesto total de 154.421,02 €.",
    "req": [
     "Consulta los requisitos en la convocatoria oficial"
    ],
@@ -465,21 +465,20 @@
     "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "ia": {
-     "fecha": "2026-12-04",
+     "fecha": "2026-12-11",
      "documento": "no se pudo descargar (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>)",
      "recomendacion": "publicar",
-     "motivo": "Ayuda a rehabilitar viviendas de titularidad privada en Valsequillo de Gran Canaria, dentro del Programa contra la Despoblación del Plan de Vivienda de Canarias."
+     "motivo": "Son ayudas para rehabilitar viviendas privadas en Valsequillo de Gran Canaria, pero no he podido leer las bases oficiales."
     },
     "confirmar": [
-     "No se han podido leer las bases ni el decreto de convocatoria. Faltan el importe por vivienda, el porcentaje y el máximo de ayuda.",
-     "Hay que comprobar la fecha de publicación en el BOP de Las Palmas, porque de ella depende la apertura y el cierre del plazo.",
-     "Hay que revisar los requisitos de los solicitantes (edad, ingresos, vivienda habitual) y los documentos que piden.",
-     "Hay que comprobar el trámite concreto en la sede electrónica."
+     "No he podido leer las bases ni el decreto de convocatoria. Faltan el importe por vivienda, los requisitos, los documentos y cómo se pide.",
+     "Comprueba la fecha de publicación en el BOP, porque de ella dependen la apertura y el cierre del plazo (20 días hábiles).",
+     "Busca en la sede electrónica del Ayuntamiento el trámite para solicitar la ayuda."
     ],
     "espera": {
      "desde": "2026-11-26",
-     "intentos": 3,
-     "proxima": "2026-12-11"
+     "intentos": 4,
+     "proxima": "2026-12-21"
     },
     "referencia_bases": "Bases en el portal de transparencia de la sede electrónica del Ayuntamiento de Valsequillo; convocatoria pendiente de publicar en el BOP de Las Palmas."
    },

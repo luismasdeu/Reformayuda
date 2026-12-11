@@ -1,10 +1,17 @@
 {
- "fecha": "2026-12-10T20:55",
+ "fecha": "2026-12-11T05:19",
  "modelo": "claude-sonnet-5-5",
- "procesadas": [],
+ "procesadas": [
+  {
+   "id": "bdns-944688",
+   "documento": "no se pudo descargar (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>)",
+   "coste_usd": 0.1194,
+   "recomendacion": "publicar"
+  }
+ ],
  "errores": [],
- "coste_usd": 0.0,
+ "coste_usd": 0.119,
  "pendientes_por_tope": 0,
- "gasto_mes_usd": 7.342,
+ "gasto_mes_usd": 7.461,
  "limite_mes_usd": 20.0
 }
