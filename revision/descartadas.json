@@ -89,7 +89,8 @@
   "bdns-946370",
   "bdns-946627",
   "bdns-946951",
-  "bdns-947477"
+  "bdns-947477",
+  "bdns-947651"
  ],
  "ia": [
   {
@@ -2911,6 +2912,63 @@
    "edad": {
     "max": 35
    }
+  },
+  {
+   "id": "bdns-947651",
+   "estado": "descartada",
+   "title": "Subvención destinada al fomento de rehabilitación de fachadas, cierre provisional de parcelas urbanas y a la pavimentación de aceras 2026",
+   "org": "MORELL, EL · AYUNTAMIENTO DE EL MORELL",
+   "scope": "municipal",
+   "ccaa": "Cataluña",
+   "tipo": [
+    "eficiencia",
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-12-14",
+   "cierra": "2027-01-28",
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 947651",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947651",
+   "resumen": "Subvención destinada al fomento de rehabilitación de fachadas, cierre provisional de parcelas urbanas y a la pavimentación de aceras 2026",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 18000,
+    "bases_reguladoras": "https://www.dipta.cat/bopt/web/anunci/359006/modificacio-de-les-bases-reguladores-de-les-subvencions-destinades-al-foment-de-rehabilitacio-de-facanes-al-tancament-provisional-de-parcel-les-urbanes-i-a-la-pavimentacio-de-voreres-aprovacio-inicial-ajuntamen",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "referencia_bases": "BOPT, anuncio de modificación de las bases (aprobación inicial), 04/05/2026, registro 2026-03608",
+    "ia": {
+     "fecha": "2026-12-11",
+     "documento": "página web (extracto; bases en BOPT, anuncio de modificación de las bases (aprobación inicial), 04/05/2026, registro 2026-03608)",
+     "recomendacion": "descartar",
+     "motivo": "No se han podido leer las bases ni la convocatoria. La BDNS indica que los beneficiarios son personas jurídicas sin actividad económica, y las ayudas incluyen cierres de parcelas y aceras. No consta que paguen obras en viviendas, así que ante la duda es false."
+    },
+    "confirmar": [
+     "No se han leído las bases ni el decreto de convocatoria; el BOPT solo ofrecía una página con el PDF incrustado.",
+     "Comprobar quién puede pedirla: la BDNS dice «personas jurídicas sin actividad económica», lo que podría excluir a particulares.",
+     "Comprobar el importe por actuación y el porcentaje máximo; el presupuesto total es de 18.000 €.",
+     "Comprobar si las fachadas son de viviendas o edificios de viviendas, y la sede para presentar la solicitud."
+    ]
+   },
+   "prov": "Tarragona",
+   "muni": "El Morell"
   }
  ]
 }
