@@ -233,6 +233,15 @@
    "prueba": false,
    "facebook": "1679494033578878",
    "youtube": "KQHBURrIVFE"
+  },
+  {
+   "fecha": "2026-12-11",
+   "formato": "carrusel",
+   "nombre": "pev-rehab",
+   "tipo": "ayuda",
+   "ayuda": "pev-rehab",
+   "facebook": "1378134662059664_122111018721563035",
+   "error": "Instagram: 17841462709401320/media_publish: 400 {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"El archivo multimedia no está listo para publicar; espera un momento\",\"error_user_title\":\"No se puede publicar\",\"fbtrace_id\":\"AQTqn5qD-kI9Zuj0OZylBnz\"}}"
   }
  ],
  "borradas_por_error": [
