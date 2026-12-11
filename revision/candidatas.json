@@ -1,6 +1,6 @@
 {
  "_leeme": "Ayudas detectadas automáticamente en los boletines. Revísalas: pon \"estado\": \"aprobada\" o \"descartada\". Mira README.md.",
- "ultima_busqueda": "2026-12-11T05:19",
+ "ultima_busqueda": "2026-12-11T22:00",
  "candidatas": [
   {
    "id": "bdns-938584",
@@ -766,6 +766,144 @@
    "prov": "Barcelona",
    "muni": "Manresa",
    "sede": "https://www.manresa.cat"
+  },
+  {
+   "id": "bdns-948063",
+   "estado": "espera",
+   "title": "Rehabilitación de viviendas en Ulldecona y barrios",
+   "org": "ULLDECONA · AYUNTAMIENTO DE ULLDECONA",
+   "scope": "municipal",
+   "ccaa": "Cataluña",
+   "tipo": [
+    "eficiencia",
+    "accesibilidad",
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda",
+    "edificio"
+   ],
+   "importe": 10000,
+   "imp": "El 20 % de los gastos justificados, hasta 10.000 € por beneficiario (hasta el 40 % si la vivienda está en una zona prioritaria)",
+   "abre": "2026-12-11",
+   "cierra": "2027-02-01",
+   "plazo": "Según la BDNS, el plazo empieza con la publicación de la convocatoria y termina el 1 de febrero de 2027. Las bases (2022) no fijan fechas; las fija cada convocatoria.",
+   "irpf": false,
+   "fuente": "BDNS nº 948063",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/948063",
+   "resumen": "El Ayuntamiento de Ulldecona paga una parte de las obras de rehabilitación de viviendas con más de 50 años en el casco urbano y los barrios. Cubre fachadas, cubierta, estructura, accesibilidad y aislamiento térmico o acústico. Puedes pedirla si eres propietario, inquilino o usufructuario, o como comunidad de propietarios. Necesitas la licencia de obras antes de empezar.",
+   "req": [
+    "La vivienda debe estar en el casco urbano de Ulldecona o en sus barrios.",
+    "El edificio debe tener más de 50 años y no haber sido construido ni muy rehabilitado en los últimos 10 años.",
+    "Ser propietario, inquilino, usufructuario o tener otro título válido sobre el inmueble (si no eres propietario, necesitas su autorización escrita).",
+    "Quedan excluidos promotores y quienes alquilan viviendas de forma profesional.",
+    "Estar al corriente con Hacienda y la Seguridad Social.",
+    "Tener licencia municipal de obras antes de empezar y ajustar la obra a ella.",
+    "No haber recibido otra ayuda por lo mismo para el mismo inmueble en los últimos 10 años; la ayuda es incompatible con otras para la misma obra."
+   ],
+   "docs": [
+    "Solicitud en el modelo normalizado del Ayuntamiento.",
+    "Declaración responsable de cumplir los requisitos de la Ley General de Subvenciones.",
+    "Declaración económica con otras ayudas e ingresos previstos y gastos.",
+    "Título sobre el inmueble (escritura o contrato de alquiler) y, si no eres el propietario, su autorización escrita.",
+    "DNI (o CIF y acreditación de representación si es una comunidad).",
+    "Fotografías de la zona de la obra.",
+    "Presupuesto y, en obras mayores, proyecto o memoria valorada.",
+    "Si la ayuda supera 3.000 €, autorización para pedir los certificados de Hacienda y Seguridad Social."
+   ],
+   "pasos": [
+    "Comprueba que tu vivienda tiene más de 50 años y está en el casco urbano o en los barrios.",
+    "Pide la licencia municipal de obras antes de empezar.",
+    "Presenta la solicitud con la documentación en el plazo de la convocatoria.",
+    "Espera la resolución, que se publica en el tablón de anuncios del Ayuntamiento (máximo 3 meses tras el cierre).",
+    "Ejecuta la obra dentro del plazo de la licencia.",
+    "Justifica la obra con fotos, facturas y comprobantes de pago antes de que caduque la licencia.",
+    "Los técnicos municipales revisan la obra y se te paga por transferencia."
+   ],
+   "_revisar": {
+    "presupuesto_total": 25000,
+    "bases_reguladoras": "https://www.dipta.cat/ebop/index.php?op=dwn&tipus=i&data=20220728&anyp=2022&num=06544&1700474083&v=i",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "ia": {
+     "fecha": "2026-12-11",
+     "documento": "PDF de 6 páginas (texto)",
+     "recomendacion": "publicar",
+     "motivo": "Subvenciona obras de rehabilitación de viviendas antiguas (fachadas, cubierta, estructura, accesibilidad y aislamiento) en Ulldecona."
+    },
+    "confirmar": [
+     "Las bases son de 2022; hay que revisar el texto de la convocatoria 2026 (no adjunto) para confirmar plazos, zonas prioritarias y plazo de ejecución.",
+     "La fecha de apertura (2026-12-11) es la de recepción en la BDNS; la BDNS dice que el plazo empieza al publicarse la convocatoria, y no se ha visto esa publicación.",
+     "No se ha encontrado la sede electrónica ni el trámite para solicitarla.",
+     "Presupuesto total de la convocatoria: 25.000 €, y se prorratea si se supera."
+    ],
+    "espera": {
+     "desde": "2026-12-11",
+     "intentos": 1,
+     "proxima": "2026-12-14"
+    }
+   },
+   "prov": "Tarragona",
+   "muni": "Ulldecona",
+   "sedeTipo": "ninguna"
+  },
+  {
+   "id": "bdns-947651",
+   "estado": "descartada",
+   "title": "Subvención destinada al fomento de rehabilitación de fachadas, cierre provisional de parcelas urbanas y a la pavimentación de aceras 2026",
+   "org": "MORELL, EL · AYUNTAMIENTO DE EL MORELL",
+   "scope": "municipal",
+   "ccaa": "Cataluña",
+   "tipo": [
+    "eficiencia",
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-12-14",
+   "cierra": "2027-01-28",
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 947651",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947651",
+   "resumen": "Subvención destinada al fomento de rehabilitación de fachadas, cierre provisional de parcelas urbanas y a la pavimentación de aceras 2026",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 18000,
+    "bases_reguladoras": "https://www.dipta.cat/bopt/web/anunci/359006/modificacio-de-les-bases-reguladores-de-les-subvencions-destinades-al-foment-de-rehabilitacio-de-facanes-al-tancament-provisional-de-parcel-les-urbanes-i-a-la-pavimentacio-de-voreres-aprovacio-inicial-ajuntamen",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "referencia_bases": "BOPT, anuncio de modificación de las bases (aprobación inicial), 04/05/2026, registro 2026-03608",
+    "ia": {
+     "fecha": "2026-12-11",
+     "documento": "página web (extracto; bases en BOPT, anuncio de modificación de las bases (aprobación inicial), 04/05/2026, registro 2026-03608)",
+     "recomendacion": "descartar",
+     "motivo": "No se han podido leer las bases ni la convocatoria. La BDNS indica que los beneficiarios son personas jurídicas sin actividad económica, y las ayudas incluyen cierres de parcelas y aceras. No consta que paguen obras en viviendas, así que ante la duda es false."
+    },
+    "confirmar": [
+     "No se han leído las bases ni el decreto de convocatoria; el BOPT solo ofrecía una página con el PDF incrustado.",
+     "Comprobar quién puede pedirla: la BDNS dice «personas jurídicas sin actividad económica», lo que podría excluir a particulares.",
+     "Comprobar el importe por actuación y el porcentaje máximo; el presupuesto total es de 18.000 €.",
+     "Comprobar si las fachadas son de viviendas o edificios de viviendas, y la sede para presentar la solicitud."
+    ]
+   },
+   "prov": "Tarragona",
+   "muni": "El Morell"
   }
  ],
  "boe": []
