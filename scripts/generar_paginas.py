@@ -207,6 +207,15 @@ def convocatorias_anteriores(anteriores):
             '<ul class="ayudas">' + "".join(filas) + "</ul>")
 
 
+# ---------- marcado de las fichas ----------
+# Deducciones y bonificaciones fiscales: no son subvenciones, así que no llevan MonetaryGrant.
+FISCALES_SIN_GRANT = {"irpf-ee", "mun-ibi", "mun-icio"}
+# Fichas cuyo enlace oficial es una portada o un buscador genérico: sin sameAs.
+SIN_SAMEAS = {"irpf-ee", "mun-ibi", "mun-icio", "pev-rehab"}
+# Campos del MonetaryGrant retirados hasta verificarlos con la normativa oficial.
+GRANT_SIN_CAMPOS = {"pev-rehab": {"amount", "funder"}}
+
+
 def pagina_ayuda(a, todas, archivada=False, anteriores=()):
     """archivada: convocatoria que aprobar.py ya sacó de ayudas.json. Su ficha se conserva como referencia histórica.
     anteriores: convocatorias anteriores de la misma línea, que comparten esta dirección."""
@@ -243,11 +252,17 @@ def pagina_ayuda(a, todas, archivada=False, anteriores=()):
 {f'<p class="nota">Información revisada el {fecha(a["revisada"])}.</p>' if a.get('revisada') else ''}
 </article>
 {convocatorias_anteriores(anteriores)}{'<h2>Otras ayudas parecidas</h2>' + lista(relacionadas, '') if relacionadas else ''}"""
-    grant = {"@context": "https://schema.org", "@type": "MonetaryGrant", "name": a["title"], "description": a["resumen"],
-             "url": f"{DOMINIO}{a['_ruta']}", "sameAs": a["url"],
-             "funder": {"@type": "GovernmentOrganization", "name": a["org"]}}
-    if a.get("importe"):
-        grant["amount"] = {"@type": "MonetaryAmount", "currency": "EUR", "maxValue": a["importe"]}
+    grant = None
+    if a["id"] not in FISCALES_SIN_GRANT:
+        retirados = GRANT_SIN_CAMPOS.get(a["id"], set())
+        grant = {"@context": "https://schema.org", "@type": "MonetaryGrant", "name": a["title"], "description": a["resumen"],
+                 "url": f"{DOMINIO}{a['_ruta']}"}
+        if a["id"] not in SIN_SAMEAS:
+            grant["sameAs"] = a["url"]
+        if "funder" not in retirados:
+            grant["funder"] = {"@type": "GovernmentOrganization", "name": a["org"]}
+        if a.get("importe") and "amount" not in retirados:
+            grant["amount"] = {"@type": "MonetaryAmount", "currency": "EUR", "maxValue": a["importe"]}
     migas = [("Inicio", "/"), ("Ayudas", "/subvenciones/")]
     if a["ccaa"] != "all":
         migas.append((a["ccaa"], f"/subvenciones/{slug(a['ccaa'])}/"))
