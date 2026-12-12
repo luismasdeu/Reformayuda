@@ -1,0 +1,16 @@
+name: Informe de Search Console
+# Solo lee datos de Search Console (no cambia nada). Se lanza a mano.
+on:
+  workflow_dispatch:
+jobs:
+  informe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q google-auth requests
+      - run: python scripts/seo/gsc.py | tee informe-gsc.txt
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
