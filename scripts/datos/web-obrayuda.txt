@@ -1,0 +1,12 @@
+www|https://www.obrayuda.es/
+http|http://obrayuda.es/
+raiz|https://obrayuda.es/
+robots|https://obrayuda.es/robots.txt
+sitemap|https://obrayuda.es/sitemap.xml
+llms|https://obrayuda.es/llms.txt
+noexiste|https://obrayuda.es/esto-no-existe/
+sinbarra|https://obrayuda.es/subvenciones/andalucia
+ficha|https://obrayuda.es/ayudas/rehabilitacion-de-viviendas-en-tacoronte/
+clave|https://obrayuda.es/5e5afdaab6e0ee6273b55dbb54fbc911.txt
+viejo|https://reformayuda.es/
+com|https://obrayuda.com/
