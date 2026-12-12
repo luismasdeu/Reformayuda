@@ -1,0 +1,4 @@
+{
+ "_leeme": "Convocatorias nuevas que son la misma línea de ayuda que una anterior (mismo organismo y misma subvención, otra edición). Se unen por identificador, nunca por parecido del título. La nueva hereda la dirección histórica de la línea y su ficha muestra las convocatorias anteriores. Cada una necesita nueva, anterior, motivo y fecha. Ejemplo: {\"nueva\": \"bdns-950000\", \"anterior\": \"bdns-937551\", \"motivo\": \"Convocatoria 2027 de la misma ayuda de Manresa\", \"fecha\": \"2027-03-01\"}",
+ "continuaciones": []
+}

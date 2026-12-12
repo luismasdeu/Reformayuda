@@ -186,8 +186,30 @@ def donde_se_presenta(a):
             "Por internet necesitarás certificado digital, DNI electrónico o Cl@ve. Si eres particular, normalmente también puedes presentarla en papel en un registro oficial, salvo que las bases obliguen a hacerlo por internet.</p>")
 
 
-def pagina_ayuda(a, todas, archivada=False):
-    """archivada: convocatoria que aprobar.py ya sacó de ayudas.json. Su ficha se conserva como referencia histórica."""
+def convocatorias_anteriores(anteriores):
+    """Convocatorias anteriores de la misma línea de ayuda (unidas a mano por identificador)."""
+    if not anteriores:
+        return ""
+    filas = []
+    for b in anteriores:
+        if b.get("abre") and b.get("cierra"):
+            plazo = f"Del {fecha(b['abre'])} al {fecha(b['cierra'])}"
+        elif b.get("cierra"):
+            plazo = f"Plazo cerrado el {fecha(b['cierra'])}"
+        else:
+            plazo = "Plazo según la convocatoria"
+        filas.append(f"""<li class="ayuda">
+  <h3>{e(b['title'])}</h3>
+  <p class="org">{e(b['org'])} · {e(b.get('fuente', ''))}</p>
+  <p><b>{e(b['imp'])}</b> · <span class="estado cerrada">{e(plazo)}</span> · <a href="{e(b['url'])}" rel="noopener" target="_blank">Convocatoria oficial</a></p>
+</li>""")
+    return ('<h2>Convocatorias anteriores</h2><p>Ediciones anteriores de esta misma ayuda. Ya no admiten solicitudes.</p>'
+            '<ul class="ayudas">' + "".join(filas) + "</ul>")
+
+
+def pagina_ayuda(a, todas, archivada=False, anteriores=()):
+    """archivada: convocatoria que aprobar.py ya sacó de ayudas.json. Su ficha se conserva como referencia histórica.
+    anteriores: convocatorias anteriores de la misma línea, que comparten esta dirección."""
     est, txt = estado(a)
     tipos = ", ".join(TIPOS[t][0] for t in a["tipo"])
     para = " y ".join({"vivienda": "particulares (tu casa o piso)", "edificio": "comunidades de propietarios"}[d] for d in a["dest"])
@@ -220,7 +242,7 @@ def pagina_ayuda(a, todas, archivada=False):
 <p class="nota">Lo decide cada ayuntamiento: confírmalo antes de empezar la obra.</p>
 {f'<p class="nota">Información revisada el {fecha(a["revisada"])}.</p>' if a.get('revisada') else ''}
 </article>
-{'<h2>Otras ayudas parecidas</h2>' + lista(relacionadas, '') if relacionadas else ''}"""
+{convocatorias_anteriores(anteriores)}{'<h2>Otras ayudas parecidas</h2>' + lista(relacionadas, '') if relacionadas else ''}"""
     grant = {"@context": "https://schema.org", "@type": "MonetaryGrant", "name": a["title"], "description": a["resumen"],
              "url": f"{DOMINIO}{a['_ruta']}", "sameAs": a["url"],
              "funder": {"@type": "GovernmentOrganization", "name": a["org"]}}
@@ -242,6 +264,15 @@ def pagina_listado(ruta, h1, intro, ayudas, migas, enlaces="", indexar=True, blo
 {bloques if bloques is not None else lista(ayudas, 'Ahora mismo no hay ayudas publicadas aquí. Las revisamos cada día: vuelve pronto o activa los avisos en la app.')}
 {enlaces}"""
     return pagina(ruta, f"{h1} | Obrayuda", desc, cuerpo, migas, indexar=indexar)
+
+
+def pagina_redireccion(origen, destino):
+    """Dirección antigua de una ayuda unida a otra convocatoria: lleva a la dirección de la línea (no va al sitemap).
+    GitHub Pages no permite redirecciones 301 de servidor; esta es la forma equivalente en una web estática."""
+    SALIDA[WEB / origen.strip("/") / "index.html"] = (
+        '<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex">'
+        f'<link rel="canonical" href="{DOMINIO}{destino}"><meta http-equiv="refresh" content="0; url={destino}">'
+        f'<title>Esta ayuda está en otra dirección · Obrayuda</title><a href="{destino}">Ver la ayuda</a>')
 
 
 # ---------- páginas territoriales ya publicadas ----------
@@ -283,11 +314,11 @@ def tarjeta_archivada(a):
 
 
 def bloque_finalizadas(c, cerradas, viejas):
-    """Bloque independiente, al final, con las convocatorias propias ya terminadas (cerradas y archivadas)."""
+    """Bloque independiente, al final, con las convocatorias ya terminadas (cerradas y archivadas). c=None: toda España."""
     if not cerradas and not viejas:
         return ""
-    return (f"<h2>Convocatorias finalizadas en {e(c)}</h2>"
-            "<p>Ya no admiten solicitudes. Las dejamos solo como referencia.</p>"
+    return ((f"<h2>Convocatorias finalizadas en {e(c)}</h2>" if c else "<h2>Convocatorias finalizadas</h2>")
+            + "<p>Ya no admiten solicitudes. Las dejamos solo como referencia.</p>"
             '<ul class="ayudas">'
             + "".join(tarjeta(a) for a in sorted(cerradas, key=lambda a: a.get("cierra") or "", reverse=True))
             + "".join(tarjeta_archivada(a) for a in sorted(viejas, key=lambda a: a.get("cierra") or "", reverse=True))
@@ -528,6 +559,16 @@ def comprobar_estructura(reg, origen):
             raise RegistroError(f"{origen}: fecha futura en {r}: {f}")
         if "id" in v and not isinstance(v["id"], str):
             raise RegistroError(f"{origen}: identificador incorrecto en {r}")
+        if "antes" in v and not (isinstance(v["antes"], list) and all(isinstance(x, str) for x in v["antes"]) and v.get("id")):
+            raise RegistroError(f"{origen}: convocatorias anteriores incorrectas en {r}")
+        if "r" in v and (v.get("id") or not RE_RUTA.match(str(v["r"])) or v["r"] not in reg or reg[v["r"]].get("r")):
+            raise RegistroError(f"{origen}: redirección incorrecta en {r}")
+    vistos = {}
+    for r, v in reg.items():
+        for x in ([v["id"]] if v.get("id") else []) + v.get("antes", []):
+            if x in vistos:
+                raise RegistroError(f"{origen}: la ayuda {x} aparece en dos direcciones ({vistos[x]} y {r}).")
+            vistos[x] = r
 
 
 def cargar_registro():
@@ -540,6 +581,7 @@ def cargar_registro():
     except (OSError, ValueError) as err:
         raise RegistroError(f"No se puede leer {REGISTRO.relative_to(RAIZ)}: {err}")
     comprobar_estructura(reg, "Registro")
+    comprobar_historial()
     # Comparación con la última versión guardada en git (si se ejecuta dentro del repositorio):
     # no puede faltar ninguna dirección y una fecha solo puede haber cambiado hoy, por una generación de hoy.
     try:
@@ -581,6 +623,216 @@ def retiradas_autorizadas():
     return rutas
 
 
+def _git(*args):
+    try:
+        return subprocess.run(["git", "-C", str(RAIZ), *args], capture_output=True, text=True, timeout=60)
+    except (OSError, subprocess.SubprocessError):
+        return None
+
+
+def comprobar_historial():
+    """Segunda barrera: revisa todas las versiones del registro guardadas en git (hasta 1000), de la más antigua a la más
+    nueva. Cada paso tiene que parecerse a lo que hace una generación legítima:
+      - una dirección no desaparece salvo retirada explícita;
+      - una fecha no retrocede ni es posterior al día del commit;
+      - una fecha solo cambia si cambia la huella, y entonces al día de esa generación (entre el commit anterior y este);
+      - una huella que cambia sin cambiar la fecha solo vale si la fecha ya era la de esa generación (mismo día).
+    En GitHub (publicación) el historial completo es obligatorio; en local, si no hay historial, solo se avisa."""
+    en_github = os.environ.get("GITHUB_ACTIONS") == "true"
+    camino = "web/data/sitemap-fechas.json"
+    log = _git("log", "-n", "1000", "--format=%H %cI", "--", camino)
+    if log is None or log.returncode != 0:
+        if en_github:
+            raise RegistroError("No se puede leer el historial de git del registro.")
+        print("Aviso: sin historial de git; no se revisa el historial del registro.")
+        return
+    poco = _git("rev-parse", "--is-shallow-repository")
+    if en_github and poco is not None and poco.stdout.strip() == "true":
+        raise RegistroError("El historial de git está recortado: la publicación necesita «fetch-depth: 0» para revisar el registro.")
+    versiones = []
+    filas = [x.split(" ", 1) for x in log.stdout.strip().splitlines() if x.strip()]
+    for commit, cuando in reversed(filas):
+        dia = dt.datetime.fromisoformat(cuando).astimezone(dt.timezone.utc).date()
+        texto = _git("show", f"{commit}:{camino}")
+        if texto is None or texto.returncode != 0:
+            continue  # el commit borró el archivo; la siguiente versión lo trae de nuevo
+        try:
+            versiones.append((commit[:7], dia, json.loads(texto.stdout)))
+        except ValueError:
+            raise RegistroError(f"La versión del registro guardada en el commit {commit[:7]} no se puede leer.")
+    if len(versiones) < 2:
+        return
+    retiradas = retiradas_autorizadas()
+    try:
+        descartadas = set(json.loads((RAIZ / "revision" / "descartadas.json").read_text(encoding="utf-8")).get("ids", []))
+    except (OSError, ValueError, AttributeError):
+        descartadas = set()
+    margen = dt.timedelta(days=1)  # generaciones hechas cerca de medianoche en otra zona horaria
+    for (_, dia_p, prev), (c, dia, cur) in zip(versiones, versiones[1:]):
+        for r, pv in prev.items():
+            if r not in cur and r not in retiradas and pv.get("id") not in descartadas:
+                raise RegistroError(f"Historial: {r} desapareció del registro en el commit {c} sin retirada explícita.")
+        for r, v in cur.items():
+            try:
+                f = dt.date.fromisoformat(v["f"])
+            except (KeyError, TypeError, ValueError):
+                raise RegistroError(f"Historial: fecha incorrecta de {r} en el commit {c}.")
+            if f > dia + margen:
+                raise RegistroError(f"Historial: {r} tiene una fecha futura ({f}) en el commit {c} del {dia}.")
+            pv = prev.get(r)
+            if pv is None:
+                if f < dia_p - margen:
+                    raise RegistroError(f"Historial: {r} entró en el commit {c} con una fecha antigua ({f}).")
+                continue
+            fp = dt.date.fromisoformat(pv["f"])
+            if f < fp:
+                raise RegistroError(f"Historial: la fecha de {r} retrocedió en el commit {c} ({fp} → {f}).")
+            if f != fp and v.get("h") == pv.get("h"):
+                raise RegistroError(f"Historial: la fecha de {r} cambió en el commit {c} sin cambiar su contenido ({fp} → {f}).")
+            if f != fp and f < dia_p - margen:
+                raise RegistroError(f"Historial: la fecha de {r} cambió en el commit {c} a un día anterior a la versión previa ({f}).")
+            if f == fp and v.get("h") != pv.get("h") and f < dia_p - margen:
+                raise RegistroError(f"Historial: la huella de {r} cambió en el commit {c} sin actualizar su fecha ({f}).")
+
+
+CONTINUACIONES = RAIZ / "revision" / "convocatorias-relacionadas.json"
+
+
+def leer_continuaciones():
+    """{nueva: anterior} apuntadas a mano: una convocatoria nueva que es la misma línea de ayuda que una anterior."""
+    if not CONTINUACIONES.exists():
+        return {}
+    try:
+        lista_ = json.loads(CONTINUACIONES.read_text(encoding="utf-8")).get("continuaciones", [])
+    except (OSError, ValueError, AttributeError) as err:
+        raise RegistroError(f"No se puede leer {CONTINUACIONES.relative_to(RAIZ)}: {err}")
+    anterior_de, siguiente_de = {}, {}
+    for x in lista_:
+        if not (isinstance(x, dict) and all(isinstance(x.get(k), str) and x[k].strip() for k in ("nueva", "anterior", "motivo"))
+                and re.match(r"^\d{4}-\d{2}-\d{2}$", str(x.get("fecha", ""))) and x["nueva"] != x["anterior"]):
+            raise RegistroError(f"{CONTINUACIONES.relative_to(RAIZ)}: cada continuación necesita nueva, anterior, motivo y fecha: {x!r}")
+        if x["nueva"] in anterior_de or x["anterior"] in siguiente_de:
+            raise RegistroError(f"{CONTINUACIONES.relative_to(RAIZ)}: una convocatoria solo puede tener una anterior y una siguiente: {x!r}")
+        anterior_de[x["nueva"]] = x["anterior"]
+        siguiente_de[x["anterior"]] = x["nueva"]
+    for n in anterior_de:  # sin ciclos
+        visto, i = {n}, n
+        while i in anterior_de:
+            i = anterior_de[i]
+            if i in visto:
+                raise RegistroError(f"{CONTINUACIONES.relative_to(RAIZ)}: hay un ciclo entre continuaciones ({n}).")
+            visto.add(i)
+    return anterior_de
+
+
+def base_slug(a):
+    return a.get("slug") or slug(a["title"])[:70].strip("-")
+
+
+def norm_org(t):
+    return re.sub(r"[^a-z0-9]+", " ", slug(t or "")).strip()
+
+
+def asignar_rutas(ayudas, archivo, previo, anterior_de):
+    """Decide la dirección de cada ficha. Reglas, por orden:
+      1. Congelada: una ayuda (o su línea) que ya tiene dirección en el registro, ligada a su identificador, la conserva
+         aunque cambie su título o cualquier otro dato.
+      2. Registro antiguo sin identificadores (solo la primera vez): la dirección que daba el cálculo de antes.
+      3. Nueva: a partir del título; si esa dirección ya existe en el registro (de otra ayuda, aunque esté archivada),
+         se añade el identificador. Nunca se reutiliza una dirección ajena por parecido del título.
+    Una línea de ayuda (convocatorias unidas a mano por identificador en convocatorias-relacionadas.json) tiene una sola
+    ficha, en la dirección más antigua de la línea; las demás direcciones que tuvieran sus convocatorias llevan a ella.
+    Devuelve (fichas vigentes, fichas archivadas, anteriores por ficha, datos del registro, redirecciones)."""
+    vig = {a["id"]: a for a in ayudas}
+    arch = {a["id"]: a for a in archivo if a.get("id") not in vig}
+    todas = {**arch, **vig}
+    anterior = {}
+    for n, ant in anterior_de.items():
+        if n in todas and ant in todas:
+            anterior[n] = ant
+        else:
+            print(f"Continuación ignorada porque falta {n if n not in todas else ant}: {n} ← {ant}")
+    superadas = set(anterior.values())
+
+    def linea(i):  # de la más nueva a la más antigua
+        c = [i]
+        while c[-1] in anterior:
+            c.append(anterior[c[-1]])
+        return c
+
+    ruta_de_id = {}
+    for r, v in previo.items():
+        if r.startswith("/ayudas/") and v.get("id"):
+            for x in [v["id"]] + v.get("antes", []):
+                ruta_de_id[x] = r
+    sin_id = {r for r, v in previo.items() if r.startswith("/ayudas/") and not v.get("id") and not v.get("r")}
+    legado, usadas = {}, set()  # el cálculo de antes, en el mismo orden
+    for a in ayudas:
+        b = base_slug(a)
+        s_ = b if b not in usadas else f"{b}-{slug(a['id'])}"
+        usadas.add(s_)
+        legado[a["id"]] = [f"/ayudas/{s_}/"]
+    for a in arch.values():
+        legado[a["id"]] = [f"/ayudas/{base_slug(a)}/", f"/ayudas/{base_slug(a)}-{slug(a['id'])}/"]
+
+    cabezas = [a["id"] for a in ayudas if a["id"] not in superadas] + [i for i in arch if i not in superadas]
+    ocupadas, asignada = {}, {}
+    for h in cabezas:  # 1. congeladas
+        r = next((ruta_de_id[x] for x in reversed(linea(h)) if x in ruta_de_id), None)
+        if r:
+            if r in ocupadas:
+                raise RegistroError(f"Dos ayudas reclaman la misma dirección {r}: {ocupadas[r]} y {h}.")
+            ocupadas[r], asignada[h] = h, r
+    for h in cabezas:  # 2. registro antiguo
+        if h in asignada:
+            continue
+        r = next((c for x in reversed(linea(h)) for c in legado.get(x, []) if c in sin_id and c not in ocupadas), None)
+        if r:
+            ocupadas[r], asignada[h] = h, r
+    for h in cabezas:  # 3. nuevas (solo vigentes)
+        if h in asignada or h not in vig:
+            continue
+        b = base_slug(vig[h])
+        r = next((c for c in (f"/ayudas/{b}/", f"/ayudas/{b}-{slug(h)}/") if c not in ocupadas and c not in previo), None)
+        if not r:
+            raise RegistroError(f"No hay una dirección libre para la ayuda {h}.")
+        ocupadas[r], asignada[h] = h, r
+        dueno = previo.get(f"/ayudas/{b}/", {}).get("id")
+        if r != f"/ayudas/{b}/" and dueno in todas and norm_org(todas[dueno].get("org")) == norm_org(vig[h].get("org")):
+            print(f"POSIBLE CONTINUACIÓN (revísala; no se une sola): {h} se parece a {dueno}, del mismo organismo. "
+                  f"Si es la misma línea de ayuda, apúntala en {CONTINUACIONES.relative_to(RAIZ)}.")
+    for h in cabezas:
+        if h not in asignada:
+            print(f"Archivada sin dirección publicada en el registro (no se genera ficha): {h}")
+
+    meta, redirecciones, anteriores = {}, {}, {}
+    for h, r in asignada.items():
+        miembros = linea(h)
+        for x in miembros:
+            todas[x]["_ruta"] = r
+        meta[r] = {"id": h}
+        if len(miembros) > 1:
+            meta[r]["antes"] = miembros[1:]
+            anteriores[h] = [todas[x] for x in miembros[1:]]
+        for x in miembros:  # direcciones propias que tuvieran sus convocatorias: llevan a la de la línea
+            propias = [ruta_de_id[x]] if x in ruta_de_id else [c for c in legado.get(x, []) if c in sin_id and c not in ocupadas]
+            for c in propias:
+                if c != r:
+                    redirecciones[c] = r
+    for r, v in previo.items():  # las redirecciones ya existentes se mantienen siempre
+        if v.get("r"):
+            redirecciones.setdefault(r, v["r"])
+    for c in list(redirecciones):  # sin cadenas: cada una lleva directamente a una página
+        destino, vistos = redirecciones[c], {c}
+        while destino in redirecciones and destino not in vistos:
+            vistos.add(destino)
+            destino = redirecciones[destino]
+        redirecciones[c] = destino
+    fichas_vig = [a for a in ayudas if a["id"] in asignada]
+    fichas_arch = [a for a in arch.values() if a["id"] in asignada]
+    return fichas_vig, fichas_arch, anteriores, meta, redirecciones
+
+
 def retiradas_desde_revisar(previo, ayudas, archivo):
     """Fichas de ayudas retiradas con el botón «Retirar» de /revisar/ (registro con su identificador)."""
     try:
@@ -606,7 +858,7 @@ def huella(r):
     return hashlib.sha1(texto.encode()).hexdigest()[:16]
 
 
-def sitemap(rutas, previo, ids, permitidas):
+def sitemap(rutas, previo, meta, redirecciones, permitidas):
     """Calcula el registro nuevo y el sitemap y comprueba que no se pierde nada. No escribe: lo deja en SALIDA.
     Cada página lleva la fecha en que cambió de verdad su contenido (así Google vuelve antes a las que cambian)."""
     nuevo = {}
@@ -614,8 +866,14 @@ def sitemap(rutas, previo, ids, permitidas):
         h = huella(r)
         antes = previo.get(r)
         nuevo[r] = {"h": h, "f": antes["f"] if antes and antes["h"] == h else HOY.isoformat()}
-        if ids.get(r):
-            nuevo[r]["id"] = ids[r]
+        nuevo[r].update(meta.get(r, {}))
+    # Direcciones antiguas que ahora llevan a la de su línea de ayuda: se quedan en el registro para siempre
+    # (con su huella y su fecha de cuando eran página), pero no van al sitemap.
+    for r, destino in redirecciones.items():
+        if r in nuevo:
+            raise RegistroError(f"{r} no puede ser a la vez página y redirección.")
+        antes = previo.get(r, {})
+        nuevo[r] = {"h": antes.get("h") or huella(r), "f": antes.get("f") or HOY.isoformat(), "r": destino}
     # Ninguna dirección registrada puede desaparecer sin una retirada explícita.
     perdidas = sorted(set(previo) - set(nuevo) - permitidas)
     if perdidas:
@@ -727,46 +985,38 @@ def generar():
     recuperar_interrupcion()
     previo = cargar_registro()
 
-    usadas = set()
-    for a in ayudas:
-        base = a.get("slug") or slug(a["title"])[:70].strip("-")
-        s = base if base not in usadas else f"{base}-{slug(a['id'])}"
-        usadas.add(s)
-        a["_ruta"] = f"/ayudas/{s}/"
-
-    rutas = ["/"]
-    rutas += [pagina_ayuda(a, ayudas) for a in ayudas]
-
-    # Fichas de convocatorias archivadas: se conservan en la misma dirección que tuvieron (la del registro del sitemap),
-    # marcadas como finalizadas. Solo las que constan como publicadas: no se crean direcciones nuevas.
+    # Direcciones de las fichas: congeladas por identificador (ver asignar_rutas).
     archivo = archivadas()
     publicadas = set(previo)
-    vigentes = {a["id"] for a in ayudas}
-    ocupadas = {a["_ruta"] for a in ayudas}
-    for a in archivo:
-        if a.get("id") in vigentes:
-            continue
-        base = a.get("slug") or slug(a["title"])[:70].strip("-")
-        ruta = next((r for r in (f"/ayudas/{base}/", f"/ayudas/{base}-{slug(a['id'])}/") if r in publicadas), None)
-        if not ruta:
-            print(f"Archivada sin dirección publicada en el registro (no se genera ficha): {a.get('id')}")
-            continue
-        if ruta in ocupadas:
-            print(f"Archivada cuya dirección ya usa una ayuda vigente (manda la vigente): {a.get('id')} {ruta}")
-            continue
-        ocupadas.add(ruta)
-        a["_ruta"] = ruta
-        rutas.append(pagina_ayuda(a, ayudas, archivada=True))
+    fichas_vig, fichas_arch, anteriores, meta, redirecciones = asignar_rutas(ayudas, archivo, previo, leer_continuaciones())
+
+    rutas = ["/"]
+    rutas += [pagina_ayuda(a, ayudas, anteriores=anteriores.get(a["id"], ())) for a in fichas_vig]
+    # Fichas de convocatorias archivadas: se conservan en su dirección, marcadas como finalizadas.
+    rutas += [pagina_ayuda(a, ayudas, archivada=True, anteriores=anteriores.get(a["id"], ())) for a in fichas_arch]
+    for origen, destino in redirecciones.items():
+        pagina_redireccion(origen, destino)
+    # convocatorias archivadas que tienen ficha propia (las unidas a una línea se ven en la ficha de la línea)
+    archivo_con_ficha = fichas_arch
 
     rutas_tipo = []
     for t, (nombre, s, frase) in TIPOS.items():
         sel = [a for a in ayudas if t in a["tipo"]]
         h1 = f"Ayudas y subvenciones para {frase} ({HOY.year})"
+        viejas = [a for a in archivo_con_ficha if t in a.get("tipo", [])]
+        bloques = None
+        if not any(estado(a)[0] != "cerrada" for a in sel):
+            bloques = (f'<div class="aviso"><p><b>Ahora mismo no hemos localizado convocatorias abiertas para {e(frase)}.</b> '
+                       "Revisamos los boletines oficiales cada día: si se publica una nueva, aparecerá en esta página.</p></div>"
+                       + bloque_finalizadas(None, sel, viejas))
+        elif viejas:
+            bloques = lista(sel, "") + bloque_finalizadas(None, [], viejas)
         r = pagina_listado(f"/subvenciones/{s}/", h1,
                            f"Ayudas estatales, autonómicas y municipales para {frase}, con importes, plazos y requisitos. "
                            "Para ver solo las de tu zona, abre la app y pon tu comunidad y tu municipio.",
                            sel, [("Inicio", "/"), ("Ayudas", "/subvenciones/"), (nombre, f"/subvenciones/{s}/")],
-                           indexar=bool(sel))
+                           # una página por tipo de obra que ya estuvo en el sitemap sigue indexable aunque hoy no tenga ayudas
+                           indexar=bool(sel) or f"/subvenciones/{s}/" in publicadas, bloques=bloques)
         rutas.append(r)
         if sel:
             rutas_tipo.append((nombre, r))
@@ -812,7 +1062,7 @@ def generar():
             sub = [a for a in sel if t in a["tipo"]]
             propias_t = [a for a in propias if t in a["tipo"]]
             bloques = None
-            viejas = [a for a in archivo if a.get("ccaa") == c and t in a.get("tipo", [])]
+            viejas = [a for a in archivo_con_ficha if a.get("ccaa") == c and t in a.get("tipo", [])]
             if not any(estado(a)[0] != "cerrada" for a in propias_t):
                 bloques = bloques_sin_propias(c, cs, t, sub, propias_t, viejas, g)
             elif viejas:
@@ -841,9 +1091,8 @@ def generar():
 
     llms_txt(ayudas, faq, rutas_tipo, rutas_ccaa)
     rutas = [r for r in rutas if r]
-    ids = {a["_ruta"]: a["id"] for a in ayudas + archivo if a.get("_ruta")}
     permitidas = retiradas_autorizadas() | retiradas_desde_revisar(previo, ayudas, archivo)
-    sitemap(rutas, previo, ids, permitidas)
+    sitemap(rutas, previo, meta, redirecciones, permitidas)
     escribir_salida()
     print(f"Generadas las páginas: {len(rutas) - 1} en el sitemap ({len(ayudas)} de ayudas), llms.txt y sitemap.xml.")
 

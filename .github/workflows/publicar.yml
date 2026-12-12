@@ -27,6 +27,8 @@ jobs:
       - uses: actions/checkout@v5
         with:
           ref: main
+          # historial completo: el generador revisa todas las versiones guardadas del registro del sitemap
+          fetch-depth: 0
 
       - uses: actions/setup-python@v6
         with:
