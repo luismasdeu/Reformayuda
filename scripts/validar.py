@@ -81,6 +81,8 @@ def main():
             errores.append(f"{quien}: «edad» tiene que ser {{\"max\": 35}} o {{\"min\": 65}}.")
         if not str(a.get("url", "")).startswith("https://"):
             errores.append(f"{quien}: «url» tiene que empezar por https://")
+        if a.get("urlTipo", "convocatoria") not in ("convocatoria", "norma", "ordenanza", "informacion"):
+            errores.append(f"{quien}: «urlTipo» tiene que ser convocatoria, norma, ordenanza o informacion.")
 
     if errores:
         print(f"Hay {len(errores)} problemas en ayudas.json:")

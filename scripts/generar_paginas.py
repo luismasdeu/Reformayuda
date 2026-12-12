@@ -207,6 +207,16 @@ def convocatorias_anteriores(anteriores):
             '<ul class="ayudas">' + "".join(filas) + "</ul>")
 
 
+# ---------- enlace oficial de la ficha ----------
+# Texto del botón según a qué apunta «url». Sin «urlTipo» es una convocatoria, como todas las que llegan de la BDNS.
+ENLACE_OFICIAL = {"norma": "Consultar la normativa oficial", "ordenanza": "Consultar la ordenanza municipal",
+                  "informacion": "Consultar la información oficial"}
+
+
+def texto_enlace_oficial(a):
+    return ENLACE_OFICIAL.get(a.get("urlTipo"), "Ver la convocatoria oficial")
+
+
 # ---------- marcado de las fichas ----------
 # Deducciones y bonificaciones fiscales: no son subvenciones, así que no llevan MonetaryGrant.
 FISCALES_SIN_GRANT = {"irpf-ee", "mun-ibi", "mun-icio"}
@@ -242,7 +252,7 @@ def pagina_ayuda(a, todas, archivada=False, anteriores=()):
 {(f'<p class="alerta"><b>Convocatoria finalizada.</b> El plazo terminó{" el " + fecha(a["cierra"]) if a.get("cierra") else ""} y ya no admite solicitudes. Mantenemos esta página solo como referencia histórica, por si vuelve a convocarse.</p>' if archivada else '<p class="alerta">El plazo de esta ayuda ya ha terminado. Te dejamos la información por si vuelve a convocarse.</p>') if est == 'cerrada' else ''}
 <div class="tabla"><table>{tabla}</table></div>
 {f'<p>Forma parte del programa: <a href="/programas/{e(a["programa"])}/">{e(NOMBRE_PROG.get(a["programa"], a["programa"]))}</a>.</p>' if a.get("programa") else ""}
-<p>{'<a class="btn grande" href="/">Busca ayudas abiertas en la app</a>' if archivada else f'<a class="btn grande" href="/?ayuda={e(a["id"])}">Prepárala paso a paso en la app</a>'} <a class="btn alt" href="{e(a['url'])}" rel="noopener" target="_blank">Ver la convocatoria oficial</a></p>
+<p>{'<a class="btn grande" href="/">Busca ayudas abiertas en la app</a>' if archivada else f'<a class="btn grande" href="/?ayuda={e(a["id"])}">Prepárala paso a paso en la app</a>'} <a class="btn alt" href="{e(a['url'])}" rel="noopener" target="_blank">{e(texto_enlace_oficial(a))}</a></p>
 <h2>Requisitos</h2><ul>{''.join(f'<li>{e(r)}</li>' for r in a['req'])}</ul>
 <h2>Documentos que necesitas</h2><ul>{''.join(f'<li>{e(r)}</li>' for r in a['docs'])}</ul>
 <h2>Cómo se pide</h2><ol>{''.join(f'<li>{e(r)}</li>' for r in a['pasos'])}</ol>

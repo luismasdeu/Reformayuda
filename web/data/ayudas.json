@@ -25,6 +25,7 @@
    "irpf": true,
    "fuente": "BOE · RD 326/2026",
    "url": "https://www.boe.es/eli/es/rd/2026/04/22/326/con",
+   "urlTipo": "norma",
    "resumen": "Ayuda del Plan Estatal de Vivienda para la rehabilitación integral de edificios de viviendas y viviendas unifamiliares. Cubre tres actuaciones: seguridad (hasta 8.000 € por vivienda), accesibilidad (hasta 13.000 €, con topes ampliados de hasta 22.000 € según quién resida en el edificio o si se busca la plena accesibilidad universal) y habitabilidad y sostenibilidad (13.000 € o 20.500 € según el ahorro energético o la combinación de actuaciones, o 7.500 € en intervenciones parciales en la envolvente). Cada actuación tiene su propio tope por vivienda y su porcentaje máximo del coste, y las tres se pueden sumar sin que una misma partida se subvencione dos veces. Se pide en la convocatoria de tu comunidad autónoma, que puede fijar requisitos adicionales. Las condiciones de cada cuantía están en los requisitos.",
    "req": [
     "Edificio de viviendas o vivienda unifamiliar terminado antes de 2006 (tu comunidad puede admitir algunos posteriores)",
@@ -86,6 +87,7 @@
    "irpf": true,
    "fuente": "BOE · DA 50.ª LIRPF y RDL 7/2026",
    "url": "https://sede.agenciatributaria.gob.es/Sede/vivienda-otros-inmuebles/deducciones-obras-mejora-eficiencia-energetica-viviendas.html",
+   "urlTipo": "informacion",
    "resumen": "Tres deducciones en la declaración de la renta, con requisitos, límites y plazos distintos. 20 %: por reducir al menos un 7 % la demanda de calefacción y refrigeración de tu vivienda; base máxima de 5.000 € al año, es decir, hasta 1.000 € de deducción. 40 %: por reducir al menos un 30 % el consumo de energía primaria no renovable o pasar a clase energética A o B; base máxima de 7.500 € al año, hasta 3.000 € de deducción. 60 %: solo para obras de rehabilitación energética en edificios de uso predominantemente residencial. Los 5.000 € anuales y los 15.000 € acumulados son bases máximas, no lo que te deduces: el 60 % de una base acumulada de 15.000 € da como máximo 9.000 € de deducción en total. Lo pagado que supere la base de un año puede deducirse, con el mismo límite, en los cuatro ejercicios siguientes. Calcúlala en la pestaña IRPF.",
    "req": [
     "20 % y 40 %: vivienda habitual o vivienda alquilada (o en expectativa de alquiler, si se alquila antes del 31/12/2027)",
@@ -129,6 +131,7 @@
    "irpf": false,
    "fuente": "BOE · art. 74.5 de la Ley de Haciendas Locales y ordenanza fiscal municipal",
    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214#a74",
+   "urlTipo": "norma",
    "resumen": "No es una ayuda estatal ni existe en todos los municipios. La ley permite a cada ayuntamiento rebajar hasta el 50 % del IBI de los inmuebles con sistemas de aprovechamiento térmico o eléctrico de la energía solar o de la energía ambiente, pero solo se aplica donde la ordenanza fiscal la recoge. El porcentaje, la duración y la forma de pedirla los fija cada ordenanza.",
    "req": [
     "Que la ordenanza fiscal de tu ayuntamiento recoja esta bonificación",
@@ -173,6 +176,7 @@
    "irpf": false,
    "fuente": "BOE · art. 103.2 de la Ley de Haciendas Locales y ordenanza fiscal municipal",
    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214#a103",
+   "urlTipo": "norma",
    "resumen": "No es una ayuda estatal ni existe en todos los municipios. La ley permite a cada ayuntamiento rebajar el impuesto de construcciones (ICIO) hasta un 95 % en obras que incorporen sistemas de aprovechamiento térmico o eléctrico de la energía solar o de la energía ambiente, y hasta un 90 % en obras que favorezcan las condiciones de acceso y habitabilidad de personas con discapacidad. Solo se aplica donde la ordenanza fiscal la recoge, y es la ordenanza la que fija el porcentaje y los requisitos.",
    "req": [
     "Que la ordenanza fiscal de tu ayuntamiento recoja esta bonificación",

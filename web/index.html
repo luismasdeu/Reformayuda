@@ -526,6 +526,9 @@ const IBI_PROV={"Málaga":["Patronato de Recaudación Provincial de Málaga","ht
   "Toledo":["OAPGT (Diputación de Toledo)","https://oapgt.es/"],"Salamanca":["REGTSA (Diputación de Salamanca)","https://regtsa.es/"],
   "Illes Balears":["ATIB (Agència Tributària de les Illes Balears)","https://www.atib.es/"],"Las Palmas":["Valora Gestión Tributaria","https://www.valoragt.com/"],
   "Santa Cruz de Tenerife":["Consorcio de Tributos de Tenerife","https://www.tributostenerife.es/"],"Asturias":["Servicios Tributarios del Principado de Asturias","https://sede.tributasenasturias.es/"]};
+/* Texto del enlace oficial según a qué apunta a.url; sin urlTipo es una convocatoria y se usa el texto de siempre */
+const OFICIAL={norma:["Consultar la normativa oficial","Normativa oficial"],ordenanza:["Consultar la ordenanza municipal","Ordenanza municipal"],informacion:["Consultar la información oficial","Información oficial"]};
+const oficial=(a,conv,i=0)=>(OFICIAL[a.urlTipo]||[])[i]||conv;
 function comoPedir(a){
   if(a.id==="irpf-ee"||a.como==="renta")return{modo:"renta",
     texto:"Esta ayuda <b>no se solicita</b>: es una deducción que aplicas tú al hacer la <b>declaración de la Renta</b> del año en que pagaste la obra (se presenta de abril a junio del año siguiente). En Renta Web, ve al apartado de deducciones por obras de mejora de la eficiencia energética en vivienda e indica el importe, la referencia catastral y los datos de los certificados energéticos.",
@@ -547,7 +550,7 @@ function comoPedir(a){
   const aviso=tipo==="tramite"?"":`<b>No hemos encontrado el enlace directo a esta solicitud.</b> ${tipo==="catalogo"?"El botón te lleva al <b>catálogo de trámites</b> de la sede":tipo==="portada"?"El botón te lleva a la <b>portada de la sede</b>":"El botón busca la <b>sede de "+esc(org)+"</b>"}: allí busca «${esc(a.title)}» o, si no aparece, «solicitud de subvención» o «instancia general». Si te lías, llama al organismo y te dicen dónde está.`;
   return{modo:"sede",generica,tipo,aviso,
     texto:`Se presenta en la <b>sede electrónica</b> de ${esc(org)}. ${tipo==="tramite"?"El botón te lleva <b>directo al trámite</b>.":""} Te pedirá identificarte con <b>Cl@ve, certificado digital o DNI electrónico</b>.${a.scope==="municipal"?" Muchos ayuntamientos también la admiten en papel en su registro.":""}`,
-    botones:[[tipo==="tramite"?"Ir al trámite para presentarla":tipo==="catalogo"?"Ir al catálogo de trámites de la sede":tipo==="portada"?"Ir a la sede (busca allí el trámite)":"Buscar la sede para presentarla",a.sede||irSede("sede electrónica",org)],["Leer la convocatoria oficial",a.url]]};
+    botones:[[tipo==="tramite"?"Ir al trámite para presentarla":tipo==="catalogo"?"Ir al catálogo de trámites de la sede":tipo==="portada"?"Ir a la sede (busca allí el trámite)":"Buscar la sede para presentarla",a.sede||irSede("sede electrónica",org)],[oficial(a,"Leer la convocatoria oficial"),a.url]]};
 }
 const PERM={
   dr:{l:"Declaración responsable",c:"ok",d:"Presentas un papel en el ayuntamiento y puedes empezar"},
@@ -763,7 +766,7 @@ function openDrawer(id){if(id)contar("fichas");
    <div class="box"><h3>Cómo se pide</h3><ol class="steps">${a.pasos.map(p=>`<li>${esc(p)}</li>`).join("")}</ol></div>
    <div class="frow">
      <button class="btn brand" data-start="${a.id}" ${st.k==="cerrada"?"disabled":""}>${icon("send","ico","width:18px;height:18px")}Empezar solicitud</button>
-     <a class="btn alt" data-oficial href="${a.url}" target="_blank" rel="noopener">${icon("ext","ico","width:18px;height:18px")}Ver convocatoria oficial</a>
+     <a class="btn alt" data-oficial href="${a.url}" target="_blank" rel="noopener">${icon("ext","ico","width:18px;height:18px")}${oficial(a,"Ver convocatoria oficial")}</a>
      <button class="btn alt" data-fav="${a.id}" aria-pressed="${S.favs.has(a.id)}">${icon("heart","ico","width:18px;height:18px")}${S.favs.has(a.id)?"Guardada":"Guardar"}</button>
    </div>
    ${a.revisada?`<p class="muted" style="font-size:.8rem">Revisada por Obrayuda el ${fdate(a.revisada)}. Si ves algún error, escríbenos a <a href="mailto:contacto@obrayuda.es">contacto@obrayuda.es</a>.</p>`:""}`;
@@ -911,7 +914,7 @@ Requisitos confirmados: ${reqOk}/${a.req.length}
 Documentos:
 ${a.docs.map((d,i)=>`  ${w.docs[i]?"[x]":"[ ]"} ${d}${typeof w.docs[i]==="string"?" ("+w.docs[i]+")":""}`).join("\n")}
 
-Convocatoria oficial: ${a.url}
+${oficial(a,"Convocatoria oficial",1)}: ${a.url}
 ${cp.modo==="renta"?"Cómo se pide: en la declaración de la Renta (Renta Web)":cp.modo==="ayto"?"Dónde se pide: en el ayuntamiento":"Dónde se presenta: "+cp.botones[0][1]+(cp.tipo==="tramite"?" (enlace directo al trámite)":"\nAVISO: no es el enlace directo a la solicitud. En la sede busca «"+a.title+"», «solicitud de subvención» o «instancia general».")}
 
 Este texto es tu lista de comprobación: no sirve como solicitud. La solicitud se rellena y se firma en la sede oficial.`;
@@ -925,7 +928,7 @@ Este texto es tu lista de comprobación: no sirve como solicitud. La solicitud s
      <p class="muted" style="font-size:.85rem;margin-bottom:0">Tu lista de comprobación (para tenerla a mano mientras rellenas la solicitud; <b>no sirve como solicitud</b>):</p>
      <pre class="sum" id="w-sum">${esc(sum)}</pre>
      <div class="frow">${sede?`<a class="btn brand" id="w-ir" data-oficial href="${esc(sede[1])}" target="_blank" rel="noopener">${icon("ext","ico","width:18px;height:18px")}${cp.modo==="renta"?"Ir a Renta Web":cp.tipo&&cp.tipo!=="tramite"?esc(sede[0]):"Ir al trámite para presentarla"}</a>`:""}
-       ${a.url&&!cp.botones.some(([,u])=>u===a.url)?`<a class="btn alt" data-oficial href="${esc(a.url)}" target="_blank" rel="noopener">${icon("doc","ico","width:18px;height:18px")}Ver la convocatoria oficial</a>`:""}
+       ${a.url&&!cp.botones.some(([,u])=>u===a.url)?`<a class="btn alt" data-oficial href="${esc(a.url)}" target="_blank" rel="noopener">${icon("doc","ico","width:18px;height:18px")}${oficial(a,"Ver la convocatoria oficial")}</a>`:""}
        <button class="btn alt" id="w-copy">${icon("copy","ico","width:18px;height:18px")}Copiar lista</button></div>
      <p class="muted" style="font-size:.85rem">Obrayuda no presenta la solicitud ni actúa en tu nombre. Te lo dejamos todo preparado y te llevamos a la sede del organismo; allí te identificas como te pida y la envías tú.</p>`;
     $("#w-copy").onclick=()=>{navigator.clipboard?.writeText(sum).then(()=>toast("Lista copiada"),()=>{const r=document.createRange();r.selectNodeContents($("#w-sum"));getSelection().removeAllRanges();getSelection().addRange(r);toast("Selecciona y copia el texto")})};
