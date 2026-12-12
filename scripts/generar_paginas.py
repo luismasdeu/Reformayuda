@@ -20,6 +20,8 @@ import html
 import json
 import re
 import shutil
+import subprocess
+import sys
 import unicodedata
 from pathlib import Path
 
@@ -54,6 +56,10 @@ AVISO = ("Obrayuda no es una web oficial ni está vinculada a ninguna administra
          "y procede de fuentes oficiales; antes de solicitar una ayuda, consulta siempre la convocatoria original.")
 
 e = lambda t: html.escape(str(t or ""), quote=True)
+
+# Todo lo que se genera se guarda aquí primero (ruta del archivo → contenido) y solo se escribe en disco
+# cuando el registro histórico del sitemap ha pasado todas las comprobaciones.
+SALIDA = {}
 
 
 def slug(texto):
@@ -139,9 +145,7 @@ def pagina(ruta, titulo, descripcion, cuerpo, migas, jsonld=None, indexar=True):
 </body>
 </html>
 """
-    destino = WEB / ruta.strip("/") / "index.html"
-    destino.parent.mkdir(parents=True, exist_ok=True)
-    destino.write_text(doc, encoding="utf-8")
+    SALIDA[WEB / ruta.strip("/") / "index.html"] = doc
     return ruta if indexar else None
 
 
@@ -247,12 +251,8 @@ def pagina_listado(ruta, h1, intro, ayudas, migas, enlaces="", indexar=True, blo
 RE_COMBO = re.compile(r"^/subvenciones/([a-z0-9-]+)/([a-z0-9-]+)/$")
 
 
-def combos_publicados():
+def combos_publicados(registro):
     """{slug de comunidad: {slug de tipo}} de las páginas de comunidad y tipo que ya se publicaron alguna vez."""
-    try:
-        registro = json.loads((WEB / "data" / "sitemap-fechas.json").read_text(encoding="utf-8"))
-    except (OSError, ValueError):
-        return {}
     comunidades = {slug(c) for c in CCAA}
     tipos = {s for _, s, _ in TIPOS.values()}
     hechos = {}
@@ -490,46 +490,175 @@ def llms_txt(ayudas, faq, rutas_tipo, rutas_ccaa):
         lineas += [f"- [{n}]({DOMINIO}{r})" for n, r in rutas_ccaa]
     lineas += ["", f"## Ayudas abiertas o próximas ({len(abiertas)})", ""]
     lineas += [f"- [{a['title']}]({DOMINIO}{a['_ruta']}): {a['imp']}. {estado(a)[1]}. {ambito(a)}." for a in abiertas]
-    (WEB / "llms.txt").write_text("\n".join(lineas) + "\n", encoding="utf-8")
+    SALIDA[WEB / "llms.txt"] = "\n".join(lineas) + "\n"
 
 
-def sitemap(rutas, fecha_datos):
-    """Cada página lleva la fecha en que cambió de verdad su contenido (así Google vuelve antes a las que cambian).
-    Se guarda una huella de cada página en web/data/sitemap-fechas.json para saber cuándo cambió."""
-    import hashlib
-    registro = WEB / "data" / "sitemap-fechas.json"
-    try:
-        previo = json.loads(registro.read_text(encoding="utf-8"))
-    except (OSError, ValueError):
-        previo = {}
-    nuevo = {}
-    for r in rutas:
-        f = WEB / r.strip("/") / "index.html" if r.strip("/") else WEB / "index.html"
+# ---------- registro histórico del sitemap (web/data/sitemap-fechas.json) ----------
+# Es el patrimonio SEO de la web: todas las direcciones que se han publicado y la fecha en que cambió cada una.
+# Si algo no cuadra, la generación se detiene ANTES de escribir nada y la publicación no sigue.
+# Una dirección registrada solo puede desaparecer de dos formas explícitas:
+#   1. Apuntándola en revision/sitemap-retiradas.json, con motivo y fecha.
+#   2. La ficha de una ayuda retirada desde el panel /revisar/ (botón «Retirar», que pide confirmación):
+#      la ayuda ya no está en ayudas.json ni en el archivo y su identificador está en revision/descartadas.json.
+
+REGISTRO = WEB / "data" / "sitemap-fechas.json"
+RETIRADAS = RAIZ / "revision" / "sitemap-retiradas.json"
+RE_RUTA = re.compile(r"^/(?:[a-z0-9-]+/)*$")
+RE_HUELLA = re.compile(r"^[0-9a-f]{16}$")
+
+
+class RegistroError(Exception):
+    pass
+
+
+def comprobar_estructura(reg, origen):
+    if not isinstance(reg, dict) or not reg:
+        raise RegistroError(f"{origen}: está vacío o no es una lista de direcciones.")
+    for r, v in reg.items():
+        if not RE_RUTA.match(r):
+            raise RegistroError(f"{origen}: dirección mal escrita: {r!r}")
+        if not isinstance(v, dict) or not RE_HUELLA.match(str(v.get("h", ""))):
+            raise RegistroError(f"{origen}: huella incorrecta en {r}")
         try:
-            # sin la fecha del día ni el año, que cambian solos y no son contenido nuevo
-            texto = re.sub(r"\d{4}-\d{2}-\d{2}|\d{1,2} de [a-záéíóú]+ de \d{4}", "", f.read_text(encoding="utf-8"))
+            f = dt.date.fromisoformat(str(v.get("f", "")))
+        except ValueError:
+            raise RegistroError(f"{origen}: fecha incorrecta en {r}: {v.get('f')!r}")
+        if f > HOY:
+            raise RegistroError(f"{origen}: fecha futura en {r}: {f}")
+        if "id" in v and not isinstance(v["id"], str):
+            raise RegistroError(f"{origen}: identificador incorrecto en {r}")
+
+
+def cargar_registro():
+    """Lee y comprueba el registro. Se detiene si falta, no se puede leer, tiene mala estructura
+    o alguien lo ha cambiado fuera del generador desde la última versión guardada en git."""
+    if not REGISTRO.exists():
+        raise RegistroError(f"No existe {REGISTRO.relative_to(RAIZ)}. Sin él se perderían las direcciones históricas.")
+    try:
+        reg = json.loads(REGISTRO.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as err:
+        raise RegistroError(f"No se puede leer {REGISTRO.relative_to(RAIZ)}: {err}")
+    comprobar_estructura(reg, "Registro")
+    # Comparación con la última versión guardada en git (si se ejecuta dentro del repositorio):
+    # no puede faltar ninguna dirección y una fecha solo puede haber cambiado hoy, por una generación de hoy.
+    try:
+        guardado = subprocess.run(["git", "-C", str(RAIZ), "show", "HEAD:web/data/sitemap-fechas.json"],
+                                  capture_output=True, text=True, timeout=30)
+    except (OSError, subprocess.SubprocessError):
+        guardado = None
+    if guardado is not None and guardado.returncode == 0:
+        try:
+            ref = json.loads(guardado.stdout)
+        except ValueError:
+            ref = None
+        if isinstance(ref, dict):
+            faltan = sorted(set(ref) - set(reg))
+            if faltan:
+                raise RegistroError("Faltan en el registro direcciones que sí están en la versión guardada en git: " + ", ".join(faltan))
+            for r, v in ref.items():
+                w = reg[r]
+                if (w.get("h"), w.get("f")) != (v.get("h"), v.get("f")) and w.get("f") != HOY.isoformat():
+                    raise RegistroError(f"La fecha o la huella de {r} se ha cambiado fuera del generador "
+                                        f"({v.get('f')} → {w.get('f')}).")
+    return reg
+
+
+def retiradas_autorizadas():
+    """Direcciones apuntadas a mano en sitemap-retiradas.json (cada una con motivo y fecha)."""
+    if not RETIRADAS.exists():
+        return set()
+    try:
+        lista_ = json.loads(RETIRADAS.read_text(encoding="utf-8")).get("retiradas", [])
+    except (OSError, ValueError, AttributeError) as err:
+        raise RegistroError(f"No se puede leer {RETIRADAS.relative_to(RAIZ)}: {err}")
+    rutas = set()
+    for x in lista_:
+        if not (isinstance(x, dict) and RE_RUTA.match(str(x.get("ruta", ""))) and str(x.get("motivo", "")).strip()
+                and re.match(r"^\d{4}-\d{2}-\d{2}$", str(x.get("fecha", "")))):
+            raise RegistroError(f"{RETIRADAS.relative_to(RAIZ)}: cada retirada necesita ruta, motivo y fecha: {x!r}")
+        rutas.add(x["ruta"])
+    return rutas
+
+
+def retiradas_desde_revisar(previo, ayudas, archivo):
+    """Fichas de ayudas retiradas con el botón «Retirar» de /revisar/ (registro con su identificador)."""
+    try:
+        descartadas = set(json.loads((RAIZ / "revision" / "descartadas.json").read_text(encoding="utf-8")).get("ids", []))
+    except (OSError, ValueError, AttributeError):
+        descartadas = set()
+    existen = {a.get("id") for a in ayudas} | {a.get("id") for a in archivo}
+    return {r for r, v in previo.items()
+            if r.startswith("/ayudas/") and v.get("id") in descartadas and v.get("id") not in existen}
+
+
+def huella(r):
+    """Huella del contenido de una página, sin la fecha del día ni el año (cambian solos y no son contenido nuevo)."""
+    import hashlib
+    destino = WEB / r.strip("/") / "index.html" if r.strip("/") else WEB / "index.html"
+    texto = SALIDA.get(destino)
+    if texto is None:
+        try:
+            texto = destino.read_text(encoding="utf-8")
         except OSError:
             texto = r
-        h = hashlib.sha1(texto.encode()).hexdigest()[:16]
+    texto = re.sub(r"\d{4}-\d{2}-\d{2}|\d{1,2} de [a-záéíóú]+ de \d{4}", "", texto)
+    return hashlib.sha1(texto.encode()).hexdigest()[:16]
+
+
+def sitemap(rutas, previo, ids, permitidas):
+    """Calcula el registro nuevo y el sitemap y comprueba que no se pierde nada. No escribe: lo deja en SALIDA.
+    Cada página lleva la fecha en que cambió de verdad su contenido (así Google vuelve antes a las que cambian)."""
+    nuevo = {}
+    for r in rutas:
+        h = huella(r)
         antes = previo.get(r)
-        nuevo[r] = antes if antes and antes["h"] == h else {"h": h, "f": HOY.isoformat() if previo else fecha_datos}
-    # Las direcciones territoriales no se olvidan nunca, aunque un día no vayan al sitemap: así se siguen generando.
+        nuevo[r] = {"h": h, "f": antes["f"] if antes and antes["h"] == h else HOY.isoformat()}
+        if ids.get(r):
+            nuevo[r]["id"] = ids[r]
+    # Ninguna dirección registrada puede desaparecer sin una retirada explícita.
+    perdidas = sorted(set(previo) - set(nuevo) - permitidas)
+    if perdidas:
+        raise RegistroError("Estas direcciones ya publicadas desaparecerían del sitemap: " + ", ".join(perdidas)
+                            + ". Si hay que retirarlas, apúntalas en revision/sitemap-retiradas.json con motivo y fecha.")
+    # Ninguna fecha histórica puede cambiar si el contenido no ha cambiado, ni ir a otro día que no sea hoy.
     for r, v in previo.items():
-        if r not in nuevo and RE_COMBO.match(r):
-            nuevo[r] = v
-    registro.write_text(json.dumps(nuevo, ensure_ascii=False, indent=0, sort_keys=True) + "\n", encoding="utf-8")
+        if r in nuevo:
+            w = nuevo[r]
+            if w["h"] == v["h"] and w["f"] != v["f"]:
+                raise RegistroError(f"La fecha de {r} cambiaría sin que cambie su contenido ({v['f']} → {w['f']}).")
+            if w["h"] != v["h"] and w["f"] != HOY.isoformat():
+                raise RegistroError(f"La fecha de {r} sería {w['f']} y debería ser la de hoy.")
+    comprobar_estructura(nuevo, "Registro nuevo")
+    for r in sorted(set(previo) - set(nuevo)):
+        print(f"Retirada autorizada del sitemap: {r}")
+    SALIDA[REGISTRO] = json.dumps(nuevo, ensure_ascii=False, indent=0, sort_keys=True) + "\n"
     urls = "".join(f"  <url><loc>{DOMINIO}{r}</loc><lastmod>{nuevo[r]['f']}</lastmod></url>\n" for r in rutas)
-    (WEB / "sitemap.xml").write_text(
-        f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n',
-        encoding="utf-8")
+    SALIDA[WEB / "sitemap.xml"] = (
+        f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
+
+
+def escribir_salida():
+    """Solo se llama cuando todo ha pasado las comprobaciones: borra las carpetas generadas y escribe todo."""
+    for carpeta in ("ayudas", "subvenciones", "preguntas", "que-es-obrayuda", "que-es-reformayuda", "privacidad", "aviso-legal", "cookies", "programas"):
+        shutil.rmtree(WEB / carpeta, ignore_errors=True)
+    for destino, texto in SALIDA.items():
+        destino.parent.mkdir(parents=True, exist_ok=True)
+        destino.write_text(texto, encoding="utf-8")
 
 
 def main():
+    try:
+        generar()
+    except RegistroError as err:
+        print(f"ALTO: no se ha generado ni escrito nada. {err}", file=sys.stderr)
+        sys.exit(1)
+
+
+def generar():
     datos = json.loads((WEB / "data" / "ayudas.json").read_text(encoding="utf-8"))
     faq = json.loads((WEB / "data" / "preguntas.json").read_text(encoding="utf-8"))
     ayudas = datos["ayudas"]
-    for carpeta in ("ayudas", "subvenciones", "preguntas", "que-es-obrayuda", "que-es-reformayuda", "privacidad", "aviso-legal", "cookies", "programas"):
-        shutil.rmtree(WEB / carpeta, ignore_errors=True)
+    previo = cargar_registro()
 
     usadas = set()
     for a in ayudas:
@@ -544,10 +673,7 @@ def main():
     # Fichas de convocatorias archivadas: se conservan en la misma dirección que tuvieron (la del registro del sitemap),
     # marcadas como finalizadas. Solo las que constan como publicadas: no se crean direcciones nuevas.
     archivo = archivadas()
-    try:
-        publicadas = set(json.loads((WEB / "data" / "sitemap-fechas.json").read_text(encoding="utf-8")))
-    except (OSError, ValueError):
-        publicadas = set()
+    publicadas = set(previo)
     vigentes = {a["id"] for a in ayudas}
     ocupadas = {a["_ruta"] for a in ayudas}
     for a in archivo:
@@ -582,7 +708,7 @@ def main():
         if (WEB / "data" / "comunidades.json").exists() else {}
     progs = json.loads((WEB / "data" / "programas.json").read_text(encoding="utf-8"))["programas"]
     rutas_ccaa = []
-    publicados = combos_publicados()
+    publicados = combos_publicados(previo)
     for c in CCAA:
         cs = slug(c)
         # una ayuda local sin comunidad conocida no se cuela en las páginas de las demás comunidades
@@ -641,16 +767,17 @@ def main():
     rutas.append(pagina_que_es(ayudas, faq))
     rutas += paginas_programas(ayudas)
     # Dirección antigua de «Qué es»: lleva a la nueva (no va al sitemap).
-    viejo = WEB / "que-es-reformayuda"
-    viejo.mkdir(exist_ok=True)
-    (viejo / "index.html").write_text('<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex">'
+    SALIDA[WEB / "que-es-reformayuda" / "index.html"] = ('<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex">'
         f'<link rel="canonical" href="{DOMINIO}/que-es-obrayuda/"><meta http-equiv="refresh" content="0; url=/que-es-obrayuda/">'
-        '<a href="/que-es-obrayuda/">Qué es Obrayuda</a>', encoding="utf-8")
+        '<a href="/que-es-obrayuda/">Qué es Obrayuda</a>')
     rutas += paginas_legales()
 
     llms_txt(ayudas, faq, rutas_tipo, rutas_ccaa)
     rutas = [r for r in rutas if r]
-    sitemap(rutas, datos.get("actualizado") or HOY.isoformat())
+    ids = {a["_ruta"]: a["id"] for a in ayudas + archivo if a.get("_ruta")}
+    permitidas = retiradas_autorizadas() | retiradas_desde_revisar(previo, ayudas, archivo)
+    sitemap(rutas, previo, ids, permitidas)
+    escribir_salida()
     print(f"Generadas las páginas: {len(rutas) - 1} en el sitemap ({len(ayudas)} de ayudas), llms.txt y sitemap.xml.")
 
 

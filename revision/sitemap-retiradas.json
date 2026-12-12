@@ -1,0 +1,4 @@
+{
+ "_leeme": "Direcciones ya publicadas que se retiran del sitemap a propósito. Sin apuntarlas aquí, el generador se detiene si alguna desaparece. Cada una necesita ruta, motivo y fecha. Ejemplo: {\"ruta\": \"/ayudas/ejemplo/\", \"motivo\": \"Ayuda publicada por error\", \"fecha\": \"2027-01-15\"}",
+ "retiradas": []
+}
