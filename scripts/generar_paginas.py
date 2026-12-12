@@ -168,6 +168,19 @@ NOMBRE_PROG = {p["slug"]: p["nombre"] for p in json.loads((WEB / "data" / "progr
     if (WEB / "data" / "programas.json").exists() else {}
 
 
+def donde_se_presenta(a):
+    """Enlace a la sede donde se presenta la solicitud, diciendo con claridad si es el trámite exacto o no."""
+    sede = a.get("sede")
+    if not sede:
+        return ""
+    tipo = a.get("sedeTipo") or "sede"
+    texto = {"tramite": "Enlace directo al trámite para presentar la solicitud",
+             "catalogo": "Catálogo de trámites de la sede electrónica (busca allí esta ayuda)",
+             "portada": "Sede electrónica (busca allí el trámite o usa la instancia general)"}.get(tipo, "Sede electrónica donde se presenta")
+    return (f'<h2>Dónde se presenta</h2><p><a href="{e(sede)}" rel="noopener" target="_blank">{e(texto)}</a>. '
+            "Por internet necesitarás certificado digital, DNI electrónico o Cl@ve. Si eres particular, normalmente también puedes presentarla en papel en un registro oficial, salvo que las bases obliguen a hacerlo por internet.</p>")
+
+
 def pagina_ayuda(a, todas):
     est, txt = estado(a)
     tipos = ", ".join(TIPOS[t][0] for t in a["tipo"])
@@ -196,6 +209,7 @@ def pagina_ayuda(a, todas):
 <h2>Requisitos</h2><ul>{''.join(f'<li>{e(r)}</li>' for r in a['req'])}</ul>
 <h2>Documentos que necesitas</h2><ul>{''.join(f'<li>{e(r)}</li>' for r in a['docs'])}</ul>
 <h2>Cómo se pide</h2><ol>{''.join(f'<li>{e(r)}</li>' for r in a['pasos'])}</ol>
+{donde_se_presenta(a)}
 <h2>¿Necesitas licencia o basta con declaración responsable?</h2><ul>{permisos}</ul>
 <p class="nota">Lo decide cada ayuntamiento: confírmalo antes de empezar la obra.</p>
 {f'<p class="nota">Información revisada el {fecha(a["revisada"])}.</p>' if a.get('revisada') else ''}

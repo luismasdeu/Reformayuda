@@ -1,4 +1,18 @@
 User-agent: *
 Allow: /
 Disallow: /revisar/
+
+# Buscadores con IA (ChatGPT, Perplexity, Claude, Gemini, Copilot): bienvenidos
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: PerplexityBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Bingbot
+Allow: /
+Disallow: /revisar/
+
 Sitemap: https://obrayuda.es/sitemap.xml
