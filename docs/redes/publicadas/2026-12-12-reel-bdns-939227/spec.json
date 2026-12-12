@@ -1,0 +1,57 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "escenas": [
+  {
+   "tipo": "golpe",
+   "meme": "boletines",
+   "texto": "Buscando ayudas para **reformar tu casa** boletín a boletín",
+   "abajo": "o mirarlo en un solo sitio",
+   "voz": "Antes de reformar tu casa en Vilalba Dels Arcs, para un momento. Pues ahora mismo en Vilalba Dels Arcs hay una ayuda abierta.",
+   "variante": 2
+  },
+  {
+   "tipo": "cifra",
+   "texto": "Fachadas de piedra natural en Vilalba dels Arcs",
+   "cifra": "Hasta 5.000 €",
+   "voz": "Fachadas de piedra natural en Vilalba dels Arcs. Hasta 5.000 €."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "☑️",
+   "texto": "Ser propietario de un inmueble en el casco urbano de Vilalba dels Arcs, o presidente de la…",
+   "voz": "Ser propietario de un inmueble en el casco urbano de Vilalba dels Arcs, o presidente de la comunidad de propietarios."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🏠",
+   "texto": "La fachada tiene que verse desde la vía pública",
+   "voz": "La fachada tiene que verse desde la vía pública."
+  },
+  {
+   "tipo": "golpe",
+   "meme": "papeleo",
+   "variante": 24,
+   "texto": "Los papeles: **9 documentos**",
+   "abajo": "prepáralos antes de empezar",
+   "voz": "Te pedirán 9 documentos: prepáralos antes de empezar la obra."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "📅",
+   "texto": "Plazo hasta el 30 de diciembre",
+   "voz": "Plazo hasta el 30 de diciembre. Mejor no esperes al último día."
+  },
+  {
+   "tipo": "cta",
+   "texto": "Comenta **AYUDA** y te paso el enlace oficial",
+   "palabra": "AYUDA",
+   "voz": "Comenta ayuda, y te paso el enlace oficial."
+  }
+ ],
+ "texto": "🏠 Fachadas de piedra natural en Vilalba dels Arcs\n\n📍 Vilalba Dels Arcs (Tarragona)\n💶 El 40 % del presupuesto de ejecución material, con un máximo de 5.000 € por inmueble\n📅 Plazo hasta el 30 de diciembre\n\nEl Ayuntamiento de Vilalba dels Arcs subvenciona recuperar, rehabilitar o revestir con piedra natural las fachadas de los inmuebles del casco urbano que se ven desde la calle, y recuperar elementos tradicionales (dinteles, marcos, cornisas, rejas, portaladas). Se concede por orden de llegada de las solicitudes completas, hasta agotar el presupuesto de 10.000 €.\n\n💬 Comenta AYUDA y te paso el enlace oficial.\n🔎 Más ayudas de tu zona: obrayuda.es (enlace en el perfil)\n\nFuente: BOPT 05/11/2026 (CVE 2026-10247) · Bases: BOPT 26/01/2026 (CVE 2026-00544) · BDNS nº 939227. Obrayuda no es un organismo público.\n\n#ayudasvivienda #subvenciones #rehabilitacion #vilalbadelsarcs #reformas",
+ "formato": "reel",
+ "tipo": "ayuda",
+ "nombre": "bdns-939227",
+ "ayuda": "bdns-939227",
+ "fecha": "2026-12-12"
+}
