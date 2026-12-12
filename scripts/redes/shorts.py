@@ -193,9 +193,28 @@ def comprobar():
     print("OK: los secretos de YouTube funcionan y pueden subir vídeos.")
 
 
+def estado(ids):
+    """Estado de los últimos Shorts subidos (procesado, privacidad, duración). No cambia nada."""
+    acceso = token_youtube()
+    if not ids:
+        reg = json.loads((RAIZ / "revision" / "redes.json").read_text(encoding="utf-8"))
+        ids = [p["youtube"] for p in reg.get("publicadas", []) if p.get("youtube")][-5:]
+    url = "https://www.googleapis.com/youtube/v3/videos?" + urllib.parse.urlencode(
+        {"part": "status,processingDetails,contentDetails,snippet", "id": ",".join(ids)})
+    req = urllib.request.Request(url, headers={"Authorization": f"Bearer {acceso}"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        datos = json.loads(r.read())
+    for v in datos.get("items", []):
+        st, pr = v.get("status", {}), v.get("processingDetails", {})
+        print(v["id"], "|", v["snippet"]["title"][:50], "| subida:", st.get("uploadStatus"), "| procesado:", pr.get("processingStatus"),
+              pr.get("processingFailureReason", ""), "| privacidad:", st.get("privacyStatus"), "| duración:", v.get("contentDetails", {}).get("duration"))
+
+
 if __name__ == "__main__":
     if sys.argv[1:2] == ["telegram"] and len(sys.argv) > 2:
         telegram(sys.argv[2])
+    elif sys.argv[1:2] == ["estado"]:
+        estado(sys.argv[2:])
     elif sys.argv[1:2] == ["comprobar"]:
         comprobar()
     elif sys.argv[1:2] == ["publicar"] and len(sys.argv) > 2:
