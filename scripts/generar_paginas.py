@@ -406,7 +406,27 @@ def llms_txt(ayudas, faq, rutas_tipo, rutas_ccaa):
 
 
 def sitemap(rutas, fecha_datos):
-    urls = "".join(f"  <url><loc>{DOMINIO}{r}</loc><lastmod>{fecha_datos}</lastmod></url>\n" for r in rutas)
+    """Cada página lleva la fecha en que cambió de verdad su contenido (así Google vuelve antes a las que cambian).
+    Se guarda una huella de cada página en web/data/sitemap-fechas.json para saber cuándo cambió."""
+    import hashlib
+    registro = WEB / "data" / "sitemap-fechas.json"
+    try:
+        previo = json.loads(registro.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        previo = {}
+    nuevo = {}
+    for r in rutas:
+        f = WEB / r.strip("/") / "index.html" if r.strip("/") else WEB / "index.html"
+        try:
+            # sin la fecha del día ni el año, que cambian solos y no son contenido nuevo
+            texto = re.sub(r"\d{4}-\d{2}-\d{2}|\d{1,2} de [a-záéíóú]+ de \d{4}", "", f.read_text(encoding="utf-8"))
+        except OSError:
+            texto = r
+        h = hashlib.sha1(texto.encode()).hexdigest()[:16]
+        antes = previo.get(r)
+        nuevo[r] = antes if antes and antes["h"] == h else {"h": h, "f": HOY.isoformat() if previo else fecha_datos}
+    registro.write_text(json.dumps(nuevo, ensure_ascii=False, indent=0, sort_keys=True) + "\n", encoding="utf-8")
+    urls = "".join(f"  <url><loc>{DOMINIO}{r}</loc><lastmod>{nuevo[r]['f']}</lastmod></url>\n" for r in rutas)
     (WEB / "sitemap.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n',
         encoding="utf-8")
