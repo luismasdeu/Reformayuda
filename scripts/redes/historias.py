@@ -23,7 +23,7 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from redes import graph, esperar_url  # noqa: E402
+from redes import graph, esperar_url, publicar_contenedor  # noqa: E402
 
 MEMES = RAIZ / "docs" / "redes" / "memes.json"
 CARPETA = RAIZ / "docs" / "redes" / "historias"
@@ -100,7 +100,7 @@ def publicar(carpeta):
         try:
             c = graph("POST", f"{ig}/media", token, image_url=url, media_type="STORIES")["id"]
             esperar(token, c)
-            entrada["instagram"] = graph("POST", f"{ig}/media_publish", token, creation_id=c)["id"]
+            entrada["instagram"] = publicar_contenedor(token, ig, c)
             print("Historia en Instagram:", entrada["instagram"])
         except RuntimeError as ex:
             errores.append(f"Instagram: {ex}")

@@ -395,36 +395,48 @@ def crear_hijo(token, ig, url, alt):
 
 def publicar_instagram(token, ig, urls, texto, alts=None):
     alts = alts or [""] * len(urls)
-    hijos = [crear_hijo(token, ig, u, a) if a else graph("POST", f"{ig}/media", token, image_url=u, is_carousel_item="true")["id"]
-             for u, a in zip(urls, alts)]
+    hijos = []
+    for u, a in zip(urls, alts):
+        hijos.append(crear_hijo(token, ig, u, a) if a else graph("POST", f"{ig}/media", token, image_url=u, is_carousel_item="true")["id"])
+        time.sleep(2)  # sin prisas: Meta corta si se le piden muchas cosas seguidas
+    for h in hijos:  # cada imagen tiene que estar lista antes de montar el carrusel
+        esperar_contenedor(token, h, intentos=30, pausa=5, que="la imagen")
     contenedor = graph("POST", f"{ig}/media", token, media_type="CAROUSEL", children=",".join(hijos),
                        caption=texto)["id"]
-    for _ in range(30):
-        estado = graph("GET", contenedor, token, fields="status_code").get("status_code")
-        if estado == "FINISHED":
-            break
-        if estado in ("ERROR", "EXPIRED"):
-            raise RuntimeError(f"Instagram no pudo preparar el carrusel ({estado})")
-        time.sleep(5)
-    return graph("POST", f"{ig}/media_publish", token, creation_id=contenedor)["id"]
+    esperar_contenedor(token, contenedor, intentos=40, pausa=6, que="el carrusel")
+    return publicar_contenedor(token, ig, contenedor)
 
 
-def esperar_contenedor(token, contenedor, intentos=60, pausa=10):
+def publicar_contenedor(token, ig, contenedor):
+    """media_publish con reintentos: a veces Instagram dice «Media ID is not available» aunque esté casi listo,
+    o corta por límite de peticiones; esperar un poco y volver a intentarlo suele bastar."""
+    for intento in range(4):
+        try:
+            return graph("POST", f"{ig}/media_publish", token, creation_id=contenedor)["id"]
+        except RuntimeError as ex:
+            if intento == 3 or not re.search(r"not available|request limit|2207051|2207027|try again|temporarily", str(ex), re.I):
+                raise
+            pausa = 60 * (intento + 1)
+            print(f"Instagram aún no deja publicar (intento {intento + 1}), espero {pausa} s:", str(ex)[:150])
+            time.sleep(pausa)
+
+
+def esperar_contenedor(token, contenedor, intentos=60, pausa=10, que="el vídeo"):
     for _ in range(intentos):
         estado = graph("GET", contenedor, token, fields="status_code").get("status_code")
         if estado == "FINISHED":
             return
         if estado in ("ERROR", "EXPIRED"):
-            raise RuntimeError(f"Instagram no pudo procesar el vídeo ({estado})")
+            raise RuntimeError(f"Instagram no pudo procesar {que} ({estado})")
         time.sleep(pausa)
-    raise RuntimeError("Instagram tarda demasiado en procesar el vídeo")
+    raise RuntimeError(f"Instagram tarda demasiado en procesar {que}")
 
 
 def publicar_reel_instagram(token, ig, video, texto, prueba=False):
     # Instagram a veces falla al procesar un vídeo sin motivo («ProcessingFailedError»): se reintenta con otra subida
     for intento in range(3):
         try:
-            return _subir_reel_instagram(token, ig, video, texto, prueba and intento == 0)
+            return _subir_reel_instagram(token, ig, video, texto, prueba)
         except RuntimeError as ex:
             if intento == 2 or not re.search(r"ProcessingFailed|processing failed|no pudo procesar|retriable|tarda demasiado", str(ex), re.I):
                 raise
@@ -452,7 +464,7 @@ def _subir_reel_instagram(token, ig, video, texto, prueba=False):
     except urllib.error.HTTPError as ex:
         raise RuntimeError(f"subida del vídeo: {ex.code} {ex.read().decode('utf-8', 'replace')[:300]}") from None
     esperar_contenedor(token, datos["id"])
-    return graph("POST", f"{ig}/media_publish", token, creation_id=datos["id"])["id"]
+    return publicar_contenedor(token, ig, datos["id"])
 
 
 def publicar_video_facebook(token, pagina, video, texto):
