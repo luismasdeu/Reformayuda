@@ -261,6 +261,14 @@
    "prueba": false,
    "facebook": "1149598874472577",
    "youtube": "FB4gUsxe-3Q"
+  },
+  {
+   "fecha": "2026-12-12",
+   "formato": "carrusel",
+   "nombre": "05-es-verdad-ayuda",
+   "tipo": "consejo",
+   "facebook": "1378134662059664_122111424141563035",
+   "error": "Instagram: 17841462709401320/media_publish: 403 {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.\",\"error_user_title\":\"se ha bloqueado la acción\",\"fbtrace_id\":\"AtK8B7WDEcppteB-UxpoIu2\"}}"
   }
  ],
  "borradas_por_error": [
