@@ -269,6 +269,15 @@
    "tipo": "consejo",
    "facebook": "1378134662059664_122111424141563035",
    "error": "Instagram: 17841462709401320/media_publish: 403 {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"Restringimos algunas actividades para proteger a nuestra comunidad. Avísanos si crees que hemos cometido un error.\",\"error_user_title\":\"se ha bloqueado la acción\",\"fbtrace_id\":\"AtK8B7WDEcppteB-UxpoIu2\"}}"
+  },
+  {
+   "fecha": "2026-12-12",
+   "formato": "reel",
+   "nombre": "bdns-939227",
+   "tipo": "ayuda",
+   "ayuda": "bdns-939227",
+   "instagram": "18000766575065288",
+   "prueba": true
   }
  ],
  "borradas_por_error": [
