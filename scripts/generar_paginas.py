@@ -181,7 +181,8 @@ def donde_se_presenta(a):
             "Por internet necesitarás certificado digital, DNI electrónico o Cl@ve. Si eres particular, normalmente también puedes presentarla en papel en un registro oficial, salvo que las bases obliguen a hacerlo por internet.</p>")
 
 
-def pagina_ayuda(a, todas):
+def pagina_ayuda(a, todas, archivada=False):
+    """archivada: convocatoria que aprobar.py ya sacó de ayudas.json. Su ficha se conserva como referencia histórica."""
     est, txt = estado(a)
     tipos = ", ".join(TIPOS[t][0] for t in a["tipo"])
     para = " y ".join({"vivienda": "particulares (tu casa o piso)", "edificio": "comunidades de propietarios"}[d] for d in a["dest"])
@@ -202,10 +203,10 @@ def pagina_ayuda(a, todas):
 <p class="eyebrow">{e(ambito(a))} · {e(a['fuente'])}</p>
 <h1>{e(a['title'])}</h1>
 <p class="lead">{e(a['resumen'])}</p>
-{'<p class="alerta">El plazo de esta ayuda ya ha terminado. Te dejamos la información por si vuelve a convocarse.</p>' if est == 'cerrada' else ''}
+{(f'<p class="alerta"><b>Convocatoria finalizada.</b> El plazo terminó{" el " + fecha(a["cierra"]) if a.get("cierra") else ""} y ya no admite solicitudes. Mantenemos esta página solo como referencia histórica, por si vuelve a convocarse.</p>' if archivada else '<p class="alerta">El plazo de esta ayuda ya ha terminado. Te dejamos la información por si vuelve a convocarse.</p>') if est == 'cerrada' else ''}
 <div class="tabla"><table>{tabla}</table></div>
 {f'<p>Forma parte del programa: <a href="/programas/{e(a["programa"])}/">{e(NOMBRE_PROG.get(a["programa"], a["programa"]))}</a>.</p>' if a.get("programa") else ""}
-<p><a class="btn grande" href="/?ayuda={e(a['id'])}">Prepárala paso a paso en la app</a> <a class="btn alt" href="{e(a['url'])}" rel="noopener" target="_blank">Ver la convocatoria oficial</a></p>
+<p>{'<a class="btn grande" href="/">Busca ayudas abiertas en la app</a>' if archivada else f'<a class="btn grande" href="/?ayuda={e(a["id"])}">Prepárala paso a paso en la app</a>'} <a class="btn alt" href="{e(a['url'])}" rel="noopener" target="_blank">Ver la convocatoria oficial</a></p>
 <h2>Requisitos</h2><ul>{''.join(f'<li>{e(r)}</li>' for r in a['req'])}</ul>
 <h2>Documentos que necesitas</h2><ul>{''.join(f'<li>{e(r)}</li>' for r in a['docs'])}</ul>
 <h2>Cómo se pide</h2><ol>{''.join(f'<li>{e(r)}</li>' for r in a['pasos'])}</ol>
@@ -272,18 +273,31 @@ def archivadas():
 
 def tarjeta_archivada(a):
     cierre = f"Finalizada: el plazo cerró el {fecha(a['cierra'])}" if a.get("cierra") else "Finalizada"
+    titulo = f'<a href="{a["_ruta"]}"><h3>{e(a["title"])}</h3></a>' if a.get("_ruta") else f"<h3>{e(a['title'])}</h3>"
     return f"""<li class="ayuda">
-  <h3>{e(a['title'])}</h3>
+  {titulo}
   <p class="org">{e(a['org'])} · {e(ambito(a))}</p>
   <p><b>{e(a['imp'])}</b> · <span class="estado cerrada">{e(cierre)}</span></p>
 </li>"""
+
+
+def bloque_finalizadas(c, cerradas, viejas):
+    """Bloque independiente, al final, con las convocatorias propias ya terminadas (cerradas y archivadas)."""
+    if not cerradas and not viejas:
+        return ""
+    return (f"<h2>Convocatorias finalizadas en {e(c)}</h2>"
+            "<p>Ya no admiten solicitudes. Las dejamos solo como referencia.</p>"
+            '<ul class="ayudas">'
+            + "".join(tarjeta(a) for a in sorted(cerradas, key=lambda a: a.get("cierra") or "", reverse=True))
+            + "".join(tarjeta_archivada(a) for a in sorted(viejas, key=lambda a: a.get("cierra") or "", reverse=True))
+            + "</ul>")
 
 
 def bloques_sin_propias(c, cs, t, sub, propias_t, viejas, g):
     """Contenido de una página de comunidad y tipo cuando la comunidad no tiene convocatorias propias abiertas."""
     nombre, ts, frase = TIPOS[t]
     estatales = [a for a in sub if a["ccaa"] != c]
-    html_ = (f'<div class="aviso"><p><b>Ahora mismo no hay convocatorias propias abiertas en {e(c)} para {e(frase)}.</b> '
+    html_ = (f'<div class="aviso"><p><b>Ahora mismo no hemos localizado convocatorias propias abiertas en {e(c)} para este tipo de obra.</b> '
              "Hablamos de las ayudas de la comunidad, las diputaciones y los ayuntamientos. Revisamos los boletines oficiales "
              "cada día: si se publica una nueva, aparecerá en esta página.</p></div>")
     if g:
@@ -291,13 +305,7 @@ def bloques_sin_propias(c, cs, t, sub, propias_t, viejas, g):
                   f'Más información: <a href="{e(g["web"][1])}" rel="noopener">{e(g["web"][0])}</a>.</p>')
     html_ += (f"<h2>Ayudas de toda España para {e(frase)}</h2>"
               + lista(estatales, "Ahora mismo tampoco hay ayudas estatales publicadas para este tipo de obra."))
-    if propias_t or viejas:
-        html_ += (f"<h2>Convocatorias finalizadas en {e(c)}</h2>"
-                  "<p>Ya no admiten solicitudes. Las dejamos solo como referencia.</p>"
-                  '<ul class="ayudas">'
-                  + "".join(tarjeta(a) for a in sorted(propias_t, key=lambda a: a.get("cierra") or "", reverse=True))
-                  + "".join(tarjeta_archivada(a) for a in sorted(viejas, key=lambda a: a.get("cierra") or "", reverse=True))
-                  + "</ul>")
+    html_ += bloque_finalizadas(c, propias_t, viejas)
     html_ += (f'<p>Consulta también <a href="/subvenciones/{cs}/">todas las ayudas en {e(c)}</a> y '
               f'<a href="/subvenciones/{ts}/">las ayudas para {e(frase)} en toda España</a>.</p>')
     return html_
@@ -533,6 +541,30 @@ def main():
     rutas = ["/"]
     rutas += [pagina_ayuda(a, ayudas) for a in ayudas]
 
+    # Fichas de convocatorias archivadas: se conservan en la misma dirección que tuvieron (la del registro del sitemap),
+    # marcadas como finalizadas. Solo las que constan como publicadas: no se crean direcciones nuevas.
+    archivo = archivadas()
+    try:
+        publicadas = set(json.loads((WEB / "data" / "sitemap-fechas.json").read_text(encoding="utf-8")))
+    except (OSError, ValueError):
+        publicadas = set()
+    vigentes = {a["id"] for a in ayudas}
+    ocupadas = {a["_ruta"] for a in ayudas}
+    for a in archivo:
+        if a.get("id") in vigentes:
+            continue
+        base = a.get("slug") or slug(a["title"])[:70].strip("-")
+        ruta = next((r for r in (f"/ayudas/{base}/", f"/ayudas/{base}-{slug(a['id'])}/") if r in publicadas), None)
+        if not ruta:
+            print(f"Archivada sin dirección publicada en el registro (no se genera ficha): {a.get('id')}")
+            continue
+        if ruta in ocupadas:
+            print(f"Archivada cuya dirección ya usa una ayuda vigente (manda la vigente): {a.get('id')} {ruta}")
+            continue
+        ocupadas.add(ruta)
+        a["_ruta"] = ruta
+        rutas.append(pagina_ayuda(a, ayudas, archivada=True))
+
     rutas_tipo = []
     for t, (nombre, s, frase) in TIPOS.items():
         sel = [a for a in ayudas if t in a["tipo"]]
@@ -551,7 +583,6 @@ def main():
     progs = json.loads((WEB / "data" / "programas.json").read_text(encoding="utf-8"))["programas"]
     rutas_ccaa = []
     publicados = combos_publicados()
-    archivo = archivadas()
     for c in CCAA:
         cs = slug(c)
         # una ayuda local sin comunidad conocida no se cuela en las páginas de las demás comunidades
@@ -578,7 +609,8 @@ def main():
                            f"Ayudas para reformar, rehabilitar o construir vivienda en {c}: las de toda España y las de la comunidad, "
                            "las diputaciones y los ayuntamientos. En la app puedes filtrar por tu municipio.",
                            sel, [("Inicio", "/"), ("Ayudas", "/subvenciones/"), (c, f"/subvenciones/{cs}/")], enlaces,
-                           indexar=bool(propias) or bool(g))
+                           # una página de comunidad que ya estuvo en el sitemap sigue indexable aunque hoy no tenga ayudas propias
+                           indexar=bool(propias) or bool(g) or f"/subvenciones/{cs}/" in publicadas)
         rutas.append(r)
         if propias:
             rutas_ccaa.append((c, r))
@@ -587,9 +619,12 @@ def main():
             sub = [a for a in sel if t in a["tipo"]]
             propias_t = [a for a in propias if t in a["tipo"]]
             bloques = None
+            viejas = [a for a in archivo if a.get("ccaa") == c and t in a.get("tipo", [])]
             if not any(estado(a)[0] != "cerrada" for a in propias_t):
-                viejas = [a for a in archivo if a.get("ccaa") == c and t in a.get("tipo", [])]
                 bloques = bloques_sin_propias(c, cs, t, sub, propias_t, viejas, g)
+            elif viejas:
+                # hay convocatorias abiertas: van primero, como siempre; las archivadas, en su bloque al final
+                bloques = lista(sub, "") + bloque_finalizadas(c, [], viejas)
             rutas.append(pagina_listado(f"/subvenciones/{cs}/{ts}/", f"Subvenciones para {frase} en {c} ({HOY.year})",
                                         f"Ayudas para {frase} en {c}, con importes, plazos y requisitos.",
                                         sub, [("Inicio", "/"), ("Ayudas", "/subvenciones/"), (c, f"/subvenciones/{cs}/"),
