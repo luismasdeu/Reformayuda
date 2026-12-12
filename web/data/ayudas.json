@@ -5,7 +5,7 @@
   {
    "id": "pev-rehab",
    "title": "Plan Estatal de Vivienda 2026-2030: rehabilitación de edificios",
-   "org": "Ministerio de Vivienda · gestiona tu comunidad",
+   "org": "Ministerio de Vivienda y Agenda Urbana · gestiona tu comunidad",
    "scope": "estatal",
    "ccaa": "all",
    "tipo": [
@@ -18,20 +18,32 @@
     "vivienda"
    ],
    "importe": 13000,
-   "imp": "Hasta 13.000 € por vivienda",
+   "imp": "Por vivienda: hasta 8.000 € en seguridad, 13.000 € en accesibilidad y 13.000 € en habitabilidad y sostenibilidad, ampliables y acumulables",
    "abre": "2026-04-24",
    "cierra": null,
    "plazo": "Según la convocatoria de tu comunidad",
    "irpf": true,
    "fuente": "BOE · RD 326/2026",
-   "url": "https://www.boe.es/",
-   "resumen": "Línea de fomento de la rehabilitación, accesibilidad y renovación urbana y rural del nuevo plan estatal. Las cuantías suben en accesibilidad universal (hasta 22.000 €) y en hogares con mayores de 65 o personas con discapacidad.",
+   "url": "https://www.boe.es/eli/es/rd/2026/04/22/326/con",
+   "resumen": "Ayuda del Plan Estatal de Vivienda para la rehabilitación integral de edificios de viviendas y viviendas unifamiliares. Cubre tres actuaciones: seguridad (hasta 8.000 € por vivienda), accesibilidad (hasta 13.000 €, con topes ampliados de hasta 22.000 € según quién resida en el edificio o si se busca la plena accesibilidad universal) y habitabilidad y sostenibilidad (13.000 € o 20.500 € según el ahorro energético o la combinación de actuaciones, o 7.500 € en intervenciones parciales en la envolvente). Cada actuación tiene su propio tope por vivienda y su porcentaje máximo del coste, y las tres se pueden sumar sin que una misma partida se subvencione dos veces. Se pide en la convocatoria de tu comunidad autónoma, que puede fijar requisitos adicionales. Las condiciones de cada cuantía están en los requisitos.",
    "req": [
-    "Edificio de uso residencial o vivienda habitual",
-    "Obra no iniciada antes de la solicitud (salvo lo que diga la convocatoria)",
-    "Proyecto o memoria técnica firmada",
+    "Edificio de viviendas o vivienda unifamiliar terminado antes de 2006 (tu comunidad puede admitir algunos posteriores)",
+    "Proyecto o memoria técnica firmada, que incluya el Libro del Edificio Existente y acredite su archivo en formato electrónico en el Registro de la Propiedad competente",
     "Acuerdo de la comunidad de propietarios si es un edificio",
-    "Estar al corriente con Hacienda y la Seguridad Social"
+    "Retirar los materiales con amianto, si los hay",
+    "Si el Libro del Edificio Existente pide actuar en seguridad, hay que hacerlo para acceder al resto de ayudas",
+    "Seguridad: hasta 8.000 € por vivienda, sin superar el 40 % del coste; hasta 12.000 € y el 60 % si se combina con ayudas de accesibilidad o de habitabilidad y sostenibilidad (este incremento no se aplica a las intervenciones parciales en la envolvente)",
+    "Accesibilidad: hasta 13.000 € por vivienda, sin superar el 70 % del coste (80 % si en la vivienda o el edificio reside una persona mayor de 65 años o con una discapacidad de al menos el 33 %); se aplica el límite que resulte menor",
+    "Accesibilidad, topes ampliados (se aplica el que corresponda, no se suman entre sí): 18.000 € por vivienda si en el edificio reside una persona mayor de 65 años o con una discapacidad de al menos el 33 %; 20.500 € si reside una persona con una discapacidad de al menos el 65 %; 22.000 € si la obra busca la plena accesibilidad universal del edificio, resida o no en él una persona con discapacidad",
+    "Habitabilidad y sostenibilidad: si la obra reduce al menos un 45 % y menos de un 60 % la demanda conjunta de calefacción y refrigeración o el consumo de energía primaria no renovable, hasta 13.000 € por vivienda y el 65 % del coste; si la reducción es del 60 % o más, hasta 20.500 € y el 80 %. Con una reducción menor del 45 % no hay cuantía general en esta actuación",
+    "Habitabilidad y sostenibilidad, supuesto alternativo: si se actúa en seguridad (o el Libro del Edificio Existente no lo exige) y a la vez en accesibilidad y en habitabilidad y sostenibilidad, esta última puede llegar a 20.500 € por vivienda y el 80 % del coste (no en intervenciones parciales en la envolvente)",
+    "Intervenciones parciales sobre solo algunos elementos de la envolvente: hasta el 40 % del coste y 7.500 € por vivienda, si esos elementos cumplen las tablas 3.1.1.a y 3.1.3 del HE1 del Código Técnico",
+    "Para habitabilidad y sostenibilidad: que los elementos de la envolvente en contacto con el exterior o con espacios no habitables cumplan el HE1 del Código Técnico o se prevea su adecuación, con excepciones para edificios protegidos",
+    "Locales comerciales u otros usos: se suma una cuantía por metro cuadrado de superficie construida, solo si esos predios participan en los costes de ejecución de la actuación (en seguridad, acreditado con certificado del administrador o del presidente de la comunidad). Seguridad: 90 € por m² de local en planta baja, o 135 € si se compatibiliza con accesibilidad o con habitabilidad y sostenibilidad. Accesibilidad: 145 € por m² de local en planta baja. Habitabilidad y sostenibilidad: 145 € por m² de local sobre rasante si el ahorro es de al menos el 45 % y menos del 60 %; 228 € si el ahorro es del 60 % o más o, por m² de local en planta baja, en el supuesto alternativo de actuación combinada descrito arriba",
+    "La ayuda total es la suma de las tres actuaciones; el coste se detalla por partidas y ninguna partida puede subvencionarse en más de una",
+    "Compatible con otras ayudas para la misma obra, salvo las demás del Plan Estatal de Vivienda, sin que el total de subvenciones supere el coste",
+    "Actuación no subvencionable: la inversión en generadores térmicos que utilicen combustible de origen fósil",
+    "Los requisitos adicionales que fije la convocatoria de tu comunidad autónoma"
    ],
    "docs": [
     "DNI/NIE del solicitante",
@@ -43,12 +55,12 @@
    ],
    "pasos": [
     "Consulta la convocatoria de tu comunidad autónoma",
-    "Encarga la memoria técnica y el certificado energético",
+    "Encarga el proyecto o la memoria técnica, con el Libro del Edificio Existente y el certificado energético",
     "Aprobad la obra en junta (si es un edificio)",
     "Presenta la solicitud en la sede electrónica autonómica",
     "Ejecuta la obra y justifica con facturas y certificado final"
    ],
-   "revisada": "2026-10-25"
+   "revisada": "2026-12-12"
   },
   {
    "id": "irpf-ee",
@@ -66,19 +78,20 @@
     "vivienda",
     "edificio"
    ],
-   "importe": 15000,
-   "imp": "Hasta 9.000 € de deducción",
+   "importe": 9000,
+   "imp": "Hasta 1.000 €, 3.000 € o 9.000 € de deducción, según la modalidad",
    "abre": "2021-10-06",
-   "cierra": "2026-12-31",
-   "plazo": "Obras realizadas hasta el 31/12/2026 (edificios: consulta ampliación)",
+   "cierra": null,
+   "plazo": "20 % y 40 %: obras hasta el 31/12/2026 · 60 % (edificios): hasta el 31/12/2027",
    "irpf": true,
    "fuente": "BOE · DA 50.ª LIRPF y RDL 7/2026",
-   "url": "https://sede.agenciatributaria.gob.es/",
-   "resumen": "Deducción en la declaración de la renta por reducir la demanda de calefacción y refrigeración (20 %), el consumo de energía primaria no renovable (40 %) o por obras en el edificio (60 %). Calcúlala en la pestaña IRPF.",
+   "url": "https://sede.agenciatributaria.gob.es/Sede/vivienda-otros-inmuebles/deducciones-obras-mejora-eficiencia-energetica-viviendas.html",
+   "resumen": "Tres deducciones en la declaración de la renta, con requisitos, límites y plazos distintos. 20 %: por reducir al menos un 7 % la demanda de calefacción y refrigeración de tu vivienda; base máxima de 5.000 € al año, es decir, hasta 1.000 € de deducción. 40 %: por reducir al menos un 30 % el consumo de energía primaria no renovable o pasar a clase energética A o B; base máxima de 7.500 € al año, hasta 3.000 € de deducción. 60 %: solo para obras de rehabilitación energética en edificios de uso predominantemente residencial. Los 5.000 € anuales y los 15.000 € acumulados son bases máximas, no lo que te deduces: el 60 % de una base acumulada de 15.000 € da como máximo 9.000 € de deducción en total. Lo pagado que supere la base de un año puede deducirse, con el mismo límite, en los cuatro ejercicios siguientes. Calcúlala en la pestaña IRPF.",
    "req": [
-    "Vivienda habitual o en alquiler (20 % y 40 %); edificio residencial (60 %)",
-    "Certificado de eficiencia energética antes y después de la obra",
-    "Pago con tarjeta, transferencia o cheque nominativo, nunca en efectivo",
+    "20 % y 40 %: vivienda habitual o vivienda alquilada (o en expectativa de alquiler, si se alquila antes del 31/12/2027)",
+    "60 %: ser propietario de una vivienda en un edificio de uso predominantemente residencial donde se hagan obras de rehabilitación energética",
+    "Certificado de eficiencia energética antes y después de la obra, expedido y registrado; el posterior, antes del 1/1/2027 (20 % y 40 %) o del 1/1/2028 (60 %)",
+    "Pago con tarjeta, transferencia, cheque nominativo o ingreso en cuenta, nunca en efectivo",
     "Facturas a nombre del contribuyente"
    ],
    "docs": [
@@ -91,9 +104,9 @@
     "Pide el certificado energético antes de empezar",
     "Haz la obra y guarda facturas y justificantes",
     "Registra el certificado final en tu comunidad",
-    "Aplica la deducción en Renta Web el año en que se expide el certificado final"
+    "Aplica la deducción en Renta Web: en el 20 % y el 40 %, el año en que se expide el certificado final; en el 60 %, cada año por lo pagado, si el certificado ya está expedido"
    ],
-   "revisada": "2026-10-25"
+   "revisada": "2026-12-12"
   },
   {
    "id": "mun-ibi",
@@ -108,66 +121,75 @@
     "vivienda",
     "edificio"
    ],
-   "importe": 3000,
-   "imp": "Hasta 50 % del IBI durante 3-5 años",
+   "importe": 0,
+   "imp": "Hasta el 50 % del IBI, si tu ayuntamiento la tiene aprobada",
    "abre": "2026-01-01",
    "cierra": null,
-   "plazo": "Todo el año, según la ordenanza",
+   "plazo": "Según la ordenanza fiscal de tu ayuntamiento",
    "irpf": false,
-   "fuente": "Boletín de la provincia",
-   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
-   "resumen": "Muchos ayuntamientos rebajan el IBI si instalas autoconsumo solar. La rebaja y la duración dependen de cada ordenanza.",
+   "fuente": "BOE · art. 74.5 de la Ley de Haciendas Locales y ordenanza fiscal municipal",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214#a74",
+   "resumen": "No es una ayuda estatal ni existe en todos los municipios. La ley permite a cada ayuntamiento rebajar hasta el 50 % del IBI de los inmuebles con sistemas de aprovechamiento térmico o eléctrico de la energía solar o de la energía ambiente, pero solo se aplica donde la ordenanza fiscal la recoge. El porcentaje, la duración y la forma de pedirla los fija cada ordenanza.",
    "req": [
+    "Que la ordenanza fiscal de tu ayuntamiento recoja esta bonificación",
+    "Instalación homologada por la Administración competente",
     "Instalación legalizada y registrada",
-    "Recibo del IBI a tu nombre"
+    "Recibo del IBI a tu nombre",
+    "Los demás requisitos que fije la ordenanza"
    ],
    "docs": [
     "Certificado de instalación",
     "Factura",
-    "Recibo del IBI"
+    "Recibo del IBI",
+    "Lo que pida la ordenanza de tu ayuntamiento"
    ],
    "pasos": [
+    "Comprueba en la ordenanza fiscal de tu ayuntamiento si existe la bonificación, el porcentaje y la duración",
     "Instala y legaliza",
-    "Solicita en la sede del ayuntamiento",
-    "La rebaja se aplica en el siguiente recibo"
+    "Solicítala en el ayuntamiento o en el organismo que gestiona el IBI, en el plazo que marque la ordenanza",
+    "La ordenanza indica desde qué recibo se aplica"
    ],
-   "revisada": "2026-10-25"
+   "revisada": "2026-12-12"
   },
   {
    "id": "mun-icio",
-   "title": "Bonificación del ICIO para obras de eficiencia y accesibilidad",
+   "title": "Bonificación del ICIO por energía solar o ambiente y por obras de accesibilidad",
    "org": "Tu ayuntamiento · ordenanza fiscal",
    "scope": "municipal",
    "ccaa": "all",
    "tipo": [
     "solar",
-    "accesibilidad",
-    "eficiencia"
+    "accesibilidad"
    ],
    "dest": [
     "vivienda",
     "edificio"
    ],
-   "importe": 2000,
-   "imp": "Hasta 95 % del impuesto de obras",
+   "importe": 0,
+   "imp": "Hasta el 95 % (energía solar o ambiente) o el 90 % (accesibilidad), según tu ordenanza",
    "abre": "2026-01-01",
    "cierra": null,
-   "plazo": "Al pedir la licencia de obra",
+   "plazo": "Según la ordenanza fiscal de tu ayuntamiento",
    "irpf": false,
-   "fuente": "Boletín de la provincia",
-   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
-   "resumen": "Descuento en el impuesto de construcciones al solicitar la licencia, si la obra es de accesibilidad o energía renovable.",
+   "fuente": "BOE · art. 103.2 de la Ley de Haciendas Locales y ordenanza fiscal municipal",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214#a103",
+   "resumen": "No es una ayuda estatal ni existe en todos los municipios. La ley permite a cada ayuntamiento rebajar el impuesto de construcciones (ICIO) hasta un 95 % en obras que incorporen sistemas de aprovechamiento térmico o eléctrico de la energía solar o de la energía ambiente, y hasta un 90 % en obras que favorezcan las condiciones de acceso y habitabilidad de personas con discapacidad. Solo se aplica donde la ordenanza fiscal la recoge, y es la ordenanza la que fija el porcentaje y los requisitos.",
    "req": [
-    "Pedirla junto con la licencia o comunicación de obra"
+    "Que la ordenanza fiscal de tu ayuntamiento recoja esta bonificación",
+    "Energía solar o ambiente: instalación homologada por la Administración competente",
+    "Accesibilidad: obra que favorezca el acceso y la habitabilidad de personas con discapacidad",
+    "Pedirla en la forma y el plazo que marque la ordenanza"
    ],
    "docs": [
     "Solicitud de licencia",
-    "Presupuesto"
+    "Presupuesto",
+    "Lo que pida la ordenanza de tu ayuntamiento"
    ],
    "pasos": [
-    "Pide la bonificación al solicitar la licencia"
+    "Comprueba en la ordenanza fiscal de tu ayuntamiento si existe la bonificación y qué porcentaje aplica",
+    "Pide la bonificación al ayuntamiento en la forma y el plazo que marque la ordenanza"
    ],
-   "revisada": "2026-10-25"
+   "revisada": "2026-12-12"
   },
   {
    "id": "bdns-933977",
