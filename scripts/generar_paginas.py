@@ -482,7 +482,8 @@ def main():
     rutas_ccaa = []
     for c in CCAA:
         cs = slug(c)
-        sel = [a for a in ayudas if a["ccaa"] in ("all", c)]
+        # una ayuda local sin comunidad conocida no se cuela en las páginas de las demás comunidades
+        sel = [a for a in ayudas if a["ccaa"] == c or (a["ccaa"] == "all" and not (a.get("muni") or a.get("prov")))]
         propias = [a for a in sel if a["ccaa"] == c]
         tipos_con_propias = [t for t in TIPOS if any(t in a["tipo"] for a in propias)]
         enlaces = ""

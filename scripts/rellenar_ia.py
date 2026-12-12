@@ -61,6 +61,7 @@ Extrae los datos para una ficha que leerán particulares sin conocimientos legal
 - «datos_no_oficiales»: true si algún dato de la ficha (importe, plazo, requisitos…) lo has sacado de prensa, blogs o webs no oficiales, o si solo lo has encontrado ahí.
 - «documento_corresponde»: false si el documento adjunto no contiene las bases ni la convocatoria de ESTA ayuda (por ejemplo, un boletín que solo nombra al municipio por otro asunto). En ese caso no saques datos de él.
 - «pendiente_publicacion»: true si el plazo empieza cuando se publique el extracto o la convocatoria en un boletín y no has visto esa publicación con su fecha (aunque se conozca la fecha de cierre), de modo que no se sabe con certeza el día de apertura. false si el plazo ya está abierto o tiene fecha de apertura conocida.
+- «comunidad»: la comunidad autónoma donde está el organismo que la convoca (p. ej. Villa del Prado → «Comunidad de Madrid»). Vacío solo si es estatal.
 - «claridad»: «clara» solo si has leído las bases o la convocatoria oficial y en ellas constan el importe por vivienda (o el porcentaje con su máximo), el plazo (fecha final o «hasta agotar fondos»), los requisitos y cómo se pide, y no hay nada importante que dudar. Si te falta cualquiera de esas cosas o has tenido que suponer algo, «dudosa». Las claras se publican sin revisión humana: ante la duda, «dudosa»."""
 
 # Programas con página propia en /programas/: si la ayuda es una convocatoria de uno de ellos, la página
@@ -100,10 +101,13 @@ ESQUEMA = {
         "datos_no_oficiales": {"type": "boolean"},
         "documento_corresponde": {"type": "boolean"},
         "referencia_bases": {"type": "string"},
+        "comunidad": {"type": "string", "enum": ["", "Andalucía", "Aragón", "Asturias", "Illes Balears", "Canarias", "Cantabria",
+                      "Castilla y León", "Castilla-La Mancha", "Cataluña", "Comunitat Valenciana", "Extremadura", "Galicia",
+                      "Comunidad de Madrid", "Región de Murcia", "Navarra", "País Vasco", "La Rioja", "Ceuta", "Melilla"]},
     },
     "required": ["es_ayuda_para_obras_en_vivienda", "motivo", "title", "resumen", "imp", "importe", "abre", "cierra",
                  "plazo", "req", "docs", "pasos", "tipo", "dest", "edad_min", "edad_max", "max_habitantes", "irpf",
-                 "url_solicitud", "tipo_url_solicitud", "dudas", "claridad", "documento_corresponde", "referencia_bases", "pendiente_publicacion", "datos_no_oficiales", "programa"],
+                 "url_solicitud", "tipo_url_solicitud", "dudas", "claridad", "documento_corresponde", "referencia_bases", "pendiente_publicacion", "datos_no_oficiales", "programa", "comunidad"],
     "additionalProperties": False,
 }
 
@@ -275,6 +279,9 @@ def aplicar(c, d, completa):
     resumen, tipo y destinatarios, y el resto se sustituye por lo que diga la convocatoria."""
     if d.get("programa"):
         c["programa"] = d["programa"]
+    # Si la BDNS no dijo la comunidad, una ayuda que no es estatal no puede quedar como «toda España»
+    if c.get("ccaa") == "all" and c.get("scope") != "estatal" and (c.get("muni") or c.get("prov")) and d.get("comunidad"):
+        c["ccaa"] = d["comunidad"]
     for k in ("title", "resumen") if completa else ():
         if d.get(k):
             c[k] = d[k].strip()

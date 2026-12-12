@@ -53,6 +53,8 @@ def main():
             errores.append(f"{quien}: «scope» tiene que ser uno de {sorted(SCOPES)}.")
         if a.get("ccaa") not in CCAA:
             errores.append(f"{quien}: «ccaa» no es una comunidad válida (o «all» para toda España).")
+        if a.get("ccaa") == "all" and (a.get("muni") or a.get("prov")):
+            print(f"AVISO {quien}: es de {a.get('muni') or a.get('prov')} pero no tiene comunidad («ccaa»: all).")
         if a.get("scope") == "provincial" and not a.get("prov"):
             errores.append(f"{quien}: una ayuda provincial necesita «prov».")
         if not a.get("tipo") or not set(a["tipo"]) <= TIPOS:
