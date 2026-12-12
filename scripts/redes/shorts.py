@@ -202,8 +202,14 @@ def estado(ids):
     url = "https://www.googleapis.com/youtube/v3/videos?" + urllib.parse.urlencode(
         {"part": "status,processingDetails,contentDetails,snippet", "id": ",".join(ids)})
     req = urllib.request.Request(url, headers={"Authorization": f"Bearer {acceso}"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        datos = json.loads(r.read())
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            datos = json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        if e.code == 403:
+            print("El permiso de YouTube que hay guardado solo deja subir vídeos, no consultarlos: míralo en YouTube Studio.")
+            return
+        raise
     for v in datos.get("items", []):
         st, pr = v.get("status", {}), v.get("processingDetails", {})
         print(v["id"], "|", v["snippet"]["title"][:50], "| subida:", st.get("uploadStatus"), "| procesado:", pr.get("processingStatus"),
