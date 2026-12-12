@@ -28,6 +28,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from actualizar import BDNS_BASES, USER_AGENT, pedir_json  # noqa: E402
+from textos_ficha import neutralizar  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
 CANDIDATAS = RAIZ / "revision" / "candidatas.json"
@@ -47,6 +48,7 @@ Extrae los datos para una ficha que leerán particulares sin conocimientos legal
 - Usa solo fuentes oficiales: boletines oficiales (BOE, boletines autonómicos y provinciales), la BDNS y webs o sedes electrónicas de las administraciones. Nunca uses prensa, blogs, webs de empresas ni redes sociales, aunque den cifras: si un dato solo aparece ahí, déjalo vacío, apúntalo en «dudas» y marca «datos_no_oficiales».
 - Usa solo lo que dicen los documentos. Si un dato no aparece, deja el texto vacío (o 0 en los números) y apúntalo en «dudas». Nunca inventes importes, fechas ni requisitos.
 - Escribe en español claro, frases cortas, tuteando («Vivir en…», «Presenta…»). Nada de jerga administrativa.
+- La ficha la lee el público: nunca hables de ti ni de lo que has podido leer o no («No he podido leer las bases», «no he visto…», «en el texto leído»). Si falta un dato, dilo de forma neutra («El importe por vivienda está pendiente de confirmar en las bases») y apunta el motivo en «dudas», que solo ve quien revisa.
 - «es_ayuda_para_obras_en_vivienda»: true SOLO si la ayuda paga obras de reforma, rehabilitación, mejora, eficiencia energética, energía renovable, accesibilidad o construcción en una vivienda o en un edificio de viviendas (comunidad de propietarios), o si es una rebaja de impuestos (IBI, ICIO) por hacer esas obras. También es true si ayuda a construir o autoconstruir la propia vivienda: honorarios del proyecto técnico, licencias, o préstamos, hipotecas, avales o ayudas a los intereses para construir, autoconstruir o rehabilitar (si mezcla compra y construcción o autopromoción, es true, pero escribe la ficha solo para la parte de construir: título, resumen y requisitos sin hablar de comprar). Es false en todo lo demás: pagar el alquiler, recibos, suministros, el IBI u otros gastos de la vivienda; la hipoteca o la compra de una casa ya construida; ayudas sociales para vivir; ayudas solo para empresas, entidades o ayuntamientos; y ayudas para un edificio o beneficiario concreto ya decidido (no abiertas al público). Ante la duda, false. Explica el motivo en una frase.
 - «title»: máximo 70 caracteres, que diga qué se paga y dónde (p. ej. «Rehabilitación de viviendas en Tazacorte»).
 - «imp»: cuánto da a cada persona o vivienda, en palabras (p. ej. «Hasta 6.000 € por vivienda (el 50 % de la obra)»). «importe»: ese máximo en euros, o 0 si no hay cifra por vivienda.
@@ -277,6 +279,13 @@ def fecha_ok(v):
 def aplicar(c, d, completa):
     """Pasa los datos extraídos a la ayuda. Con completa=False (ayudas ya publicadas) se mantienen título,
     resumen, tipo y destinatarios, y el resto se sustituye por lo que diga la convocatoria."""
+    try:
+        _aplicar(c, d, completa)
+    finally:
+        neutralizar(c)  # nunca se publica una frase en primera persona de la IA
+
+
+def _aplicar(c, d, completa):
     if d.get("programa"):
         c["programa"] = d["programa"]
     # Si la BDNS no dijo la comunidad, una ayuda que no es estatal no puede quedar como «toda España»

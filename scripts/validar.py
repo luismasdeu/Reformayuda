@@ -8,6 +8,9 @@ import json
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from textos_ficha import en_primera_persona  # noqa: E402
+
 RAIZ = Path(__file__).resolve().parent.parent
 AYUDAS = RAIZ / "web" / "data" / "ayudas.json"
 
@@ -51,6 +54,9 @@ def main():
         ids.add(a.get("id"))
         if a.get("scope") not in SCOPES:
             errores.append(f"{quien}: «scope» tiene que ser uno de {sorted(SCOPES)}.")
+        if en_primera_persona(a):
+            errores.append(f"{quien}: {', '.join(en_primera_persona(a))} habla en primera persona de la IA "
+                           "(«No he podido…»). Escríbelo de forma neutra.")
         if a.get("ccaa") not in CCAA:
             errores.append(f"{quien}: «ccaa» no es una comunidad válida (o «all» para toda España).")
         if a.get("ccaa") == "all" and (a.get("muni") or a.get("prov")):

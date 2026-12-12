@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Página no encontrada · Obrayuda</title>
+<meta name="description" content="Esta página no existe o ha cambiado de dirección. Busca tu ayuda para reformar tu casa en Obrayuda: gratis y sin registro.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#0D7A63">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="/estatico.css">
+<style>
+.buscar{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 6px}
+.buscar input{flex:1 1 220px;min-width:0;font:inherit;padding:11px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink)}
+.buscar button{font:inherit;font-weight:800;border:0;cursor:pointer}
+#res{list-style:none;padding:0;margin:8px 0 0}
+#res li{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin:6px 0;padding:10px 14px}
+#res a{font-weight:800;text-decoration:none}
+#res small{display:block;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="/"><img src="/icons/icon.svg" width="32" height="32" alt=""><span>Obr<b>ayuda</b></span></a>
+  <a class="btn" href="/">Abrir la app</a>
+</div></header>
+<main class="wrap">
+<p class="eyebrow">Error 404</p>
+<h1>No encontramos esta página</h1>
+<p class="lead">Puede que la dirección esté mal escrita o que la ayuda haya cambiado de sitio. Las convocatorias se renuevan a menudo: busca la tuya aquí.</p>
+
+<form class="buscar" action="/" method="get" role="search" id="f">
+  <label for="q" class="vacio" style="position:absolute;left:-9999px">Buscar una ayuda</label>
+  <input id="q" name="q" type="search" placeholder="Ej.: ventanas, ascensor, Valencia…" autocomplete="off">
+  <button class="btn grande" type="submit">Buscar</button>
+</form>
+<ul id="res" aria-live="polite"></ul>
+
+<p><a class="btn grande" href="/#ayudas">Abrir el buscador de ayudas</a> <a class="btn alt" href="/subvenciones/">Ver todas las ayudas</a></p>
+
+<h2>Secciones principales</h2>
+<ul class="enlaces">
+  <li><a href="/subvenciones/">Todas las ayudas</a></li>
+  <li><a href="/subvenciones/rehabilitacion-y-reforma/">Rehabilitar o reformar</a></li>
+  <li><a href="/subvenciones/eficiencia-energetica/">Eficiencia energética</a></li>
+  <li><a href="/subvenciones/accesibilidad/">Ascensores y accesibilidad</a></li>
+  <li><a href="/programas/">Programas de ayudas</a></li>
+  <li><a href="/preguntas/">Preguntas frecuentes</a></li>
+  <li><a href="/#irpf">Calculadora del IRPF</a></li>
+  <li><a href="/que-es-obrayuda/">Qué es Obrayuda</a></li>
+</ul>
+</main>
+<footer class="pie"><div class="wrap">
+  <p><b>Obrayuda</b> · Buscador gratuito de ayudas y subvenciones para reformar o construir tu casa. Sin registro y sin anuncios. Contacto: <a href="mailto:contacto@obrayuda.es">contacto@obrayuda.es</a></p>
+  <p><a href="/subvenciones/">Todas las ayudas</a> · <a href="/preguntas/">Preguntas frecuentes</a> · <a href="/que-es-obrayuda/">Qué es Obrayuda</a> · <a href="/programas/">Programas de ayudas</a> · <a href="/aviso-legal/">Aviso legal</a> · <a href="/privacidad/">Privacidad</a> · <a href="/cookies/">Cookies</a></p>
+</div></footer>
+<script>
+// Buscador rápido con las ayudas publicadas (sin JavaScript, el formulario lleva a la app)
+(function(){
+  var lista=null,q=document.getElementById("q"),res=document.getElementById("res");
+  var norm=function(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"")};
+  var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})};
+  function pintar(){
+    var t=norm(q.value).trim();
+    if(!lista||t.length<3){res.innerHTML="";return}
+    var palabras=t.split(/\s+/);
+    var hay=lista.filter(function(a){var x=norm([a.title,a.org,a.muni,a.prov,a.ccaa,(a.tipo||[]).join(" ")].join(" "));
+      return palabras.every(function(p){return x.indexOf(p)>=0})}).slice(0,8);
+    res.innerHTML=hay.length?hay.map(function(a){return '<li><a href="/?ayuda='+encodeURIComponent(a.id)+'">'+esc(a.title)+'</a><small>'+esc(a.org)+'</small></li>'}).join("")
+      :'<li>No hay ninguna ayuda con esas palabras. <a href="/subvenciones/">Mira todas las ayudas</a>.</li>';
+  }
+  fetch("/data/ayudas.json").then(function(r){return r.json()}).then(function(d){lista=d.ayudas||[];pintar()}).catch(function(){});
+  q.addEventListener("input",pintar);
+  document.getElementById("f").addEventListener("submit",function(ev){ev.preventDefault();var a=res.querySelector("a");location.href=a?a.href:"/#ayudas"});
+})();
+</script>
+</body>
+</html>

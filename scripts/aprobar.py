@@ -11,7 +11,11 @@ También archiva las ayudas que cerraron hace más de 180 días.
 """
 import datetime as dt
 import json
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from textos_ficha import neutralizar  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
 AYUDAS = RAIZ / "web" / "data" / "ayudas.json"
@@ -46,6 +50,8 @@ def main():
         if estado.startswith("aprob") or estado == "publicar":
             limpia = {k: v for k, v in c.items() if k not in ("estado", "_revisar")}
             limpia["revisada"] = hoy.isoformat()
+            if neutralizar(limpia):  # sin frases en primera persona de la IA
+                print(f"Texto neutralizado: {limpia['id']}")
             if (c.get("_revisar") or {}).get("ia", {}).get("recomendacion", "").startswith("publicada sola"):
                 limpia["auto"] = hoy.isoformat()  # publicada por la IA sin revisión (se puede retirar en /revisar/)
             por_id[limpia["id"]] = limpia
