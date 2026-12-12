@@ -1,23 +1,23 @@
 {
- "fecha": "2026-12-11T22:00",
+ "fecha": "2026-12-12T05:21",
  "modelo": "claude-sonnet-5-5",
  "procesadas": [
   {
-   "id": "bdns-948063",
-   "documento": "PDF de 6 páginas (texto)",
-   "coste_usd": 0.0453,
+   "id": "bdns-942250",
+   "documento": "PDF de 33 páginas (texto) (no eran las bases de esta ayuda: buscada en internet)",
+   "coste_usd": 0.2351,
    "recomendacion": "publicar"
   },
   {
-   "id": "bdns-947651",
-   "documento": "página web (extracto; bases en BOPT, anuncio de modificación de las bases (aprobación inicial), 04/05/2026, registro 2026-03608)",
-   "coste_usd": 0.1226,
-   "recomendacion": "descartar"
+   "id": "bdns-946826",
+   "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (extracto; bases en Bases y convocatoria en la sede electrónica del Ayuntamiento (laaldeadesannicolas.sedelectronica.es) y en el BOP de Las Palmas; no se ha visto el número ni la fecha.)",
+   "coste_usd": 0.2846,
+   "recomendacion": "publicar"
   }
  ],
  "errores": [],
- "coste_usd": 0.168,
+ "coste_usd": 0.52,
  "pendientes_por_tope": 0,
- "gasto_mes_usd": 7.63,
+ "gasto_mes_usd": 8.15,
  "limite_mes_usd": 20.0
 }

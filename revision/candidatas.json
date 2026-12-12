@@ -1,6 +1,6 @@
 {
  "_leeme": "Ayudas detectadas automáticamente en los boletines. Revísalas: pon \"estado\": \"aprobada\" o \"descartada\". Mira README.md.",
- "ultima_busqueda": "2026-12-11T22:00",
+ "ultima_busqueda": "2026-12-12T05:21",
  "candidatas": [
   {
    "id": "bdns-938584",
@@ -226,19 +226,19 @@
     "edificio"
    ],
    "importe": 0,
-   "imp": "El 15 % del coste subvencionable total (no consta el máximo por edificio)",
+   "imp": "El 15 % del coste subvencionable total de la obra (no consta el máximo por edificio)",
    "abre": "2026-11-19",
    "cierra": "2027-02-19",
-   "plazo": "3 meses desde el día siguiente a la publicación del extracto en el BOP de Alicante. El extracto salió en el BOP el 18/11/2026, así que el plazo va del 19/11/2026 al 19/02/2027.",
+   "plazo": "Tres meses desde el día siguiente a la publicación del extracto en el BOP de Alicante. El extracto salió el 18/11/2026, así que el plazo va del 19/11/2026 al 19/02/2027.",
    "irpf": false,
    "fuente": "BDNS nº 942250",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/942250",
-   "resumen": "El Ayuntamiento de Elche da ayudas a comunidades de propietarios para obras de conservación, seguridad y accesibilidad en edificios de viviendas. Las obras deben constar en el Informe de Evaluación del Edificio (IEE). También se pagan obras puntuales de ornato. Cubre el 15 % del coste subvencionable. El presupuesto total es de 700.000 €.",
+   "resumen": "El Ayuntamiento de Elche da ayudas a comunidades de propietarios para obras de conservación, seguridad y accesibilidad en edificios de viviendas. También cubre obras puntuales de ornato. Las obras de conservación deben figurar en el Informe de Evaluación del Edificio (IEE). El presupuesto total es de 700.000 €.",
    "req": [
     "Ser comunidad de propietarios, agrupación de comunidades, cooperativa de edificio residencial colectivo o propietario único de un edificio de viviendas.",
     "El edificio debe estar en el término municipal de Elche.",
-    "Las obras deben ser de conservación (recogidas en el IEE), de seguridad de utilización o de accesibilidad.",
     "No vale para viviendas unifamiliares, residencias de estudiantes ni edificios de alquiler turístico.",
+    "Las obras de conservación deben constar en el Informe de Evaluación del Edificio (IEE).",
     "Cumplir el resto de requisitos de la convocatoria."
    ],
    "docs": [
@@ -249,11 +249,11 @@
     "Documentos exactos: comprobar en las bases y la convocatoria."
    ],
    "pasos": [
-    "Comprueba que tu edificio y tus obras entran en la convocatoria.",
-    "Consigue el Informe de Evaluación del Edificio (IEE) si no lo tienes.",
-    "Aprueba las obras y la solicitud en junta de propietarios.",
-    "Presenta la solicitud en la sede electrónica del Ayuntamiento de Elche antes del 19/02/2027.",
-    "Haz las obras y justifica el gasto como indique la convocatoria."
+    "Lee la convocatoria y comprueba que tu edificio cumple los requisitos.",
+    "Consigue el Informe de Evaluación del Edificio (IEE) si hace falta.",
+    "Aprueba la solicitud en la junta de la comunidad.",
+    "Presenta la solicitud en la sede electrónica del Ayuntamiento antes del 19/02/2027.",
+    "Justifica las obras realizadas cuando te lo pidan."
    ],
    "_revisar": {
     "presupuesto_total": 700000,
@@ -263,27 +263,28 @@
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "bases_no_corresponden": true,
     "ia": {
-     "fecha": "2026-12-02",
+     "fecha": "2026-12-12",
      "documento": "PDF de 33 páginas (texto) (no eran las bases de esta ayuda: buscada en internet)",
      "recomendacion": "publicar",
-     "motivo": "Subvenciona obras de conservación, seguridad de utilización y accesibilidad en edificios de viviendas de Elche, para comunidades de propietarios."
+     "motivo": "Subvenciona obras de conservación, seguridad de utilización y accesibilidad en edificios de viviendas, para comunidades de propietarios."
     },
     "confirmar": [
-     "No he podido leer las bases ni la convocatoria completa, solo el extracto de la BDNS.",
-     "Comprobar si hay un máximo de ayuda por edificio o vivienda, y los gastos subvencionables.",
-     "Comprobar la lista exacta de documentos y el trámite concreto en la sede electrónica.",
-     "Confirmar la fecha de apertura: el extracto aparece publicado en el BOP el 18/11/2026."
+     "No se han podido leer las bases ni la convocatoria completa: solo consta el extracto de la BDNS y del BOP.",
+     "Comprobar el máximo de ayuda por edificio, la antigüedad exigida del edificio y qué obras se pagan (también las ya hechas).",
+     "Comprobar los documentos que hay que presentar y el trámite exacto en la sede electrónica.",
+     "La antigüedad del edificio solo aparece en prensa, no en fuentes oficiales."
     ],
     "datos_no_oficiales": true,
     "espera": {
      "desde": "2026-11-17",
-     "intentos": 4,
-     "proxima": "2026-12-12"
+     "intentos": 5,
+     "proxima": "2026-12-26"
     }
    },
    "prov": "Alicante",
    "muni": "Elche/Elx",
-   "sede": "https://sede.elche.es"
+   "sede": "https://sede.elche.es",
+   "sedeTipo": "portada"
   },
   {
    "id": "bdns-943447",
@@ -637,11 +638,11 @@
    "imp": "Consulta la convocatoria",
    "abre": "2026-12-03",
    "cierra": null,
-   "plazo": "15 días hábiles a contar desde el día siguiente a la publicación del extracto en el BOP de Las Palmas. No se ha visto esa publicación ni su fecha.",
+   "plazo": "15 días hábiles desde el día siguiente a la publicación en el BOP de Las Palmas. No he visto esa publicación ni su fecha.",
    "irpf": false,
    "fuente": "BDNS nº 946826",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/946826",
-   "resumen": "El Ayuntamiento de La Aldea de San Nicolás da ayudas para rehabilitar viviendas de titularidad privada. Entran en el programa para combatir la despoblación en el medio rural del Plan de Vivienda de Canarias (anualidad 2024). El presupuesto total es de 163.175,81 €. Las bases completas no se han podido leer, así que faltan importes y requisitos.",
+   "resumen": "El Ayuntamiento de La Aldea de San Nicolás da ayudas para rehabilitar viviendas privadas. Forman parte del programa contra la despoblación en el medio rural del Plan de Vivienda de Canarias (anualidad 2024). El presupuesto total es de 163.175,81 €. No he podido leer las bases oficiales, así que faltan el importe por vivienda y los requisitos exactos.",
    "req": [
     "Ser persona física sin actividad económica.",
     "La vivienda debe estar en La Aldea de San Nicolás y ser de titularidad privada.",
@@ -666,27 +667,29 @@
     "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "bases_no_corresponden": true,
-    "referencia_bases": "Bases y convocatoria en la sede electrónica de La Aldea de San Nicolás (laaldeadesannicolas.sedelectronica.es). Falta el número y la fecha del BOP de Las Palmas.",
+    "referencia_bases": "Bases y convocatoria en la sede electrónica del Ayuntamiento (laaldeadesannicolas.sedelectronica.es) y en el BOP de Las Palmas; no se ha visto el número ni la fecha.",
     "ia": {
-     "fecha": "2026-12-07",
-     "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (extracto; bases en Bases y convocatoria en la sede electrónica de La Aldea de San Nicolás (laaldeadesannicolas.sedelectronica.es). Falta el número y la fecha del BOP de Las Palmas.)",
+     "fecha": "2026-12-12",
+     "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (extracto; bases en Bases y convocatoria en la sede electrónica del Ayuntamiento (laaldeadesannicolas.sedelectronica.es) y en el BOP de Las Palmas; no se ha visto el número ni la fecha.)",
      "recomendacion": "publicar",
-     "motivo": "Son ayudas del Ayuntamiento para rehabilitar viviendas privadas en La Aldea de San Nicolás, dentro del programa contra la despoblación rural."
+     "motivo": "Son ayudas municipales para rehabilitar viviendas privadas en La Aldea de San Nicolás, dentro del Plan de Vivienda de Canarias."
     },
     "confirmar": [
-     "No se han podido leer las bases: faltan importe por vivienda, porcentaje, requisitos y documentos.",
-     "Falta el número y la fecha del BOP de Las Palmas, así que no se sabe cuándo abre el plazo.",
-     "Solo se han encontrado noticias municipales sobre una convocatoria distinta de 2025, y no se han usado."
+     "No he podido leer las bases oficiales. Comprueba el importe máximo por vivienda, el porcentaje de la ayuda y las obras subvencionables.",
+     "Comprueba la fecha de publicación en el BOP de Las Palmas y el plazo real de solicitud.",
+     "Solo he visto en prensa que la vivienda debe tener al menos 20 años (unifamiliares) y ser la residencia habitual. Confírmalo en las bases.",
+     "Comprueba los requisitos, la documentación y si hay un trámite concreto en la sede electrónica."
     ],
     "espera": {
      "desde": "2026-12-04",
-     "intentos": 2,
-     "proxima": "2026-12-12"
+     "intentos": 3,
+     "proxima": "2026-12-19"
     }
    },
    "prov": "Las Palmas",
    "muni": "Aldea De San Nicolás, La",
-   "sede": "https://laaldeadesannicolas.sedelectronica.es/"
+   "sede": "https://laaldeadesannicolas.sedelectronica.es/",
+   "sedeTipo": "portada"
   },
   {
    "id": "bdns-946695",
