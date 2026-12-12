@@ -18,6 +18,7 @@ repositorio (están en .gitignore): se regeneran siempre desde los datos.
 import datetime as dt
 import html
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -637,13 +638,78 @@ def sitemap(rutas, previo, ids, permitidas):
         f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
 
 
+# ---------- escritura atómica ----------
+# La versión anterior no se toca hasta que la nueva está entera en una carpeta temporal y comprobada.
+# Después se sustituye pieza a pieza con renombrados (instantáneos en el mismo disco), apuntando cada paso
+# en un diario. Si el proceso muere a mitad, la siguiente ejecución lo detecta y lo deja como estaba antes.
+
+CARPETAS = ("ayudas", "subvenciones", "preguntas", "que-es-obrayuda", "que-es-reformayuda", "privacidad", "aviso-legal", "cookies", "programas")
+TEMPORAL = RAIZ / ".generando"      # fuera de web/: nunca se publica aunque se quedara a medias
+ANTERIOR = RAIZ / ".generando-anterior"
+DIARIO = ANTERIOR / "diario.json"
+
+
+def recuperar_interrupcion():
+    """Si una ejecución anterior murió a mitad de la sustitución, deja la web exactamente como estaba antes."""
+    if ANTERIOR.exists():
+        try:
+            hechos = json.loads(DIARIO.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            hechos = []
+        for paso in reversed(hechos):
+            rel, tenia = paso["rel"], paso["tenia_anterior"]
+            viejo, actual = ANTERIOR / rel, WEB / rel
+            if tenia and not viejo.exists():
+                continue  # murió antes de apartar la versión anterior: sigue en su sitio
+            if actual.is_dir():
+                shutil.rmtree(actual)
+            elif actual.exists():
+                actual.unlink()
+            if tenia:
+                actual.parent.mkdir(parents=True, exist_ok=True)
+                os.replace(viejo, actual)
+        print("Recuperada una generación interrumpida: se ha restaurado la versión anterior.")
+        shutil.rmtree(ANTERIOR)
+    shutil.rmtree(TEMPORAL, ignore_errors=True)
+
+
 def escribir_salida():
-    """Solo se llama cuando todo ha pasado las comprobaciones: borra las carpetas generadas y escribe todo."""
-    for carpeta in ("ayudas", "subvenciones", "preguntas", "que-es-obrayuda", "que-es-reformayuda", "privacidad", "aviso-legal", "cookies", "programas"):
-        shutil.rmtree(WEB / carpeta, ignore_errors=True)
+    """Solo se llama cuando todo ha pasado las comprobaciones."""
+    # 1. Todo a la carpeta temporal.
+    shutil.rmtree(TEMPORAL, ignore_errors=True)
     for destino, texto in SALIDA.items():
-        destino.parent.mkdir(parents=True, exist_ok=True)
-        destino.write_text(texto, encoding="utf-8")
+        tmp = TEMPORAL / destino.relative_to(WEB)
+        tmp.parent.mkdir(parents=True, exist_ok=True)
+        tmp.write_text(texto, encoding="utf-8")
+    # 2. Comprobar que está entera: cada archivo existe y tiene exactamente lo que se generó.
+    for destino, texto in SALIDA.items():
+        if (TEMPORAL / destino.relative_to(WEB)).read_text(encoding="utf-8") != texto:
+            raise RegistroError(f"La copia temporal de {destino.relative_to(WEB)} no coincide: no se sustituye nada.")
+    # 3. Sustituir pieza a pieza. Las carpetas generadas, enteras; los archivos sueltos, uno a uno.
+    #    El registro va el último: si algo fallara antes, el registro antiguo sigue mandando.
+    sueltos = sorted({str(d.relative_to(WEB)) for d in SALIDA} - {str(d.relative_to(WEB)) for d in SALIDA
+                      if d.relative_to(WEB).parts[0] in CARPETAS})
+    registro = str(REGISTRO.relative_to(WEB))
+    piezas = list(CARPETAS) + [r for r in sueltos if r != registro] + [registro]
+    shutil.rmtree(ANTERIOR, ignore_errors=True)
+    ANTERIOR.mkdir(parents=True)
+    hechos = []
+    try:
+        for rel in piezas:
+            actual, nueva, viejo = WEB / rel, TEMPORAL / rel, ANTERIOR / rel
+            hechos.append({"rel": rel, "tenia_anterior": actual.exists()})
+            DIARIO.write_text(json.dumps(hechos), encoding="utf-8")
+            if actual.exists():
+                viejo.parent.mkdir(parents=True, exist_ok=True)
+                os.replace(actual, viejo)
+            if nueva.exists():
+                actual.parent.mkdir(parents=True, exist_ok=True)
+                os.replace(nueva, actual)
+    except BaseException:
+        recuperar_interrupcion()
+        raise
+    shutil.rmtree(ANTERIOR, ignore_errors=True)
+    shutil.rmtree(TEMPORAL, ignore_errors=True)
 
 
 def main():
@@ -658,6 +724,7 @@ def generar():
     datos = json.loads((WEB / "data" / "ayudas.json").read_text(encoding="utf-8"))
     faq = json.loads((WEB / "data" / "preguntas.json").read_text(encoding="utf-8"))
     ayudas = datos["ayudas"]
+    recuperar_interrupcion()
     previo = cargar_registro()
 
     usadas = set()

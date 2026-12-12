@@ -13,3 +13,7 @@ web/cookies/
 web/programas/
 web/que-es-reformayuda/
 docs/redes/publicadas/*/reel.mp4
+
+# Carpetas temporales del generador de páginas (escritura atómica)
+/.generando/
+/.generando-anterior/
