@@ -227,14 +227,80 @@ def pagina_ayuda(a, todas):
     return pagina(a["_ruta"], f"{a['title']} | Obrayuda", desc[:300], cuerpo, migas, grant)
 
 
-def pagina_listado(ruta, h1, intro, ayudas, migas, enlaces="", indexar=True):
+def pagina_listado(ruta, h1, intro, ayudas, migas, enlaces="", indexar=True, bloques=None):
+    """bloques: HTML que sustituye a la lista normal (la descripción se sigue calculando con «ayudas»)."""
     abiertas = sum(1 for a in ayudas if estado(a)[0] != "cerrada")
     desc = f"{h1}: {abiertas} ayudas y subvenciones con importes, plazos y requisitos, actualizadas cada día. Gratis y sin registro."
     cuerpo = f"""<h1>{e(h1)}</h1>
 <p class="lead">{e(intro)}</p>
-{lista(ayudas, 'Ahora mismo no hay ayudas publicadas aquí. Las revisamos cada día: vuelve pronto o activa los avisos en la app.')}
+{bloques if bloques is not None else lista(ayudas, 'Ahora mismo no hay ayudas publicadas aquí. Las revisamos cada día: vuelve pronto o activa los avisos en la app.')}
 {enlaces}"""
     return pagina(ruta, f"{h1} | Obrayuda", desc, cuerpo, migas, indexar=indexar)
+
+
+# ---------- páginas territoriales ya publicadas ----------
+# Una página /subvenciones/<comunidad>/<tipo>/ nace cuando hay una ayuda propia de esa comunidad para ese tipo de obra.
+# Cuando esas ayudas se archivan (180 días después de cerrar), la página no debe desaparecer: Google ya la conoce.
+# El registro de fechas del sitemap (web/data/sitemap-fechas.json) guarda todas las direcciones publicadas.
+
+RE_COMBO = re.compile(r"^/subvenciones/([a-z0-9-]+)/([a-z0-9-]+)/$")
+
+
+def combos_publicados():
+    """{slug de comunidad: {slug de tipo}} de las páginas de comunidad y tipo que ya se publicaron alguna vez."""
+    try:
+        registro = json.loads((WEB / "data" / "sitemap-fechas.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    comunidades = {slug(c) for c in CCAA}
+    tipos = {s for _, s, _ in TIPOS.values()}
+    hechos = {}
+    for r in registro:
+        m = RE_COMBO.match(r)
+        if m and m.group(1) in comunidades and m.group(2) in tipos:
+            hechos.setdefault(m.group(1), set()).add(m.group(2))
+    return hechos
+
+
+def archivadas():
+    """Ayudas archivadas por aprobar.py (cerraron hace más de 180 días). Ya no tienen ficha propia."""
+    try:
+        return json.loads((RAIZ / "revision" / "archivo.json").read_text(encoding="utf-8")).get("ayudas", [])
+    except (OSError, ValueError):
+        return []
+
+
+def tarjeta_archivada(a):
+    cierre = f"Finalizada: el plazo cerró el {fecha(a['cierra'])}" if a.get("cierra") else "Finalizada"
+    return f"""<li class="ayuda">
+  <h3>{e(a['title'])}</h3>
+  <p class="org">{e(a['org'])} · {e(ambito(a))}</p>
+  <p><b>{e(a['imp'])}</b> · <span class="estado cerrada">{e(cierre)}</span></p>
+</li>"""
+
+
+def bloques_sin_propias(c, cs, t, sub, propias_t, viejas, g):
+    """Contenido de una página de comunidad y tipo cuando la comunidad no tiene convocatorias propias abiertas."""
+    nombre, ts, frase = TIPOS[t]
+    estatales = [a for a in sub if a["ccaa"] != c]
+    html_ = (f'<div class="aviso"><p><b>Ahora mismo no hay convocatorias propias abiertas en {e(c)} para {e(frase)}.</b> '
+             "Hablamos de las ayudas de la comunidad, las diputaciones y los ayuntamientos. Revisamos los boletines oficiales "
+             "cada día: si se publica una nueva, aparecerá en esta página.</p></div>")
+    if g:
+        html_ += (f'<p><b>Quién gestiona las ayudas autonómicas en {e(c)}:</b> {e(g["gestor"])}. '
+                  f'Más información: <a href="{e(g["web"][1])}" rel="noopener">{e(g["web"][0])}</a>.</p>')
+    html_ += (f"<h2>Ayudas de toda España para {e(frase)}</h2>"
+              + lista(estatales, "Ahora mismo tampoco hay ayudas estatales publicadas para este tipo de obra."))
+    if propias_t or viejas:
+        html_ += (f"<h2>Convocatorias finalizadas en {e(c)}</h2>"
+                  "<p>Ya no admiten solicitudes. Las dejamos solo como referencia.</p>"
+                  '<ul class="ayudas">'
+                  + "".join(tarjeta(a) for a in sorted(propias_t, key=lambda a: a.get("cierra") or "", reverse=True))
+                  + "".join(tarjeta_archivada(a) for a in sorted(viejas, key=lambda a: a.get("cierra") or "", reverse=True))
+                  + "</ul>")
+    html_ += (f'<p>Consulta también <a href="/subvenciones/{cs}/">todas las ayudas en {e(c)}</a> y '
+              f'<a href="/subvenciones/{ts}/">las ayudas para {e(frase)} en toda España</a>.</p>')
+    return html_
 
 
 def enlaces_tipos(base):
@@ -439,6 +505,10 @@ def sitemap(rutas, fecha_datos):
         h = hashlib.sha1(texto.encode()).hexdigest()[:16]
         antes = previo.get(r)
         nuevo[r] = antes if antes and antes["h"] == h else {"h": h, "f": HOY.isoformat() if previo else fecha_datos}
+    # Las direcciones territoriales no se olvidan nunca, aunque un día no vayan al sitemap: así se siguen generando.
+    for r, v in previo.items():
+        if r not in nuevo and RE_COMBO.match(r):
+            nuevo[r] = v
     registro.write_text(json.dumps(nuevo, ensure_ascii=False, indent=0, sort_keys=True) + "\n", encoding="utf-8")
     urls = "".join(f"  <url><loc>{DOMINIO}{r}</loc><lastmod>{nuevo[r]['f']}</lastmod></url>\n" for r in rutas)
     (WEB / "sitemap.xml").write_text(
@@ -480,16 +550,20 @@ def main():
         if (WEB / "data" / "comunidades.json").exists() else {}
     progs = json.loads((WEB / "data" / "programas.json").read_text(encoding="utf-8"))["programas"]
     rutas_ccaa = []
+    publicados = combos_publicados()
+    archivo = archivadas()
     for c in CCAA:
         cs = slug(c)
         # una ayuda local sin comunidad conocida no se cuela en las páginas de las demás comunidades
         sel = [a for a in ayudas if a["ccaa"] == c or (a["ccaa"] == "all" and not (a.get("muni") or a.get("prov")))]
         propias = [a for a in sel if a["ccaa"] == c]
         tipos_con_propias = [t for t in TIPOS if any(t in a["tipo"] for a in propias)]
+        # también las que se publicaron alguna vez aunque hoy no tengan ayudas propias (no deben dar error 404)
+        tipos_pagina = [t for t in TIPOS if t in tipos_con_propias or TIPOS[t][1] in publicados.get(cs, ())]
         enlaces = ""
-        if tipos_con_propias:
+        if tipos_pagina:
             enlaces = "<h2>Por tipo de obra en " + e(c) + "</h2><ul class=\"enlaces\">" + "".join(
-                f'<li><a href="/subvenciones/{cs}/{TIPOS[t][1]}/">{e(TIPOS[t][0])}</a></li>' for t in tipos_con_propias) + "</ul>"
+                f'<li><a href="/subvenciones/{cs}/{TIPOS[t][1]}/">{e(TIPOS[t][0])}</a></li>' for t in tipos_pagina) + "</ul>"
         g = guias.get(c)
         if g:
             suyos = [p for p in progs if p.get("ccaa") == c]
@@ -508,13 +582,18 @@ def main():
         rutas.append(r)
         if propias:
             rutas_ccaa.append((c, r))
-        for t in tipos_con_propias:
+        for t in tipos_pagina:
             nombre, ts, frase = TIPOS[t]
             sub = [a for a in sel if t in a["tipo"]]
+            propias_t = [a for a in propias if t in a["tipo"]]
+            bloques = None
+            if not any(estado(a)[0] != "cerrada" for a in propias_t):
+                viejas = [a for a in archivo if a.get("ccaa") == c and t in a.get("tipo", [])]
+                bloques = bloques_sin_propias(c, cs, t, sub, propias_t, viejas, g)
             rutas.append(pagina_listado(f"/subvenciones/{cs}/{ts}/", f"Subvenciones para {frase} en {c} ({HOY.year})",
                                         f"Ayudas para {frase} en {c}, con importes, plazos y requisitos.",
                                         sub, [("Inicio", "/"), ("Ayudas", "/subvenciones/"), (c, f"/subvenciones/{cs}/"),
-                                              (nombre, f"/subvenciones/{cs}/{ts}/")]))
+                                              (nombre, f"/subvenciones/{cs}/{ts}/")], bloques=bloques))
 
     enlaces_ccaa = "<h2>Por comunidad autónoma</h2><ul class=\"enlaces\">" + "".join(
         f'<li><a href="/subvenciones/{slug(c)}/">{e(c)}</a></li>' for c in CCAA) + "</ul>"
