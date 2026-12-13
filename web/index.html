@@ -165,6 +165,19 @@ section.view{display:flex;flex-direction:column;gap:22px}
 .pill{border:1.5px solid var(--line);background:var(--bg);border-radius:999px;padding:6px 12px;font-weight:700;font-size:.85rem;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
 .pill .dot{width:10px;height:10px;border-radius:50%}
 .pill[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ftool{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.ftool .fsort{margin-left:auto;display:flex;align-items:center;gap:6px;font-size:.85rem;font-weight:700;color:var(--muted)}
+.ftool .fsort .sel{max-width:190px}
+.fbadge{background:var(--brand);color:#fff;border-radius:999px;min-width:20px;height:20px;padding:0 6px;font-size:.75rem;display:inline-grid;place-items:center}
+.factivos{display:flex;gap:6px;flex-wrap:wrap}
+.factivos button{border:0;background:var(--surface-2);color:var(--ink);border-radius:999px;padding:5px 10px;font-weight:700;font-size:.8rem;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.fsheet{position:fixed;inset:0;z-index:46;background:rgba(5,20,16,.45);display:flex;align-items:flex-end;justify-content:center}
+.fsheet-card{background:var(--surface);width:min(620px,100%);max-height:85vh;overflow-y:auto;border-radius:22px 22px 0 0;padding:18px 16px calc(16px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:14px}
+.fsheet-card .fgrupo{display:flex;flex-direction:column;gap:8px}
+.fsheet-card .btn.brand{position:sticky;bottom:0}
+@media (min-width:821px){.fsheet{align-items:center}.fsheet-card{border-radius:22px}}
+.fisc{margin-top:18px;border-style:dashed}
+.fisc h2{font-size:1.15rem}
 .flabel{font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);min-width:70px}
 select.sel,input.inp{background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:8px 10px;min-width:0}
 .empty{padding:30px;text-align:center;border:2px dashed var(--line);border-radius:20px;color:var(--muted)}
@@ -388,15 +401,24 @@ button.loc{font:inherit;font-weight:700;color:var(--ink);cursor:pointer;padding:
       <svg class="ico" style="color:var(--muted)"><use href="#i-search"/></svg>
       <input id="q" placeholder="Busca ayudas o subvenciones: aislamiento, rampa, aerotermia…" aria-label="Buscar ayudas y subvenciones">
     </div>
-    <div class="frow"><span class="flabel">Obra</span><div class="frow" id="f-tipo"></div></div>
-    <div class="frow"><span class="flabel">Estado</span><div class="frow" id="f-estado"></div></div>
-    <div class="frow"><span class="flabel">Ámbito</span><div class="frow" id="f-ambito"></div></div>
-    <div class="frow"><span class="flabel">Para</span><div class="frow" id="f-dest"></div>
-      <span class="flabel" style="margin-left:auto;min-width:0">Orden</span>
-      <select class="sel" id="f-sort" aria-label="Ordenar"><option value="fit">Para ti</option><option value="plazo">Cierre más próximo</option><option value="importe">Mayor importe</option><option value="ambito">Más cercana (pueblo y provincia primero)</option></select>
+    <div class="ftool">
+      <button class="btn alt sm" id="f-open" aria-haspopup="dialog" aria-controls="f-sheet"><svg class="ico" viewBox="0 0 24 24" style="width:16px;height:16px" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filtros <span class="fbadge" id="f-badge" hidden></span></button>
+      <label class="fsort">Ordenar <select class="sel" id="f-sort" aria-label="Ordenar"><option value="fit">Para ti</option><option value="plazo">Cierre más próximo</option><option value="importe">Mayor importe</option><option value="ambito">Más cercana</option></select></label>
+    </div>
+    <div class="factivos" id="f-activos"></div>
+  </div>
+  <div class="fsheet" id="f-sheet" hidden role="dialog" aria-modal="true" aria-labelledby="f-sheet-t">
+    <div class="fsheet-card">
+      <div class="row-head" style="margin:0"><h2 id="f-sheet-t">Filtros</h2><button class="linkbtn" id="f-reset">Quitar filtros</button></div>
+      <div class="fgrupo"><span class="flabel">Tipo de obra</span><div class="frow" id="f-tipo"></div></div>
+      <div class="fgrupo"><span class="flabel">Estado</span><div class="frow" id="f-estado"></div></div>
+      <div class="fgrupo"><span class="flabel">Quién la da</span><div class="frow" id="f-ambito"></div></div>
+      <div class="fgrupo"><span class="flabel">Para</span><div class="frow" id="f-dest"></div></div>
+      <button class="btn brand" id="f-ver">Ver ayudas</button>
     </div>
   </div>
   <div class="grid" id="list"></div>
+  <div id="list-fisc"></div>
 </section>
 
 <!-- SOLICITUD -->
@@ -635,6 +657,11 @@ function status(a){
   if(d<=15) return {k:"abierta",t:d===0?"Cierra hoy":`Cierra en ${d} días`,c:"warn",soon:true};
   return {k:"abierta",t:"Abierta",c:"ok"};
 }
+/* Criterio único de clasificación. Las bonificaciones genéricas del IBI y del ICIO (mun-ibi, mun-icio) no son
+   convocatorias: dependen de que cada ayuntamiento las apruebe en su ordenanza y no lo hemos comprobado.
+   Por eso nunca cuentan como «abiertas» (contadores, filtro «Abiertas», avisos de novedades) y se muestran aparte. */
+const esFiscalAyto=a=>a.id==="mun-ibi"||a.id==="mun-icio";
+const abiertaConfirmada=a=>!esFiscalAyto(a)&&status(a).k==="abierta";
 function inZone(a){
   if(a.ccaa!=="all"&&a.ccaa!==S.ccaa)return false;
   if(a.prov&&S.prov&&a.prov!==S.prov)return false;
@@ -651,7 +678,7 @@ const scopeLabel=a=>a.scope==="estatal"?"Estatal":a.scope==="autonomica"?a.ccaa:
 const limChips=a=>(a.edad?`<span class="chip info">${a.edad.max?"Menores de "+a.edad.max:"Mayores de "+a.edad.min}</span>`:"")+(a.maxHab?`<span class="chip warn">Municipios &lt; ${fmtN(a.maxHab)} hab.</span>`:"")+((a.muni&&!S.muni)||(a.prov&&!S.prov)?`<span class="chip">Solo en ${esc(a.muni||a.prov)}</span>`:"");
 const pDest=()=>S.perfil?(S.perfil.uso==="edificio"?"edificio":"vivienda"):null;
 function fit(a){if(!S.perfil)return 0;const t=a.tipo.filter(x=>S.perfil.tipos.includes(x)).length;if(!t)return 0;
-  return t*2+(a.dest.includes(pDest())?2:0)+(a.scope!=="estatal"?.5:0)+(status(a).k==="abierta"?1:0)}
+  return t*2+(a.dest.includes(pDest())?2:0)+(a.scope!=="estatal"?.5:0)+(abiertaConfirmada(a)?1:0)} /* IBI/ICIO: sin el punto de «abierta», no está comprobada */
 const fits=a=>S.perfil&&a.tipo.some(x=>S.perfil.tipos.includes(x))&&a.dest.includes(pDest());
 const mainTipo=a=>a.tipo[0];
 function toast(t){const el=$("#toast");el.textContent=t;el.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>el.hidden=true,2200)}
@@ -713,6 +740,11 @@ $("#loc-btn").onclick=openLoc;
 updLocBtn();
 
 /* ---------- card ---------- */
+/* Las bonificaciones genéricas del IBI y del ICIO no están «abiertas» en un sitio concreto: dependen de la ordenanza */
+function chipEstado(a,st){return esFiscalAyto(a)?`<span class="chip warn">${icon("city")}${S.muni?"Depende de "+esc(S.muni):"Depende de tu ayuntamiento"}</span>`:`<span class="chip ${st.c}">${icon("clock")}${st.t}</span>`}
+/* Con municipio elegido, «Depende de {municipio}» ya dice quién la da: sobra «Tu ayuntamiento» */
+const chipAmbito=a=>esFiscalAyto(a)&&S.muni?"":`<span class="chip">${esc(scopeLabel(a))}</span>`;
+function impApp(a){return esFiscalAyto(a)&&S.muni?a.imp.replace("si tu ayuntamiento la tiene aprobada",`si el Ayuntamiento de ${S.muni} la tiene aprobada`):a.imp}
 function card(a){
   const st=status(a), t=mainTipo(a);
   let barPct=0, barCol="var(--ok)";
@@ -723,10 +755,10 @@ function card(a){
       <div class="card-title"><h3>${esc(a.title)}</h3><div class="org">${esc(a.org)}</div></div>
       <button class="fav" data-fav="${a.id}" aria-pressed="${S.favs.has(a.id)}" aria-label="Guardar">${icon("heart","ico","width:18px;height:18px")}</button>
     </div>
-    <div class="amount">${esc(a.imp)}</div>
+    <div class="amount">${esc(impApp(a))}</div>
     <div class="chips">
-      <span class="chip ${st.c}">${icon("clock")}${st.t}</span>
-      <span class="chip">${esc(scopeLabel(a))}</span>${limChips(a)}
+      ${chipEstado(a,st)}
+      ${chipAmbito(a)}${limChips(a)}
       ${fits(a)?`<span class="chip fit">${icon("check")}Encaja contigo</span>`:""}
       ${a.irpf?`<span class="chip irpf">${icon("irpf")}Desgrava IRPF</span>`:""}
       ${a.ejemplo?`<span class="chip">Ejemplo</span>`:""}
@@ -753,9 +785,10 @@ function openDrawer(id){if(id)contar("fichas");
   d.innerHTML=`<button class="btn alt sm close" id="d-close">${icon("x","ico","width:16px;height:16px")}Cerrar</button>
    <div class="card-top"><span class="card-ico c-${t}" style="width:54px;height:54px">${icon(t)}</span>
      <div class="card-title"><span class="eyebrow">${esc(/^BDNS/.test(a.fuente)?boletin(a):a.fuente)}</span><h2>${esc(a.title)}</h2><div class="org">${esc(a.org)}</div></div></div>
-   <div class="chips"><span class="chip ${st.c}">${icon("clock")}${st.t}</span><span class="chip">${esc(scopeLabel(a))}</span>${limChips(a)}${a.tipo.map(x=>`<span class="chip">${TIPOS[x].n}</span>`).join("")}${a.irpf?`<span class="chip irpf">Compatible con deducción IRPF</span>`:""}</div>
+   ${esFiscalAyto(a)?`<div class="box" style="background:var(--warn-bg);border:0">${S.muni?`<p>Esta rebaja depende de que el Ayuntamiento de ${esc(S.muni)} la tenga aprobada. Todavía no hemos comprobado si está vigente. Consulta con tu ayuntamiento antes de contar con ella.</p>`:`<b>Depende de tu ayuntamiento.</b> La ley permite rebajar este impuesto, pero solo se aplica si la ordenanza fiscal del ayuntamiento lo recoge. Todavía no lo hemos comprobado para tu municipio: míralo antes de contar con ello.`}</div>`:""}
+   <div class="chips">${chipEstado(a,st)}${chipAmbito(a)}${limChips(a)}${a.tipo.map(x=>`<span class="chip">${TIPOS[x].n}</span>`).join("")}${a.irpf?`<span class="chip irpf">Compatible con deducción IRPF</span>`:""}</div>
    <div class="box" style="flex-direction:row;gap:20px;flex-wrap:wrap">
-     <div><span class="eyebrow">Importe</span><div class="amount">${esc(a.imp)}</div></div>
+     <div><span class="eyebrow">Importe</span><div class="amount">${esc(impApp(a))}</div></div>
      <div><span class="eyebrow">Plazo</span><div style="font-weight:800">${a.cierra?fdate(a.abre)+" – "+fdate(a.cierra):esc(a.plazo)}</div></div>
    </div>
    <p>${esc(a.resumen)}</p>
@@ -786,7 +819,7 @@ function notices(){
   if(S.alerts.plazos)AIDS.filter(a=>S.favs.has(a.id)).forEach(a=>{const d=days(a.abre);
     if(d>0&&d<=7)out.push({a,c:"info",t:`Abre en ${d} días`});
     else if(PREV_VISIT&&d<=0&&a.abre>PREV_VISIT)out.push({a,c:"ok",t:"Ya está abierta"})});
-  if(S.alerts.nuevas&&PREV_VISIT)AIDS.filter(a=>!S.favs.has(a.id)&&inZone(a)&&a.abre>PREV_VISIT&&days(a.abre)<=0&&status(a).k==="abierta"&&(!S.perfil||fit(a)>0))
+  if(S.alerts.nuevas&&PREV_VISIT)AIDS.filter(a=>!S.favs.has(a.id)&&inZone(a)&&a.abre>PREV_VISIT&&days(a.abre)<=0&&abiertaConfirmada(a)&&(!S.perfil||fit(a)>0))
     .forEach(a=>out.push({a,c:"fit",t:"Nueva en tu zona"}));
   return out;
 }
@@ -800,7 +833,7 @@ function renderNotices(){
 function renderHome(){
   renderPushCta();
   renderNotices();
-  const zone=AIDS.filter(inZone), open=zone.filter(a=>status(a).k==="abierta");
+  const zone=AIDS.filter(inZone), open=zone.filter(abiertaConfirmada);
   const soon=open.filter(a=>status(a).soon), next=zone.filter(a=>status(a).k==="proxima");
   $("#stats").innerHTML=`
    <button class="stat s1" data-preset="activas"><b>${open.length}</b><span>ayudas abiertas en ${esc(locShort())}</span></button>
@@ -853,24 +886,48 @@ function renderList(){
   pills($("#f-estado"),[["activas","Abiertas"],["proximas","Próximas"],["todas","Todas"]],k=>S.estado===k,k=>S.estado=k);
   pills($("#f-dest"),[["todas","Todo"],["vivienda","Mi vivienda"],["edificio","Mi comunidad de vecinos"]],k=>S.dest===k,k=>S.dest=k);
   const terms=searchTerms(S.q);
-  let r=AIDS.filter(inZone).filter(a=>{
-    const st=status(a).k;
-    if(S.estado==="activas"&&st!=="abierta")return false;
-    if(S.estado==="proximas"&&st!=="proxima")return false;
+  const base=AIDS.filter(inZone).filter(a=>{
     if(S.ambito!=="todas"&&a.scope!==S.ambito)return false;
     if(S.tipos.size&&!a.tipo.some(t=>S.tipos.has(t)))return false;
     if(S.dest!=="todas"&&!a.dest.includes(S.dest))return false;
     if(terms.length&&!searchScore(a,terms))return false;
     return true});
+  /* Ayudas ordinarias: las únicas que se cuentan y a las que se aplica el filtro de estado */
+  let r=base.filter(a=>!esFiscalAyto(a)).filter(a=>{
+    if(S.estado==="activas"&&!abiertaConfirmada(a))return false;
+    if(S.estado==="proximas"&&status(a).k!=="proxima")return false;
+    return true});
+  /* Rebajas fiscales municipales no verificadas: bloque aparte, sin contar en el total (no son «próximas») */
+  const fisc=S.estado==="proximas"?[]:base.filter(esFiscalAyto);
   const rank={municipal:0,provincial:1,autonomica:2,estatal:3};
   if(terms.length){r.sort((a,b)=>searchScore(b,terms)-searchScore(a,terms));}
   const byPlazo=(a,b)=>(a.cierra?days(a.cierra):9999)-(b.cierra?days(b.cierra):9999);
   r.sort(S.sort==="fit"?(a,b)=>fit(b)-fit(a)||byPlazo(a,b):S.sort==="importe"?(a,b)=>b.importe-a.importe:S.sort==="ambito"?(a,b)=>rank[a.scope]-rank[b.scope]:(a,b)=>(a.cierra?days(a.cierra):9999)-(b.cierra?days(b.cierra):9999));
-  $("#res-count").textContent=`${r.length} ${r.length===1?"ayuda":"ayudas"} en ${locLong()}`;
-  $("#list").innerHTML=r.length?r.map(card).join(""):`<div class="empty">Ninguna ayuda con estos filtros en ${esc(S.ccaa)}. Prueba a quitar algún filtro o elige “Todas”.</div>`;
+  const total=r.length;
+  $("#res-count").textContent=`${total} ${total===1?"ayuda":"ayudas"} en ${locLong()}`;
+  $("#f-ver").textContent=total?`Ver ${total} ${total===1?"ayuda":"ayudas"}`:"No hemos encontrado ayudas que coincidan con estos filtros";
+  const act=filtrosActivos(); $("#f-badge").hidden=!act.length; $("#f-badge").textContent=act.length;
+  $("#f-activos").innerHTML=act.map(([k,l])=>`<button data-quitar="${k}" aria-label="Quitar filtro ${esc(l)}">${esc(l)} ${icon("x","ico","width:12px;height:12px")}</button>`).join("");
+  $("#list-fisc").innerHTML=fisc.length?`<section class="box fisc"><h2>Rebajas de impuestos que dependen ${S.muni?"del Ayuntamiento de "+esc(S.muni):"de tu ayuntamiento"}</h2>
+    <p class="muted">No se cuentan entre las ayudas de arriba. La ley permite a cada ayuntamiento aprobarlas en su ordenanza fiscal, pero no todos lo hacen. <b>Todavía no hemos comprobado si ${S.muni?esc(S.muni):"tu ayuntamiento"} las tiene</b>: antes de contar con ellas, mira su ordenanza fiscal o pregunta en el ayuntamiento.</p>
+    <div class="grid">${fisc.map(card).join("")}</div></section>`:"";
+  $("#list").innerHTML=r.length?r.map(card).join(""):`<div class="empty">No hemos encontrado ayudas que coincidan con estos filtros en ${esc(S.ccaa)}. Prueba a quitar algún filtro o elige “Todas”.</div>`;
 }
 $("#q").oninput=e=>{S.q=e.target.value;renderList()};
 $("#f-sort").onchange=e=>{S.sort=e.target.value;renderList()};
+function filtrosActivos(){
+  const L=[...S.tipos].map(t=>["tipo:"+t,TIPOS[t].n]);
+  if(S.estado!=="activas")L.push(["estado",S.estado==="proximas"?"Próximas":"Todas (también cerradas)"]);
+  if(S.ambito!=="todas")L.push(["ambito",{estatal:"Estatal",autonomica:"Comunidad",provincial:"Provincia",municipal:"Ayuntamiento"}[S.ambito]]);
+  if(S.dest!=="todas")L.push(["dest",S.dest==="vivienda"?"Mi vivienda":"Mi comunidad de vecinos"]);
+  return L}
+function quitarFiltro(k){if(k.startsWith("tipo:"))S.tipos.delete(k.slice(5));else if(k==="estado")S.estado="activas";else if(k==="ambito")S.ambito="todas";else if(k==="dest")S.dest="todas";renderList()}
+const abrirFiltros=()=>{$("#f-sheet").hidden=false;$("#f-ver").focus()}, cerrarFiltros=()=>{$("#f-sheet").hidden=true;$("#f-open").focus()};
+$("#f-open").onclick=abrirFiltros; $("#f-ver").onclick=cerrarFiltros;
+$("#f-sheet").onclick=e=>{if(e.target.id==="f-sheet")cerrarFiltros()};
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("#f-sheet").hidden)cerrarFiltros()});
+$("#f-reset").onclick=()=>{S.tipos.clear();S.estado="activas";S.ambito="todas";S.dest="todas";renderList()};
+$("#f-activos").onclick=e=>{const b=e.target.closest("[data-quitar]");if(b)quitarFiltro(b.dataset.quitar)};
 
 /* ---------- solicitud (wizard) ---------- */
 const WSTEPS=["¿Cumplo los requisitos?","Documentos","Ir a presentarla"];
@@ -1001,7 +1058,7 @@ function renderAvisos(){
   const favs=AIDS.filter(a=>S.favs.has(a.id)).sort((a,b)=>(a.cierra?days(a.cierra):9999)-(b.cierra?days(b.cierra):9999));
   $("#fav-list").innerHTML=favs.length?favs.map(a=>{const st=status(a);return `<div class="doc">
      <span class="card-ico c-${mainTipo(a)}" style="width:38px;height:38px">${icon(mainTipo(a))}</span>
-     <div class="name"><b>${esc(a.title)}</b><div class="chips" style="margin-top:4px"><span class="chip ${st.c}">${st.t}</span>${a.cierra?`<span class="chip">Hasta ${fdate(a.cierra)}</span>`:""}</div></div>
+     <div class="name"><b>${esc(a.title)}</b><div class="chips" style="margin-top:4px">${esFiscalAyto(a)?chipEstado(a,st):`<span class="chip ${st.c}">${st.t}</span>`}${a.cierra?`<span class="chip">Hasta ${fdate(a.cierra)}</span>`:""}</div></div>
      <button class="btn sm" data-open="${a.id}">Abrir</button></div>`}).join(""):`<div class="empty">Toca el corazón de una ayuda para seguir su plazo aquí.</div>`;
   const SRC=[["boe","c-rehabilitacion","BOE","Sumario diario por API de datos abiertos: reales decretos y planes estatales.","https://www.boe.es/datosabiertos/"],
     ["db","c-eficiencia","Base de Datos Nacional de Subvenciones","Todas las convocatorias registradas por las administraciones, en JSON y CSV.","https://www.infosubvenciones.es/"],
