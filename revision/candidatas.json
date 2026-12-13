@@ -1,6 +1,6 @@
 {
  "_leeme": "Ayudas detectadas automáticamente en los boletines. Revísalas: pon \"estado\": \"aprobada\" o \"descartada\". Mira README.md.",
- "ultima_busqueda": "2026-12-12T20:47",
+ "ultima_busqueda": "2026-12-13T05:23",
  "candidatas": [
   {
    "id": "bdns-938584",
@@ -502,29 +502,28 @@
     "edificio"
    ],
    "importe": 0,
-   "imp": "No consta en las fuentes oficiales leídas (presupuesto total de la convocatoria: 25.000 €)",
+   "imp": "Importe por edificio o vivienda pendiente de confirmar en las bases (presupuesto total: 25.000 €)",
    "abre": "2026-11-26",
    "cierra": null,
-   "plazo": "15 días hábiles desde el día siguiente a la publicación del extracto en el BOB. Aún no consta la fecha de esa publicación.",
+   "plazo": "Empieza el día siguiente a la publicación en el BOB y dura 15 días hábiles desde ese día siguiente. La fecha exacta está pendiente de confirmar.",
    "irpf": false,
    "fuente": "BDNS nº 945088",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/945088",
-   "resumen": "El Ayuntamiento de Iurreta da subvenciones para reformar fachadas y cubiertas y para quitar barreras arquitectónicas en edificios de viviendas del municipio. El presupuesto total es de 25.000 €. Se concede por concurrencia competitiva. Aún no se han podido leer las bases con los importes por edificio ni los requisitos.",
+   "resumen": "El Ayuntamiento de Iurreta ayuda a pagar la rehabilitación de fachadas y cubiertas y la eliminación de barreras arquitectónicas en edificios de viviendas del municipio. El presupuesto total de la convocatoria es de 25.000 €. El importe por edificio o vivienda está pendiente de confirmar en las bases. El plazo empieza al día siguiente de publicarse el anuncio en el BOB y dura 15 días hábiles.",
    "req": [
-    "Que el edificio sea de uso residencial colectivo.",
-    "Que el edificio esté en el municipio de Iurreta.",
-    "Que las obras sean de fachadas, cubiertas o supresión de barreras arquitectónicas.",
-    "Resto de requisitos: consulta las bases del Decreto 1045-26."
+    "Ser persona física o comunidad de propietarios de un edificio de uso residencial colectivo en Iurreta.",
+    "Hacer obras de rehabilitación de fachadas, cubiertas o supresión de barreras arquitectónicas.",
+    "Los demás requisitos están pendientes de confirmar en las bases."
    ],
    "docs": [
-    "Solicitud en el modelo oficial (Anexo II).",
-    "Resto de documentos: consulta las bases del Decreto 1045-26."
+    "Solicitud (Anexo II de la convocatoria).",
+    "El resto de documentos está pendiente de confirmar en las bases."
    ],
    "pasos": [
-    "Consulta las bases del Decreto de Alcaldía 1045-26 y su corrección 1090-26.",
-    "Comprueba la fecha de publicación del extracto en el BOB.",
-    "Rellena el Anexo II de solicitud.",
-    "Presenta la solicitud en la sede electrónica del Ayuntamiento dentro del plazo.",
+    "Consulta las bases en la web del Ayuntamiento de Iurreta.",
+    "Comprueba la fecha de publicación en el BOB para saber cuándo empieza el plazo.",
+    "Rellena el Anexo II de solicitud y reúne los documentos.",
+    "Preséntala en la sede electrónica del Ayuntamiento antes de que acabe el plazo.",
     "Justifica la obra cuando te lo pidan."
    ],
    "_revisar": {
@@ -533,22 +532,22 @@
     "abierta_segun_bdns": false,
     "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
-    "referencia_bases": "Decreto de Alcaldía 1045-26, de 9 de noviembre, y corrección de errores Decreto 1090-26, de 19 de noviembre; el texto está en la web municipal (iurreta.eus, Subvenciones, Urbanismo) y el extracto en el BOB.",
+    "referencia_bases": "Decreto de Alcaldía 1045-26, de 9 de noviembre, y corrección de errores Decreto 1090-26, de 19 de noviembre (publicación en el BOB pendiente de confirmar).",
     "ia": {
-     "fecha": "2026-12-06",
-     "documento": "no se pudo descargar (<urlopen error timed out>) (extracto; bases en Decreto de Alcaldía 1045-26, de 9 de noviembre, y corrección de errores Decreto 1090-26, de 19 de noviembre; el texto está en la web municipal (iurreta.eus, Subvenciones, Urbanismo) y el extracto en el BOB.)",
+     "fecha": "2026-12-13",
+     "documento": "no se pudo descargar (<urlopen error timed out>) (extracto; bases en Decreto de Alcaldía 1045-26, de 9 de noviembre, y corrección de errores Decreto 1090-26, de 19 de noviembre (publicación en el BOB pendiente de confirmar).)",
      "recomendacion": "publicar",
-     "motivo": "Subvenciona obras de rehabilitación de fachadas y cubiertas y de supresión de barreras arquitectónicas en edificios de viviendas (uso residencial colectivo) de Iurreta."
+     "motivo": "Subvenciona obras de rehabilitación de fachadas y cubiertas y la eliminación de barreras arquitectónicas en edificios de viviendas (uso residencial colectivo) de Iurreta."
     },
     "confirmar": [
-     "No se han podido leer las bases: faltan importe por edificio o porcentaje, requisitos y documentos.",
-     "Comprueba la fecha de publicación en el BOB, de la que depende el plazo de 15 días hábiles.",
-     "Comprueba quién puede pedirla: la BDNS indica personas físicas, pero el destino son comunidades de propietarios."
+     "No se han podido leer las bases (Decreto 1045-26 y corrección 1090-26); faltan importe por vivienda, requisitos y documentación.",
+     "Hay que confirmar la fecha de publicación en el BOB para fijar apertura y cierre.",
+     "Comprobar quién puede pedirla (comunidades de propietarios o particulares) y la URL del trámite en egoitza.iurreta.eus."
     ],
     "espera": {
      "desde": "2026-11-27",
-     "intentos": 3,
-     "proxima": "2026-12-13"
+     "intentos": 4,
+     "proxima": "2026-12-23"
     }
    },
    "prov": "Bizkaia",
@@ -569,29 +568,29 @@
     "vivienda"
    ],
    "importe": 0,
-   "imp": "No consta el importe por vivienda. Presupuesto total de la convocatoria: 6.000 €.",
+   "imp": "El importe por vivienda está pendiente de confirmar en las bases (presupuesto total de la convocatoria: 6.000 €)",
    "abre": "2026-11-27",
    "cierra": null,
-   "plazo": "Según la ficha de la BDNS, el plazo empieza al día siguiente de la publicación en el BOB y dura 15 días hábiles. No he visto esa publicación ni su fecha.",
+   "plazo": "Empieza el día siguiente a la publicación en el BOB y dura 15 días hábiles. Las fechas exactas dependen de esa publicación.",
    "irpf": false,
    "fuente": "BDNS nº 945337",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/945337",
-   "resumen": "El Ayuntamiento de Iurreta da subvenciones a particulares para instalar o reformar pozos sépticos en viviendas del municipio. La convocatoria es de 2026 y el presupuesto total es de 6.000 €. No he podido leer las bases, así que faltan el importe por vivienda y los requisitos.",
+   "resumen": "El Ayuntamiento de Iurreta convoca para 2026 subvenciones para instalar y reformar pozos sépticos en viviendas del municipio. Pueden pedirlas personas físicas que no desarrollan actividad económica. El presupuesto total es de 6.000 €. El importe por vivienda y el resto de condiciones están pendientes de confirmar en las bases.",
    "req": [
-    "Ser persona física que no desarrolla actividad económica.",
-    "Tener una vivienda en el término municipal de Iurreta.",
-    "Instalar o reformar un pozo séptico en esa vivienda.",
-    "Consulta las bases para ver el resto de requisitos."
+    "Ser persona física sin actividad económica.",
+    "Tener la vivienda en el término municipal de Iurreta.",
+    "Hacer la obra de instalación o reforma de un pozo séptico.",
+    "Cumplir el resto de condiciones de las bases, pendientes de confirmar."
    ],
    "docs": [
-    "Solicitud según el modelo del Anexo II del Ayuntamiento.",
-    "Consulta las bases para ver el resto de documentos."
+    "Solicitud en el modelo oficial (Anexo II).",
+    "Documentación de la obra y de la vivienda, pendiente de confirmar en las bases."
    ],
    "pasos": [
-    "Espera a que el BOB publique el extracto de la convocatoria.",
-    "Descarga las bases y el Anexo II de solicitud.",
-    "Presenta la solicitud en la sede electrónica del Ayuntamiento dentro de los 15 días hábiles.",
-    "Haz la obra y justifícala según indiquen las bases."
+    "Espera a que se publique la convocatoria en el BOB.",
+    "Rellena el Anexo II de solicitud.",
+    "Presenta la solicitud en la sede electrónica del Ayuntamiento o en el registro municipal dentro de los 15 días hábiles.",
+    "Justifica la obra cuando las bases lo pidan."
    ],
    "_revisar": {
     "presupuesto_total": 6000,
@@ -601,20 +600,20 @@
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "referencia_bases": "Bases reguladoras en la web del Ayuntamiento de Iurreta (apartado Subvenciones - Urbanismo); convocatoria en los Decretos 1044-26 y 1087-26 y en el BOB, cuyo número y fecha no he podido ver.",
     "ia": {
-     "fecha": "2026-12-06",
-     "documento": "no se pudo descargar (<urlopen error timed out>) (extracto; bases en Bases reguladoras en la web del Ayuntamiento de Iurreta (apartado Subvenciones - Urbanismo); convocatoria en los Decretos 1044-26 y 1087-26 y en el BOB, cuyo número y fecha no he podido ver.)",
+     "fecha": "2026-12-13",
+     "documento": "no se pudo descargar (<urlopen error timed out>)",
      "recomendacion": "publicar",
-     "motivo": "Subvenciona instalar y reformar pozos sépticos en viviendas de Iurreta, que son obras en la vivienda. No he podido leer las bases."
+     "motivo": "Subvención municipal para instalar y reformar pozos sépticos en viviendas de Iurreta, que son obras en la vivienda."
     },
     "confirmar": [
-     "No he podido leer las bases ni el decreto: faltan el importe por vivienda, el porcentaje, los requisitos y los documentos.",
-     "Comprueba la fecha de publicación en el BOB, porque de ella depende la apertura del plazo.",
-     "Comprueba si el presupuesto de 6.000 € se reparte por orden de solicitud o por puntuación."
+     "No se han podido leer las bases ni los decretos 1044-26 y 1087-26: faltan importe por vivienda, porcentaje, requisitos y documentación.",
+     "No consta la fecha de publicación en el BOB, por lo que no se sabe el día de apertura ni de cierre.",
+     "La URL de la sede es la portada indicada en la BDNS; no se ha localizado el trámite concreto."
     ],
     "espera": {
      "desde": "2026-11-28",
-     "intentos": 3,
-     "proxima": "2026-12-13"
+     "intentos": 4,
+     "proxima": "2026-12-23"
     }
    },
    "prov": "Bizkaia",
@@ -700,7 +699,6 @@
    "ccaa": "Cataluña",
    "tipo": [
     "eficiencia",
-    "solar",
     "accesibilidad",
     "rehabilitacion"
    ],
@@ -708,38 +706,39 @@
     "vivienda"
    ],
    "importe": 17500,
-   "imp": "Entre el 45 % y el 55 % de la obra para personas físicas, con un máximo de 17.500 € en habitabilidad, 8.800 € en accesibilidad, 8.800 € en eficiencia energética y 12.300 € en locales vacíos. Puede subir hasta el 85 % según ingresos y circunstancias.",
+   "imp": "Del 45 % al 55 % del coste para personas físicas (hasta el 85 % con ingresos bajos), con máximos por vivienda de 17.500 € (habitabilidad), 8.800 € (accesibilidad), 8.800 € (eficiencia energética) y 12.300 € (locales vacíos)",
    "abre": "2026-12-05",
    "cierra": "2026-12-31",
-   "plazo": "Según la BDNS, el plazo empieza el día siguiente a publicarse el extracto en el BOPB y acaba el 31 de diciembre de 2026. Las bases dicen que es convocatoria abierta hasta agotar el presupuesto.",
+   "plazo": "El plazo empieza el día siguiente a publicarse el extracto de la convocatoria en el BOPB. Según la BDNS termina el 31/12/2026, o antes si se agota el presupuesto.",
    "irpf": false,
    "fuente": "BDNS nº 946695",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/946695",
-   "resumen": "El Ayuntamiento de Manresa da ayudas a propietarios para reformar viviendas del centro histórico (Plan de Barrios, Línea 3). Cubren obras de habitabilidad, accesibilidad dentro de la vivienda, eficiencia energética y adecuación de locales vacíos de planta baja. Las obras no pueden haber empezado antes del 2 de marzo de 2026. Las solicitudes se resuelven por orden de entrada hasta agotar el presupuesto.",
+   "resumen": "El Ayuntamiento de Manresa subvenciona obras dentro de viviendas del área de atención especial del centro histórico (Plan de Barrios y Villas de Cataluña). Hay cuatro tipos: habitabilidad, accesibilidad dentro de la vivienda, eficiencia energética y adecuación de locales vacíos. El porcentaje depende de quién pide la ayuda y de su nivel de ingresos. Se resuelve por orden de llegada hasta agotar el presupuesto.",
    "req": [
-    "Ser propietario (persona física o jurídica) de una vivienda o local en la zona de atención especial del centro histórico de Manresa.",
-    "La vivienda debe estar en un edificio residencial de esa zona delimitada en el plano de las bases.",
-    "No haber empezado las obras antes del 2 de marzo de 2026.",
+    "Ser propietario/a de una vivienda o local en el área de atención especial del centro histórico de Manresa (plano en las bases).",
     "Estar al corriente con Hacienda, la Seguridad Social y el Ayuntamiento.",
-    "Tener la cédula de habitabilidad vigente al terminar las obras (habitabilidad, accesibilidad y eficiencia).",
-    "Para locales: estar en planta baja o con acceso directo a la calle, y vacío y sin actividad."
+    "La obra no puede haberse iniciado antes del 2 de marzo de 2026.",
+    "Tener cédula de habitabilidad vigente al acabar las obras (salvo en locales vacíos).",
+    "En locales vacíos: estar en planta baja o con acceso directo desde la calle, y sin uso ni actividad al pedir la ayuda.",
+    "Si la obra mejora la eficiencia energética, el material debe cumplir los valores del CTE DB HE-1 o sustituir generadores de calor que usan combustibles fósiles."
    ],
    "docs": [
-    "Copia del NIF/NIE (y la representación, si pides a través de otra persona).",
-    "Documento que acredite que eres propietario.",
-    "Documentación técnica de la obra o proyecto, si hace falta.",
-    "Fotos del estado previo a la obra.",
-    "Presupuesto detallado, desglosado por tipo de actuación.",
-    "Declaración responsable y certificado de la cuenta bancaria.",
-    "Documentos que acrediten tus circunstancias sociales o ingresos, si pides el porcentaje mayor (padrón, discapacidad, etc.)."
+    "Copia del NIF/NIE (y representación, si la hay).",
+    "Documento que acredite que eres propietario/a.",
+    "Proyecto o documentación técnica de la obra y presupuesto detallado por tipo de actuación.",
+    "Fotografías del estado previo.",
+    "Declaración responsable de cumplir los requisitos.",
+    "Certificado de la cuenta bancaria.",
+    "Si corresponde: acuerdo de los copropietarios, permiso de la comunidad y documentos de ingresos, empadronamiento, discapacidad o dependencia."
    ],
    "pasos": [
-    "Pide cita gratuita en la Oficina Local del Plan de Barrios (calle Santa Llúcia, 21) para que te asesoren.",
-    "Reúne el presupuesto detallado y la documentación.",
-    "Presenta la solicitud en la sede electrónica del Ayuntamiento (www.manresa.cat) o en las oficinas municipales.",
-    "Si te la conceden, entrega la licencia o comunicación de obras, el contratista y la declaración de que puedes pagar el resto de la obra.",
-    "Cobra el 50 % como anticipo y pide, si quieres, otro 30 % cuando la obra esté al 50 %.",
-    "Justifica la obra terminada y los pagos para cobrar el resto."
+    "Comprueba que tu vivienda está en el área de atención especial del centro histórico (plano de las bases).",
+    "Pide asesoramiento en la Oficina Local del Plan de Barrios (calle Santa Llúcia, 21).",
+    "Espera a que se publique el extracto de la convocatoria en el BOPB: el plazo empieza al día siguiente.",
+    "Presenta la solicitud con el modelo oficial en la sede electrónica www.manresa.cat o en persona.",
+    "Si te la conceden, entrega la licencia o comunicación de obras, el contratista y la declaración de disponibilidad económica.",
+    "Cobra el 50 % de adelanto y, si lo pides, otro 30 % con el 50 % de obra hecha.",
+    "Justifica la obra con facturas, pagos y fotos en los 2 meses siguientes a acabarla y cobra el resto."
    ],
    "_revisar": {
     "presupuesto_total": 163598.76,
@@ -748,27 +747,28 @@
     "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "ia": {
-     "fecha": "2026-12-08",
-     "documento": "sin enlace a las bases (extracto; bases en Bases aprobadas inicialmente en el BOPB el 05/10/2026 (según CIDO de la Diputación de Barcelona, expediente SUB.BCO2026000020). Convocatoria que sale en el BOPB.)",
+     "fecha": "2026-12-13",
+     "documento": "sin enlace a las bases (extracto; bases en Aprobación inicial de las bases publicada en el BOPB el 05/10/2026 (CIDO, identificador 20261005S4); convocatoria en el BOPB, pendiente de confirmar número y fecha.)",
      "recomendacion": "publicar",
-     "motivo": "Paga obras de mejora, accesibilidad y eficiencia energética en viviendas del centro histórico de Manresa."
+     "motivo": "Paga obras de reforma, accesibilidad y eficiencia energética en viviendas del centro histórico de Manresa."
     },
     "confirmar": [
-     "Las bases leídas (BOPB 05/10/2026) son la aprobación inicial; hay que comprobar que ya son definitivas y no han cambiado.",
-     "No he podido leer la convocatoria 2026: faltan la fecha exacta de apertura (BOPB) y el reparto del presupuesto de 163.598,76 €.",
-     "El importe máximo por línea: las bases lo llaman máximo de subvención, pero la web municipal habla de coste subvencionable. Hay que comprobarlo.",
-     "Falta la página concreta del trámite en la sede electrónica."
+     "No se ha leído la convocatoria publicada en el BOPB (número y fecha sin confirmar); se han usado las bases aprobadas inicialmente en el pleno del 24/09/2026, que pueden haber cambiado al aprobarse definitivamente.",
+     "La fecha de apertura es incierta: la BDNS no la indica y depende de la publicación del extracto en el BOPB. La convocatoria puede actualizar los importes máximos.",
+     "Presupuesto de la convocatoria según la BDNS: 163.598,76 €.",
+     "No se ha localizado la página concreta del trámite en la sede electrónica de Manresa."
     ],
     "espera": {
      "desde": "2026-12-05",
-     "intentos": 2,
-     "proxima": "2026-12-13"
+     "intentos": 3,
+     "proxima": "2026-12-20"
     },
-    "referencia_bases": "Bases aprobadas inicialmente en el BOPB el 05/10/2026 (según CIDO de la Diputación de Barcelona, expediente SUB.BCO2026000020). Convocatoria que sale en el BOPB."
+    "referencia_bases": "Aprobación inicial de las bases publicada en el BOPB el 05/10/2026 (CIDO, identificador 20261005S4); convocatoria en el BOPB, pendiente de confirmar número y fecha."
    },
    "prov": "Barcelona",
    "muni": "Manresa",
-   "sede": "https://www.manresa.cat"
+   "sede": "https://www.manresa.cat",
+   "sedeTipo": "portada"
   },
   {
    "id": "bdns-948063",
