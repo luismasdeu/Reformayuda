@@ -536,8 +536,8 @@ function comoPedir(a){
   if(a.id==="mun-ibi"||a.id==="mun-icio"||a.como==="ayuntamiento"){const m=S.muni||"tu municipio";return{modo:"ayto",
     texto:a.id==="mun-icio"?`Se pide en el <b>Ayuntamiento de ${esc(m)}</b>, normalmente <b>a la vez que la licencia o la declaración responsable</b> de la obra. Comprueba antes en su ordenanza fiscal si existe y qué porcentaje aplica.`
       :(()=>{const g=IBI_CIUDAD[S.muni]||IBI_PROV[S.prov];return g&&!IBI_CIUDAD[S.muni]
-        ?`En la provincia de ${esc(S.prov)} el IBI de casi todos los municipios lo cobra el <b>${esc(g[0])}</b>: la bonificación se pide allí (en su sede electrónica o en su oficina), <b>después de instalar y legalizar</b> las placas. Si tu ayuntamiento cobra el IBI él mismo, se pide en el <b>Ayuntamiento de ${esc(m)}</b>. Comprueba en la ordenanza fiscal si existe, el porcentaje y el plazo.`
-        :`Se pide en el <b>${esc(g?g[0]:"Ayuntamiento de "+m)}</b> (o en el organismo que cobra el IBI en tu provincia) <b>después de instalar y legalizar</b> las placas. Comprueba en su ordenanza fiscal si existe, el porcentaje y el plazo.`})(),
+        ?`En la provincia de ${esc(S.prov)} el IBI de casi todos los municipios lo cobra el <b>${esc(g[0])}</b>: la bonificación se pide allí (en su sede electrónica o en su oficina), <b>después de instalar y legalizar</b> la instalación. Si tu ayuntamiento cobra el IBI él mismo, se pide en el <b>Ayuntamiento de ${esc(m)}</b>. Comprueba en la ordenanza fiscal si existe, el porcentaje y el plazo.`
+        :`Se pide en el <b>${esc(g?g[0]:"Ayuntamiento de "+m)}</b> (o en el organismo que cobra el IBI en tu provincia) <b>después de instalar y legalizar</b> la instalación. Comprueba en su ordenanza fiscal si existe, el porcentaje y el plazo.`})(),
     botones:(()=>{const ay=["Ir a la sede de mi ayuntamiento",irSede("sede electrónica Ayuntamiento de",S.muni||S.prov)];
       if(a.id==="mun-icio")return [IBI_CIUDAD[S.muni]?["Ir a la sede: "+IBI_CIUDAD[S.muni][0],IBI_CIUDAD[S.muni][1]]:ay];
       const g=IBI_CIUDAD[S.muni]||IBI_PROV[S.prov];return g?[["Ir a la sede: "+g[0],g[1]],...(IBI_CIUDAD[S.muni]?[]:[ay])]:[ay]})()}}

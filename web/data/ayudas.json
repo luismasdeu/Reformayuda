@@ -112,12 +112,13 @@
   },
   {
    "id": "mun-ibi",
-   "title": "Bonificación del IBI por instalar placas solares",
+   "title": "Bonificación del IBI por energía solar o aerotermia",
    "org": "Tu ayuntamiento · ordenanza fiscal",
    "scope": "municipal",
    "ccaa": "all",
    "tipo": [
-    "solar"
+    "solar",
+    "aerotermia"
    ],
    "dest": [
     "vivienda",
@@ -132,36 +133,38 @@
    "fuente": "BOE · art. 74.5 de la Ley de Haciendas Locales y ordenanza fiscal municipal",
    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214#a74",
    "urlTipo": "norma",
-   "resumen": "No es una ayuda estatal ni existe en todos los municipios. La ley permite a cada ayuntamiento rebajar hasta el 50 % del IBI de los inmuebles con sistemas de aprovechamiento térmico o eléctrico de la energía solar o de la energía ambiente, pero solo se aplica donde la ordenanza fiscal la recoge. El porcentaje, la duración y la forma de pedirla los fija cada ordenanza.",
+   "resumen": "No es una ayuda estatal ni existe en todos los municipios. Desde el 22 de marzo de 2026, la ley permite a cada ayuntamiento rebajar hasta el 50 % del IBI de los inmuebles con sistemas que aprovechan la energía del sol (placas solares térmicas o fotovoltaicas) o la energía ambiente, como la aerotermia: una bomba de calor que toma el calor del aire exterior para dar calefacción o agua caliente. Solo se aplica si la ordenanza fiscal de tu ayuntamiento la recoge para tu tipo de instalación. El porcentaje, la duración, los requisitos técnicos y la forma de pedirla los fija cada ordenanza, y pueden cambiar si el ayuntamiento la modifica.",
    "req": [
-    "Que la ordenanza fiscal de tu ayuntamiento recoja esta bonificación",
-    "Instalación homologada por la Administración competente",
-    "Instalación legalizada y registrada",
-    "Recibo del IBI a tu nombre",
-    "Los demás requisitos que fije la ordenanza"
+    "Que la ordenanza fiscal de tu ayuntamiento recoja esta bonificación e incluya tu tipo de instalación",
+    "Instalación de energía solar o de aerotermia que cumpla la normativa aplicable y las condiciones de la ordenanza",
+    "La ley exige que la instalación cuente con \"la correspondiente homologación de la Administración competente\": pregunta a tu ayuntamiento qué documento acepta para acreditarlo",
+    "Los demás requisitos que fije la ordenanza (por ejemplo, un rendimiento mínimo del equipo o que sea el sistema principal de calefacción, si los exige)",
+    "Ser sujeto pasivo del IBI del inmueble y cumplir las condiciones que establezca la ordenanza fiscal del ayuntamiento"
    ],
    "docs": [
-    "Certificado de instalación",
+    "Certificado de la instalación, cuando corresponda",
+    "Ficha técnica del equipo",
     "Factura",
     "Recibo del IBI",
     "Lo que pida la ordenanza de tu ayuntamiento"
    ],
    "pasos": [
-    "Comprueba en la ordenanza fiscal de tu ayuntamiento si existe la bonificación, el porcentaje y la duración",
-    "Instala y legaliza",
+    "Comprueba en la ordenanza fiscal de tu ayuntamiento si existe la bonificación, si incluye tu tipo de instalación, el porcentaje y la duración",
+    "Instala y legaliza la instalación conforme a la normativa",
     "Solicítala en el ayuntamiento o en el organismo que gestiona el IBI, en el plazo que marque la ordenanza",
-    "La ordenanza indica desde qué recibo se aplica"
+    "Comprueba desde qué recibo se aplica"
    ],
-   "revisada": "2026-12-12"
+   "revisada": "2026-12-13"
   },
   {
    "id": "mun-icio",
-   "title": "Bonificación del ICIO por energía solar o ambiente y por obras de accesibilidad",
+   "title": "Bonificación del ICIO por energía solar o aerotermia y por obras de accesibilidad",
    "org": "Tu ayuntamiento · ordenanza fiscal",
    "scope": "municipal",
    "ccaa": "all",
    "tipo": [
     "solar",
+    "aerotermia",
     "accesibilidad"
    ],
    "dest": [
@@ -177,23 +180,24 @@
    "fuente": "BOE · art. 103.2 de la Ley de Haciendas Locales y ordenanza fiscal municipal",
    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214#a103",
    "urlTipo": "norma",
-   "resumen": "No es una ayuda estatal ni existe en todos los municipios. La ley permite a cada ayuntamiento rebajar el impuesto de construcciones (ICIO) hasta un 95 % en obras que incorporen sistemas de aprovechamiento térmico o eléctrico de la energía solar o de la energía ambiente, y hasta un 90 % en obras que favorezcan las condiciones de acceso y habitabilidad de personas con discapacidad. Solo se aplica donde la ordenanza fiscal la recoge, y es la ordenanza la que fija el porcentaje y los requisitos.",
+   "resumen": "No es una ayuda estatal ni existe en todos los municipios. La ley permite a cada ayuntamiento rebajar el impuesto de construcciones (ICIO) hasta un 95 % en obras que incorporen sistemas de aprovechamiento térmico o eléctrico de la energía solar o de la energía ambiente, como la aerotermia, y hasta un 90 % en obras que favorezcan las condiciones de acceso y habitabilidad de personas con discapacidad. Solo se aplica donde la ordenanza fiscal la recoge, y es la ordenanza la que fija el porcentaje y los requisitos.",
    "req": [
     "Que la ordenanza fiscal de tu ayuntamiento recoja esta bonificación",
-    "Energía solar o ambiente: instalación homologada por la Administración competente",
+    "Energía solar o aerotermia: que la ordenanza incluya tu instalación y que esta tenga la homologación que exige la ley; tu ayuntamiento te dirá qué documento acepta",
     "Accesibilidad: obra que favorezca el acceso y la habitabilidad de personas con discapacidad",
-    "Pedirla en la forma y el plazo que marque la ordenanza"
+    "Pedirla en la forma y el plazo que marque la ordenanza, normalmente al solicitar la licencia o presentar la declaración responsable"
    ],
    "docs": [
-    "Solicitud de licencia",
+    "Solicitud de licencia o declaración responsable",
     "Presupuesto",
+    "Ficha técnica de las placas o del equipo de aerotermia",
     "Lo que pida la ordenanza de tu ayuntamiento"
    ],
    "pasos": [
     "Comprueba en la ordenanza fiscal de tu ayuntamiento si existe la bonificación y qué porcentaje aplica",
     "Pide la bonificación al ayuntamiento en la forma y el plazo que marque la ordenanza"
    ],
-   "revisada": "2026-12-12"
+   "revisada": "2026-12-13"
   },
   {
    "id": "bdns-933977",
