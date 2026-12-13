@@ -1,11 +1,12 @@
 {
- "fecha": "2026-12-13T15:07",
+ "fecha": "2026-12-13T20:03",
  "modo": "diario",
  "suscripciones": 2,
  "con_algo_que_enviar": 0,
  "enviadas": 0,
  "caducadas_borradas": 0,
  "zonas": [
+  "Andalucía/Córdoba",
   "Andalucía/Málaga"
  ],
  "errores": []
