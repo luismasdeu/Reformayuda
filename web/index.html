@@ -302,6 +302,28 @@ button.loc{font:inherit;font-weight:700;color:var(--ink);cursor:pointer;padding:
   .chat-fab .lbl{display:none}
   .chat{right:0;left:0;bottom:0;width:100%;height:85%;border-radius:22px 22px 0 0;padding-bottom:env(safe-area-inset-bottom,0px)}
 }
+/* Lista de ayudas más compacta */
+.h-ayudas{font-size:1.9rem}
+.fsort-i{display:none;width:18px;height:18px}
+@media (max-width:560px){
+  section.view{gap:14px}
+  main{padding-top:14px}
+  #v-ayudas>.row-head{flex-direction:column;align-items:flex-start;gap:2px}
+  .h-ayudas{font-size:1.45rem;line-height:1.15}
+  #res-count{font-size:.88rem}
+  .filters{background:transparent;border:0;border-radius:0;padding:0;gap:10px}
+  .filters .search{padding:2px 6px 2px 12px}
+  .ftool{flex-wrap:nowrap;gap:8px}
+  .ftool .fsort{gap:4px;min-width:0}
+  .fsort-t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .fsort-i{display:block;flex:none}
+  .ftool .fsort .sel{max-width:none;width:auto;font-size:.9rem;padding:6px 8px}
+  .demo .wrap{font-size:.78rem;line-height:1.35;padding-block:5px}
+  .top .wrap{gap:8px;padding-block:8px}
+  .logo{font-size:1.15rem;gap:6px}
+  .logo img{width:30px;height:30px}
+  button.loc{padding:6px 10px;max-width:52vw}
+}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 
@@ -395,15 +417,15 @@ button.loc{font:inherit;font-weight:700;color:var(--ink);cursor:pointer;padding:
 
 <!-- AYUDAS -->
 <section class="view" id="v-ayudas" hidden>
-  <div class="row-head"><h1 style="font-size:1.9rem">Ayudas y subvenciones para tu obra</h1><span class="muted" id="res-count"></span></div>
+  <div class="row-head"><h1 class="h-ayudas">Ayudas y subvenciones para tu obra</h1><span class="muted" id="res-count"></span></div>
   <div class="filters">
     <div class="search" style="box-shadow:none;border:1.5px solid var(--line);background:var(--bg)">
       <svg class="ico" style="color:var(--muted)"><use href="#i-search"/></svg>
-      <input id="q" placeholder="Busca ayudas o subvenciones: aislamiento, rampa, aerotermia…" aria-label="Buscar ayudas y subvenciones">
+      <input id="q" placeholder="Busca: aislamiento, rampa, aerotermia…" aria-label="Buscar ayudas y subvenciones">
     </div>
     <div class="ftool">
       <button class="btn alt sm" id="f-open" aria-haspopup="dialog" aria-controls="f-sheet"><svg class="ico" viewBox="0 0 24 24" style="width:16px;height:16px" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filtros <span class="fbadge" id="f-badge" hidden></span></button>
-      <label class="fsort">Ordenar <select class="sel" id="f-sort" aria-label="Ordenar"><option value="fit">Para ti</option><option value="plazo">Cierre más próximo</option><option value="importe">Mayor importe</option><option value="ambito">Más cercana</option></select></label>
+      <label class="fsort"><svg class="ico fsort-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v16M4 7l3-3 3 3M17 20V4M14 17l3 3 3-3"/></svg><span class="fsort-t">Ordenar</span> <select class="sel" id="f-sort" aria-label="Ordenar"><option value="fit">Para ti</option><option value="plazo">Cierre más próximo</option><option value="importe">Mayor importe</option><option value="ambito">Más cercana</option></select></label>
     </div>
     <div class="factivos" id="f-activos"></div>
   </div>
