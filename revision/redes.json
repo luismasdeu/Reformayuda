@@ -288,6 +288,15 @@
    "prueba": false,
    "facebook": "1485569823703691",
    "youtube": "1YHk38EqzZc"
+  },
+  {
+   "fecha": "2026-12-13",
+   "formato": "reel",
+   "nombre": "bdns-940941",
+   "tipo": "ayuda",
+   "ayuda": "bdns-940941",
+   "facebook": "1474515554661029",
+   "error": "Instagram: subida del vídeo: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   }
  ],
  "borradas_por_error": [
