@@ -1,0 +1,46 @@
+{
+ "slides": [
+  {
+   "tipo": "portada",
+   "ceja": "Ayuda abierta · Toda España",
+   "titulo": "Plan Estatal de Vivienda 2026-2030: rehabilitación de edificios",
+   "sub": "Plazo abierto",
+   "cifra": "Hasta 8.000 €"
+  },
+  {
+   "tipo": "lista",
+   "ceja": "Quién puede pedirla",
+   "titulo": "Requisitos",
+   "marcas": "check",
+   "puntos": [
+    "Edificio de viviendas o vivienda unifamiliar terminado antes de 2006 (tu comunidad puede admitir algunos…",
+    "Proyecto o memoria técnica firmada, que incluya el Libro del Edificio Existente y acredite su archivo en…",
+    "Acuerdo de la comunidad de propietarios si es un edificio",
+    "Retirar los materiales con amianto, si los hay"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "ceja": "Cómo pedirla",
+   "titulo": "Paso a paso",
+   "puntos": [
+    "Encarga el proyecto o la memoria técnica, con el Libro del Edificio Existente y el certificado…",
+    "Aprobad la obra en junta (si es un edificio)",
+    "Presenta la solicitud en la sede electrónica autonómica",
+    "Ejecuta la obra y justifica con facturas y certificado final"
+   ],
+   "nota": "Fuente: BOE · RD 326/2026. Obrayuda no es un organismo público."
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Comenta **AYUDA**\ny te paso el enlace oficial",
+   "sub": "Compártelo con quien vaya a hacer obra."
+  }
+ ],
+ "texto": "🏠 Plan Estatal de Vivienda 2026-2030: rehabilitación de edificios\n\n📍 Toda España\n💶 Por vivienda: hasta 8.000 € en seguridad, 13.000 € en accesibilidad y 13.000 € en habitabilidad y sostenibilidad, ampliables y acumulables\n📅 Plazo abierto\n\nAyuda del Plan Estatal de Vivienda para la rehabilitación integral de edificios de viviendas y viviendas unifamiliares. Cubre tres actuaciones: seguridad (hasta 8.000 € por vivienda), accesibilidad (hasta 13.000 €, con topes ampliados de hasta 22.000 € según quién resida en el edificio o si se busca la plena accesibilidad universal) y habitabilidad y sostenibilidad (13.000 € o 20.500 € según el ahorro energético o la combinación de actuaciones, o 7.500 € en intervenciones parciales en la envolvente). Cada actuación tiene su propio tope por vivienda y su porcentaje máximo del coste, y las tres….\n\n💬 Comenta AYUDA y te paso el enlace oficial.\n🔎 Más ayudas de tu zona: obrayuda.es (enlace en el perfil)\n\nFuente: BOE · RD 326/2026. Obrayuda no es un organismo público.\n\n#ayudasvivienda #subvenciones #rehabilitacion #reformas",
+ "formato": "carrusel",
+ "tipo": "ayuda",
+ "nombre": "pev-rehab",
+ "ayuda": "pev-rehab",
+ "fecha": "2026-12-14"
+}
