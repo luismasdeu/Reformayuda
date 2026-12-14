@@ -1,4 +1,253 @@
 {
- "propuestas": [],
+ "propuestas": [
+  {
+   "id": "2026-12-14-r-dos-vecinos-mismo-frio",
+   "formato": "reel",
+   "nombre": "dos-vecinos-mismo-frio",
+   "estado": "pendiente",
+   "fecha": "2026-12-14",
+   "origen": "vidIQ semanal",
+   "contenido": {
+    "voz": "es-ES-XimenaNeural",
+    "estilo": "subtitulos",
+    "escenas": [
+     {
+      "tipo": "pregunta",
+      "texto": "Dos vecinos, el mismo frío… ¿por qué **uno gasta menos**?",
+      "voz": "Dos vecinos, el mismo frío. ¿Por qué uno gasta mucho menos en calefacción?"
+     },
+     {
+      "tipo": "golpe",
+      "texto": "Uno sube el termostato. El otro **aísla**",
+      "voz": "Uno sube el termostato. El otro aísla la casa."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "🌡️",
+      "texto": "Subir la calefacción no arregla el **calor que se escapa**",
+      "voz": "Subir la calefacción no arregla nada si el calor se escapa por paredes y ventanas. Pero hay más."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "🧱",
+      "texto": "Aislar puede darte **deducción en la renta**",
+      "voz": "Aislar la casa puede darte una deducción en la renta. Del veinte o del cuarenta por ciento, según cuánto mejore."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "📄",
+      "texto": "Con **certificado energético** antes y después",
+      "voz": "Eso sí: necesitas el certificado energético de antes y el de después. Sin ellos, no hay deducción."
+     },
+     {
+      "tipo": "cta",
+      "comentario": true,
+      "texto": "¿Tú qué haces cuando **aprieta el frío**?",
+      "voz": "¿Y tú qué haces cuando aprieta el frío? Cuéntamelo en comentarios."
+     }
+    ],
+    "texto": "Dos vecinos, el mismo frío… y uno gasta mucho menos 🥶\n\n• Subir el termostato no arregla el calor que se escapa\n• Aislar la casa puede darte una deducción del 20 % o del 40 % en el IRPF\n• Hace falta el certificado energético de antes y el de después\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 ¿Tú qué haces cuando aprieta el frío? Cuéntamelo.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#aislamiento #ahorroenergetico #deduccionirpf #calefaccion #reformas"
+   }
+  },
+  {
+   "id": "2026-12-14-r-obra-7500-te-devuelven-3000",
+   "formato": "reel",
+   "nombre": "obra-7500-te-devuelven-3000",
+   "estado": "pendiente",
+   "fecha": "2026-12-14",
+   "origen": "vidIQ semanal",
+   "contenido": {
+    "voz": "es-ES-XimenaNeural",
+    "estilo": "subtitulos",
+    "escenas": [
+     {
+      "tipo": "pregunta",
+      "texto": "¿Una obra de **7.500 €** que al final te sale por 4.500?",
+      "voz": "¿Una obra de siete mil quinientos euros que al final te sale por cuatro mil quinientos?"
+     },
+     {
+      "tipo": "golpe",
+      "texto": "Así funciona la **deducción del 40 %**",
+      "voz": "Así funciona la deducción del cuarenta por ciento."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "🧾",
+      "texto": "Obra para ahorrar energía en tu vivienda: **7.500 €**",
+      "voz": "Haces una obra para que tu casa gaste menos energía. Te cuesta siete mil quinientos euros."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "📈",
+      "texto": "Si el certificado demuestra una **mejora grande**…",
+      "voz": "Si el certificado energético demuestra que la casa mejora mucho, entras en el cuarenta por ciento. Y ahora la cuenta."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "💶",
+      "texto": "…Hacienda te devuelve hasta **3.000 €**",
+      "voz": "El cuarenta por ciento de siete mil quinientos son tres mil euros. Es el máximo por año. Factura a tu nombre y nada de efectivo."
+     },
+     {
+      "tipo": "cta",
+      "texto": "Comenta **AISLAR** y te digo qué obras cuentan",
+      "voz": "Comenta aislar, y te cuento qué obras cuentan.",
+      "palabra": "AISLAR"
+     }
+    ],
+    "texto": "Una obra de 7.500 € que al final te cuesta 4.500 € 💶\n\n• La deducción del IRPF por eficiencia energética puede ser del 40 %, hasta 3.000 € al año\n• Hace falta un certificado energético antes y otro después que demuestren la mejora\n• Factura a tu nombre y pago que no sea en efectivo\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta AISLAR y te digo qué obras cuentan.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#deduccionirpf #eficienciaenergetica #reformas #ahorroenergetico #hacienda"
+   }
+  },
+  {
+   "id": "2026-12-14-r-ranking-obras-renta",
+   "formato": "reel",
+   "nombre": "ranking-obras-renta",
+   "estado": "pendiente",
+   "fecha": "2026-12-14",
+   "origen": "vidIQ semanal",
+   "contenido": {
+    "voz": "es-ES-XimenaNeural",
+    "estilo": "lista",
+    "escenas": [
+     {
+      "tipo": "pregunta",
+      "texto": "¿Qué obra te devuelve **más dinero** en la renta?",
+      "voz": "¿Qué obra te devuelve más dinero en la declaración de la renta?"
+     },
+     {
+      "tipo": "golpe",
+      "texto": "De **menos a más**, en 3 escalones",
+      "voz": "Te lo ordeno de menos a más, en tres escalones."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "🥉",
+      "texto": "**20 %**: obras que bajan el gasto en calefacción y frío",
+      "voz": "Tercero: el veinte por ciento, hasta mil euros al año, por obras que bajan lo que gastas en calefacción y aire.",
+      "n": 3
+     },
+     {
+      "tipo": "punto",
+      "emoji": "🥈",
+      "texto": "**40 %**: si la casa mejora mucho su consumo de energía",
+      "voz": "Segundo: el cuarenta por ciento, hasta tres mil euros al año, si la vivienda mejora mucho su consumo. Y el primero sorprende.",
+      "n": 2
+     },
+     {
+      "tipo": "punto",
+      "emoji": "🥇",
+      "texto": "**60 %**: obras de todo el edificio, hasta 9.000 €",
+      "voz": "Primero: el sesenta por ciento en obras del edificio entero. Hasta nueve mil euros en total por vecino.",
+      "n": 1
+     },
+     {
+      "tipo": "cta",
+      "comentario": true,
+      "texto": "¿Cuál de las tres **te tocaría a ti**?",
+      "voz": "¿Cuál de las tres te tocaría a ti? Te leo en comentarios."
+     }
+    ],
+    "texto": "Qué obra te devuelve más en la renta, de menos a más 🏆\n\n• 20 %: obras que reducen la demanda de calefacción y refrigeración (hasta 1.000 € al año)\n• 40 %: obras que mejoran mucho el consumo de energía de la vivienda (hasta 3.000 € al año)\n• 60 %: obras de eficiencia en el edificio entero (hasta 9.000 € en total)\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 ¿Cuál de las tres te tocaría a ti?\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#deduccionirpf #rentaalaplaza #comunidaddevecinos #eficienciaenergetica #reformas"
+   }
+  },
+  {
+   "id": "2026-12-14-r-burletes-cortinas-ventana",
+   "formato": "reel",
+   "nombre": "burletes-cortinas-ventana",
+   "estado": "pendiente",
+   "fecha": "2026-12-14",
+   "origen": "vidIQ semanal",
+   "contenido": {
+    "voz": "es-ES-XimenaNeural",
+    "estilo": "subtitulos",
+    "escenas": [
+     {
+      "tipo": "pregunta",
+      "texto": "¿Burletes, cortinas gordas… y en casa **sigue entrando frío**?",
+      "voz": "Has puesto burletes, cortinas gordas… y en casa sigue entrando frío."
+     },
+     {
+      "tipo": "golpe",
+      "texto": "Quizá el problema es **la ventana**",
+      "voz": "Quizá el problema no es lo que pones delante. Es la ventana."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "🪟",
+      "texto": "Burletes y cortinas ayudan, pero **no arreglan** una ventana vieja",
+      "voz": "Los burletes y las cortinas ayudan un poco. Pero no arreglan una ventana vieja que deja pasar el frío."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "🔥",
+      "texto": "Cambiarla puede bajar lo que gastas en **calefacción**",
+      "voz": "Cambiar la ventana puede bajar lo que gastas en calefacción. Y aquí viene lo bueno."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "💶",
+      "texto": "Puede desgravar un **20 % o un 40 %** en la renta",
+      "voz": "Puede desgravar un veinte o un cuarenta por ciento en la renta. Con certificado energético antes y después."
+     },
+     {
+      "tipo": "cta",
+      "texto": "Comenta **VENTANAS** y te digo cómo pedirlo",
+      "voz": "Comenta ventanas, y te digo cómo pedirlo.",
+      "palabra": "VENTANAS"
+     }
+    ],
+    "texto": "Burletes, cortinas gordas… y sigue entrando frío 🪟\n\n• Burletes y cortinas ayudan, pero no arreglan una ventana vieja\n• Cambiar las ventanas puede bajar lo que gastas en calefacción\n• Puede darte una deducción del 20 % o del 40 % en el IRPF, con certificado energético antes y después\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta VENTANAS y te digo cómo pedirlo.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#ventanas #aislamiento #deduccionirpf #ahorroenergetico #reformas"
+   }
+  },
+  {
+   "id": "2026-12-14-r-rampa-ascensor-icio",
+   "formato": "reel",
+   "nombre": "rampa-ascensor-icio",
+   "estado": "pendiente",
+   "fecha": "2026-12-14",
+   "origen": "vidIQ semanal",
+   "contenido": {
+    "voz": "es-ES-XimenaNeural",
+    "estilo": "subtitulos",
+    "escenas": [
+     {
+      "tipo": "pregunta",
+      "texto": "¿Tu edificio necesita **rampa o ascensor** y os frena el coste?",
+      "voz": "¿Tu edificio necesita una rampa o un ascensor, y lo que os frena es el coste?"
+     },
+     {
+      "tipo": "golpe",
+      "texto": "Hay un impuesto que se puede **rebajar hasta el 95 %**",
+      "voz": "Hay un impuesto de la obra que se puede rebajar hasta el noventa y cinco por ciento."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "🏛️",
+      "texto": "Las obras con licencia pagan el **ICIO**, un impuesto municipal",
+      "voz": "Las obras que piden licencia pagan el ICIO. Es un impuesto del ayuntamiento. Pero ojo."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "♿",
+      "texto": "En obras de **accesibilidad**, muchos ayuntamientos lo rebajan",
+      "voz": "En obras de accesibilidad, como una rampa o un ascensor, muchos ayuntamientos lo rebajan."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "📜",
+      "texto": "Hasta el **95 %**: míralo en su ordenanza fiscal",
+      "voz": "La rebaja puede llegar al noventa y cinco por ciento. Cada ayuntamiento lo decide en su ordenanza fiscal."
+     },
+     {
+      "tipo": "cta",
+      "comentario": true,
+      "texto": "¿En tu edificio hace falta **rampa o ascensor**?",
+      "voz": "¿En tu edificio hace falta una rampa o un ascensor? Cuéntamelo."
+     }
+    ],
+    "texto": "Rampa o ascensor en tu edificio: un impuesto que puede bajar mucho ♿\n\n• Las obras con licencia pagan el ICIO, un impuesto del ayuntamiento\n• En obras de accesibilidad, muchos ayuntamientos lo bonifican\n• La rebaja puede llegar al 95 %, según la ordenanza fiscal de cada municipio\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 ¿En tu edificio hace falta rampa o ascensor? Cuéntamelo.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#accesibilidad #ascensor #comunidaddevecinos #icio #reformas"
+   }
+  }
+ ],
  "descartadas": 11
 }
