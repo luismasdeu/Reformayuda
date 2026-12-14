@@ -3,8 +3,8 @@
 
 Lo lanza .github/workflows/redes-generar.yml cada semana. Si quedan menos de MIN_REELS reels
 o MIN_CARRUSELES carruseles sin publicar (y no hay ya propuestas esperando), pide a Claude
-una tanda nueva y la deja en revision/redes-propuestas.json con estado «pendiente».
-Se aprueban o descartan en obrayuda.es/revisar/; las aprobadas pasan a docs/redes/ con
+una tanda nueva y la deja en revision/redes-propuestas.json ya con estado «aprobada»
+(desde el 14/12/2026 Luis no necesita revisarlas). Pasan a docs/redes/ con
 `python scripts/redes/redes.py incorporar` (lo hace solo el workflow de redes).
 
 Usa el mismo tope mensual de gasto que el resto de la IA (revision/gasto-ia.json).
@@ -283,10 +283,10 @@ def main():
     nuevas = []
     for x in datos.get("reels", [])[:pedir_r]:
         nuevas.append({"id": f"{hoy}-r-{slug(x['nombre'])}", "formato": "reel", "nombre": slug(x["nombre"]),
-                       "estado": "pendiente", "fecha": hoy, "contenido": a_guion(x)})
+                       "estado": "aprobada", "fecha": hoy, "contenido": a_guion(x)})
     for x in datos.get("carruseles", [])[:pedir_c]:
         nuevas.append({"id": f"{hoy}-c-{slug(x['nombre'])}", "formato": "carrusel", "nombre": slug(x["nombre"]),
-                       "estado": "pendiente", "fecha": hoy, "contenido": a_carrusel(x)})
+                       "estado": "aprobada", "fecha": hoy, "contenido": a_carrusel(x)})
     props["propuestas"] += nuevas
     PROPUESTAS.write_text(json.dumps(props, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"Propuestas nuevas: {len(nuevas)} · coste {coste} $ · gasto del mes {gasto['meses'][mes]} $")
