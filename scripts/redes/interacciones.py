@@ -13,10 +13,11 @@ Comentarios nuevos (de publicaciones de Obrayuda):
       Facebook  → respuesta pública con los enlaces.
   · Agradecimientos y emojis → respuesta corta automática.
   · Spam (enlaces ajenos, cripto, insultos) → se oculta.
-  · Preguntas → la IA prepara una respuesta y espera tu aprobación en obrayuda.es/revisar/.
-Mensajes privados nuevos (Instagram) → la IA contesta sola (información general, máximo 3 por persona y día);
-  si no puede, deja un borrador para aprobar.
-Las respuestas aprobadas en /revisar/ se envían en la siguiente pasada.
+  · Preguntas → la IA prepara la respuesta y se envía sola en la misma pasada (desde el 14/12/2026
+    Luis no necesita aprobarlas). Como mucho 3 respuestas automáticas por persona y día.
+Mensajes privados nuevos (Instagram) → la IA contesta sola (información general, máximo 3 por persona y día).
+Solo esperan aprobación en obrayuda.es/revisar/ las que la IA no ha podido escribir (sin IA o tope de gasto)
+y las que pasan del máximo diario; las aprobadas allí se envían en la siguiente pasada.
 
 Estado en revision/redes-interacciones.json y borradores en revision/redes-respuestas.json.
 Necesita META_PAGE_TOKEN; ANTHROPIC_API_KEY para los borradores; FIREBASE_SERVICE_ACCOUNT para
@@ -255,35 +256,47 @@ def main():
     def reciente(ts):
         return dt.datetime.fromisoformat(ts.replace("Z", "+00:00").replace("+0000", "+00:00")) >= desde
 
-    def nuevo_borrador(red, tipo, objetivo, autor, texto, contexto, extra=None):
+    def nuevo_borrador(red, tipo, objetivo, autor, texto, contexto, extra=None, auto=True):
         nonlocal nuevos_borradores
         b = borrador(cliente, texto, contexto, gasto) if cliente else {"necesita_respuesta": True, "respuesta": "", "motivo": "Sin IA"}
         if not b["necesita_respuesta"]:
             print("No necesita respuesta:", texto[:60], "·", b["motivo"])
             return
+        # Se envía sola si la IA la ha escrito y la persona no ha llegado al máximo diario de respuestas automáticas
+        hoy_ = ahora.date().isoformat()
+        clave = f"{red}:{autor or objetivo}"
+        cuenta = est.setdefault("auto_resp", {}).get(clave, {})
+        n = cuenta.get("n", 0) if cuenta.get("dia") == hoy_ else 0
+        sola = auto and bool(b["respuesta"].strip()) and n < 3
+        if sola:
+            est["auto_resp"][clave] = {"dia": hoy_, "n": n + 1}
         resp["respuestas"].append({"id": f"{red}-{objetivo}", "red": red, "tipo": tipo, "objetivo": objetivo, "autor": autor,
-                                   "texto": texto, "borrador": b["respuesta"], "estado": "pendiente",
-                                   "fecha": ahora.isoformat(timespec="minutes"), **(extra or {})})
-        nuevos_borradores += 1
+                                   "texto": texto, "borrador": b["respuesta"], "estado": "aprobada" if sola else "pendiente",
+                                   "fecha": ahora.isoformat(timespec="minutes"), **({"auto": True} if sola else {}), **(extra or {})})
+        if not sola:
+            nuevos_borradores += 1
+
+    def enviar_aprobadas():
+        for r in resp["respuestas"]:
+            if r.get("estado") != "aprobada":
+                continue
+            texto = (r.get("final") or r.get("borrador") or "").strip()
+            try:
+                if r["tipo"] == "comentario" and r["red"] == "instagram":
+                    graph("POST", f"{r['objetivo']}/replies", token, message=texto)
+                elif r["tipo"] == "comentario":
+                    graph("POST", f"{r['objetivo']}/comments", token, message=texto)
+                else:
+                    graph("POST", f"{pagina}/messages", token, recipient=json.dumps({"id": r["objetivo"]}),
+                          message=json.dumps({"text": texto}), messaging_type="RESPONSE")
+                r["estado"] = "enviada"
+                print("Enviada respuesta", "automática:" if r.get("auto") else "aprobada:", r["id"])
+            except RuntimeError as ex:
+                r["estado"], r["error"] = "error", str(ex)[:300]
+                print("No se pudo enviar", r["id"], ex)
 
     # 1) Enviar lo aprobado en /revisar/
-    for r in resp["respuestas"]:
-        if r.get("estado") != "aprobada":
-            continue
-        texto = (r.get("final") or r.get("borrador") or "").strip()
-        try:
-            if r["tipo"] == "comentario" and r["red"] == "instagram":
-                graph("POST", f"{r['objetivo']}/replies", token, message=texto)
-            elif r["tipo"] == "comentario":
-                graph("POST", f"{r['objetivo']}/comments", token, message=texto)
-            else:
-                graph("POST", f"{pagina}/messages", token, recipient=json.dumps({"id": r["objetivo"]}),
-                      message=json.dumps({"text": texto}), messaging_type="RESPONSE")
-            r["estado"] = "enviada"
-            print("Enviada respuesta aprobada:", r["id"])
-        except RuntimeError as ex:
-            r["estado"], r["error"] = "error", str(ex)[:300]
-            print("No se pudo enviar", r["id"], ex)
+    enviar_aprobadas()
 
     # 2) Comentarios de Instagram
     if ig.get("id"):
@@ -356,7 +369,7 @@ def main():
                                                        "estado": "enviada", "auto": True, "fecha": ahora.isoformat(timespec="minutes")})
                             print("Respuesta automática a", usuario)
                         elif not b or b["necesita_respuesta"]:
-                            nuevo_borrador("instagram", "mensaje", de["id"], usuario, t, "Mensaje privado a la cuenta de Obrayuda.")
+                            nuevo_borrador("instagram", "mensaje", de["id"], usuario, t, "Mensaje privado a la cuenta de Obrayuda.", auto=False)
                 except RuntimeError as ex:
                     print("Error con el mensaje", msg["id"], ex)
 
@@ -380,10 +393,14 @@ def main():
             except RuntimeError as ex:
                 print("Error con el comentario de Facebook", c["id"], ex)
 
+    # 5) Enviar ya las respuestas automáticas de esta pasada
+    enviar_aprobadas()
+
     # Guardar (los pendientes de seguir caducan a los 7 días; se guardan los últimos 3.000 ids vistos)
     limite = (ahora - dt.timedelta(days=7)).isoformat(timespec="minutes")
     est["seguir"] = {u: v for u, v in est["seguir"].items() if v["fecha"] >= limite}
     est["auto_dm"] = {u: v for u, v in est.get("auto_dm", {}).items() if v.get("dia") == ahora.date().isoformat()}
+    est["auto_resp"] = {u: v for u, v in est.get("auto_resp", {}).items() if v.get("dia") == ahora.date().isoformat()}
     est["vistos"] = list(vistos)[-3000:]
     est["actualizado"] = ahora.isoformat(timespec="minutes")
     resp["respuestas"] = [r for r in resp["respuestas"] if r["estado"] in ("pendiente", "aprobada", "error")] + \
