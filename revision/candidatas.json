@@ -1,6 +1,6 @@
 {
  "_leeme": "Ayudas detectadas automáticamente en los boletines. Revísalas: pon \"estado\": \"aprobada\" o \"descartada\". Mira README.md.",
- "ultima_busqueda": "2026-12-13T19:58",
+ "ultima_busqueda": "2026-12-14T05:30",
  "candidatas": [
   {
    "id": "bdns-938584",
@@ -78,38 +78,41 @@
    "scope": "municipal",
    "ccaa": "Canarias",
    "tipo": [
+    "eficiencia",
     "rehabilitacion"
    ],
    "dest": [
     "vivienda"
    ],
    "importe": 0,
-   "imp": "Importe pendiente de publicar en las bases oficiales",
-   "abre": "2026-11-04",
+   "imp": "Importe por vivienda pendiente de confirmar en las bases",
+   "abre": "2026-11-05",
    "cierra": null,
-   "plazo": "Según la BDNS, empieza el día siguiente a la publicación de la convocatoria en el BOP de Las Palmas. Termina 2 meses después de esa publicación. No hemos visto esa publicación, así que no sabemos las fechas exactas.",
+   "plazo": "Dos meses desde el día siguiente a la publicación de la convocatoria en el BOP de Las Palmas. La fecha exacta de apertura y cierre está pendiente de confirmar con la publicación oficial.",
    "irpf": false,
    "fuente": "BDNS nº 939709",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/939709",
-   "resumen": "El Ayuntamiento de San Bartolomé convoca ayudas para rehabilitar viviendas privadas del municipio. Las pueden pedir personas físicas que no tienen actividad económica. Hay 323.793,18 € en total y se reparten por concurrencia competitiva, es decir, se comparan las solicitudes entre sí. No hemos podido leer las bases oficiales de esta convocatoria, así que faltan los detalles.",
+   "resumen": "El Ayuntamiento de San Bartolomé convoca para 2026 ayudas para rehabilitar o adecuar viviendas privadas del municipio. Cubren obras de habitabilidad, ahorro energético y elementos estructurales. Pueden pedirlas personas físicas sin actividad económica. El presupuesto total es de 323.793,18 €. El importe por vivienda está pendiente de confirmar en las bases.",
    "req": [
     "Ser persona física sin actividad económica.",
-    "La vivienda debe estar en el municipio de San Bartolomé.",
-    "Los demás requisitos (propiedad, empadronamiento, antigüedad de la vivienda) hay que comprobarlos en las bases."
+    "Tener una vivienda privada en el municipio de San Bartolomé.",
+    "Hacer obras de rehabilitación o adecuación de la vivienda.",
+    "Cumplir los requisitos de ingresos y otras condiciones de las bases (pendientes de confirmar).",
+    "Presentar declaración responsable."
    ],
    "docs": [
-    "Anexo 1: solicitud.",
-    "Anexo 2: declaración responsable.",
-    "Anexo 3: memoria explicativa de la obra.",
-    "Anexo 4: alta o modificación de datos de terceros.",
-    "Anexo 5: autorización para consultar ingresos."
+    "Solicitud (Anexo I).",
+    "Declaración responsable (Anexo 2).",
+    "Memoria explicativa de la intervención en la vivienda (Anexo 3).",
+    "Alta o modificación de datos de terceros (Anexo 4).",
+    "Autorización para consultar ingresos (Anexo 5)."
    ],
    "pasos": [
-    "Espera a que se publique la convocatoria en el BOP de Las Palmas y mira la fecha exacta del plazo.",
-    "Rellena los anexos 1 a 5 que ofrece el Ayuntamiento.",
-    "Presenta la solicitud en la sede electrónica del Ayuntamiento de San Bartolomé.",
-    "Si te la conceden, firma el anexo 6 de aceptación.",
-    "Haz la obra y justifica el gasto con la cuenta justificativa (anexo 7)."
+    "Consulta la convocatoria en el BOP de Las Palmas y en la sede electrónica del Ayuntamiento.",
+    "Rellena la solicitud y los anexos.",
+    "Presenta la solicitud en la sede electrónica del Ayuntamiento dentro del plazo.",
+    "Si te la conceden, firma la aceptación de la subvención (Anexo 6).",
+    "Haz las obras y justifica el gasto con la cuenta justificativa (Anexo 7)."
    ],
    "_revisar": {
     "presupuesto_total": 323793.18,
@@ -118,28 +121,30 @@
     "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "bases_no_corresponden": true,
-    "referencia_bases": "Bases reguladoras de las subvenciones para el fomento de la rehabilitación de viviendas privadas en San Bartolomé, ejercicios 2024-25, publicadas en el BOP de Las Palmas (nº y fecha sin confirmar).",
+    "referencia_bases": "Bases reguladoras 2024-25 publicadas en el BOP de Las Palmas (fecha y número por confirmar).",
     "ia": {
-     "fecha": "2026-11-30",
-     "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (extracto; bases en Bases reguladoras de las subvenciones para el fomento de la rehabilitación de viviendas privadas en San Bartolomé, ejercicios 2024-25, publicadas en el BOP de Las Palmas (nº y fecha sin confirmar).)",
+     "fecha": "2026-12-14",
+     "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (extracto; bases en Bases reguladoras 2024-25 publicadas en el BOP de Las Palmas (fecha y número por confirmar).)",
      "recomendacion": "publicar",
-     "motivo": "Subvenciona la rehabilitación de viviendas privadas de particulares en San Bartolomé (Lanzarote)."
+     "motivo": "Subvención municipal para rehabilitar o adecuar viviendas privadas (habitabilidad, ahorro energético, estructura) de personas físicas en San Bartolomé."
     },
     "confirmar": [
-     "No hemos podido leer las bases ni el anuncio de 2026. Comprueba el importe máximo por vivienda, el porcentaje de ayuda y qué obras se pagan.",
-     "Comprueba los requisitos (empadronamiento, propiedad, antigüedad de la vivienda, ingresos) y la fecha de publicación en el BOP.",
-     "El importe por vivienda que aparece en prensa no es oficial y no se ha usado."
+     "No constan las bases ni el anuncio: importe por vivienda, porcentaje, requisitos de ingresos y obras subvencionables sin confirmar.",
+     "Fecha de publicación en el BOP sin confirmar; la apertura 2026-11-05 es una estimación (día siguiente a la fecha de recepción en la BDNS).",
+     "Las bases reguladoras figuran como 2024-25 en la BDNS, pero la sede municipal muestra unas de 2026-27: revisar cuáles se aplican.",
+     "Comprobar que el enlace del trámite corresponde a esta convocatoria."
     ],
     "espera": {
      "desde": "2026-11-05",
-     "intentos": 5,
-     "proxima": "2026-12-14"
+     "intentos": 6,
+     "proxima": "2027-01-04"
     },
     "datos_no_oficiales": true
    },
    "prov": "Las Palmas",
    "muni": "San Bartolomé",
-   "sede": "https://eadmin.sanbartolome.es/home"
+   "sede": "https://eadmin.sanbartolome.es/publico/procedimiento/0023",
+   "sedeTipo": "tramite"
   },
   {
    "id": "bdns-939915",
@@ -787,41 +792,38 @@
     "edificio"
    ],
    "importe": 10000,
-   "imp": "El 20 % de los gastos justificados, hasta 10.000 € por beneficiario (hasta el 40 % si la vivienda está en una zona prioritaria)",
+   "imp": "El 20 % de los gastos de la obra, hasta 10.000 € por beneficiario. Sube al 40 % si el edificio está en una zona prioritaria que fije la convocatoria.",
    "abre": "2026-12-11",
    "cierra": "2027-02-01",
-   "plazo": "Según la BDNS, el plazo empieza con la publicación de la convocatoria y termina el 1 de febrero de 2027. Las bases (2022) no fijan fechas; las fija cada convocatoria.",
+   "plazo": "Termina el 1 de febrero de 2027. El plazo empieza con la publicación de la convocatoria; la fecha de apertura está pendiente de confirmar.",
    "irpf": false,
    "fuente": "BDNS nº 948063",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/948063",
-   "resumen": "El Ayuntamiento de Ulldecona paga una parte de las obras de rehabilitación de viviendas con más de 50 años en el casco urbano y los barrios. Cubre fachadas, cubierta, estructura, accesibilidad y aislamiento térmico o acústico. Puedes pedirla si eres propietario, inquilino o usufructuario, o como comunidad de propietarios. Necesitas la licencia de obras antes de empezar.",
+   "resumen": "El Ayuntamiento de Ulldecona paga una parte de las obras de rehabilitación en viviendas antiguas del casco urbano y los barrios: fachadas, cubierta, estructura, accesibilidad y aislamiento térmico o acústico. Estas son las bases generales. La convocatoria 2026 concreta el plazo y el presupuesto, que es de 25.000 € en total.",
    "req": [
+    "Ser propietario, inquilino, usufructuario o tener otro derecho sobre la vivienda. También pueden pedirla comunidades de propietarios.",
     "La vivienda debe estar en el casco urbano de Ulldecona o en sus barrios.",
     "El edificio debe tener más de 50 años y no haber sido construido ni muy rehabilitado en los últimos 10 años.",
-    "Ser propietario, inquilino, usufructuario o tener otro título válido sobre el inmueble (si no eres propietario, necesitas su autorización escrita).",
-    "Quedan excluidos promotores y quienes alquilan viviendas de forma profesional.",
-    "Estar al corriente con Hacienda y la Seguridad Social.",
-    "Tener licencia municipal de obras antes de empezar y ajustar la obra a ella.",
-    "No haber recibido otra ayuda por lo mismo para el mismo inmueble en los últimos 10 años; la ayuda es incompatible con otras para la misma obra."
+    "No pueden pedirla promotores ni quienes alquilan viviendas de forma profesional.",
+    "Estar al corriente con Hacienda y la Seguridad Social (certificados si la ayuda supera 3.000 €).",
+    "No recibir otra ayuda para la misma obra, ni haber pedido ayuda por lo mismo para ese inmueble en los últimos 10 años."
    ],
    "docs": [
     "Solicitud en el modelo normalizado del Ayuntamiento.",
-    "Declaración responsable de cumplir los requisitos de la Ley General de Subvenciones.",
-    "Declaración económica con otras ayudas e ingresos previstos y gastos.",
-    "Título sobre el inmueble (escritura o contrato de alquiler) y, si no eres el propietario, su autorización escrita.",
-    "DNI (o CIF y acreditación de representación si es una comunidad).",
-    "Fotografías de la zona de la obra.",
+    "Declaración responsable de cumplir los requisitos y declaración económica de ingresos y gastos previstos.",
+    "DNI del solicitante, o CIF y acreditación de la representación si es una comunidad.",
+    "Título sobre la vivienda (escritura o contrato de alquiler) y permiso escrito del propietario si no eres tú.",
+    "Fotografías de las zonas donde se hará la obra.",
     "Presupuesto y, en obras mayores, proyecto o memoria valorada.",
-    "Si la ayuda supera 3.000 €, autorización para pedir los certificados de Hacienda y Seguridad Social."
+    "Autorización para pedir los certificados de Hacienda y Seguridad Social (si supera 3.000 €)."
    ],
    "pasos": [
-    "Comprueba que tu vivienda tiene más de 50 años y está en el casco urbano o en los barrios.",
-    "Pide la licencia municipal de obras antes de empezar.",
-    "Presenta la solicitud con la documentación en el plazo de la convocatoria.",
-    "Espera la resolución, que se publica en el tablón de anuncios del Ayuntamiento (máximo 3 meses tras el cierre).",
-    "Ejecuta la obra dentro del plazo de la licencia.",
-    "Justifica la obra con fotos, facturas y comprobantes de pago antes de que caduque la licencia.",
-    "Los técnicos municipales revisan la obra y se te paga por transferencia."
+    "Comprueba que tu vivienda está en el casco urbano o barrios y tiene más de 50 años.",
+    "Pide la licencia municipal de obras antes de empezar la obra.",
+    "Presenta la solicitud con la documentación dentro del plazo de la convocatoria.",
+    "Espera la resolución, que se publica en el tablón de anuncios del Ayuntamiento (máximo 3 meses tras el plazo).",
+    "Haz la obra dentro del plazo de la licencia, ajustada a lo autorizado.",
+    "Justifica la obra con fotos, facturas y pagos antes de que acabe la licencia; el Ayuntamiento paga por transferencia."
    ],
    "_revisar": {
     "presupuesto_total": 25000,
@@ -830,21 +832,21 @@
     "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "ia": {
-     "fecha": "2026-12-11",
+     "fecha": "2026-12-14",
      "documento": "PDF de 6 páginas (texto)",
      "recomendacion": "publicar",
-     "motivo": "Subvenciona obras de rehabilitación de viviendas antiguas (fachadas, cubierta, estructura, accesibilidad y aislamiento) en Ulldecona."
+     "motivo": "Subvenciona obras de rehabilitación de viviendas (fachadas, cubierta, estructura, accesibilidad y aislamiento) en los núcleos urbanos de Ulldecona."
     },
     "confirmar": [
-     "Las bases son de 2022; hay que revisar el texto de la convocatoria 2026 (no adjunto) para confirmar plazos, zonas prioritarias y plazo de ejecución.",
-     "La fecha de apertura (2026-12-11) es la de recepción en la BDNS; la BDNS dice que el plazo empieza al publicarse la convocatoria, y no se ha visto esa publicación.",
-     "No se ha encontrado la sede electrónica ni el trámite para solicitarla.",
-     "Presupuesto total de la convocatoria: 25.000 €, y se prorratea si se supera."
+     "Las bases son de 2022; falta el texto de la convocatoria 2026 (fechas exactas, porcentaje y zonas prioritarias).",
+     "No consta la fecha de apertura; el plazo empieza al publicarse la convocatoria.",
+     "No se ha encontrado la sede electrónica ni el trámite de solicitud.",
+     "Comprobar si la convocatoria 2026 cambia el máximo de 10.000 € o los requisitos."
     ],
     "espera": {
      "desde": "2026-12-11",
-     "intentos": 1,
-     "proxima": "2026-12-14"
+     "intentos": 2,
+     "proxima": "2026-12-19"
     }
    },
    "prov": "Tarragona",

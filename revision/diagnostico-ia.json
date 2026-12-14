@@ -1,10 +1,29 @@
 {
- "fecha": "2026-12-13T19:58",
+ "fecha": "2026-12-14T05:30",
  "modelo": "claude-sonnet-5-5",
- "procesadas": [],
+ "procesadas": [
+  {
+   "id": "bdns-946358",
+   "documento": "12 de 341 páginas (extracto; bases en BOP de Santa Cruz de Tenerife nº 72, de 14 de junio de 2024 (bases generales); la convocatoria específica de 2026 figura en la BDNS 946358.)",
+   "coste_usd": 0.2007,
+   "recomendacion": "corregida"
+  },
+  {
+   "id": "bdns-939709",
+   "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (extracto; bases en Bases reguladoras 2024-25 publicadas en el BOP de Las Palmas (fecha y número por confirmar).)",
+   "coste_usd": 0.477,
+   "recomendacion": "publicar"
+  },
+  {
+   "id": "bdns-948063",
+   "documento": "PDF de 6 páginas (texto)",
+   "coste_usd": 0.0452,
+   "recomendacion": "publicar"
+  }
+ ],
  "errores": [],
- "coste_usd": 0.0,
+ "coste_usd": 0.723,
  "pendientes_por_tope": 0,
- "gasto_mes_usd": 9.707,
+ "gasto_mes_usd": 10.43,
  "limite_mes_usd": 20.0
 }
