@@ -1,6 +1,34 @@
 {
  "items": [
   {
+   "id": "yt:UgwiiqXX_dZmN6FH_bp4AaABAg",
+   "fuente": "YouTube",
+   "sitio": "¿Y si hacienda te ayudará a pagar tus placas solares? 💸👀",
+   "url": "https://www.youtube.com/watch?v=BPi6ozU9axI&lc=UgwiiqXX_dZmN6FH_bp4AaABAg",
+   "titulo": "",
+   "texto": "Y si es una batería plug n play de 900€ con la factura de podría deducir?",
+   "autor": "@alemenda",
+   "fecha": "2026-12-14T00:17:57Z",
+   "borrador": "Depende de las normas de cada año: la deducción en el IRPF por obras de eficiencia energética no es automática y ha cambiado varias veces, así que mira el ejercicio concreto en la Agencia Tributaria. Las ayudas para placas y baterías suelen ser autonómicas o municipales y casi siempre hay que pedirlas antes de empezar la instalación, aunque la factura sea pequeña. Revisa también si el equipo cumple los requisitos de las bases. Yo hice Obrayuda (punto es), gratis y sin registro, con las ayudas de energía reunidas por comunidad, por si te sirve.",
+   "motivo": "Persona particular que pregunta si una batería solar de 900 euros se puede deducir de impuestos, es decir, duda sobre ayudas para energía en vivienda.",
+   "estado": "pendiente",
+   "encontrado": "2026-12-14T09:55+00:00"
+  },
+  {
+   "id": "yt:UgyImcpgilE-1K32OP94AaABAg",
+   "fuente": "YouTube",
+   "sitio": "AEROTERMIA en tu comunidad de vecinos: AYUDAS 2026 y cómo aprobarla en junta",
+   "url": "https://www.youtube.com/watch?v=CaTbYtI0qgQ&lc=UgyImcpgilE-1K32OP94AaABAg",
+   "titulo": "",
+   "texto": "Se puede usar también para enfriar en verano? En una comunidad ...",
+   "autor": "@laura8x331",
+   "fecha": "2026-12-13T17:59:04Z",
+   "borrador": "Sí, una aerotermia reversible sirve para frío y calor, pero revisa en las bases de la ayuda si financia solo la calefacción o también la climatización. En comunidades de vecinos, la mayoría de ayudas exigen presentar la solicitud antes de empezar, y el acuerdo en junta tiene sus mayorías según el tipo de obra. Las convocatorias dependen de la comunidad autónoma, así que mira la tuya. Yo hice Obrayuda (punto es), gratis y sin registro, donde las tengo reunidas por comunidad.",
+   "motivo": "Particular que pregunta si la aerotermia de una comunidad de vecinos sirve también para enfriar, dentro de un tema de ayudas y junta de vecinos.",
+   "estado": "pendiente",
+   "encontrado": "2026-12-14T09:55+00:00"
+  },
+  {
    "id": "yt:UgwCEGn_T9MTaHqi-iF4AaABAg",
    "fuente": "YouTube",
    "sitio": "Deducciones IRPF 2026: Placas Solares y Aerotermia | Hasta el 60 %",
@@ -56,6 +84,7 @@
   "yt:UgwRK3NK29hEtQuHDqJ4AaABAg",
   "yt:Ugwb6d1dpciUjpeusIB4AaABAg",
   "yt:Ugwe38eLYVOPeuswvtt4AaABAg",
+  "yt:UgwiiqXX_dZmN6FH_bp4AaABAg",
   "yt:Ugwl7AI2zx4d4c-U5Sd4AaABAg",
   "yt:UgwsTJRy9aemg8IlUfh4AaABAg",
   "yt:Ugwt5ZaH9wAxpAr8_TF4AaABAg",
@@ -80,6 +109,7 @@
   "yt:UgxynAUmivWT3opP-j14AaABAg",
   "yt:Ugy7b82xcF6iNwLx4Z94AaABAg",
   "yt:UgyHTaMexIiRLwrdWNJ4AaABAg",
+  "yt:UgyImcpgilE-1K32OP94AaABAg",
   "yt:UgyXAj_LQD1s6YhUvt54AaABAg",
   "yt:Ugyoizx1Y_Th-oRn8hl4AaABAg",
   "yt:UgyrCPOAu4QN9IO4YOB4AaABAg",
@@ -92,10 +122,10 @@
   "yt:UgzZpIN5nZ91lG_oZw94AaABAg",
   "yt:UgzmnvTnuWgixJ1Kl_p4AaABAg"
  ],
- "ultima": "2026-12-13T09:43+00:00",
+ "ultima": "2026-12-14T09:55+00:00",
  "fuentes": {
-  "reddit": "283 encontrados · errores: r/reformas: HTTP Error 404: Not Found … r/Spanish_Expats: 'subreddit'",
+  "reddit": "280 encontrados · errores: r/reformas: HTTP Error 404: Not Found … r/Spanish_Expats: 'subreddit'",
   "rss": "5 feeds · 1 encontrados",
-  "youtube": "110 vídeos · 554 comentarios"
+  "youtube": "109 vídeos · 442 comentarios"
  }
 }
