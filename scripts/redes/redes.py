@@ -497,6 +497,24 @@ def publicar_facebook(token, pagina, urls, texto, alts=None):
     return graph("POST", f"{pagina}/feed", token, message=texto, **datos)["id"]
 
 
+def _inicio(texto):
+    return re.sub(r"\s+", " ", (texto or "")).strip()[:80]
+
+
+def ya_en_instagram(token, ig, texto):
+    """Id de una publicación reciente de Instagram con el mismo texto, o None.
+
+    A veces Instagram da error («se ha bloqueado la acción») pero la publicación sale igual; así no
+    se publica dos veces al reintentarlo."""
+    try:
+        for m in graph("GET", f"{ig}/media", token, fields="id,caption", limit=15).get("data", []):
+            if _inicio(m.get("caption")) and _inicio(m.get("caption")) == _inicio(texto):
+                return m["id"]
+    except RuntimeError as ex:
+        print("No he podido mirar las publicaciones recientes de Instagram:", ex)
+    return None
+
+
 def publicar(carpeta):
     token = os.environ.get("META_PAGE_TOKEN", "").strip()
     carpeta = RAIZ / carpeta
@@ -521,7 +539,15 @@ def publicar(carpeta):
     if spec.get("ayuda"):
         entrada["ayuda"] = spec["ayuda"]
     errores = []
-    if ig:
+    # Si es un reintento (la vez anterior falló una de las redes), no se vuelve a publicar donde ya salió
+    previas = [p for p in leer_registro()["publicadas"]
+               if p.get("nombre") == spec["nombre"] and p.get("formato", "carrusel") == entrada["formato"]]
+    ya_ig = next((p["instagram"] for p in previas if p.get("instagram")), None) or (ig and ya_en_instagram(token, ig, spec["texto"]))
+    ya_fb = next((p["facebook"] for p in previas if p.get("facebook")), None)
+    if ya_ig:
+        entrada["instagram"] = ya_ig
+        print("Ya estaba en Instagram:", ya_ig)
+    elif ig:
         try:
             if es_reel:
                 # MODO_REEL=prueba: reel de prueba (a mediodía) · normal: al perfil (por la tarde) · alternos: uno y uno
@@ -538,6 +564,9 @@ def publicar(carpeta):
     else:
         errores.append("Instagram: la página no tiene una cuenta de Instagram vinculada")
     try:
+        if ya_fb:
+            entrada["facebook"] = ya_fb
+            raise FileExistsError
         if es_reel and entrada.get("prueba"):
             # El reel de prueba de Instagram solo lo ve quien no te sigue; en Facebook saldría a los seguidores
             # como un segundo reel del día, así que allí no se publica
@@ -545,6 +574,8 @@ def publicar(carpeta):
         entrada["facebook"] = (publicar_video_facebook(token, pagina, video, spec["texto"]) if es_reel
                                else publicar_facebook(token, pagina, urls, spec["texto"], textos_alternativos(spec)))
         print("Publicado en Facebook:", entrada["facebook"])
+    except FileExistsError:
+        print("Ya estaba en Facebook:", ya_fb)
     except LookupError:
         print("Reel de prueba: solo en Instagram (no en Facebook)")
     except RuntimeError as ex:
