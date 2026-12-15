@@ -1,6 +1,6 @@
 {
  "_leeme": "Ayudas detectadas automáticamente en los boletines. Revísalas: pon \"estado\": \"aprobada\" o \"descartada\". Mira README.md.",
- "ultima_busqueda": "2026-12-14T22:44",
+ "ultima_busqueda": "2026-12-15T05:25",
  "candidatas": [
   {
    "id": "bdns-938584",
@@ -154,38 +154,37 @@
    "scope": "municipal",
    "ccaa": "País Vasco",
    "tipo": [
+    "eficiencia",
+    "accesibilidad",
     "rehabilitacion"
    ],
    "dest": [
     "edificio"
    ],
    "importe": 0,
-   "imp": "Un porcentaje del presupuesto protegible según tus ingresos (en 2023, el 50 % si ingresas menos de 21.000 € al año). Máximo por vivienda sin confirmar.",
+   "imp": "Importe por vivienda o edificio pendiente de confirmar en las bases",
    "abre": "2026-11-04",
    "cierra": null,
-   "plazo": "Según la BDNS, el plazo es de tres meses desde la publicación de la convocatoria en el Boletín Oficial de Bizkaia (BOB). No hemos visto esa publicación ni su fecha.",
+   "plazo": "Tres meses desde la publicación de la convocatoria en el Boletín Oficial de Bizkaia (BOB). La fecha exacta de apertura y cierre está pendiente de confirmar.",
    "irpf": false,
    "fuente": "BDNS nº 939915",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/939915",
-   "resumen": "El Ayuntamiento de Barakaldo convoca para 2026 subvenciones para rehabilitar edificios de viviendas. El presupuesto total es de 227.652 €. No hemos podido leer las bases, así que faltan los importes por vivienda, los requisitos y los documentos. Consulta la sede electrónica del Ayuntamiento antes de pedirla.",
+   "resumen": "El Ayuntamiento de Barakaldo convoca para 2026 subvenciones para obras de rehabilitación en edificios de viviendas. Están dirigidas a personas físicas, normalmente a través de su comunidad de propietarios. El presupuesto total de la convocatoria es de 227.652 €. El importe por edificio o vivienda está pendiente de confirmar en las bases.",
    "req": [
-    "Ser persona física y haber promovido obras de rehabilitación en un edificio residencial de Barakaldo.",
-    "Tus ingresos anuales determinan el porcentaje de ayuda (tramos según el salario mínimo).",
-    "Las obras deben ser subvencionables: fachadas, estructura, seguridad, accesibilidad, habitabilidad o eficiencia energética.",
-    "Comunicar al Ayuntamiento cualquier otra ayuda recibida por la misma obra (Gobierno Vasco, IDAE, etc.)."
+    "Ser propietario de una vivienda en un edificio de Barakaldo (persona física sin actividad económica en ese uso).",
+    "Las obras deben hacerse en elementos comunes del edificio.",
+    "Las obras deben mejorar la seguridad, la accesibilidad, la habitabilidad o la eficiencia energética.",
+    "Los demás requisitos (antigüedad del edificio, acuerdo de la comunidad, etc.) están pendientes de confirmar en las bases."
    ],
    "docs": [
-    "Solicitud en el modelo del Ayuntamiento.",
-    "Documentación que acredite tus ingresos.",
-    "Presupuesto o facturas de las obras.",
-    "Documentación de la propiedad y de la comunidad. Lista exacta por confirmar en la convocatoria."
+    "Solicitud por la sede electrónica del Ayuntamiento de Barakaldo.",
+    "Los documentos exactos están pendientes de confirmar en las bases de la convocatoria."
    ],
    "pasos": [
-    "Espera a que se publique la convocatoria en el BOB y mira la fecha de apertura.",
-    "Comprueba en las bases si tus obras y tus ingresos encajan.",
-    "Reúne la documentación que pide la convocatoria.",
-    "Presenta la solicitud en la sede electrónica o en la oficina del Ayuntamiento de Barakaldo.",
-    "Justifica las obras realizadas con facturas y comprobantes de pago."
+    "Consulta las bases y la convocatoria en el Boletín Oficial de Bizkaia.",
+    "Reúne la documentación que pidan las bases.",
+    "Presenta la solicitud en la sede electrónica del Ayuntamiento de Barakaldo dentro del plazo.",
+    "Justifica la obra realizada cuando lo pidan las bases."
    ],
    "_revisar": {
     "presupuesto_total": 227652,
@@ -195,26 +194,27 @@
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "bases_no_corresponden": true,
     "ia": {
-     "fecha": "2026-12-01",
-     "documento": "página web (no eran las bases de esta ayuda: buscada en internet)",
+     "fecha": "2026-12-15",
+     "documento": "no se pudo descargar (<urlopen error timed out>) (extracto; bases en Bases reguladoras publicadas en el BOB de 21/03/2018 (anuncio II-1292); convocatoria 2026 en el BOB, fecha pendiente de confirmar.)",
      "recomendacion": "publicar",
-     "motivo": "Son subvenciones del Ayuntamiento de Barakaldo para rehabilitar edificios de viviendas, es decir, para obras en comunidades de propietarios."
+     "motivo": "Son subvenciones del Ayuntamiento de Barakaldo para obras en elementos comunes de edificios de viviendas (seguridad, accesibilidad, habitabilidad o eficiencia)."
     },
     "confirmar": [
-     "No se han podido leer las bases ni la convocatoria. El PDF de las bases de 2018 en el BOB pide un código anti-robots y no se ha podido abrir.",
-     "Comprueba el importe por vivienda o el porcentaje de subvención, con su máximo, y qué obras se subvencionan.",
-     "Comprueba la fecha de publicación en el BOB, de la que depende el plazo de 3 meses, y los requisitos y documentos.",
-     "La URL de solicitud es la lista de trámites de la sede de Barakaldo. Busca en ella la ficha «Subvenciones a la rehabilitación de edificios 2026»."
+     "No se pudo leer la convocatoria ni las bases (el PDF del BOB está bloqueado). Hay que comprobar importe, porcentaje y máximo, requisitos, documentación y fechas.",
+     "La BDNS indica plazo de tres meses desde la publicación en el BOB; no consta la fecha de publicación.",
+     "La URL es el listado de trámites de la sede, donde aparece «Subvenciones a la rehabilitación de edificios 2026»; falta el enlace directo."
     ],
     "espera": {
      "desde": "2026-11-05",
-     "intentos": 5,
-     "proxima": "2026-12-15"
-    }
+     "intentos": 6,
+     "proxima": "2027-01-05"
+    },
+    "referencia_bases": "Bases reguladoras publicadas en el BOB de 21/03/2018 (anuncio II-1292); convocatoria 2026 en el BOB, fecha pendiente de confirmar."
    },
    "prov": "Bizkaia",
    "muni": "Barakaldo",
-   "sede": "https://www.barakaldo.eus/OficinaVirtualBarakaldo/tramites/tramitesDisponibles.do"
+   "sede": "https://www.barakaldo.eus/OficinaVirtualBarakaldo/tramites/tramitesDisponibles.do",
+   "sedeTipo": "catalogo"
   },
   {
    "id": "bdns-942250",

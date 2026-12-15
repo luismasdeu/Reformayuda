@@ -1,10 +1,17 @@
 {
- "fecha": "2026-12-14T22:44",
+ "fecha": "2026-12-15T05:26",
  "modelo": "claude-sonnet-5-5",
- "procesadas": [],
+ "procesadas": [
+  {
+   "id": "bdns-939915",
+   "documento": "no se pudo descargar (<urlopen error timed out>) (extracto; bases en Bases reguladoras publicadas en el BOB de 21/03/2018 (anuncio II-1292); convocatoria 2026 en el BOB, fecha pendiente de confirmar.)",
+   "coste_usd": 0.4016,
+   "recomendacion": "publicar"
+  }
+ ],
  "errores": [],
- "coste_usd": 0.0,
+ "coste_usd": 0.402,
  "pendientes_por_tope": 0,
- "gasto_mes_usd": 10.432,
+ "gasto_mes_usd": 10.834,
  "limite_mes_usd": 20.0
 }
