@@ -655,7 +655,52 @@ def reiniciar(solo=None):
     print("Calendario reiniciado.")
 
 
+def duplicados(nombres):
+    """Borra de Facebook las copias repetidas de una misma publicación (de reintentos tras un fallo).
+
+    De cada nombre se queda la última que salió en Instagram (o la última, si ninguna salió) y se borran
+    de Facebook las demás. Sin nombres solo enseña lo que borraría. Instagram se borra a mano desde la app."""
+    reg = leer_registro()
+    grupos = {}
+    for p in reg["publicadas"]:
+        grupos.setdefault((p.get("formato", "carrusel"), p["nombre"]), []).append(p)
+    planes = []
+    for (formato, nombre), ps in grupos.items():
+        if len(ps) < 2:
+            continue
+        queda = ([p for p in ps if p.get("instagram")] or ps)[-1]
+        sobran = [p for p in ps if p is not queda and p.get("facebook") and p["facebook"] != queda.get("facebook")
+                  and not p.get("facebook_borrado")]
+        if sobran:
+            planes.append((nombre, queda, sobran))
+            print(f"{formato} {nombre}: se queda {queda['fecha']} · copias en Facebook: {[p['facebook'] for p in sobran]}")
+    if not nombres:
+        print("Sin nombres: no borro nada.")
+        return
+    token = os.environ["META_PAGE_TOKEN"]
+    yo = graph("GET", "me", token, fields="name")
+    if "obrayuda" not in yo.get("name", "").lower():
+        sys.exit(f"El token es de «{yo.get('name')}», no de Obrayuda. No borro nada.")
+    for nombre, queda, sobran in planes:
+        if nombre not in nombres:
+            continue
+        for p in sobran:
+            try:
+                graph("DELETE", p["facebook"], token)
+                print("Borrada de Facebook la copia repetida:", p["facebook"], nombre, p["fecha"])
+                p["facebook_borrado"] = True
+                p["motivo"] = "copia repetida por un reintento"
+                reg.setdefault("archivadas", []).append(p)
+                reg["publicadas"].remove(p)
+            except RuntimeError as ex:
+                print("No se pudo borrar", p["facebook"], str(ex)[:200])
+    guardar_registro(reg)
+
+
 if __name__ == "__main__":
+    if sys.argv[1:2] == ["duplicados"]:
+        duplicados(sys.argv[2:])
+        sys.exit(0)
     if sys.argv[1:2] == ["reiniciar"]:
         reiniciar(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else None)
         sys.exit(0)

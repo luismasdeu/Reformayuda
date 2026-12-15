@@ -1,0 +1,40 @@
+# Borra de Facebook las copias repetidas de una publicación (reintentos tras un fallo de Instagram).
+# Sin nombres solo enseña lo que borraría. Instagram se borra a mano desde la app.
+name: Redes · borrar copias repetidas
+
+on:
+  workflow_dispatch:
+    inputs:
+      nombres:
+        description: "Nombres de las publicaciones, separados por espacios (vacío = solo enseñar)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: redes
+  cancel-in-progress: false
+
+jobs:
+  duplicados:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Borrar copias repetidas de Facebook
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          NOMBRES: ${{ inputs.nombres }}
+        run: python scripts/redes/redes.py duplicados $NOMBRES
+      - name: Guardar
+        run: |
+          git config user.name "reformayuda-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add revision/redes.json
+          git diff --cached --quiet || (git commit -m "Redes: borradas copias repetidas de Facebook" && (for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break || (git rebase --abort 2>/dev/null; sleep 7); done))
