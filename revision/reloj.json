@@ -1,14 +1,4 @@
 {
- "2026-12-08": {
-  "buscar": "06:19",
-  "calentar": "09:54",
-  "radar": "10:55",
-  "carrusel": "ya publicado",
-  "historia": "13:28",
-  "reel-prueba": "ya publicado",
-  "noticia": "16:48",
-  "reel": "19:53"
- },
  "2026-12-09": {
   "buscar": "06:24",
   "calentar": "09:59",
@@ -78,5 +68,6 @@
   "reel-prueba": "14:49",
   "noticia": "16:52",
   "reel": "19:55"
- }
+ },
+ "2026-12-16": {}
 }
