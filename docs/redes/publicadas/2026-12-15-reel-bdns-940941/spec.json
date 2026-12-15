@@ -1,0 +1,57 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "escenas": [
+  {
+   "tipo": "golpe",
+   "meme": "lupa",
+   "texto": "Yo buscando ayudas para **adaptar tu casa**",
+   "abajo": "y en Torrent hay una abierta",
+   "voz": "Antes de adaptar tu casa en Torrent, para un momento. Pues ahora mismo en Torrent hay una ayuda abierta.",
+   "variante": 2
+  },
+  {
+   "tipo": "cifra",
+   "texto": "Accesibilidad y fachadas de edificios residenciales en Torrent",
+   "cifra": "Hasta 4.000 €",
+   "voz": "Accesibilidad y fachadas de edificios residenciales en Torrent. Hasta 4.000 €."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "☑️",
+   "texto": "Ser propietario del edificio o de una vivienda del edificio, o ser la comunidad de…",
+   "voz": "Ser propietario del edificio o de una vivienda del edificio, o ser la comunidad de propietarios si la obra afecta a elementos comunes."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🏠",
+   "texto": "Edificio predominantemente residencial. Para fachadas, construido antes de 1998 según el…",
+   "voz": "Edificio predominantemente residencial. Para fachadas, construido antes de 1998 según el Catastro."
+  },
+  {
+   "tipo": "golpe",
+   "meme": "papeleo",
+   "variante": 26,
+   "texto": "Los papeles: **6 documentos**",
+   "abajo": "prepáralos antes de empezar",
+   "voz": "Te pedirán 6 documentos: prepáralos antes de empezar la obra."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "📅",
+   "texto": "Plazo hasta el 21 de octubre",
+   "voz": "Plazo hasta el 21 de octubre. Mejor no esperes al último día."
+  },
+  {
+   "tipo": "cta",
+   "texto": "Comenta **AYUDA** y te paso el enlace oficial",
+   "palabra": "AYUDA",
+   "voz": "Comenta ayuda, y te paso el enlace oficial."
+  }
+ ],
+ "texto": "🏠 Accesibilidad y fachadas de edificios residenciales en Torrent\n\n📍 Torrent (Valencia)\n💶 Hasta el 50 % de la obra, con un máximo de 4.000 € (8.000 € si incluye la primera instalación de ascensor)\n📅 Plazo hasta el 21 de octubre\n\nEl Ayuntamiento de Torrent da subvenciones para mejorar la accesibilidad y restaurar fachadas en edificios residenciales. Presupuesto total de la convocatoria: 200.000 €. El plazo para pedirla empezará cuando se publique el extracto en el Boletín Oficial de la Provincia de Valencia.\n\n💬 Comenta AYUDA y te paso el enlace oficial.\n🔎 Más ayudas de tu zona: obrayuda.es (enlace en el perfil)\n\nFuente: BDNS nº 940941. Obrayuda no es un organismo público.\n\n#ayudasvivienda #subvenciones #accesibilidad #torrent #reformas",
+ "formato": "reel",
+ "tipo": "ayuda",
+ "nombre": "bdns-940941",
+ "ayuda": "bdns-940941",
+ "fecha": "2026-12-15"
+}
