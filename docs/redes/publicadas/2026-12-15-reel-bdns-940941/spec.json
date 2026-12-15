@@ -3,11 +3,11 @@
  "escenas": [
   {
    "tipo": "golpe",
-   "meme": "lupa",
-   "texto": "Yo buscando ayudas para **adaptar tu casa**",
-   "abajo": "y en Torrent hay una abierta",
-   "voz": "Antes de adaptar tu casa en Torrent, para un momento. Pues ahora mismo en Torrent hay una ayuda abierta.",
-   "variante": 2
+   "meme": "fiesta",
+   "texto": "Cuando descubres que te pagan **parte de la obra**",
+   "abajo": "Hasta 4.000 €",
+   "voz": "Antes de adaptar tu casa en Torrent, para un momento. Te pueden dar hasta 4.000 €.",
+   "variante": 5
   },
   {
    "tipo": "cifra",
