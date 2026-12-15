@@ -1,0 +1,44 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "estilo": "lista",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "texto": "¿Qué obra te devuelve **más dinero** en la renta?",
+   "voz": "¿Qué obra te devuelve más dinero en la declaración de la renta?"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "De **menos a más**, en 3 escalones",
+   "voz": "Te lo ordeno de menos a más, en tres escalones."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🥉",
+   "texto": "**20 %**: obras que bajan el gasto en calefacción y frío",
+   "voz": "Tercero: el veinte por ciento, hasta mil euros al año, por obras que bajan lo que gastas en calefacción y aire.",
+   "n": 3
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🥈",
+   "texto": "**40 %**: si la casa mejora mucho su consumo de energía",
+   "voz": "Segundo: el cuarenta por ciento, hasta tres mil euros al año, si la vivienda mejora mucho su consumo. Y el primero sorprende.",
+   "n": 2
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🥇",
+   "texto": "**60 %**: obras de todo el edificio, hasta 9.000 €",
+   "voz": "Primero: el sesenta por ciento en obras del edificio entero. Hasta nueve mil euros en total por vecino.",
+   "n": 1
+  },
+  {
+   "tipo": "cta",
+   "comentario": true,
+   "texto": "¿Cuál de las tres **te tocaría a ti**?",
+   "voz": "¿Cuál de las tres te tocaría a ti? Te leo en comentarios."
+  }
+ ],
+ "texto": "Qué obra te devuelve más en la renta, de menos a más 🏆\n\n• 20 %: obras que reducen la demanda de calefacción y refrigeración (hasta 1.000 € al año)\n• 40 %: obras que mejoran mucho el consumo de energía de la vivienda (hasta 3.000 € al año)\n• 60 %: obras de eficiencia en el edificio entero (hasta 9.000 € en total)\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 ¿Cuál de las tres te tocaría a ti?\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#deduccionirpf #rentaalaplaza #comunidaddevecinos #eficienciaenergetica #reformas"
+}

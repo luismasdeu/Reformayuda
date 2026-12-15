@@ -1,0 +1,41 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "estilo": "subtitulos",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "texto": "¿Una obra de **7.500 €** que al final te sale por 4.500?",
+   "voz": "¿Una obra de siete mil quinientos euros que al final te sale por cuatro mil quinientos?"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "Así funciona la **deducción del 40 %**",
+   "voz": "Así funciona la deducción del cuarenta por ciento."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🧾",
+   "texto": "Obra para ahorrar energía en tu vivienda: **7.500 €**",
+   "voz": "Haces una obra para que tu casa gaste menos energía. Te cuesta siete mil quinientos euros."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "📈",
+   "texto": "Si el certificado demuestra una **mejora grande**…",
+   "voz": "Si el certificado energético demuestra que la casa mejora mucho, entras en el cuarenta por ciento. Y ahora la cuenta."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "💶",
+   "texto": "…Hacienda te devuelve hasta **3.000 €**",
+   "voz": "El cuarenta por ciento de siete mil quinientos son tres mil euros. Es el máximo por año. Factura a tu nombre y nada de efectivo."
+  },
+  {
+   "tipo": "cta",
+   "texto": "Comenta **AISLAR** y te digo qué obras cuentan",
+   "voz": "Comenta aislar, y te cuento qué obras cuentan.",
+   "palabra": "AISLAR"
+  }
+ ],
+ "texto": "Una obra de 7.500 € que al final te cuesta 4.500 € 💶\n\n• La deducción del IRPF por eficiencia energética puede ser del 40 %, hasta 3.000 € al año\n• Hace falta un certificado energético antes y otro después que demuestren la mejora\n• Factura a tu nombre y pago que no sea en efectivo\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta AISLAR y te digo qué obras cuentan.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#deduccionirpf #eficienciaenergetica #reformas #ahorroenergetico #hacienda"
+}

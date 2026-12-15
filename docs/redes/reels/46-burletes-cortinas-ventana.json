@@ -1,0 +1,41 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "estilo": "subtitulos",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "texto": "¿Burletes, cortinas gordas… y en casa **sigue entrando frío**?",
+   "voz": "Has puesto burletes, cortinas gordas… y en casa sigue entrando frío."
+  },
+  {
+   "tipo": "golpe",
+   "texto": "Quizá el problema es **la ventana**",
+   "voz": "Quizá el problema no es lo que pones delante. Es la ventana."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🪟",
+   "texto": "Burletes y cortinas ayudan, pero **no arreglan** una ventana vieja",
+   "voz": "Los burletes y las cortinas ayudan un poco. Pero no arreglan una ventana vieja que deja pasar el frío."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🔥",
+   "texto": "Cambiarla puede bajar lo que gastas en **calefacción**",
+   "voz": "Cambiar la ventana puede bajar lo que gastas en calefacción. Y aquí viene lo bueno."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "💶",
+   "texto": "Puede desgravar un **20 % o un 40 %** en la renta",
+   "voz": "Puede desgravar un veinte o un cuarenta por ciento en la renta. Con certificado energético antes y después."
+  },
+  {
+   "tipo": "cta",
+   "texto": "Comenta **VENTANAS** y te digo cómo pedirlo",
+   "voz": "Comenta ventanas, y te digo cómo pedirlo.",
+   "palabra": "VENTANAS"
+  }
+ ],
+ "texto": "Burletes, cortinas gordas… y sigue entrando frío 🪟\n\n• Burletes y cortinas ayudan, pero no arreglan una ventana vieja\n• Cambiar las ventanas puede bajar lo que gastas en calefacción\n• Puede darte una deducción del 20 % o del 40 % en el IRPF, con certificado energético antes y después\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta VENTANAS y te digo cómo pedirlo.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#ventanas #aislamiento #deduccionirpf #ahorroenergetico #reformas"
+}

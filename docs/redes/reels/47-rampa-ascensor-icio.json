@@ -1,0 +1,41 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "estilo": "subtitulos",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "texto": "¿Tu edificio necesita **rampa o ascensor** y os frena el coste?",
+   "voz": "¿Tu edificio necesita una rampa o un ascensor, y lo que os frena es el coste?"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "Hay un impuesto que se puede **rebajar hasta el 95 %**",
+   "voz": "Hay un impuesto de la obra que se puede rebajar hasta el noventa y cinco por ciento."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🏛️",
+   "texto": "Las obras con licencia pagan el **ICIO**, un impuesto municipal",
+   "voz": "Las obras que piden licencia pagan el ICIO. Es un impuesto del ayuntamiento. Pero ojo."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "♿",
+   "texto": "En obras de **accesibilidad**, muchos ayuntamientos lo rebajan",
+   "voz": "En obras de accesibilidad, como una rampa o un ascensor, muchos ayuntamientos lo rebajan."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "📜",
+   "texto": "Hasta el **95 %**: míralo en su ordenanza fiscal",
+   "voz": "La rebaja puede llegar al noventa y cinco por ciento. Cada ayuntamiento lo decide en su ordenanza fiscal."
+  },
+  {
+   "tipo": "cta",
+   "comentario": true,
+   "texto": "¿En tu edificio hace falta **rampa o ascensor**?",
+   "voz": "¿En tu edificio hace falta una rampa o un ascensor? Cuéntamelo."
+  }
+ ],
+ "texto": "Rampa o ascensor en tu edificio: un impuesto que puede bajar mucho ♿\n\n• Las obras con licencia pagan el ICIO, un impuesto del ayuntamiento\n• En obras de accesibilidad, muchos ayuntamientos lo bonifican\n• La rebaja puede llegar al 95 %, según la ordenanza fiscal de cada municipio\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 ¿En tu edificio hace falta rampa o ascensor? Cuéntamelo.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#accesibilidad #ascensor #comunidaddevecinos #icio #reformas"
+}
