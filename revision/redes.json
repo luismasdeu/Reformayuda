@@ -244,6 +244,15 @@
    "tipo": "consejo",
    "instagram": "17999368908064869",
    "facebook": "1378134662059664_122112514179563035"
+  },
+  {
+   "fecha": "2026-12-15",
+   "formato": "reel",
+   "nombre": "bdns-940941",
+   "tipo": "ayuda",
+   "ayuda": "bdns-940941",
+   "facebook": "1193444220197464",
+   "error": "Instagram: subida del vídeo: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   }
  ],
  "borradas_por_error": [
