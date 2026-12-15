@@ -62,25 +62,6 @@
    "facebook": "1378134662059664_122107470675563035"
   },
   {
-   "fecha": "2026-12-05",
-   "formato": "reel",
-   "nombre": "irpf-ee",
-   "tipo": "ayuda",
-   "ayuda": "irpf-ee",
-   "facebook": "1152755387484734",
-   "error": "Instagram: subida del vídeo: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-  },
-  {
-   "fecha": "2026-12-05",
-   "formato": "reel",
-   "nombre": "irpf-ee",
-   "tipo": "ayuda",
-   "ayuda": "irpf-ee",
-   "facebook": "1074764368956888",
-   "error": "Instagram: subida del vídeo: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-   "youtube": "QiWBRnBcN90"
-  },
-  {
    "fecha": "2026-12-06",
    "formato": "reel",
    "nombre": "irpf-ee",
@@ -484,6 +465,29 @@
    "error": "Instagram: 17841462709401320/media_publish: 400 {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"El archivo multimedia no está listo para publicar; espera un momento\",\"error_user_title\":\"No se puede publicar\",\"fbtrace_id\":\"AQTqn5qD-kI9Zuj0OZylBnz\"}}",
    "facebook_borrado": true,
    "motivo": "copia repetida por un reintento"
+  },
+  {
+   "fecha": "2026-12-05",
+   "formato": "reel",
+   "nombre": "irpf-ee",
+   "tipo": "ayuda",
+   "ayuda": "irpf-ee",
+   "facebook": "1152755387484734",
+   "error": "Instagram: subida del vídeo: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+   "facebook_borrado": true,
+   "motivo": "copia repetida por un reintento (en Facebook ya no existía)"
+  },
+  {
+   "fecha": "2026-12-05",
+   "formato": "reel",
+   "nombre": "irpf-ee",
+   "tipo": "ayuda",
+   "ayuda": "irpf-ee",
+   "facebook": "1074764368956888",
+   "error": "Instagram: subida del vídeo: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+   "youtube": "QiWBRnBcN90",
+   "facebook_borrado": true,
+   "motivo": "copia repetida por un reintento (en Facebook ya no existía)"
   }
  ]
 }
