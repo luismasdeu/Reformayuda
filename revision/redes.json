@@ -253,6 +253,16 @@
    "ayuda": "bdns-940941",
    "facebook": "1193444220197464",
    "error": "Instagram: subida del vídeo: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  },
+  {
+   "fecha": "2026-12-15",
+   "formato": "reel",
+   "nombre": "bdns-940941",
+   "tipo": "ayuda",
+   "ayuda": "bdns-940941",
+   "instagram": "18114522595930389",
+   "prueba": false,
+   "facebook": "1193444220197464"
   }
  ],
  "borradas_por_error": [
