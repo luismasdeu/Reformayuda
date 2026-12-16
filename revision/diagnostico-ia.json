@@ -1,34 +1,9 @@
 {
- "fecha": "2026-12-16T01:15",
+ "fecha": "2026-12-16T05:24",
  "modelo": "claude-sonnet-5-5",
- "procesadas": [
-  {
-   "id": "bdns-948816",
-   "documento": "PDF de 32 páginas (texto)",
-   "coste_usd": 0.0814,
-   "recomendacion": "descartar"
-  },
-  {
-   "id": "bdns-948635",
-   "documento": "página web (extracto; bases en Anuncio en el BOG nº 65 de 10/04/2026 (convocatoria y bases enlazadas desde la sede electrónica).)",
-   "coste_usd": 0.0947,
-   "recomendacion": "descartar"
-  },
-  {
-   "id": "bdns-948704",
-   "documento": "página web (no eran las bases de esta ayuda: buscada en internet)",
-   "coste_usd": 0.1422,
-   "recomendacion": "publicar"
-  },
-  {
-   "id": "bdns-948702",
-   "documento": "página web (no eran las bases de esta ayuda: buscada en internet)",
-   "coste_usd": 0.3198,
-   "recomendacion": "publicar"
-  }
- ],
+ "procesadas": [],
  "errores": [],
- "coste_usd": 0.638,
+ "coste_usd": 0.0,
  "pendientes_por_tope": 0,
  "gasto_mes_usd": 11.474,
  "limite_mes_usd": 20.0
