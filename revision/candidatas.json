@@ -1,6 +1,6 @@
 {
  "_leeme": "Ayudas detectadas automáticamente en los boletines. Revísalas: pon \"estado\": \"aprobada\" o \"descartada\". Mira README.md.",
- "ultima_busqueda": "2026-12-15T05:25",
+ "ultima_busqueda": "2026-12-16T01:14",
  "candidatas": [
   {
    "id": "bdns-938584",
@@ -851,6 +851,267 @@
    },
    "prov": "Tarragona",
    "muni": "Ulldecona",
+   "sedeTipo": "ninguna"
+  },
+  {
+   "id": "bdns-948816",
+   "estado": "descartada",
+   "title": "202604408004 Dir_22.2.a_Subvención ASITES_Desarrollo actuaciones y acompañamiento en salud emocional inquilinos parque municipal de vivienda",
+   "org": "MURCIA · AYUNTAMIENTO DE MURCIA",
+   "scope": "municipal",
+   "ccaa": "all",
+   "tipo": [
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-01-01",
+   "cierra": "2026-12-31",
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 948816",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/948816",
+   "resumen": "202604408004 Dir_22.2.a_Subvención ASITES_Desarrollo actuaciones y acompañamiento en salud emocional inquilinos parque municipal de vivienda",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 6000,
+    "bases_reguladoras": "https://www.borm.es/services/anuncio/ano/2023/numero/843/pdf",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "ia": {
+     "fecha": "2026-12-16",
+     "documento": "PDF de 32 páginas (texto)",
+     "recomendacion": "descartar",
+     "motivo": "Es una subvención directa a una entidad (ASITES) para acompañamiento en salud emocional de inquilinos del parque municipal de vivienda; no paga obras en viviendas."
+    },
+    "confirmar": [
+     "El documento adjunto es la ordenanza general de subvenciones del Ayuntamiento de Murcia, no la convocatoria concreta.",
+     "Ayuda de concesión directa a una entidad, sin obras en vivienda."
+    ]
+   },
+   "muni": "Murcia"
+  },
+  {
+   "id": "bdns-948635",
+   "estado": "descartada",
+   "title": "Rehabilitación y accesibilidad de viviendas y edificios en Tolosa",
+   "org": "TOLOSA · AYUNTAMIENTO DE TOLOSA",
+   "scope": "municipal",
+   "ccaa": "País Vasco",
+   "tipo": [
+    "eficiencia",
+    "ventanas",
+    "accesibilidad",
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda",
+    "edificio"
+   ],
+   "importe": 0,
+   "imp": "El importe por vivienda o por obra está pendiente de confirmar en las bases. El presupuesto total es de 300.000 €.",
+   "abre": "2026-04-13",
+   "cierra": "2026-05-13",
+   "plazo": "Del 13 de abril al 13 de mayo de 2026, según la página del trámite. La ficha de la BDNS indica 20 días hábiles desde la publicación en el BOG, por lo que conviene confirmar las fechas.",
+   "irpf": false,
+   "fuente": "BDNS nº 948635",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/948635",
+   "resumen": "El Ayuntamiento de Tolosa paga una parte de obras ya hechas de rehabilitación, mejora energética y accesibilidad en edificios residenciales y viviendas del suelo urbano. Hay siete líneas: accesibilidad, fachada y cubierta, estructura, edificios catalogados, ventanas, adecuación de viviendas de personas con movilidad reducida o mayores de 65 años, y obras señaladas en la ITE. Las obras debían hacerse entre el 11 de septiembre de 2025 y el 10 de abril de 2026. Pueden pedirla personas físicas y comunidades de propietarios.",
+   "req": [
+    "Las obras deben estar ya ejecutadas, entre el 11/09/2025 y el 10/04/2026.",
+    "Las obras deben estar en suelo urbano de Tolosa.",
+    "Puedes pedirla si eres propietario/a, usufructuario/a o inquilino/a de la vivienda, o si eres una comunidad de propietarios legalmente constituida.",
+    "Si no eres el propietario, necesitas su autorización.",
+    "Para la línea 6, la persona debe tener movilidad reducida o más de 65 años.",
+    "Hay que cumplir los requisitos de las bases y de la convocatoria."
+   ],
+   "docs": [
+    "Impreso de solicitud y documento de representación, si procede.",
+    "Certificado final de obra y fotografías en color de las obras.",
+    "Facturas y recibos de las obras, y listado de gastos.",
+    "Balance de gastos e ingresos y relación de otras ayudas o ingresos.",
+    "CIF y acuerdo de la comunidad de propietarios, si es el caso.",
+    "Autorización del propietario o contrato de alquiler, si no eres el propietario o no estás empadronado/a en la vivienda.",
+    "Certificados de renta, DNI o discapacidad, según tu caso."
+   ],
+   "pasos": [
+    "Comprueba que tu obra encaja en una de las siete líneas.",
+    "Reúne el certificado final de obra, las facturas y el resto de documentos.",
+    "Rellena el impreso de solicitud.",
+    "Preséntala del 13 de abril al 13 de mayo de 2026 en el registro electrónico o en UDATE (Plaza Zaharra 6A).",
+    "Responde a posibles requerimientos y alegaciones del Ayuntamiento.",
+    "Justifica la obra cuando el Ayuntamiento te lo pida."
+   ],
+   "_revisar": {
+    "presupuesto_total": 300000,
+    "bases_reguladoras": "https://uzt.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?De=CA071120882",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "referencia_bases": "Anuncio en el BOG nº 65 de 10/04/2026 (convocatoria y bases enlazadas desde la sede electrónica).",
+    "ia": {
+     "fecha": "2026-12-16",
+     "documento": "página web (extracto; bases en Anuncio en el BOG nº 65 de 10/04/2026 (convocatoria y bases enlazadas desde la sede electrónica).)",
+     "recomendacion": "descartar",
+     "motivo": "Cerró el 2026-05-13 sin que llegara a confirmarse la apertura."
+    },
+    "confirmar": [
+     "Falta el importe o porcentaje máximo por línea; consultar la convocatoria en el BOG nº 65 de 10/04/2026.",
+     "Las fechas de la BDNS (20 días hábiles desde el BOG) no coinciden exactamente con el plazo de la sede (13/04 a 13/05/2026).",
+     "No consta el texto íntegro de la convocatoria, solo la página del trámite.",
+     "Revisar si hay límites de ingresos o criterios de valoración."
+    ]
+   },
+   "prov": "Gipuzkoa",
+   "muni": "Tolosa",
+   "sede": "https://uzt.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?De=CA071120882",
+   "sedeTipo": "tramite"
+  },
+  {
+   "id": "bdns-948704",
+   "estado": "espera",
+   "title": "Rehabilitación integral de edificios y viviendas en Galicia",
+   "org": "GALICIA · INSTITUTO GALLEGO DE LA VIVIENDA Y SUELO (IGVS)",
+   "scope": "autonomica",
+   "ccaa": "Galicia",
+   "tipo": [
+    "eficiencia",
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda",
+    "edificio"
+   ],
+   "importe": 0,
+   "imp": "Importe por vivienda pendiente de confirmar en las bases",
+   "abre": "2027-01-11",
+   "cierra": "2027-03-11",
+   "plazo": "Del 11 de enero al 11 de marzo de 2027, según la ficha de la BDNS. Las fechas están pendientes de confirmar en las bases.",
+   "irpf": false,
+   "fuente": "BDNS nº 948704",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/948704",
+   "resumen": "El Instituto Gallego de la Vivienda y Suelo (IGVS) convoca para 2027 ayudas a la rehabilitación integral de edificios de viviendas y de viviendas en Galicia. El presupuesto total es de 19.705.000 €. La cuantía por vivienda, los requisitos y las obras subvencionables están pendientes de confirmar en las bases.",
+   "req": [
+    "Requisitos de las personas y comunidades beneficiarias pendientes de confirmar en las bases.",
+    "Condiciones de las obras y de la vivienda o el edificio pendientes de confirmar en las bases.",
+    "Límites de ingresos, si los hay, pendientes de confirmar en las bases."
+   ],
+   "docs": [
+    "Documentación pendiente de confirmar en las bases.",
+    "Consulta el texto de la convocatoria en el Diario Oficial de Galicia.",
+    "Se confirmará la lista completa cuando se publiquen las bases."
+   ],
+   "pasos": [
+    "Consulta las bases publicadas en el Diario Oficial de Galicia.",
+    "Comprueba si tu vivienda o edificio cumple los requisitos.",
+    "Presenta la solicitud en el plazo por la vía que indiquen las bases.",
+    "Justifica la obra cuando se te indique."
+   ],
+   "_revisar": {
+    "presupuesto_total": 19705000,
+    "bases_reguladoras": "https://www.xunta.gal/diario-oficial-galicia/portalPublicoHome.do?fecha=20261124&ruta=Indice225_es.html",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "GRAN EMPRESA PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "bases_no_corresponden": true,
+    "ia": {
+     "fecha": "2026-12-16",
+     "documento": "página web (no eran las bases de esta ayuda: buscada en internet)",
+     "recomendacion": "publicar",
+     "motivo": "Son ayudas del IGVS para la rehabilitación integral de edificios de viviendas y de viviendas, es decir, para obras."
+    },
+    "confirmar": [
+     "No se han podido leer las bases ni la convocatoria. Hay que confirmar importe por vivienda, requisitos, documentación y vía de solicitud.",
+     "Hay que comprobar las fechas de apertura y cierre, que salen solo de la BDNS.",
+     "Hay que comprobar si las obras incluyen eficiencia, accesibilidad u otras, y buscar la URL del trámite en la sede de la Xunta."
+    ],
+    "espera": {
+     "desde": "2026-12-16",
+     "intentos": 1,
+     "proxima": "2026-12-19"
+    }
+   },
+   "sedeTipo": "ninguna"
+  },
+  {
+   "id": "bdns-948702",
+   "estado": "espera",
+   "title": "Rehabilitación integral de edificios y viviendas en Galicia 2027",
+   "org": "GALICIA · INSTITUTO GALLEGO DE LA VIVIENDA Y SUELO (IGVS)",
+   "scope": "autonomica",
+   "ccaa": "Galicia",
+   "tipo": [
+    "eficiencia",
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda",
+    "edificio"
+   ],
+   "importe": 0,
+   "imp": "Importe por vivienda pendiente de confirmar en las bases. El presupuesto total de la convocatoria es de 3.000.000 €.",
+   "abre": "2027-01-11",
+   "cierra": "2027-03-11",
+   "plazo": "Del 11 de enero al 11 de marzo de 2027, según la BDNS.",
+   "irpf": false,
+   "fuente": "BDNS nº 948702",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/948702",
+   "resumen": "El Instituto Gallego de la Vivienda y Suelo (IGVS) convoca para 2027 ayudas a la rehabilitación integral de edificios de viviendas y de viviendas. La solicitud se puede presentar del 11 de enero al 11 de marzo de 2027. El importe por vivienda, los requisitos y los trámites están pendientes de confirmar en las bases oficiales.",
+   "req": [
+    "Los requisitos concretos están pendientes de confirmar en las bases oficiales.",
+    "La ayuda se dirige a personas físicas sin actividad económica, según la BDNS.",
+    "La obra debe ser de rehabilitación integral de una vivienda o de un edificio de viviendas en Galicia."
+   ],
+   "docs": [
+    "La lista de documentos está pendiente de confirmar en las bases oficiales.",
+    "Prepara tu DNI y los datos de la vivienda o del edificio.",
+    "Ten a mano el proyecto o la memoria de la obra y su presupuesto."
+   ],
+   "pasos": [
+    "Consulta las bases oficiales en el Diario Oficial de Galicia.",
+    "Reúne la documentación que pidan las bases.",
+    "Presenta la solicitud entre el 11 de enero y el 11 de marzo de 2027.",
+    "Espera la resolución del IGVS.",
+    "Haz la obra y justifícala en el plazo que fijen las bases."
+   ],
+   "_revisar": {
+    "presupuesto_total": 3000000,
+    "bases_reguladoras": "https://www.xunta.gal/diario-oficial-galicia/portalPublicoHome.do?fecha=20261124&ruta=Indice225_es.html",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "bases_no_corresponden": true,
+    "ia": {
+     "fecha": "2026-12-16",
+     "documento": "página web (no eran las bases de esta ayuda: buscada en internet)",
+     "recomendacion": "publicar",
+     "motivo": "Son ayudas del IGVS para la rehabilitación integral de edificios de viviendas y de viviendas, es decir, para obras de reforma y rehabilitación."
+    },
+    "confirmar": [
+     "No se han podido consultar las bases: faltan el importe por vivienda, los porcentajes, los requisitos y los documentos.",
+     "Hay que confirmar el trámite de solicitud en la sede electrónica de la Xunta, que no consta.",
+     "Hay que confirmar si la ayuda es para particulares, comunidades o ambos, y qué obras cubre."
+    ],
+    "espera": {
+     "desde": "2026-12-16",
+     "intentos": 1,
+     "proxima": "2026-12-19"
+    }
+   },
    "sedeTipo": "ninguna"
   }
  ],
