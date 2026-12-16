@@ -280,6 +280,16 @@
    "tipo": "guion",
    "instagram": "18097795406285293",
    "prueba": true
+  },
+  {
+   "fecha": "2026-12-16",
+   "formato": "reel",
+   "nombre": "bdns-934548",
+   "tipo": "ayuda",
+   "ayuda": "bdns-934548",
+   "facebook": "1391373806286574",
+   "error": "Instagram: subida del vídeo: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+   "youtube": "mZhLdogftnQ"
   }
  ],
  "borradas_por_error": [
