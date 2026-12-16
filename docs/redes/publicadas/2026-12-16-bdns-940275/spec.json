@@ -1,0 +1,46 @@
+{
+ "slides": [
+  {
+   "tipo": "portada",
+   "ceja": "Ayuda abierta · Madrid",
+   "titulo": "Reparar viviendas dañadas por incendios en la Sierra Oeste de Madrid",
+   "sub": "Plazo hasta el 11 de enero",
+   "cifra": "Hasta 100.000 €"
+  },
+  {
+   "tipo": "lista",
+   "ceja": "Quién puede pedirla",
+   "titulo": "Requisitos",
+   "marcas": "check",
+   "puntos": [
+    "Ser mayor de edad y tener nacionalidad española, de la UE, del EEE o suiza, o residencia regular en España",
+    "La vivienda era tu residencia habitual y permanente cuando ocurrieron los incendios de julio de 2026",
+    "La vivienda está en uno de los 17 municipios afectados de la Sierra Oeste, como Aldea del Fresno, Navas del…",
+    "Ser propietario. Si hay más propietarios, necesitas su autorización expresa"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "ceja": "Cómo pedirla",
+   "titulo": "Paso a paso",
+   "puntos": [
+    "Pide al ayuntamiento el informe técnico de daños tras el incendio",
+    "Consigue la licencia o la orden de ejecución para las obras",
+    "Reúne la documentación y las autorizaciones de los copropietarios",
+    "Presenta la solicitud en la sede electrónica de la Comunidad de Madrid dentro del plazo"
+   ],
+   "nota": "Fuente: BDNS nº 940275. Obrayuda no es un organismo público."
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Comenta **AYUDA**\ny te paso el enlace oficial",
+   "sub": "Compártelo con quien vaya a hacer obra."
+  }
+ ],
+ "texto": "🏠 Reparar viviendas dañadas por incendios en la Sierra Oeste de Madrid\n\n📍 Provincia de Madrid\n💶 El 80 % del coste de la obra, hasta 100.000 € por vivienda. Anticipo fijo de 6.000 € al conceder la ayuda.\n📅 Plazo hasta el 11 de enero\n\nAyuda urgente de la Comunidad de Madrid para reparar tu vivienda habitual si los incendios forestales de julio de 2026 la dañaron. Cubre el 80 % de la obra. Al conceder la ayuda se paga un anticipo de 6.000 € y el resto al justificar las obras.\n\n💬 Comenta AYUDA y te paso el enlace oficial.\n🔎 Más ayudas de tu zona: obrayuda.es (enlace en el perfil)\n\nFuente: BDNS nº 940275. Obrayuda no es un organismo público.\n\n#ayudasvivienda #subvenciones #rehabilitacion #madrid #reformas",
+ "formato": "carrusel",
+ "tipo": "ayuda",
+ "nombre": "bdns-940275",
+ "ayuda": "bdns-940275",
+ "fecha": "2026-12-16"
+}
