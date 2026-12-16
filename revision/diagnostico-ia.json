@@ -1,10 +1,29 @@
 {
- "fecha": "2026-12-16T05:24",
+ "fecha": "2026-12-16T16:00",
  "modelo": "claude-sonnet-5-5",
- "procesadas": [],
+ "procesadas": [
+  {
+   "id": "bdns-949080",
+   "documento": "no se pudo descargar (HTTP Error 403: Forbidden) (descartada con la pregunta rápida)",
+   "coste_usd": 0.0058,
+   "recomendacion": "descartar"
+  },
+  {
+   "id": "bdns-949154",
+   "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (descartada con la pregunta rápida)",
+   "coste_usd": 0.0057,
+   "recomendacion": "descartar"
+  },
+  {
+   "id": "bdns-949047",
+   "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (descartada con la pregunta rápida)",
+   "coste_usd": 0.0059,
+   "recomendacion": "descartar"
+  }
+ ],
  "errores": [],
- "coste_usd": 0.0,
+ "coste_usd": 0.017,
  "pendientes_por_tope": 0,
- "gasto_mes_usd": 11.474,
+ "gasto_mes_usd": 11.492,
  "limite_mes_usd": 20.0
 }

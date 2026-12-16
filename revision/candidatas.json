@@ -1,6 +1,6 @@
 {
  "_leeme": "Ayudas detectadas automáticamente en los boletines. Revísalas: pon \"estado\": \"aprobada\" o \"descartada\". Mira README.md.",
- "ultima_busqueda": "2026-12-16T05:24",
+ "ultima_busqueda": "2026-12-16T16:00",
  "candidatas": [
   {
    "id": "bdns-938584",
@@ -985,6 +985,157 @@
     }
    },
    "sedeTipo": "ninguna"
+  },
+  {
+   "id": "bdns-949080",
+   "estado": "descartada",
+   "title": "Ayuda rehabilitación fachada CP Llevantina I Fase IV",
+   "org": "LLANÇÀ · AYUNTAMIENTO DE LLANÇÀ",
+   "scope": "municipal",
+   "ccaa": "Cataluña",
+   "tipo": [
+    "eficiencia",
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-12-16",
+   "cierra": null,
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 949080",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949080",
+   "resumen": "Ayuda rehabilitación fachada CP Llevantina I Fase IV",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 1000,
+    "bases_reguladoras": "https://www.seu-e.cat/ca/web/llanca/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/pla-estrategic-de-subvencions-199",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "ia": {
+     "fecha": "2026-12-16",
+     "documento": "no se pudo descargar (HTTP Error 403: Forbidden) (descartada con la pregunta rápida)",
+     "recomendacion": "descartar",
+     "motivo": "Es una concesión directa a un beneficiario concreto ya decidido (la comunidad de propietarios CP Llevantina I, Fase IV), por lo que no está abierta al público, sin plazo de solicitud y con un presupuesto de solo 1000 euros."
+    },
+    "confirmar": []
+   },
+   "prov": "Girona",
+   "muni": "Llançà"
+  },
+  {
+   "id": "bdns-949154",
+   "estado": "descartada",
+   "title": "SUBVENCIÓN PARA \"OBRA PARA MEJORA DE ACCESIBILIDAD A PLAZA MAYOR\"",
+   "org": "DIPUTACIÓN PROV. DE PALENCIA · DIPUTACIÓN PROVINCIAL DE PALENCIA",
+   "scope": "provincial",
+   "ccaa": "Castilla y León",
+   "tipo": [
+    "accesibilidad"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-12-16",
+   "cierra": null,
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 949154",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949154",
+   "resumen": "SUBVENCIÓN PARA \"OBRA PARA MEJORA DE ACCESIBILIDAD A PLAZA MAYOR\"",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 164395.6,
+    "bases_reguladoras": "https://www.diputaciondepalencia.es/system/files/publicacion-pdf/20160530/ordenanza_general_subvenciones_mayo_2014.pdf",
+    "abierta_segun_bdns": true,
+    "beneficiarios": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "bases_no_corresponden": true,
+    "ia": {
+     "fecha": "2026-12-16",
+     "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (descartada con la pregunta rápida)",
+     "recomendacion": "descartar",
+     "motivo": "Es una subvención de concesión directa a una entidad concreta (probablemente un ayuntamiento) para mejorar la accesibilidad a una plaza pública, no a viviendas ni abierta a particulares."
+    },
+    "confirmar": []
+   },
+   "prov": "Palencia"
+  },
+  {
+   "id": "bdns-949047",
+   "estado": "descartada",
+   "title": "SUBVENCIÓN PARA MEJORA ACCESIBILIDAD ENTORNO PARQUE Y EVACUACIÓN AGUAS ESCORRENTÍA",
+   "org": "DIPUTACIÓN PROV. DE PALENCIA · DIPUTACIÓN PROVINCIAL DE PALENCIA",
+   "scope": "provincial",
+   "ccaa": "Castilla y León",
+   "tipo": [
+    "accesibilidad"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-12-16",
+   "cierra": null,
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 949047",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949047",
+   "resumen": "SUBVENCIÓN PARA MEJORA ACCESIBILIDAD ENTORNO PARQUE Y EVACUACIÓN AGUAS ESCORRENTÍA",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 33861.49,
+    "bases_reguladoras": "https://www.diputaciondepalencia.es/system/files/publicacion-pdf/20160530/ordenanza_general_subvenciones_mayo_2014.pdf",
+    "abierta_segun_bdns": true,
+    "beneficiarios": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "bases_no_corresponden": true,
+    "ia": {
+     "fecha": "2026-12-16",
+     "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (descartada con la pregunta rápida)",
+     "recomendacion": "descartar",
+     "motivo": "Es una subvención de concesión directa de la Diputación de Palencia a una entidad concreta para infraestructuras (accesibilidad de un parque y evacuación de aguas de escorrentía), no para obras en viviendas ni abierta al público."
+    },
+    "confirmar": []
+   },
+   "prov": "Palencia"
   }
  ],
  "boe": [
@@ -994,6 +1145,20 @@
    "titulo": "Resolución de 9 de diciembre de 2026, del Ayuntamiento de Bilbao (Bizkaia), Organismo Autónomo Local Viviendas Municipales de Bilbao, referente a la convocatoria para proveer una plaza.",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26204",
    "pdf": "https://www.boe.es/boe/dias/2026/12/14/pdfs/BOE-A-2026-26204.pdf"
+  },
+  {
+   "id": "BOE-A-2026-26374",
+   "fecha": "2026-12-16",
+   "titulo": "Renovación del Acuerdo Administrativo entre la Secretaría de Estado de Vivienda y Agenda Urbana y el Programa de las Naciones Unidas para los asentamientos humanos, hecho en Nairobi y Madrid el 14 y 19 de octubre de 2026.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26374",
+   "pdf": "https://www.boe.es/boe/dias/2026/12/16/pdfs/BOE-A-2026-26374.pdf"
+  },
+  {
+   "id": "BOE-B-2026-41168",
+   "fecha": "2026-12-16",
+   "titulo": "Anuncio de formalización de contratos de: Instituto de Vivienda, Infraestructura y Equipamiento de la Defensa. Objeto: Diagnóstico de madurez digital y elaboración del Plan de Transformación Digital del INVIED O.A. Expediente: 202600000158.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41168",
+   "pdf": "https://www.boe.es/boe/dias/2026/12/16/pdfs/BOE-B-2026-41168.pdf"
   }
  ]
 }
