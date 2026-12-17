@@ -290,6 +290,14 @@
    "facebook": "1391373806286574",
    "error": "Instagram: subida del vídeo: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
    "youtube": "mZhLdogftnQ"
+  },
+  {
+   "fecha": "2026-12-17",
+   "formato": "carrusel",
+   "nombre": "06-comunidad-vecinos",
+   "tipo": "consejo",
+   "instagram": "18295521139293794",
+   "facebook": "1378134662059664_122113312755563035"
   }
  ],
  "borradas_por_error": [
