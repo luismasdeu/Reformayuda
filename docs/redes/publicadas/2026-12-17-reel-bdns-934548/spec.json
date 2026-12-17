@@ -1,0 +1,57 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "escenas": [
+  {
+   "tipo": "golpe",
+   "meme": "brindis",
+   "texto": "Yo, que pedí la ayuda **antes** de la obra",
+   "abajo": "para adaptar tu casa",
+   "voz": "Ojo, Camargo: hay dinero para adaptar tu casa. Te pueden dar hasta 600 €.",
+   "variante": 2
+  },
+  {
+   "tipo": "cifra",
+   "texto": "Cambiar la bañera por un plato de ducha en Camargo",
+   "cifra": "Hasta 600 €",
+   "voz": "Cambiar la bañera por un plato de ducha en Camargo. Hasta 600 €."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "☑️",
+   "texto": "Estar empadronado en Camargo al menos un año justo antes de pedir la ayuda",
+   "voz": "Estar empadronado en Camargo al menos un año justo antes de pedir la ayuda."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🏠",
+   "texto": "Tener 65 años o más, o una discapacidad reconocida de al menos el 33 %",
+   "voz": "Tener 65 años o más, o una discapacidad reconocida de al menos el 33 %."
+  },
+  {
+   "tipo": "golpe",
+   "meme": "papeleo",
+   "variante": 42,
+   "texto": "Los papeles: **5 documentos**",
+   "abajo": "prepáralos antes de empezar",
+   "voz": "Te pedirán 5 documentos: prepáralos antes de empezar la obra."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "📅",
+   "texto": "Plazo hasta el 31 de diciembre",
+   "voz": "Plazo hasta el 31 de diciembre. Mejor no esperes al último día."
+  },
+  {
+   "tipo": "cta",
+   "texto": "Comenta **AYUDA** y te paso el enlace oficial",
+   "palabra": "AYUDA",
+   "voz": "Comenta ayuda, y te paso el enlace oficial."
+  }
+ ],
+ "texto": "🏠 Cambiar la bañera por un plato de ducha en Camargo\n\n📍 Camargo (Cantabria)\n💶 Hasta 600 € por vivienda (una solicitud por vivienda)\n📅 Plazo hasta el 31 de diciembre\n\nAyuda municipal para quitar la bañera y poner un plato de ducha a ras de suelo en casas de personas mayores, para evitar caídas.\n\n💬 Comenta AYUDA y te paso el enlace oficial.\n🔎 Más ayudas de tu zona: obrayuda.es (enlace en el perfil)\n\nFuente: BDNS nº 934548. Obrayuda no es un organismo público.\n\n#ayudasvivienda #subvenciones #accesibilidad #camargo #reformas",
+ "formato": "reel",
+ "tipo": "ayuda",
+ "nombre": "bdns-934548",
+ "ayuda": "bdns-934548",
+ "fecha": "2026-12-17"
+}
