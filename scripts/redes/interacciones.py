@@ -105,6 +105,9 @@ def es_palabra(texto, claves):
     return bool(palabras & claves)
 
 
+# Mensajes que manda la cuenta sin que los escriba Luis (bot, bienvenida de Instagram, enlaces).
+ES_AUTOMATICO = re.compile(r"Respuesta automática de Obrayuda|Gracias por escribir a Obrayuda|Aquí lo tienes|Te lo mando ahora mismo|síguenos", re.I)
+
 # ---------- contenido de los mensajes ----------
 
 def publicacion(media_id):
@@ -326,16 +329,26 @@ def main():
         # 3) Mensajes privados de Instagram
         try:
             convs = graph("GET", f"{pagina}/conversations", token, platform="instagram",
-                          fields="participants,messages.limit(5){id,message,from,created_time}", limit=20).get("data", [])
+                          fields="participants,messages.limit(20){id,message,from,created_time}", limit=20).get("data", [])
             est.pop("aviso_mensajes", None)
         except RuntimeError as ex:
             convs = []
             est["aviso_mensajes"] = "Activa en Instagram: Configuración → Mensajes y respuestas a historias → Herramientas conectadas → Permitir acceso a los mensajes."
             print("Mensajes de Instagram no disponibles:", str(ex)[:200])
         for conv in convs:
-            for msg in reversed(conv.get("messages", {}).get("data", [])):
+            mensajes = conv.get("messages", {}).get("data", [])
+            # Si Luis ha escrito a mano en esta conversación (p. ej. para proponer una colaboración),
+            # la lleva él: el bot no contesta nada en ella.
+            a_mano = any((m.get("from", {}).get("id") == ig["id"] or m.get("from", {}).get("username") == ig.get("username"))
+                         and m.get("message", "").strip() and not ES_AUTOMATICO.search(m.get("message", ""))
+                         for m in mensajes)
+            for msg in reversed(mensajes):
                 de = msg.get("from", {})
                 if msg["id"] in vistos or de.get("id") == ig["id"] or de.get("username") == ig.get("username") or not reciente(msg["created_time"]):
+                    continue
+                if a_mano:
+                    vistos.add(msg["id"])
+                    print("Conversación llevada a mano, no contesto a", de.get("username"))
                     continue
                 vistos.add(msg["id"])
                 usuario, t = de.get("username"), msg.get("message", "")
