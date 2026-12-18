@@ -327,6 +327,15 @@
    "ayuda": "bdns-935742",
    "instagram": "18123025681781975",
    "facebook": "1378134662059664_122113706109563035"
+  },
+  {
+   "fecha": "2026-12-18",
+   "formato": "reel",
+   "nombre": "mun-ibi",
+   "tipo": "ayuda",
+   "ayuda": "mun-ibi",
+   "instagram": "17982467250176738",
+   "prueba": true
   }
  ],
  "borradas_por_error": [
