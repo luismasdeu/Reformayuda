@@ -1,6 +1,6 @@
 {
  "_leeme": "Ayudas detectadas automáticamente en los boletines. Revísalas: pon \"estado\": \"aprobada\" o \"descartada\". Mira README.md.",
- "ultima_busqueda": "2026-12-17T11:43",
+ "ultima_busqueda": "2026-12-18T05:19",
  "candidatas": [
   {
    "id": "bdns-938584",
@@ -305,33 +305,32 @@
     "vivienda"
    ],
    "importe": 0,
-   "imp": "No consta el importe de 2026. En la convocatoria de 2025 fueron 700 € por persona (dato de la web municipal, sin confirmar en las bases de 2026).",
+   "imp": "Importe por vivienda pendiente de confirmar en las bases (presupuesto total de 12.000 €)",
    "abre": "2026-11-19",
    "cierra": null,
-   "plazo": "Empieza el día siguiente a publicar el extracto en el BOP de Granada y dura 10 días hábiles. No he visto esa publicación, así que no se sabe la fecha exacta.",
+   "plazo": "El plazo empieza el día siguiente a la publicación del extracto en el BOP y dura 10 días hábiles. La fecha exacta depende de esa publicación.",
    "irpf": false,
    "fuente": "BDNS nº 943447",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/943447",
-   "resumen": "El Ayuntamiento de Peligros da una subvención para cambiar la bañera por un plato de ducha en tu vivienda. Es para personas mayores y personas con discapacidad. El presupuesto total de la convocatoria 2026 es de 12.000 €. El plazo empieza el día siguiente a publicar el extracto en el BOP de Granada y dura 10 días hábiles. No he podido leer las bases de 2026, así que faltan datos por confirmar.",
+   "resumen": "El Ayuntamiento de Peligros convoca ayudas para sustituir la bañera por un plato de ducha en viviendas del municipio. Van dirigidas a personas mayores y a personas con discapacidad. El presupuesto total es de 12.000 €. El importe por vivienda y los requisitos concretos están pendientes de confirmar en las bases.",
    "req": [
-    "Ser persona mayor o con discapacidad (edad y grado exactos por confirmar en las bases).",
     "Vivir en una vivienda situada en Peligros.",
-    "Que la vivienda sea tu residencia habitual (según la convocatoria de 2025, con empadronamiento previo de al menos dos años).",
-    "Ser propietario, usufructuario o arrendatario de la vivienda (según la convocatoria de 2025)."
+    "Ser persona mayor o persona con discapacidad.",
+    "Ser persona física que no desarrolla actividad económica.",
+    "Cumplir el resto de condiciones que fijen las bases del Ayuntamiento."
    ],
    "docs": [
-    "Solicitud en el modelo de la sede electrónica del Ayuntamiento.",
-    "Documento de identidad (DNI o NIE).",
-    "Certificado de empadronamiento.",
-    "Justificante de edad o de discapacidad.",
+    "Solicitud en el modelo del Ayuntamiento.",
+    "DNI de la persona solicitante.",
+    "Documentos que acrediten la edad o la discapacidad.",
     "Presupuesto o factura de la obra."
    ],
    "pasos": [
-    "Espera a que el extracto se publique en el BOP de Granada.",
-    "Lee las bases completas en la sede electrónica del Ayuntamiento de Peligros.",
-    "Reúne la documentación que piden las bases.",
-    "Presenta la solicitud en la sede electrónica o en el Registro del Ayuntamiento dentro de los 10 días hábiles.",
-    "Haz la obra y justifícala con las facturas y pagos, como pidan las bases."
+    "Espera a que se publique el extracto de la convocatoria en el BOP.",
+    "Lee las bases en la sede electrónica del Ayuntamiento de Peligros.",
+    "Prepara los documentos que piden las bases.",
+    "Presenta la solicitud en la sede electrónica dentro de los 10 días hábiles.",
+    "Haz la obra y justifica el gasto como indiquen las bases."
    ],
    "_revisar": {
     "presupuesto_total": 12000,
@@ -342,28 +341,28 @@
     "bases_no_corresponden": true,
     "referencia_bases": "Bases y extracto en la sede electrónica del Ayuntamiento de Peligros y en el BOP de Granada (número y fecha por confirmar).",
     "ia": {
-     "fecha": "2026-12-08",
-     "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (extracto; bases en Bases y extracto en la sede electrónica del Ayuntamiento de Peligros y en el BOP de Granada (número y fecha por confirmar).)",
+     "fecha": "2026-12-18",
+     "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada)",
      "recomendacion": "publicar",
-     "motivo": "Paga el cambio de bañera por plato de ducha, una obra de accesibilidad en la vivienda habitual de personas mayores o con discapacidad."
+     "motivo": "Subvenciona la obra de sustituir la bañera por un plato de ducha (accesibilidad) en viviendas de Peligros para personas mayores o con discapacidad."
     },
     "confirmar": [
-     "No he podido leer las bases de 2026: comprueba el importe por persona, la edad mínima y el grado de discapacidad exigidos.",
-     "Comprueba el número y la fecha del BOP de Granada con el extracto, para fijar el día de apertura.",
-     "Comprueba si la obra debe hacerse antes o después de pedir la ayuda, y los documentos exactos que se piden.",
-     "El importe de 700 € y los requisitos de empadronamiento vienen de la web municipal sobre la edición de 2025, no de las bases de 2026."
+     "No se han podido consultar las bases: faltan importe por vivienda, edad mínima, grado de discapacidad, requisitos y documentos (las listas de requisitos y documentos son provisionales).",
+     "Comprobar la fecha de publicación del extracto en el BOP de Granada, que determina apertura y cierre.",
+     "La URL es la portada de la sede electrónica; falta localizar el trámite concreto."
     ],
     "espera": {
      "desde": "2026-11-20",
-     "intentos": 4,
-     "proxima": "2026-12-18"
+     "intentos": 5,
+     "proxima": "2027-01-01"
     }
    },
    "muni": "Peligros",
    "edad": {
     "min": 65
    },
-   "sede": "https://peligros.sedelectronica.es/info.0"
+   "sede": "https://peligros.sedelectronica.es/info.0",
+   "sedeTipo": "portada"
   },
   {
    "id": "bdns-943945",
@@ -985,6 +984,110 @@
     }
    },
    "sedeTipo": "ninguna"
+  },
+  {
+   "id": "bdns-949626",
+   "estado": "descartada",
+   "title": "PROYECTO DE AYUDA DE EMERGENCIA CLIMATICA: REPOSICION DE CHAPAS EN VIVIENDAS Y AULAS AFECTADAS POR LLUVIAS TORRENCIALES Y FUERTES VIENTOS EN NGOZI (BURUNDI)",
+   "org": "DIPUTACIÓN PROV. DE JAÉN · DIPUTACIÓN PROVINCIAL DE JAÉN",
+   "scope": "provincial",
+   "ccaa": "all",
+   "tipo": [
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-01-01",
+   "cierra": "2026-12-31",
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 949626",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949626",
+   "resumen": "PROYECTO DE AYUDA DE EMERGENCIA CLIMATICA: REPOSICION DE CHAPAS EN VIVIENDAS Y AULAS AFECTADAS POR LLUVIAS TORRENCIALES Y FUERTES VIENTOS EN NGOZI (BURUNDI)",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 5000,
+    "bases_reguladoras": "https://www.dipujaen.es/export/files/transparencia/presupuesto2026/presupuestos2026.html",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "ia": {
+     "fecha": "2026-12-18",
+     "documento": "página web",
+     "recomendacion": "descartar",
+     "motivo": "Es una subvención de cooperación internacional a una entidad para reponer chapas en viviendas y aulas de Ngozi (Burundi); no es una ayuda para particulares que reformen una vivienda en España."
+    },
+    "confirmar": [
+     "El documento adjunto es la página de presupuestos 2026 de la Diputación y no contiene las bases de esta ayuda.",
+     "Es una concesión directa a una entidad concreta en Burundi, no abierta al público."
+    ]
+   }
+  },
+  {
+   "id": "bdns-949533",
+   "estado": "descartada",
+   "title": "Resolución por la que se establecen las bases reguladoras del programa de ayudas para la promoción de vivienda asequible en la Comunidad Autónoma de Galicia y s",
+   "org": "GALICIA · INSTITUTO GALLEGO DE LA VIVIENDA Y SUELO (IGVS)",
+   "scope": "autonomica",
+   "ccaa": "Galicia",
+   "tipo": [
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2027-01-11",
+   "cierra": "2027-10-15",
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 949533",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949533",
+   "resumen": "Resolución por la que se establecen las bases reguladoras del programa de ayudas para la promoción de vivienda asequible en la Comunidad Autónoma de Galicia y se procede a su convocatoria para el año 2027, con carácter plurianual.",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 26685200,
+    "bases_reguladoras": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-8872",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "GRAN EMPRESA PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "ia": {
+     "fecha": "2026-12-18",
+     "documento": "página web",
+     "recomendacion": "descartar",
+     "motivo": "Es un programa de ayudas del IGVS dirigido a promotores (empresas y entidades) para promover vivienda asequible, no a particulares; además el documento adjunto es el Real Decreto estatal y no las bases gallegas."
+    },
+    "confirmar": [
+     "El documento adjunto es el Real Decreto 326/2026 del Plan Estatal de Vivienda, no las bases ni la convocatoria gallega.",
+     "No constan importe por vivienda, requisitos, documentos ni forma de solicitud.",
+     "Los beneficiarios según la BDNS son empresas y entidades, por lo que probablemente no está abierta a particulares.",
+     "Falta la URL de la sede electrónica del IGVS para solicitarla."
+    ]
+   }
   }
  ],
  "boe": [
