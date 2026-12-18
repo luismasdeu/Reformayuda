@@ -1,38 +1,38 @@
 {
  "_leeme": "Contadores anónimos por día (solo de quien acepta la medición anónima).",
- "actualizado": "2026-12-17T11:43",
+ "actualizado": "2026-12-18T05:23",
  "dias": {
   "2026-11-07": {
-   "visitas": 2,
-   "nuevos": 1
+   "nuevos": 1,
+   "visitas": 2
   },
   "2026-11-10": {
-   "visitas": 1,
-   "nuevos": 1
+   "nuevos": 1,
+   "visitas": 1
   },
   "2026-11-11": {
-   "visitas": 7,
    "nuevos": 5,
+   "visitas": 7,
    "fichas": 1
   },
   "2026-11-12": {
-   "visitas": 2,
-   "nuevos": 3
+   "nuevos": 3,
+   "visitas": 2
   },
   "2026-11-17": {
-   "visitas": 1,
-   "nuevos": 1
+   "nuevos": 1,
+   "visitas": 1
   },
   "2026-11-19": {
-   "visitas": 1,
-   "chat": 1,
    "nuevos": 1,
+   "visitas": 1,
    "app": 1,
+   "chat": 1,
    "fichas": 2
   },
   "2026-11-23": {
-   "visitas": 1,
-   "nuevos": 1
+   "nuevos": 1,
+   "visitas": 1
   },
   "2026-11-25": {
    "visitas": 1,
@@ -57,16 +57,16 @@
   },
   "2026-12-07": {
    "visitas": 1,
-   "sede": 1,
    "app": 1,
-   "fichas": 2,
-   "busquedas": 1
+   "sede": 1,
+   "busquedas": 1,
+   "fichas": 2
   },
   "2026-12-11": {
-   "visitas": 2,
-   "sede": 1,
    "chat": 4,
-   "app": 2
+   "visitas": 2,
+   "app": 2,
+   "sede": 1
   },
   "2026-12-12": {
    "visitas": 1,
@@ -75,8 +75,8 @@
   "2026-12-13": {
    "visitas": 3,
    "app": 3,
-   "fichas": 1,
-   "busquedas": 1
+   "busquedas": 1,
+   "fichas": 1
   },
   "2026-12-15": {
    "visitas": 1,
