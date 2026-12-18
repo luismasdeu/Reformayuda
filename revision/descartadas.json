@@ -95,77 +95,11 @@
   "bdns-948816",
   "bdns-949047",
   "bdns-949080",
-  "bdns-949154"
+  "bdns-949154",
+  "bdns-949533",
+  "bdns-949626"
  ],
  "ia": [
-  {
-   "id": "bdns-937506",
-   "estado": "descartada",
-   "title": "Ayudas sociales de vivienda en Leganés (alquiler, suministros)",
-   "org": "LEGANÉS · AYUNTAMIENTO DE LEGANÉS",
-   "scope": "municipal",
-   "ccaa": "Comunidad de Madrid",
-   "tipo": [
-    "rehabilitacion"
-   ],
-   "dest": [
-    "vivienda"
-   ],
-   "importe": 0,
-   "imp": "Según el tipo de ayuda: hasta 700 € al mes de alquiler o hipoteca (3 meses) y hasta 1.000 € al año para reparar o comprar enseres básicos.",
-   "abre": "2026-10-23",
-   "cierra": null,
-   "plazo": "Los datos de la ficha no indican fecha final. La BDNS dice que empieza al día siguiente de publicarse la convocatoria en el BOCM y es de concesión directa, con un presupuesto total de 150.000 €. Está sujeta a que haya crédito.",
-   "irpf": false,
-   "fuente": "BDNS nº 937506",
-   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/937506",
-   "resumen": "Ayudas de emergencia social de los servicios sociales de Leganés para familias en situación de necesidad. Cubren el alquiler o la hipoteca, los suministros de luz, gas y agua, y la reparación o compra de enseres básicos (cocina, lavadora, frigorífico, caldera). No financian obras de reforma.",
-   "req": [
-    "Estar empadronado en Leganés al menos 6 meses antes de pedir la ayuda (hay excepciones, como víctimas de violencia de género).",
-    "Ser mayor de edad o menor emancipado.",
-    "Acreditar la situación de necesidad con un informe social de los servicios sociales.",
-    "No superar el límite de ingresos de la unidad familiar, que depende del número de miembros y se mide en IPREM (100 % con 1 miembro).",
-    "No tener otros recursos disponibles para cubrir la necesidad.",
-    "No haber recibido otra ayuda para lo mismo."
-   ],
-   "docs": [
-    "DNI, NIE o pasaporte de la persona solicitante.",
-    "Libro de familia o certificado de inscripción.",
-    "Justificante de ingresos de todos los miembros de la unidad familiar mayores de 16 años.",
-    "Contrato de alquiler y recibo, o recibos de la hipoteca.",
-    "Datos bancarios en el formulario del Ayuntamiento.",
-    "Facturas de suministros que se deben o presupuesto de la reparación, si procede."
-   ],
-   "pasos": [
-    "Pide cita en el Centro de Servicios Sociales de Leganés.",
-    "Rellena la solicitud en el modelo del Ayuntamiento y cuenta tu situación de necesidad.",
-    "Entrega la documentación; si falta algo, tienes 15 días hábiles para aportarla.",
-    "Una trabajadora social valora tu caso y emite un informe.",
-    "Recibe la resolución del Ayuntamiento; si pasan 6 meses sin respuesta, se entiende denegada.",
-    "Justifica el gasto con facturas en un plazo máximo de 3 meses desde el ingreso."
-   ],
-   "_revisar": {
-    "presupuesto_total": 150000,
-    "bases_reguladoras": "https://www.bocm.es/boletin/CM_Orden_BOCM/2023/03/28/BOCM-20230328-62.PDF",
-    "abierta_segun_bdns": false,
-    "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
-    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
-    "ia": {
-     "fecha": "2026-10-28",
-     "documento": "PDF de 11 páginas",
-     "recomendacion": "descartar",
-     "motivo": "Es una ayuda de emergencia social del Ayuntamiento de Leganés para gastos como alquiler, hipoteca, suministros o reparar electrodomésticos básicos. No paga obras en la vivienda ni en el edificio."
-    },
-    "confirmar": [
-     "Comprobar la convocatoria concreta (2ª convocatoria), ya que el texto aportado es la ordenanza de 2023 y no incluye plazos ni importes específicos de esta convocatoria.",
-     "La sede electrónica de la ficha aparece mal escrita (htpps://sede.leganes.org); verificar la dirección correcta."
-    ]
-   },
-   "muni": "Leganés",
-   "edad": {
-    "min": 18
-   }
-  },
   {
    "id": "bdns-937140",
    "estado": "descartada",
@@ -3253,6 +3187,110 @@
     "confirmar": []
    },
    "prov": "Palencia"
+  },
+  {
+   "id": "bdns-949626",
+   "estado": "descartada",
+   "title": "PROYECTO DE AYUDA DE EMERGENCIA CLIMATICA: REPOSICION DE CHAPAS EN VIVIENDAS Y AULAS AFECTADAS POR LLUVIAS TORRENCIALES Y FUERTES VIENTOS EN NGOZI (BURUNDI)",
+   "org": "DIPUTACIÓN PROV. DE JAÉN · DIPUTACIÓN PROVINCIAL DE JAÉN",
+   "scope": "provincial",
+   "ccaa": "all",
+   "tipo": [
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-01-01",
+   "cierra": "2026-12-31",
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 949626",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949626",
+   "resumen": "PROYECTO DE AYUDA DE EMERGENCIA CLIMATICA: REPOSICION DE CHAPAS EN VIVIENDAS Y AULAS AFECTADAS POR LLUVIAS TORRENCIALES Y FUERTES VIENTOS EN NGOZI (BURUNDI)",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 5000,
+    "bases_reguladoras": "https://www.dipujaen.es/export/files/transparencia/presupuesto2026/presupuestos2026.html",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "ia": {
+     "fecha": "2026-12-18",
+     "documento": "página web",
+     "recomendacion": "descartar",
+     "motivo": "Es una subvención de cooperación internacional a una entidad para reponer chapas en viviendas y aulas de Ngozi (Burundi); no es una ayuda para particulares que reformen una vivienda en España."
+    },
+    "confirmar": [
+     "El documento adjunto es la página de presupuestos 2026 de la Diputación y no contiene las bases de esta ayuda.",
+     "Es una concesión directa a una entidad concreta en Burundi, no abierta al público."
+    ]
+   }
+  },
+  {
+   "id": "bdns-949533",
+   "estado": "descartada",
+   "title": "Resolución por la que se establecen las bases reguladoras del programa de ayudas para la promoción de vivienda asequible en la Comunidad Autónoma de Galicia y s",
+   "org": "GALICIA · INSTITUTO GALLEGO DE LA VIVIENDA Y SUELO (IGVS)",
+   "scope": "autonomica",
+   "ccaa": "Galicia",
+   "tipo": [
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2027-01-11",
+   "cierra": "2027-10-15",
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 949533",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949533",
+   "resumen": "Resolución por la que se establecen las bases reguladoras del programa de ayudas para la promoción de vivienda asequible en la Comunidad Autónoma de Galicia y se procede a su convocatoria para el año 2027, con carácter plurianual.",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 26685200,
+    "bases_reguladoras": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-8872",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "GRAN EMPRESA PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "ia": {
+     "fecha": "2026-12-18",
+     "documento": "página web",
+     "recomendacion": "descartar",
+     "motivo": "Es un programa de ayudas del IGVS dirigido a promotores (empresas y entidades) para promover vivienda asequible, no a particulares; además el documento adjunto es el Real Decreto estatal y no las bases gallegas."
+    },
+    "confirmar": [
+     "El documento adjunto es el Real Decreto 326/2026 del Plan Estatal de Vivienda, no las bases ni la convocatoria gallega.",
+     "No constan importe por vivienda, requisitos, documentos ni forma de solicitud.",
+     "Los beneficiarios según la BDNS son empresas y entidades, por lo que probablemente no está abierta a particulares.",
+     "Falta la URL de la sede electrónica del IGVS para solicitarla."
+    ]
+   }
   }
  ]
 }
