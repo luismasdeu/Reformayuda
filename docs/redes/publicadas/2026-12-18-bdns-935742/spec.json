@@ -1,0 +1,46 @@
+{
+ "slides": [
+  {
+   "tipo": "portada",
+   "ceja": "Ayuda abierta · Logroño",
+   "titulo": "Accesibilidad en el interior de viviendas en Logroño",
+   "sub": "Plazo abierto",
+   "cifra": "Hasta 8.000 €"
+  },
+  {
+   "tipo": "lista",
+   "ceja": "Quién puede pedirla",
+   "titulo": "Requisitos",
+   "marcas": "check",
+   "puntos": [
+    "Vivir en Logroño y estar empadronado en la vivienda donde harás las obras",
+    "Tener reconocido un grado de discapacidad, ser mayor de 70 años o convivir con una persona así",
+    "Que las obras cumplan la normativa municipal y el Código Técnico de la Edificación",
+    "Aceptar que los técnicos municipales visiten la vivienda antes y después de la obra"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "ceja": "Cómo pedirla",
+   "titulo": "Paso a paso",
+   "puntos": [
+    "Reúne el presupuesto de las obras y los documentos que pidan las bases",
+    "Presenta la solicitud dentro de los tres meses de plazo",
+    "Espera la resolución. Se concede por orden de puntuación y según el crédito disponible",
+    "Haz las obras y justifica el gasto como indiquen las bases"
+   ],
+   "nota": "Fuente: BDNS nº 935742. Obrayuda no es un organismo público."
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Comenta **AYUDA**\ny te paso el enlace oficial",
+   "sub": "Compártelo con quien vaya a hacer obra."
+  }
+ ],
+ "texto": "🏠 Accesibilidad en el interior de viviendas en Logroño\n\n📍 Logroño\n💶 Hasta 8.000 € por vivienda. La ayuda es un porcentaje del presupuesto de la obra, sin IVA ni tasas.\n📅 Plazo abierto\n\nEl Ayuntamiento de Logroño subvenciona obras para adaptar el interior de tu vivienda y hacerla más accesible. Pueden pedirla personas con discapacidad reconocida y mayores de 70 años empadronados en esa vivienda. Hay 140.000 € de presupuesto y se concede por concurrencia competitiva.\n\n💬 Comenta AYUDA y te paso el enlace oficial.\n🔎 Más ayudas de tu zona: obrayuda.es (enlace en el perfil)\n\nFuente: BDNS nº 935742. Obrayuda no es un organismo público.\n\n#ayudasvivienda #subvenciones #accesibilidad #logrono #reformas",
+ "formato": "carrusel",
+ "tipo": "ayuda",
+ "nombre": "bdns-935742",
+ "ayuda": "bdns-935742",
+ "fecha": "2026-12-18"
+}
