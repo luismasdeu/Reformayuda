@@ -1,0 +1,46 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "escenas": [
+  {
+   "tipo": "golpe",
+   "meme": "boletines",
+   "texto": "Buscando ayudas para **poner placas solares** boletín a boletín",
+   "abajo": "o mirarlo en un solo sitio",
+   "voz": "Ojo: hay dinero para poner placas solares. Pues ahora mismo hay una ayuda abierta.",
+   "variante": 3
+  },
+  {
+   "tipo": "punto",
+   "emoji": "💰",
+   "texto": "Bonificación del IBI por energía solar o aerotermia",
+   "voz": "Bonificación del IBI por energía solar o aerotermia."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "📌",
+   "texto": "Que la ordenanza fiscal de tu ayuntamiento recoja esta bonificación e incluya tu tipo de…",
+   "voz": "Que la ordenanza fiscal de tu ayuntamiento recoja esta bonificación e incluya tu tipo de instalación."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "👉",
+   "texto": "Instalación de energía solar o de aerotermia que cumpla la normativa aplicable y las…",
+   "voz": "Instalación de energía solar o de aerotermia que cumpla la normativa aplicable y las condiciones de la ordenanza."
+  },
+  {
+   "tipo": "cta",
+   "texto": "Comenta **PLACAS**",
+   "palabra": "PLACAS",
+   "voz": "Comenta placas, y te paso el enlace oficial.",
+   "meme": "fiesta",
+   "variante": 2,
+   "abajo": "y te paso el enlace oficial"
+  }
+ ],
+ "texto": "🏠 Bonificación del IBI por energía solar o aerotermia\n\n📍 Toda España\n💶 Hasta el 50 % del IBI, si tu ayuntamiento la tiene aprobada\n📅 Plazo abierto\n\nNo es una ayuda estatal ni existe en todos los municipios. Desde el 22 de marzo de 2026, la ley permite a cada ayuntamiento rebajar hasta el 50 % del IBI de los inmuebles con sistemas que aprovechan la energía del sol (placas solares térmicas o fotovoltaicas) o la energía ambiente, como la aerotermia: una bomba de calor que toma el calor del aire exterior para dar calefacción o agua caliente. Solo se aplica si la ordenanza fiscal de tu ayuntamiento la recoge para tu tipo de instalación. El porcentaje, la duración, los requisitos técnicos y la forma de pedirla los fija cada ordenanza, y pueden….\n\n💬 Comenta PLACAS y te paso el enlace oficial.\n🔎 Más ayudas de tu zona: obrayuda.es (enlace en el perfil)\n\nFuente: BOE · art. 74.5 de la Ley de Haciendas Locales y ordenanza fiscal municipal. Obrayuda no es un organismo público.\n\n#ayudasvivienda #subvenciones #placassolares #reformas",
+ "formato": "reel",
+ "tipo": "ayuda",
+ "nombre": "mun-ibi",
+ "ayuda": "mun-ibi",
+ "fecha": "2026-12-18"
+}
