@@ -354,6 +354,15 @@
    "tipo": "consejo",
    "instagram": "18607777945068960",
    "facebook": "1378134662059664_122114133747563035"
+  },
+  {
+   "fecha": "2026-12-19",
+   "formato": "reel",
+   "nombre": "mun-icio",
+   "tipo": "ayuda",
+   "ayuda": "mun-icio",
+   "instagram": "18114587636263146",
+   "prueba": true
   }
  ],
  "borradas_por_error": [
