@@ -1,0 +1,46 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "escenas": [
+  {
+   "tipo": "golpe",
+   "meme": "impacto",
+   "texto": "Tu cara al saber que te dan **dinero**",
+   "abajo": "por poner placas solares",
+   "voz": "Si vas a poner placas solares, mira esto. Te pueden dar dinero.",
+   "variante": 4
+  },
+  {
+   "tipo": "punto",
+   "emoji": "💰",
+   "texto": "Bonificación del ICIO por energía solar o aerotermia y por obras de accesibilidad",
+   "voz": "Bonificación del ICIO por energía solar o aerotermia y por obras de accesibilidad."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "📌",
+   "texto": "Que la ordenanza fiscal de tu ayuntamiento recoja esta bonificación",
+   "voz": "Que la ordenanza fiscal de tu ayuntamiento recoja esta bonificación."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "👉",
+   "texto": "Energía solar o aerotermia: que la ordenanza incluya tu instalación y que esta tenga la…",
+   "voz": "Energía solar o aerotermia: que la ordenanza incluya tu instalación y que esta tenga la homologación que exige la ley; tu ayuntamiento te dirá qué documento…."
+  },
+  {
+   "tipo": "cta",
+   "texto": "Comenta **PLACAS**",
+   "palabra": "PLACAS",
+   "voz": "Comenta placas, y te paso el enlace oficial.",
+   "meme": "telediario",
+   "variante": 26,
+   "abajo": "y te paso el enlace oficial"
+  }
+ ],
+ "texto": "🏠 Bonificación del ICIO por energía solar o aerotermia y por obras de accesibilidad\n\n📍 Toda España\n💶 Hasta el 95 % (energía solar o ambiente) o el 90 % (accesibilidad), según tu ordenanza\n📅 Plazo abierto\n\nNo es una ayuda estatal ni existe en todos los municipios. La ley permite a cada ayuntamiento rebajar el impuesto de construcciones (ICIO) hasta un 95 % en obras que incorporen sistemas de aprovechamiento térmico o eléctrico de la energía solar o de la energía ambiente, como la aerotermia, y hasta un 90 % en obras que favorezcan las condiciones de acceso y habitabilidad de personas con discapacidad. Solo se aplica donde la ordenanza fiscal la recoge, y es la ordenanza la que fija el porcentaje y los requisitos.\n\n💬 Comenta PLACAS y te paso el enlace oficial.\n🔎 Más ayudas de tu zona: obrayuda.es (enlace en el perfil)\n\nFuente: BOE · art. 103.2 de la Ley de Haciendas Locales y ordenanza fiscal municipal. Obrayuda no es un organismo público.\n\n#ayudasvivienda #subvenciones #placassolares #reformas",
+ "formato": "reel",
+ "tipo": "ayuda",
+ "nombre": "mun-icio",
+ "ayuda": "mun-icio",
+ "fecha": "2026-12-19"
+}
