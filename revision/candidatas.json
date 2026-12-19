@@ -1,6 +1,6 @@
 {
  "_leeme": "Ayudas detectadas automáticamente en los boletines. Revísalas: pon \"estado\": \"aprobada\" o \"descartada\". Mira README.md.",
- "ultima_busqueda": "2026-12-18T11:22",
+ "ultima_busqueda": "2026-12-19T05:28",
  "candidatas": [
   {
    "id": "bdns-938584",
@@ -638,30 +638,31 @@
     "vivienda"
    ],
    "importe": 0,
-   "imp": "Consulta la convocatoria",
+   "imp": "Importe por vivienda pendiente de confirmar en las bases",
    "abre": "2026-12-03",
    "cierra": null,
-   "plazo": "15 días hábiles desde el día siguiente a la publicación en el BOP de Las Palmas. No he visto esa publicación ni su fecha.",
+   "plazo": "15 días hábiles a contar desde el día siguiente a la publicación del extracto en el Boletín Oficial de la Provincia de Las Palmas. La fecha exacta está pendiente de confirmar.",
    "irpf": false,
    "fuente": "BDNS nº 946826",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/946826",
-   "resumen": "El Ayuntamiento de La Aldea de San Nicolás da ayudas para rehabilitar viviendas privadas. Forman parte del programa contra la despoblación en el medio rural del Plan de Vivienda de Canarias (anualidad 2024). El presupuesto total es de 163.175,81 €. No he podido leer las bases oficiales, así que faltan el importe por vivienda y los requisitos exactos.",
+   "resumen": "El Ayuntamiento de La Aldea de San Nicolás convoca ayudas para rehabilitar viviendas de titularidad privada en el municipio. Se enmarcan en el Programa para combatir la despoblación en el medio rural del Plan de Vivienda de Canarias (anualidad 2024). El presupuesto total es de 163.175,81 €. El importe por vivienda, los requisitos y las fechas exactas están pendientes de confirmar en las bases.",
    "req": [
-    "Ser persona física sin actividad económica.",
-    "La vivienda debe estar en La Aldea de San Nicolás y ser de titularidad privada.",
-    "Los demás requisitos están en las bases, que no se han podido leer."
+    "Ser persona física sin actividad económica en esta vivienda.",
+    "Tener la vivienda en La Aldea de San Nicolás.",
+    "La vivienda debe ser de titularidad privada.",
+    "Los requisitos concretos están pendientes de confirmar en las bases."
    ],
    "docs": [
     "Solicitud (Anexo I).",
-    "Otros anexos (II a VIII) que piden las bases.",
-    "La lista completa de documentos está en las bases, que no se han podido leer."
+    "Resto de anexos de la convocatoria (II a VIII).",
+    "La documentación exacta está pendiente de confirmar en las bases."
    ],
    "pasos": [
-    "Consulta las bases en la sede electrónica del Ayuntamiento.",
-    "Comprueba la fecha de publicación del extracto en el BOP de Las Palmas.",
-    "Rellena la solicitud (Anexo I) y los anexos que pidan las bases.",
-    "Preséntala por la sede electrónica dentro del plazo.",
-    "Justifica la obra cuando las bases lo indiquen."
+    "Consulta las bases y la convocatoria en la sede electrónica del Ayuntamiento.",
+    "Espera a que se publique el extracto en el Boletín Oficial de la Provincia.",
+    "Rellena la solicitud (Anexo I) y los demás anexos que correspondan.",
+    "Presenta la solicitud en el plazo de 15 días hábiles por la sede electrónica.",
+    "Justifica la obra cuando la termines, según indiquen las bases."
    ],
    "_revisar": {
     "presupuesto_total": 163175.81,
@@ -672,21 +673,21 @@
     "bases_no_corresponden": true,
     "referencia_bases": "Bases y convocatoria en la sede electrónica del Ayuntamiento (laaldeadesannicolas.sedelectronica.es) y en el BOP de Las Palmas; no se ha visto el número ni la fecha.",
     "ia": {
-     "fecha": "2026-12-12",
-     "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (extracto; bases en Bases y convocatoria en la sede electrónica del Ayuntamiento (laaldeadesannicolas.sedelectronica.es) y en el BOP de Las Palmas; no se ha visto el número ni la fecha.)",
+     "fecha": "2026-12-19",
+     "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada)",
      "recomendacion": "publicar",
-     "motivo": "Son ayudas municipales para rehabilitar viviendas privadas en La Aldea de San Nicolás, dentro del Plan de Vivienda de Canarias."
+     "motivo": "Subvención municipal para rehabilitar viviendas privadas en La Aldea de San Nicolás, dentro del programa contra la despoblación del Plan de Vivienda de Canarias."
     },
     "confirmar": [
-     "No he podido leer las bases oficiales. Comprueba el importe máximo por vivienda, el porcentaje de la ayuda y las obras subvencionables.",
-     "Comprueba la fecha de publicación en el BOP de Las Palmas y el plazo real de solicitud.",
-     "Solo he visto en prensa que la vivienda debe tener al menos 20 años (unifamiliares) y ser la residencia habitual. Confírmalo en las bases.",
-     "Comprueba los requisitos, la documentación y si hay un trámite concreto en la sede electrónica."
+     "No se han podido leer las bases; solo hay una noticia de prensa (no oficial) que confirma el presupuesto y el programa, y no se usan otros datos de ella.",
+     "Falta el importe máximo por vivienda, requisitos, obras subvencionables y documentación.",
+     "Falta la fecha de publicación en el BOP para fijar apertura y cierre del plazo.",
+     "Comprobar el trámite concreto de solicitud en la sede electrónica."
     ],
     "espera": {
      "desde": "2026-12-04",
-     "intentos": 3,
-     "proxima": "2026-12-19"
+     "intentos": 4,
+     "proxima": "2026-12-29"
     }
    },
    "prov": "Las Palmas",
@@ -791,38 +792,40 @@
     "edificio"
    ],
    "importe": 10000,
-   "imp": "El 20 % de los gastos de la obra, hasta 10.000 € por beneficiario. Sube al 40 % si el edificio está en una zona prioritaria que fije la convocatoria.",
+   "imp": "El 20 % de los gastos justificados, hasta 10.000 € por beneficiario. Puede subir al 40 % en las zonas prioritarias que fije la convocatoria.",
    "abre": "2026-12-11",
    "cierra": "2027-02-01",
-   "plazo": "Termina el 1 de febrero de 2027. El plazo empieza con la publicación de la convocatoria; la fecha de apertura está pendiente de confirmar.",
+   "plazo": "Según la BDNS, el plazo empieza tras publicarse la convocatoria y termina el 1 de febrero de 2027. La fecha exacta de apertura debe confirmarse en el boletín.",
    "irpf": false,
    "fuente": "BDNS nº 948063",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/948063",
-   "resumen": "El Ayuntamiento de Ulldecona paga una parte de las obras de rehabilitación en viviendas antiguas del casco urbano y los barrios: fachadas, cubierta, estructura, accesibilidad y aislamiento térmico o acústico. Estas son las bases generales. La convocatoria 2026 concreta el plazo y el presupuesto, que es de 25.000 € en total.",
+   "resumen": "El Ayuntamiento de Ulldecona paga una parte de las obras de rehabilitación de viviendas antiguas en el casco urbano y los barrios. Cubre fachadas, cubiertas, problemas estructurales, accesibilidad y aislamiento térmico o acústico. Es la convocatoria 2026, con 25.000 € de presupuesto total. Si se piden más ayudas que fondos, se reparten a prorrata.",
    "req": [
-    "Ser propietario, inquilino, usufructuario o tener otro derecho sobre la vivienda. También pueden pedirla comunidades de propietarios.",
-    "La vivienda debe estar en el casco urbano de Ulldecona o en sus barrios.",
-    "El edificio debe tener más de 50 años y no haber sido construido ni muy rehabilitado en los últimos 10 años.",
-    "No pueden pedirla promotores ni quienes alquilan viviendas de forma profesional.",
-    "Estar al corriente con Hacienda y la Seguridad Social (certificados si la ayuda supera 3.000 €).",
-    "No recibir otra ayuda para la misma obra, ni haber pedido ayuda por lo mismo para ese inmueble en los últimos 10 años."
+    "La vivienda está en el casco urbano de Ulldecona o en sus barrios.",
+    "El edificio tiene más de 50 años.",
+    "No se ha construido ni reformado a fondo en los últimos 10 años.",
+    "Eres propietario, arrendatario, usufructuario o titular de otro derecho sobre el inmueble.",
+    "Estás al corriente con Hacienda y la Seguridad Social.",
+    "No has pedido ayudas por lo mismo para el mismo inmueble en 10 años.",
+    "No recibes otra ayuda para la misma obra."
    ],
    "docs": [
-    "Solicitud en el modelo normalizado del Ayuntamiento.",
-    "Declaración responsable de cumplir los requisitos y declaración económica de ingresos y gastos previstos.",
-    "DNI del solicitante, o CIF y acreditación de la representación si es una comunidad.",
-    "Título sobre la vivienda (escritura o contrato de alquiler) y permiso escrito del propietario si no eres tú.",
-    "Fotografías de las zonas donde se hará la obra.",
-    "Presupuesto y, en obras mayores, proyecto o memoria valorada.",
-    "Autorización para pedir los certificados de Hacienda y Seguridad Social (si supera 3.000 €)."
+    "Solicitud en el modelo oficial del Ayuntamiento.",
+    "Declaración responsable de cumplir los requisitos.",
+    "Declaración económica con otras ayudas e ingresos previstos y gastos.",
+    "Título sobre la vivienda (escritura o contrato) y permiso del propietario si no lo eres.",
+    "DNI (o CIF y acreditación de representación si es una comunidad).",
+    "Fotografías de la zona de la obra.",
+    "Presupuesto y, en obras mayores, proyecto o memoria valorada."
    ],
    "pasos": [
-    "Comprueba que tu vivienda está en el casco urbano o barrios y tiene más de 50 años.",
-    "Pide la licencia municipal de obras antes de empezar la obra.",
-    "Presenta la solicitud con la documentación dentro del plazo de la convocatoria.",
-    "Espera la resolución, que se publica en el tablón de anuncios del Ayuntamiento (máximo 3 meses tras el plazo).",
-    "Haz la obra dentro del plazo de la licencia, ajustada a lo autorizado.",
-    "Justifica la obra con fotos, facturas y pagos antes de que acabe la licencia; el Ayuntamiento paga por transferencia."
+    "Comprueba que tu vivienda y la obra cumplen las bases.",
+    "Pide la licencia municipal de obras antes de empezar.",
+    "Presenta la solicitud con la documentación dentro del plazo.",
+    "Espera la resolución, que se publica en el tablón del Ayuntamiento.",
+    "Haz la obra dentro del plazo de la licencia y paga las facturas.",
+    "Justifica la obra con fotos, facturas y comprobantes de pago antes de que acabe la licencia.",
+    "Cobras por transferencia tras aprobarse la justificación."
    ],
    "_revisar": {
     "presupuesto_total": 25000,
@@ -831,21 +834,21 @@
     "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "ia": {
-     "fecha": "2026-12-14",
+     "fecha": "2026-12-19",
      "documento": "PDF de 6 páginas (texto)",
      "recomendacion": "publicar",
-     "motivo": "Subvenciona obras de rehabilitación de viviendas (fachadas, cubierta, estructura, accesibilidad y aislamiento) en los núcleos urbanos de Ulldecona."
+     "motivo": "Subvenciona obras de rehabilitación de fachadas, cubiertas, estructura, accesibilidad y aislamiento en viviendas de Ulldecona."
     },
     "confirmar": [
-     "Las bases son de 2022; falta el texto de la convocatoria 2026 (fechas exactas, porcentaje y zonas prioritarias).",
-     "No consta la fecha de apertura; el plazo empieza al publicarse la convocatoria.",
-     "No se ha encontrado la sede electrónica ni el trámite de solicitud.",
-     "Comprobar si la convocatoria 2026 cambia el máximo de 10.000 € o los requisitos."
+     "Las bases son de 2022; falta comprobar la convocatoria 2026 (plazo, zonas prioritarias, importe y fechas de ejecución).",
+     "No consta la sede electrónica ni el trámite de solicitud.",
+     "Fecha de apertura sin confirmar: BDNS indica 'a partir de la publicación de la convocatoria'.",
+     "Las bases dicen que los inmuebles de comunidades también pueden pedirla; confirmar el máximo por comunidad."
     ],
     "espera": {
      "desde": "2026-12-11",
-     "intentos": 2,
-     "proxima": "2026-12-19"
+     "intentos": 3,
+     "proxima": "2026-12-26"
     }
    },
    "prov": "Tarragona",
@@ -861,6 +864,7 @@
    "ccaa": "Galicia",
    "tipo": [
     "eficiencia",
+    "accesibilidad",
     "rehabilitacion"
    ],
    "dest": [
@@ -871,26 +875,29 @@
    "imp": "Importe por vivienda pendiente de confirmar en las bases",
    "abre": "2027-01-11",
    "cierra": "2027-03-11",
-   "plazo": "Del 11 de enero al 11 de marzo de 2027, según la ficha de la BDNS. Las fechas están pendientes de confirmar en las bases.",
+   "plazo": "Desde las 9:00 del 11/01/2027 hasta las 14:00 del 11/03/2027. Solicitud solo electrónica.",
    "irpf": false,
    "fuente": "BDNS nº 948704",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/948704",
-   "resumen": "El Instituto Gallego de la Vivienda y Suelo (IGVS) convoca para 2027 ayudas a la rehabilitación integral de edificios de viviendas y de viviendas en Galicia. El presupuesto total es de 19.705.000 €. La cuantía por vivienda, los requisitos y las obras subvencionables están pendientes de confirmar en las bases.",
+   "resumen": "El Instituto Gallego de la Vivienda y Suelo (IGVS) convoca para 2027 ayudas para rehabilitar de forma integral edificios de viviendas y viviendas unifamiliares. Las obras deben mejorar la seguridad, la accesibilidad, la habitabilidad y la sostenibilidad. La solicitud se hace solo por vía electrónica. El presupuesto total de la convocatoria es de 19.705.000 €. La cuantía por vivienda está pendiente de confirmar en las bases.",
    "req": [
-    "Requisitos de las personas y comunidades beneficiarias pendientes de confirmar en las bases.",
-    "Condiciones de las obras y de la vivienda o el edificio pendientes de confirmar en las bases.",
-    "Límites de ingresos, si los hay, pendientes de confirmar en las bases."
+    "Ser propietario, comunidad de propietarios o titular de la vivienda o del edificio. También pueden pedirla empresas arrendatarias o concesionarias con contrato que les permita hacer las obras.",
+    "El edificio debe ser existente y de uso principalmente residencial, o una vivienda unifamiliar.",
+    "La obra debe ser una rehabilitación integral, no una reforma suelta.",
+    "Los demás requisitos (año de construcción, ingresos, nivel de mejora) están pendientes de confirmar en las bases."
    ],
    "docs": [
-    "Documentación pendiente de confirmar en las bases.",
-    "Consulta el texto de la convocatoria en el Diario Oficial de Galicia.",
-    "Se confirmará la lista completa cuando se publiquen las bases."
+    "Solicitud electrónica del procedimiento VI406L.",
+    "Documentos que acrediten quién eres y la propiedad o el derecho a hacer las obras.",
+    "Proyecto o memoria técnica de la rehabilitación.",
+    "La lista completa de documentos está pendiente de confirmar en las bases."
    ],
    "pasos": [
-    "Consulta las bases publicadas en el Diario Oficial de Galicia.",
-    "Comprueba si tu vivienda o edificio cumple los requisitos.",
-    "Presenta la solicitud en el plazo por la vía que indiquen las bases.",
-    "Justifica la obra cuando se te indique."
+    "Consulta las bases y el extracto en el DOG del 17/12/2026.",
+    "Prepara el proyecto técnico y la documentación.",
+    "Presenta la solicitud por vía electrónica entre el 11/01/2027 y el 11/03/2027.",
+    "Espera la resolución del IGVS.",
+    "Haz las obras y justifícalas en el plazo que fijen las bases."
    ],
    "_revisar": {
     "presupuesto_total": 19705000,
@@ -900,23 +907,24 @@
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "bases_no_corresponden": true,
     "ia": {
-     "fecha": "2026-12-16",
+     "fecha": "2026-12-19",
      "documento": "página web (no eran las bases de esta ayuda: buscada en internet)",
      "recomendacion": "publicar",
-     "motivo": "Son ayudas del IGVS para la rehabilitación integral de edificios de viviendas y de viviendas, es decir, para obras."
+     "motivo": "Paga obras de rehabilitación integral (seguridad, accesibilidad, habitabilidad y sostenibilidad) en edificios de viviendas y en viviendas unifamiliares."
     },
     "confirmar": [
-     "No se han podido leer las bases ni la convocatoria. Hay que confirmar importe por vivienda, requisitos, documentación y vía de solicitud.",
-     "Hay que comprobar las fechas de apertura y cierre, que salen solo de la BDNS.",
-     "Hay que comprobar si las obras incluyen eficiencia, accesibilidad u otras, y buscar la URL del trámite en la sede de la Xunta."
+     "No se ha podido leer el texto íntegro de las bases: faltan importe por vivienda, porcentaje, máximos, requisitos y documentación.",
+     "Confirmar si los particulares pueden pedirla y las condiciones de la rehabilitación integral.",
+     "Confirmar la URL del formulario electrónico (sede electrónica de la Xunta) y la fecha de publicación en el DOG (la web del IGVS indica 17/12/2026)."
     ],
     "espera": {
      "desde": "2026-12-16",
-     "intentos": 1,
-     "proxima": "2026-12-19"
+     "intentos": 2,
+     "proxima": "2026-12-24"
     }
    },
-   "sedeTipo": "ninguna"
+   "sedeTipo": "tramite",
+   "sede": "https://igvs.xunta.gal/es/ayudas/programa-de-rehabilitacion-integral-de-edificios-de-viviendas-y-viviendas-unifamiliares-2027-vi406l"
   },
   {
    "id": "bdns-948702",
@@ -984,6 +992,107 @@
     }
    },
    "sedeTipo": "ninguna"
+  },
+  {
+   "id": "bdns-949918",
+   "estado": "descartada",
+   "title": "Decreto 364/2026, de 17 de diciembre de 2026, aprueban normas especiales reguladoras concesión directa subvenciones Consejería de Infraestructuras y Desarrollo ",
+   "org": "REGIÓN DE MURCIA · CONSEJERÍA DE INFRAESTRUCTURAS Y DESARROLLO TERRITORIAL",
+   "scope": "autonomica",
+   "ccaa": "Región de Murcia",
+   "tipo": [
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-12-18",
+   "cierra": null,
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 949918",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949918",
+   "resumen": "Decreto 364/2026, de 17 de diciembre de 2026, aprueban normas especiales reguladoras concesión directa subvenciones Consejería de Infraestructuras y Desarrollo Territorial a entidades Tercer Sector para acceso vivienda personas especialmente vulnerables.",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 4704000,
+    "bases_reguladoras": "https://www.borm.es/#/home",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "bases_no_corresponden": true,
+    "ia": {
+     "fecha": "2026-12-19",
+     "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (descartada con la pregunta rápida)",
+     "recomendacion": "descartar",
+     "motivo": "Es una subvención de concesión directa a entidades del Tercer Sector para facilitar el acceso a vivienda en alquiler o una solución habitacional a personas vulnerables, no para pagar obras, y no está abierta al público."
+    },
+    "confirmar": []
+   }
+  },
+  {
+   "id": "bdns-949738",
+   "estado": "descartada",
+   "title": "Resolución por la que se modifica la Resolución de 22 de diciembre de 2025, por la que se establecen las bases reguladoras aplicables a la concesión de las subv",
+   "org": "GALICIA · INSTITUTO GALLEGO DE LA VIVIENDA Y SUELO (IGVS)",
+   "scope": "autonomica",
+   "ccaa": "Galicia",
+   "tipo": [
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2027-01-11",
+   "cierra": "2027-06-03",
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 949738",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/949738",
+   "resumen": "Resolución por la que se modifica la Resolución de 22 de diciembre de 2025, por la que se establecen las bases reguladoras aplicables a la concesión de las subvenciones para rehabilitar edificaciones y viviendas públicas de titularidad municipal",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 2162477,
+    "bases_reguladoras": "https://www.xunta.gal/dog/Publicados/2026/20260115/AnuncioC3Q2-070126-0002_es.html",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "ia": {
+     "fecha": "2026-12-19",
+     "documento": "página web",
+     "recomendacion": "descartar",
+     "motivo": "La ayuda solo puede pedirla un ayuntamiento gallego para rehabilitar edificios y viviendas de su propiedad y destinarlos a alquiler; no está abierta a particulares ni a comunidades de propietarios."
+    },
+    "confirmar": [
+     "La BDNS muestra fechas de 2027 y una resolución de modificación que no está en el texto; comprobar si cambian plazos o importes.",
+     "No consta el enlace directo al trámite VI422F en la sede.",
+     "Ayuda solo para ayuntamientos: confirmar que no se publique en la web."
+    ]
+   }
   }
  ],
  "boe": [
