@@ -1,42 +1,11 @@
 {
- "fecha": "2026-12-19T05:28",
+ "fecha": "2026-12-19T10:54",
  "modelo": "claude-sonnet-5-5",
- "procesadas": [
-  {
-   "id": "bdns-949918",
-   "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (descartada con la pregunta rápida)",
-   "coste_usd": 0.006,
-   "recomendacion": "descartar"
-  },
-  {
-   "id": "bdns-949738",
-   "documento": "página web",
-   "coste_usd": 0.0584,
-   "recomendacion": "descartar"
-  },
-  {
-   "id": "bdns-946826",
-   "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada)",
-   "coste_usd": 0.1331,
-   "recomendacion": "publicar"
-  },
-  {
-   "id": "bdns-948063",
-   "documento": "PDF de 6 páginas (texto)",
-   "coste_usd": 0.0439,
-   "recomendacion": "publicar"
-  },
-  {
-   "id": "bdns-948704",
-   "documento": "página web (no eran las bases de esta ayuda: buscada en internet)",
-   "coste_usd": 0.1928,
-   "recomendacion": "publicar"
-  }
- ],
+ "procesadas": [],
  "errores": [
   "bdns-948702: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2027-01-01 at 00:00 UTC.'}, 'requ"
  ],
- "coste_usd": 0.434,
+ "coste_usd": 0.0,
  "pendientes_por_tope": 0,
  "gasto_mes_usd": 12.229,
  "limite_mes_usd": 20.0
