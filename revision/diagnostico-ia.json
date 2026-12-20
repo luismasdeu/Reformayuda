@@ -1,8 +1,11 @@
 {
- "fecha": "2026-12-19T10:54",
+ "fecha": "2026-12-20T05:21",
  "modelo": "claude-sonnet-5-5",
  "procesadas": [],
  "errores": [
+  "bdns-946085: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2027-01-01 at 00:00 UTC.'}, 'requ",
+  "bdns-943945: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2027-01-01 at 00:00 UTC.'}, 'requ",
+  "bdns-946695: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2027-01-01 at 00:00 UTC.'}, 'requ",
   "bdns-948702: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2027-01-01 at 00:00 UTC.'}, 'requ"
  ],
  "coste_usd": 0.0,
