@@ -1,4 +1,253 @@
 {
- "propuestas": [],
+ "propuestas": [
+  {
+   "id": "2026-12-20-r-tardes-frias-tejado",
+   "formato": "reel",
+   "nombre": "tardes-frias-tejado",
+   "estado": "aprobada",
+   "fecha": "2026-12-20",
+   "origen": "vidIQ semanal",
+   "contenido": {
+    "voz": "es-ES-XimenaNeural",
+    "estilo": "subtitulos",
+    "escenas": [
+     {
+      "tipo": "pregunta",
+      "texto": "¿Tardes **frías** en el salón?",
+      "voz": "¿Tardes frías en el salón, aunque tengas la calefacción puesta?"
+     },
+     {
+      "tipo": "golpe",
+      "texto": "El problema puede estar **encima de tu cabeza**",
+      "voz": "El problema puede estar justo encima de tu cabeza."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "🏠",
+      "texto": "El calor sube y se escapa por un **tejado sin aislar**",
+      "voz": "El calor sube. Y si el tejado no está aislado, se escapa por ahí."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "🧱",
+      "texto": "Aislar la cubierta puede darte **deducción en la renta**",
+      "voz": "Aislar la cubierta puede darte una deducción en la renta del veinte o del cuarenta por ciento, si mejora la eficiencia de tu casa."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "📄",
+      "texto": "Con **certificado energético** antes y después",
+      "voz": "Para eso necesitas el certificado energético de antes y el de después de la obra."
+     },
+     {
+      "tipo": "cta",
+      "palabra": "AISLAR",
+      "texto": "Comenta **AISLAR** y te digo las de tu zona",
+      "voz": "Comenta aislar y te digo qué ayudas hay en tu zona."
+     }
+    ],
+    "texto": "¿Tardes frías en el salón aunque pongas la calefacción? 🥶\n\n• El calor sube y se escapa por un tejado sin aislar\n• Aislar la cubierta puede darte una deducción del 20 % o del 40 % en el IRPF\n• Necesitas el certificado energético de antes y el de después\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta AISLAR y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#aislamiento #tejado #deduccionirpf #calefaccion #reformas"
+   }
+  },
+  {
+   "id": "2026-12-20-r-3-reglas-obra-con-ayuda",
+   "formato": "reel",
+   "nombre": "3-reglas-obra-con-ayuda",
+   "estado": "aprobada",
+   "fecha": "2026-12-20",
+   "origen": "vidIQ semanal",
+   "contenido": {
+    "voz": "es-ES-XimenaNeural",
+    "estilo": "lista",
+    "escenas": [
+     {
+      "tipo": "pregunta",
+      "texto": "¿Vas a hacer obra y quieres **ayuda o deducción**?",
+      "voz": "¿Vas a hacer obra en casa y quieres pedir una ayuda o una deducción?"
+     },
+     {
+      "tipo": "golpe",
+      "texto": "Rompe una de estas **3 reglas** y la pierdes",
+      "voz": "Si rompes una de estas tres reglas, la puedes perder."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "📄",
+      "texto": "Pide el **certificado energético** antes de empezar",
+      "voz": "Regla tres: pide el certificado energético antes de empezar. Sin el de antes, no puedes demostrar que la casa mejora.",
+      "n": 3
+     },
+     {
+      "tipo": "punto",
+      "emoji": "🧾",
+      "texto": "**Factura a tu nombre**, con todo desglosado",
+      "voz": "Regla dos: la factura, siempre a tu nombre y con todo desglosado.",
+      "n": 2
+     },
+     {
+      "tipo": "punto",
+      "emoji": "💳",
+      "texto": "**Nunca en efectivo**: tarjeta o transferencia",
+      "voz": "Regla uno: no pagues en efectivo. Para la deducción, el pago tiene que ser con tarjeta o transferencia.",
+      "n": 1
+     },
+     {
+      "tipo": "cta",
+      "palabra": "PRESUPUESTO",
+      "texto": "Comenta **PRESUPUESTO** y te mando la lista",
+      "voz": "Comenta presupuesto y te mando la lista completa."
+     }
+    ],
+    "texto": "3 reglas para no perder la ayuda o la deducción de tu obra 👇\n\n3️⃣ Pide el certificado energético antes de empezar\n2️⃣ Factura a tu nombre y con todo desglosado\n1️⃣ Nunca en efectivo: tarjeta o transferencia\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta PRESUPUESTO y te mando la lista.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#reformas #deduccionirpf #ayudasvivienda #obras #consejos"
+   }
+  },
+  {
+   "id": "2026-12-20-r-si-no-quieres-pagar-ibi-entero",
+   "formato": "reel",
+   "nombre": "si-no-quieres-pagar-ibi-entero",
+   "estado": "aprobada",
+   "fecha": "2026-12-20",
+   "origen": "vidIQ semanal",
+   "contenido": {
+    "voz": "es-ES-XimenaNeural",
+    "estilo": "subtitulos",
+    "escenas": [
+     {
+      "tipo": "pregunta",
+      "texto": "Si no quieres seguir pagando **el IBI entero**…",
+      "voz": "Si no quieres seguir pagando el IBI entero, mira esto."
+     },
+     {
+      "tipo": "golpe",
+      "texto": "Hay ayuntamientos que te lo rebajan **a la mitad**",
+      "voz": "Hay ayuntamientos que te lo rebajan hasta la mitad."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "☀️",
+      "texto": "Bonificación del IBI de **hasta el 50 %** por placas solares",
+      "voz": "Muchos ayuntamientos bonifican el IBI hasta un cincuenta por ciento si pones placas solares."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "🏗️",
+      "texto": "Y el **ICIO** de la licencia, hasta el **95 %** menos",
+      "voz": "Y algunos rebajan hasta un noventa y cinco por ciento el ICIO, el impuesto de la licencia de obra."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "🏛️",
+      "texto": "Depende de **cada ayuntamiento**: míralo antes",
+      "voz": "Pero depende de cada ayuntamiento. Mira las condiciones del tuyo antes de empezar."
+     },
+     {
+      "tipo": "cta",
+      "palabra": "PLACAS",
+      "texto": "Comenta **PLACAS** y te digo cómo va en tu zona",
+      "voz": "Comenta placas y te digo cómo va en tu zona."
+     }
+    ],
+    "texto": "Si no quieres seguir pagando el IBI entero, mira esto ☀️\n\n• Muchos ayuntamientos bonifican el IBI hasta un 50 % si pones placas solares\n• Algunos rebajan hasta un 95 % el ICIO de la licencia de obra\n• Depende de cada ayuntamiento: mira las condiciones antes de empezar\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta PLACAS y te digo cómo va en tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#placassolares #ibi #autoconsumo #ahorro #ayudasvivienda"
+   }
+  },
+  {
+   "id": "2026-12-20-r-obra-edificio-o-piso",
+   "formato": "reel",
+   "nombre": "obra-edificio-o-piso",
+   "estado": "aprobada",
+   "fecha": "2026-12-20",
+   "origen": "vidIQ semanal",
+   "contenido": {
+    "voz": "es-ES-XimenaNeural",
+    "estilo": "subtitulos",
+    "escenas": [
+     {
+      "tipo": "pregunta",
+      "texto": "¿Obra en **tu piso** o en **todo el edificio**?",
+      "voz": "¿Hacer la obra solo en tu piso, o en todo el edificio?"
+     },
+     {
+      "tipo": "golpe",
+      "texto": "Mucha gente lo descarta… y **deja dinero** en la mesa",
+      "voz": "Mucha gente descarta la del edificio. Y puede que deje dinero en la mesa."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "🏠",
+      "texto": "En tu vivienda: deducción del **20 % o 40 %**",
+      "voz": "Si la obra es en tu vivienda, la deducción en la renta es del veinte o del cuarenta por ciento."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "🏢",
+      "texto": "En el edificio: hasta el **60 %**",
+      "voz": "Si la obra es de todo el edificio, cada propietario puede llegar al sesenta por ciento."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "💶",
+      "texto": "Con un límite de **9.000 € en total**",
+      "voz": "Con un límite de nueve mil euros en total. Siempre con certificado energético antes y después."
+     },
+     {
+      "tipo": "cta",
+      "palabra": "EDIFICIO",
+      "texto": "Comenta **EDIFICIO** y te digo las de tu zona",
+      "voz": "Comenta edificio y te digo qué ayudas hay en tu zona."
+     }
+    ],
+    "texto": "¿Obra en tu piso o en todo el edificio? 🏢\n\n• En tu vivienda: deducción del 20 % (hasta 1.000 € al año) o del 40 % (hasta 3.000 € al año)\n• En obras del edificio: hasta el 60 %, con un límite de 9.000 € en total\n• Siempre con certificado energético antes y después\n\nRequisitos y plazos en la Agencia Tributaria. Cada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta EDIFICIO y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#comunidaddevecinos #deduccionirpf #rehabilitacion #eficienciaenergetica #ayudasvivienda"
+   }
+  },
+  {
+   "id": "2026-12-20-r-ventanas-o-aislar-primero",
+   "formato": "reel",
+   "nombre": "ventanas-o-aislar-primero",
+   "estado": "aprobada",
+   "fecha": "2026-12-20",
+   "origen": "vidIQ semanal",
+   "contenido": {
+    "voz": "es-ES-XimenaNeural",
+    "estilo": "subtitulos",
+    "escenas": [
+     {
+      "tipo": "pregunta",
+      "texto": "¿**Ventanas** o **aislar** las paredes?",
+      "voz": "Si solo pudieras hacer una obra este año: ¿cambiar las ventanas o aislar las paredes?"
+     },
+     {
+      "tipo": "golpe",
+      "texto": "Las dos pueden darte **dinero de vuelta**",
+      "voz": "Las dos pueden darte dinero de vuelta en la renta."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "🪟",
+      "texto": "Ventanas: entran si la casa **mejora en eficiencia**",
+      "voz": "Cambiar las ventanas puede entrar en la deducción si la casa mejora en eficiencia energética."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "🧱",
+      "texto": "Aislar: lo mismo, del **20 % o 40 %**",
+      "voz": "Aislar, igual: deducción del veinte o del cuarenta por ciento, según cuánto mejore."
+     },
+     {
+      "tipo": "punto",
+      "emoji": "📄",
+      "texto": "La clave: el **certificado** antes y después",
+      "voz": "La clave en las dos es el certificado energético de antes y el de después."
+     },
+     {
+      "tipo": "cta",
+      "comentario": true,
+      "texto": "¿Tú cuál harías **primero**?",
+      "voz": "¿Y tú cuál harías primero? Te leo en comentarios."
+     }
+    ],
+    "texto": "¿Ventanas o aislar las paredes? ¿Cuál harías primero? 🤔\n\n• Las dos pueden entrar en la deducción del IRPF si la casa mejora en eficiencia energética\n• Del 20 % (hasta 1.000 € al año) o del 40 % (hasta 3.000 € al año)\n• La clave: certificado energético antes y después\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 ¿Tú cuál harías primero? Te leo.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#ventanas #aislamiento #deduccionirpf #eficienciaenergetica #reformas"
+   }
+  }
+ ],
  "descartadas": 11
 }

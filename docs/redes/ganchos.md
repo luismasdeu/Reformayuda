@@ -37,6 +37,18 @@ Tema de la semana: **el frío**. Calefacción, aislar y qué gasta menos son lo 
 - Caso práctico con cifra en el titular: «Gana X € y quiere Y: ¿le llega?» — @hipotecazo, 102 K
 - «Última hora» explicada a cámara + lista numerada de lo que cambia — @quique_escriva_, 693 K (27×). En Obrayuda, solo con algo atemporal o comprobado; nunca noticias inventadas.
 
+## Fórmulas nuevas (semana del 14 de diciembre de 2026)
+Tema de la semana: **sigue el frío** y el «sin obra / sin gastar mucho». Lo que más destaca en España son demos cortas que prometen acabar con un problema de casa.
+- «Se acabó el X dentro de casa» (promesa directa en 3 palabras) — @actionespana, 1,4 M (15×)
+- «¿Tardes frías en el salón?» (pregunta de situación cotidiana, muy corta) — @amibkbp8150, 479 K (442×)
+- «Si no quieres seguir pagando/comprando X, mira esto…» — @dimi.ytoficial, 2,5 M (70×)
+- «¿10.000 €?» (cifra suelta como pregunta) + desglose partida por partida — @sitgranollers, 109 K (9×)
+- «Si cobras menos de estos importes…» (tabla de cifras detrás, a cámara) — @taxingplanner, 224 K
+- «N reglas para…» (lista numerada con imágenes de apoyo) — @mariagg2010, 269 K (12×)
+- «¿Hacer X? Muchos lo odian. Yo lo haría» (opinión que provoca) — @carpinteria_tarimas, 41 K (33×)
+- «X sin obra: 4 productos y listo. ¿Lo harías?» + pregunta final A/B — @davidmoure98, 145 K (7×); @_kasa26, 221 K (6×)
+- «Desde mañana ya se pueden pedir las ayudas de…» (noticia con fecha) — @valenciamedianoticias, 153 K (42×). En Obrayuda, solo con convocatorias comprobadas.
+
 ## Ejemplos para Obrayuda
 - Pregunta: «¿Pensabas pedir una subvención para tu reforma… y ya has empezado la obra?» → Golpe: «Puede que ya hayas perdido la ayuda.»
 - Pregunta: «¿Vas a cambiar las ventanas este año?» → Golpe: «Hacienda te devuelve hasta 3.000 €… si haces esto antes.»
