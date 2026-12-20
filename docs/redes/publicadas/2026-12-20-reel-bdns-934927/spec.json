@@ -1,0 +1,49 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "escenas": [
+  {
+   "tipo": "golpe",
+   "meme": "fiesta",
+   "texto": "Cuando descubres que te pagan **parte de la obra**",
+   "abajo": "Hasta 30.000 €",
+   "voz": "¿Vives en Galar y vas a reformar tu casa? Hasta 30.000 € para tu obra.",
+   "variante": 6
+  },
+  {
+   "tipo": "cifra",
+   "texto": "Adaptación a inundaciones de viviendas en Esquiroz y Salinas",
+   "cifra": "Hasta 30.000 €",
+   "voz": "Adaptación a inundaciones de viviendas en Esquiroz y Salinas. Hasta 30.000 €."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "👉",
+   "texto": "Ser persona física sin actividad económica en esta ayuda",
+   "voz": "Ser persona física sin actividad económica en esta ayuda."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "☑️",
+   "texto": "Tener una vivienda en Esquiroz o en Salinas de Pamplona",
+   "voz": "Tener una vivienda en Esquiroz o en Salinas de Pamplona."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🗓️",
+   "texto": "Plazo hasta el 31 de diciembre",
+   "voz": "Plazo hasta el 31 de diciembre. Mejor no esperes al último día."
+  },
+  {
+   "tipo": "cta",
+   "texto": "Comenta **AYUDA** y te paso el enlace oficial",
+   "palabra": "AYUDA",
+   "voz": "Comenta ayuda, y te paso el enlace oficial."
+  }
+ ],
+ "texto": "🏠 Adaptación a inundaciones de viviendas en Esquiroz y Salinas\n\n📍 Galar (Navarra)\n💶 No consta la cuantía por vivienda. El presupuesto total de la convocatoria es de 30.000 €.\n📅 Plazo hasta el 31 de diciembre\n\nEl Ayuntamiento de Galar da subvenciones a particulares para hacer obras que protejan sus viviendas del riesgo de inundación en Esquiroz y Salinas de Pamplona. Hay 30.000 € de presupuesto total y se concede por concurrencia competitiva. El texto de las bases no estaba disponible, así que faltan los detalles.\n\n💬 Comenta AYUDA y te paso el enlace oficial.\n🔎 Más ayudas de tu zona: obrayuda.es (enlace en el perfil)\n\nFuente: BDNS nº 934927. Obrayuda no es un organismo público.\n\n#ayudasvivienda #subvenciones #rehabilitacion #galar #reformas",
+ "formato": "reel",
+ "tipo": "ayuda",
+ "nombre": "bdns-934927",
+ "ayuda": "bdns-934927",
+ "fecha": "2026-12-20"
+}
