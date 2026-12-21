@@ -99,183 +99,12 @@
   "bdns-949533",
   "bdns-949626",
   "bdns-949738",
-  "bdns-949918"
+  "bdns-949918",
+  "bdns-950130",
+  "bdns-950140",
+  "bdns-950333"
  ],
  "ia": [
-  {
-   "id": "bdns-936354",
-   "estado": "descartada",
-   "title": "Ayudas de vivienda para familias con pocos ingresos en Martorell",
-   "org": "MARTORELL · AYUNTAMIENTO DE MARTORELL",
-   "scope": "municipal",
-   "ccaa": "Cataluña",
-   "tipo": [
-    "rehabilitacion"
-   ],
-   "dest": [
-    "vivienda"
-   ],
-   "importe": 0,
-   "imp": "Consulta la convocatoria",
-   "abre": "2026-01-01",
-   "cierra": "2026-12-31",
-   "plazo": "Se puede solicitar durante todo 2026, del 1 de enero al 31 de diciembre.",
-   "irpf": false,
-   "fuente": "BDNS nº 936354",
-   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/936354",
-   "resumen": "El Ayuntamiento de Martorell da subvenciones en 2026 a familias con rentas insuficientes para fomentar el derecho a la vivienda. Los documentos disponibles no detallan que cubran obras de reforma.",
-   "req": [
-    "Consulta los requisitos en la convocatoria oficial"
-   ],
-   "docs": [
-    "Consulta la documentación en la convocatoria oficial"
-   ],
-   "pasos": [
-    "Lee la convocatoria oficial",
-    "Prepara la documentación",
-    "Presenta la solicitud en la sede del organismo"
-   ],
-   "_revisar": {
-    "presupuesto_total": 2962.43,
-    "bases_reguladoras": "http://martorell.eadministracio.cat/transparency/d52b5af5-5399-428e-aba3-2f375b94f275/",
-    "abierta_segun_bdns": false,
-    "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA",
-    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
-    "ia": {
-     "fecha": "2026-10-28",
-     "documento": "página web",
-     "recomendacion": "descartar",
-     "motivo": "Son ayudas para familias con rentas insuficientes que fomentan el derecho a la vivienda (acceso, alquiler o gastos de vivienda), y los documentos no indican que paguen obras en una vivienda o edificio."
-    },
-    "confirmar": [
-     "No se ha podido leer el texto de las bases: la página solo muestra el índice de documentos de la sede electrónica.",
-     "Comprobar en el PDF de la convocatoria si financia algún tipo de obra en vivienda o solo pagos de alquiler, hipoteca o similares.",
-     "Comprobar importe máximo por persona o familia y requisitos de renta y empadronamiento (el presupuesto total es de solo 2.962,43 €).",
-     "Comprobar si las ayudas se conceden por concesión directa y cuál es el trámite de solicitud."
-    ]
-   },
-   "prov": "Barcelona",
-   "muni": "Martorell"
-  },
-  {
-   "id": "bdns-936353",
-   "estado": "descartada",
-   "title": "Ayuda a familias monoparentales para vivienda en Martorell",
-   "org": "MARTORELL · AYUNTAMIENTO DE MARTORELL",
-   "scope": "municipal",
-   "ccaa": "Cataluña",
-   "tipo": [
-    "rehabilitacion"
-   ],
-   "dest": [
-    "vivienda"
-   ],
-   "importe": 0,
-   "imp": "Consulta la convocatoria",
-   "abre": "2026-01-01",
-   "cierra": "2026-12-31",
-   "plazo": "Del 1 de enero al 31 de diciembre de 2026.",
-   "irpf": false,
-   "fuente": "BDNS nº 936353",
-   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/936353",
-   "resumen": "El Ayuntamiento de Martorell convoca en 2026 subvenciones para familias monoparentales dentro de las ayudas para fomentar el derecho a la vivienda de las personas residentes en el municipio. El texto de las bases descargado es solo un listado de documentos de la sede electrónica y no detalla para qué gasto se concede la ayuda.",
-   "req": [
-    "Consulta los requisitos en la convocatoria oficial"
-   ],
-   "docs": [
-    "Consulta la documentación en la convocatoria oficial"
-   ],
-   "pasos": [
-    "Lee la convocatoria oficial",
-    "Prepara la documentación",
-    "Presenta la solicitud en la sede del organismo"
-   ],
-   "_revisar": {
-    "presupuesto_total": 6176.32,
-    "bases_reguladoras": "http://martorell.eadministracio.cat/transparency/d52b5af5-5399-428e-aba3-2f375b94f275/",
-    "abierta_segun_bdns": false,
-    "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA",
-    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
-    "ia": {
-     "fecha": "2026-10-28",
-     "documento": "página web",
-     "recomendacion": "descartar",
-     "motivo": "Es una subvención para fomentar el derecho a la vivienda de familias monoparentales de Martorell, no para pagar obras en una vivienda o edificio. Los documentos no indican que financie reformas."
-    },
-    "confirmar": [
-     "El texto de las bases descargado es solo un índice de documentos; hay que leer el PDF de la convocatoria en castellano.",
-     "Comprobar a qué gasto se destina la ayuda (alquiler, hipoteca u otro) y si cubre obras.",
-     "Comprobar requisitos, importe por familia y documentación; el presupuesto total es de 6.176,32 €."
-    ]
-   },
-   "prov": "Barcelona",
-   "muni": "Martorell"
-  },
-  {
-   "id": "bdns-935669",
-   "estado": "descartada",
-   "title": "Ayuda para gastos de vivienda habitual en Cassà de la Selva",
-   "org": "CASSÀ DE LA SELVA · AYUNTAMIENTO DE CASSÀ DE LA SELVA",
-   "scope": "municipal",
-   "ccaa": "Cataluña",
-   "tipo": [
-    "rehabilitacion"
-   ],
-   "dest": [
-    "vivienda"
-   ],
-   "importe": 250,
-   "imp": "Hasta 250 € por vivienda (100 %, 75 % o 50 % según tus ingresos), sin superar el recibo del IBI",
-   "abre": "2026-10-16",
-   "cierra": null,
-   "plazo": "15 días hábiles desde el día siguiente a la publicación del extracto en el BOP de Girona. La fecha de cierre exacta no figura en los documentos.",
-   "irpf": false,
-   "fuente": "BDNS nº 935669",
-   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/935669",
-   "resumen": "El Ayuntamiento de Cassà de la Selva da una ayuda social a personas jubiladas y familias monoparentales con rentas bajas que son titulares de su vivienda habitual. Sirve para aliviar el coste de tener la casa (IBI). No paga obras.",
-   "req": [
-    "Estar empadronado y haber vivido en Cassà de la Selva los 12 meses del año anterior a la convocatoria, y seguir empadronado al pedir la ayuda.",
-    "Figurar como sujeto pasivo del IBI de tu vivienda habitual (propietario, usufructuario u otro derecho). Quien vive de alquiler queda excluido.",
-    "Línea A: ser pensionista de jubilación. Línea B: tener título vigente de familia monoparental de la Generalitat. Solo puedes elegir una línea.",
-    "Ingresos de la unidad de convivencia de hasta 2,5 veces el IPREM (21.000 €), con ajustes por más jubilados o más hijos.",
-    "Estar al corriente con el Ayuntamiento, otras administraciones y la Seguridad Social."
-   ],
-   "docs": [
-    "Formulario de solicitud normalizado, bien relleno.",
-    "Declaración responsable de cumplir los requisitos.",
-    "Autorización al Ayuntamiento para consultar tus datos (padrón, ingresos, IBI, Seguridad Social).",
-    "IBAN de una cuenta de la que seas titular.",
-    "Solo si el Ayuntamiento no puede comprobar algún dato: la documentación que te pida."
-   ],
-   "pasos": [
-    "Descarga el modelo de solicitud en la web municipal (www.cassa.cat).",
-    "Rellénalo y elige la línea A o B.",
-    "Preséntalo dentro de los 15 días hábiles desde la publicación del extracto en el BOP.",
-    "Responde a cualquier requerimiento de documentación del Ayuntamiento.",
-    "Espera la resolución, máximo 6 meses; sin respuesta se entiende denegada.",
-    "Cobra en un único pago por transferencia. No hay que presentar facturas."
-   ],
-   "_revisar": {
-    "presupuesto_total": 8000,
-    "bases_reguladoras": "https://ssl4.ddgi.cat/bopV1/pdf/2026/193/202619308493.pdf",
-    "abierta_segun_bdns": false,
-    "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
-    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
-    "ia": {
-     "fecha": "2026-10-28",
-     "documento": "PDF de 21 páginas",
-     "recomendacion": "descartar",
-     "motivo": "Es una ayuda social para compensar el coste de tener la vivienda habitual (se limita al recibo del IBI), no paga obras ni reformas, y no hay que justificar ninguna obra."
-    },
-    "confirmar": [
-     "Confirmar la fecha exacta de cierre: el extracto se publicó en el BOP el 21-10-2026 y el plazo es de 15 días hábiles.",
-     "Comprobar dónde y cómo se presenta la solicitud (sede electrónica o presencial).",
-     "Presupuesto total de solo 8.000 €: puede agotarse y se prioriza a quien tenga menos ingresos."
-    ]
-   },
-   "prov": "Girona",
-   "muni": "Cassà De La Selva"
-  },
   {
    "id": "bdns-934248",
    "estado": "descartada",
@@ -3281,6 +3110,159 @@
      "La BDNS muestra fechas de 2027 y una resolución de modificación que no está en el texto; comprobar si cambian plazos o importes.",
      "No consta el enlace directo al trámite VI422F en la sede.",
      "Ayuda solo para ayuntamientos: confirmar que no se publique en la web."
+    ]
+   }
+  },
+  {
+   "id": "bdns-950333",
+   "estado": "descartada",
+   "title": "Resolución por la que se declara el presupuesto disponible para el año 2026 del Programa de ayudas para las entidades que integran la Administración local de Ca",
+   "org": "CATALUÑA · AGENCIA DE LA VIVIENDA DE CATALUÑA",
+   "scope": "autonomica",
+   "ccaa": "Cataluña",
+   "tipo": [
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-12-21",
+   "cierra": null,
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 950333",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950333",
+   "resumen": "Resolución por la que se declara el presupuesto disponible para el año 2026 del Programa de ayudas para las entidades que integran la Administración local de Cataluña que promueven y/o gestionan viviendas que forman parte del Fondo",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 24425000,
+    "bases_reguladoras": "https://economia.gencat.cat/ca/ambits-actuacio/ajuts-subvencions/plans-estrategics/",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "ia": {
+     "fecha": "2026-12-21",
+     "documento": "página web",
+     "recomendacion": "descartar",
+     "motivo": "Es una ayuda para entidades de la administración local que gestionan viviendas del Fondo de viviendas de alquiler social, no para particulares ni para obras en su vivienda, y se concede de forma directa."
+    },
+    "confirmar": [
+     "La página de bases adjunta es solo la de planes estratégicos de subvenciones y no contiene las bases de esta ayuda.",
+     "No consta si la ayuda paga obras; parece orientada a la gestión de viviendas de alquiler social por entes locales.",
+     "No constan importe por vivienda, requisitos ni forma de solicitud."
+    ]
+   }
+  },
+  {
+   "id": "bdns-950140",
+   "estado": "descartada",
+   "title": "SUBVENCIÓN A AYUNTAMIENTO DE OJÓS PARA LA REHABILITACIÓN Y PUESTA EN USO DEL EDIFICIO DENOMINADO CENTRO DE INTERPRETACIÓN DEL ANTIGUO MOLINO HARINERO DE OJÓS, R",
+   "org": "REGIÓN DE MURCIA · CONSEJERÍA DE TURISMO, CULTURA Y DEPORTES",
+   "scope": "autonomica",
+   "ccaa": "Región de Murcia",
+   "tipo": [
+    "eficiencia",
+    "rehabilitacion"
+   ],
+   "dest": [
+    "edificio"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-12-21",
+   "cierra": null,
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 950140",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950140",
+   "resumen": "SUBVENCIÓN A AYUNTAMIENTO DE OJÓS PARA LA REHABILITACIÓN Y PUESTA EN USO DEL EDIFICIO DENOMINADO CENTRO DE INTERPRETACIÓN DEL ANTIGUO MOLINO HARINERO DE OJÓS, RELATIVA A LA REHABILITACIÓN DE LA CUBIERTA.",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 39000,
+    "bases_reguladoras": "https://www.borm.es/services/anuncio/ano/2026/numero/6326/pdf?id=847010",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "ia": {
+     "fecha": "2026-12-21",
+     "documento": "PDF de 8 páginas (texto)",
+     "recomendacion": "descartar",
+     "motivo": "Es una subvención directa a un ayuntamiento concreto para rehabilitar la cubierta de un molino histórico convertido en centro de interpretación, no una vivienda ni abierta al público."
+    },
+    "confirmar": [
+     "Subvención de concesión directa a un ayuntamiento concreto, no abierta al público ni para vivienda."
+    ]
+   }
+  },
+  {
+   "id": "bdns-950130",
+   "estado": "descartada",
+   "title": "SUBVENCIÓN AL AYUNTAMIENTO DE JUMILLA PARA RESTAURACIÓN DE LA FACHADA DEL TEATRO VICO.",
+   "org": "REGIÓN DE MURCIA · CONSEJERÍA DE TURISMO, CULTURA Y DEPORTES",
+   "scope": "autonomica",
+   "ccaa": "Región de Murcia",
+   "tipo": [
+    "eficiencia"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-12-21",
+   "cierra": null,
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 950130",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950130",
+   "resumen": "SUBVENCIÓN AL AYUNTAMIENTO DE JUMILLA PARA RESTAURACIÓN DE LA FACHADA DEL TEATRO VICO.",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 36073.21,
+    "bases_reguladoras": "https://www.borm.es/services/anuncio/ano/2026/numero/6325/pdf?id=847009",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "ia": {
+     "fecha": "2026-12-21",
+     "documento": "PDF de 8 páginas (texto)",
+     "recomendacion": "descartar",
+     "motivo": "Es una subvención directa al Ayuntamiento de Jumilla para restaurar la fachada de un teatro (bien cultural), no una vivienda, y no está abierta al público."
+    },
+    "confirmar": [
+     "Subvención nominativa de concesión directa a un ayuntamiento para un teatro (BIC); no es para viviendas ni abierta al público."
     ]
    }
   }
