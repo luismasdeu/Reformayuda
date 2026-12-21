@@ -16,6 +16,7 @@ está, no hace nada: así la publicación funciona antes de configurar Firebase.
 """
 import datetime as dt
 import json
+import re
 import os
 import sys
 from pathlib import Path
@@ -91,14 +92,23 @@ def aviso_ia(registro, tokens):
         return []
     d = json.loads(diag.read_text(encoding="utf-8"))
     sin_saldo = any("credit" in e.lower() or "saldo" in e.lower() or "billing" in e.lower() for e in d.get("errores", []))
+    # Límite de gasto de la cuenta de Anthropic (console.anthropic.com → Settings → Limits), distinto del tope de Obrayuda
+    limite = next((e for e in d.get("errores", []) if "usage limit" in e.lower()), None)
     tope = d.get("pendientes_por_tope", 0) > 0
-    if not (sin_saldo or tope):
+    if not (sin_saldo or limite or tope):
         return []
-    clave = ("saldo" if sin_saldo else "tope") + "-" + dt.date.today().strftime("%Y-%m")
+    clave = ("saldo" if sin_saldo else "limite" if limite else "tope") + "-" + dt.date.today().strftime("%Y-%m")
     if clave in registro.get("avisos_ia", []):
         return []
     registro["avisos_ia"] = (registro.get("avisos_ia", []) + [clave])[-12:]
-    if sin_saldo:
+    if limite and not sin_saldo:
+        vuelve = re.search(r"regain access on (\d{4})-(\d{2})-(\d{2})", limite)
+        cuando = f"hasta el {int(vuelve.group(3))}/{int(vuelve.group(2))}" if vuelve else "hasta que se renueve"
+        datos = {"title": "La IA ha llegado al límite de gasto de la cuenta",
+                 "body": f"Ayudas nuevas sin rellenar y respuestas automáticas paradas {cuando}. "
+                         "Si quieres que siga, sube el límite en console.anthropic.com (Settings → Limits).",
+                 "url": "https://console.anthropic.com/settings/limits", "tag": "ia"}
+    elif sin_saldo:
         datos = {"title": "La IA se ha quedado sin saldo",
                  "body": "Las ayudas nuevas te llegarán sin rellenar. Recarga en console.anthropic.com (Billing) si quieres que siga.",
                  "url": "https://console.anthropic.com/settings/billing", "tag": "ia"}
