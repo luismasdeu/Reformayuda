@@ -1,0 +1,44 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "estilo": "lista",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "texto": "¿Vas a hacer obra y quieres **ayuda o deducción**?",
+   "voz": "¿Vas a hacer obra en casa y quieres pedir una ayuda o una deducción?"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "Rompe una de estas **3 reglas** y la pierdes",
+   "voz": "Si rompes una de estas tres reglas, la puedes perder."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "📄",
+   "texto": "Pide el **certificado energético** antes de empezar",
+   "voz": "Regla tres: pide el certificado energético antes de empezar. Sin el de antes, no puedes demostrar que la casa mejora.",
+   "n": 3
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🧾",
+   "texto": "**Factura a tu nombre**, con todo desglosado",
+   "voz": "Regla dos: la factura, siempre a tu nombre y con todo desglosado.",
+   "n": 2
+  },
+  {
+   "tipo": "punto",
+   "emoji": "💳",
+   "texto": "**Nunca en efectivo**: tarjeta o transferencia",
+   "voz": "Regla uno: no pagues en efectivo. Para la deducción, el pago tiene que ser con tarjeta o transferencia.",
+   "n": 1
+  },
+  {
+   "tipo": "cta",
+   "palabra": "PRESUPUESTO",
+   "texto": "Comenta **PRESUPUESTO** y te mando la lista",
+   "voz": "Comenta presupuesto y te mando la lista completa."
+  }
+ ],
+ "texto": "3 reglas para no perder la ayuda o la deducción de tu obra 👇\n\n3️⃣ Pide el certificado energético antes de empezar\n2️⃣ Factura a tu nombre y con todo desglosado\n1️⃣ Nunca en efectivo: tarjeta o transferencia\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta PRESUPUESTO y te mando la lista.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#reformas #deduccionirpf #ayudasvivienda #obras #consejos"
+}

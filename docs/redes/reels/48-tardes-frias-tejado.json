@@ -1,0 +1,41 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "estilo": "subtitulos",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "texto": "¿Tardes **frías** en el salón?",
+   "voz": "¿Tardes frías en el salón, aunque tengas la calefacción puesta?"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "El problema puede estar **encima de tu cabeza**",
+   "voz": "El problema puede estar justo encima de tu cabeza."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🏠",
+   "texto": "El calor sube y se escapa por un **tejado sin aislar**",
+   "voz": "El calor sube. Y si el tejado no está aislado, se escapa por ahí."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🧱",
+   "texto": "Aislar la cubierta puede darte **deducción en la renta**",
+   "voz": "Aislar la cubierta puede darte una deducción en la renta del veinte o del cuarenta por ciento, si mejora la eficiencia de tu casa."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "📄",
+   "texto": "Con **certificado energético** antes y después",
+   "voz": "Para eso necesitas el certificado energético de antes y el de después de la obra."
+  },
+  {
+   "tipo": "cta",
+   "palabra": "AISLAR",
+   "texto": "Comenta **AISLAR** y te digo las de tu zona",
+   "voz": "Comenta aislar y te digo qué ayudas hay en tu zona."
+  }
+ ],
+ "texto": "¿Tardes frías en el salón aunque pongas la calefacción? 🥶\n\n• El calor sube y se escapa por un tejado sin aislar\n• Aislar la cubierta puede darte una deducción del 20 % o del 40 % en el IRPF\n• Necesitas el certificado energético de antes y el de después\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta AISLAR y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#aislamiento #tejado #deduccionirpf #calefaccion #reformas"
+}

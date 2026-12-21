@@ -1,0 +1,41 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "estilo": "subtitulos",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "texto": "Si no quieres seguir pagando **el IBI entero**…",
+   "voz": "Si no quieres seguir pagando el IBI entero, mira esto."
+  },
+  {
+   "tipo": "golpe",
+   "texto": "Hay ayuntamientos que te lo rebajan **a la mitad**",
+   "voz": "Hay ayuntamientos que te lo rebajan hasta la mitad."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "☀️",
+   "texto": "Bonificación del IBI de **hasta el 50 %** por placas solares",
+   "voz": "Muchos ayuntamientos bonifican el IBI hasta un cincuenta por ciento si pones placas solares."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🏗️",
+   "texto": "Y el **ICIO** de la licencia, hasta el **95 %** menos",
+   "voz": "Y algunos rebajan hasta un noventa y cinco por ciento el ICIO, el impuesto de la licencia de obra."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🏛️",
+   "texto": "Depende de **cada ayuntamiento**: míralo antes",
+   "voz": "Pero depende de cada ayuntamiento. Mira las condiciones del tuyo antes de empezar."
+  },
+  {
+   "tipo": "cta",
+   "palabra": "PLACAS",
+   "texto": "Comenta **PLACAS** y te digo cómo va en tu zona",
+   "voz": "Comenta placas y te digo cómo va en tu zona."
+  }
+ ],
+ "texto": "Si no quieres seguir pagando el IBI entero, mira esto ☀️\n\n• Muchos ayuntamientos bonifican el IBI hasta un 50 % si pones placas solares\n• Algunos rebajan hasta un 95 % el ICIO de la licencia de obra\n• Depende de cada ayuntamiento: mira las condiciones antes de empezar\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta PLACAS y te digo cómo va en tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#placassolares #ibi #autoconsumo #ahorro #ayudasvivienda"
+}

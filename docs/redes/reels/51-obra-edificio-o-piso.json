@@ -1,0 +1,41 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "estilo": "subtitulos",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "texto": "¿Obra en **tu piso** o en **todo el edificio**?",
+   "voz": "¿Hacer la obra solo en tu piso, o en todo el edificio?"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "Mucha gente lo descarta… y **deja dinero** en la mesa",
+   "voz": "Mucha gente descarta la del edificio. Y puede que deje dinero en la mesa."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🏠",
+   "texto": "En tu vivienda: deducción del **20 % o 40 %**",
+   "voz": "Si la obra es en tu vivienda, la deducción en la renta es del veinte o del cuarenta por ciento."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🏢",
+   "texto": "En el edificio: hasta el **60 %**",
+   "voz": "Si la obra es de todo el edificio, cada propietario puede llegar al sesenta por ciento."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "💶",
+   "texto": "Con un límite de **9.000 € en total**",
+   "voz": "Con un límite de nueve mil euros en total. Siempre con certificado energético antes y después."
+  },
+  {
+   "tipo": "cta",
+   "palabra": "EDIFICIO",
+   "texto": "Comenta **EDIFICIO** y te digo las de tu zona",
+   "voz": "Comenta edificio y te digo qué ayudas hay en tu zona."
+  }
+ ],
+ "texto": "¿Obra en tu piso o en todo el edificio? 🏢\n\n• En tu vivienda: deducción del 20 % (hasta 1.000 € al año) o del 40 % (hasta 3.000 € al año)\n• En obras del edificio: hasta el 60 %, con un límite de 9.000 € en total\n• Siempre con certificado energético antes y después\n\nRequisitos y plazos en la Agencia Tributaria. Cada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta EDIFICIO y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#comunidaddevecinos #deduccionirpf #rehabilitacion #eficienciaenergetica #ayudasvivienda"
+}

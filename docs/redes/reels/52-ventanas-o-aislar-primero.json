@@ -1,0 +1,41 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "estilo": "subtitulos",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "texto": "¿**Ventanas** o **aislar** las paredes?",
+   "voz": "Si solo pudieras hacer una obra este año: ¿cambiar las ventanas o aislar las paredes?"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "Las dos pueden darte **dinero de vuelta**",
+   "voz": "Las dos pueden darte dinero de vuelta en la renta."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🪟",
+   "texto": "Ventanas: entran si la casa **mejora en eficiencia**",
+   "voz": "Cambiar las ventanas puede entrar en la deducción si la casa mejora en eficiencia energética."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🧱",
+   "texto": "Aislar: lo mismo, del **20 % o 40 %**",
+   "voz": "Aislar, igual: deducción del veinte o del cuarenta por ciento, según cuánto mejore."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "📄",
+   "texto": "La clave: el **certificado** antes y después",
+   "voz": "La clave en las dos es el certificado energético de antes y el de después."
+  },
+  {
+   "tipo": "cta",
+   "comentario": true,
+   "texto": "¿Tú cuál harías **primero**?",
+   "voz": "¿Y tú cuál harías primero? Te leo en comentarios."
+  }
+ ],
+ "texto": "¿Ventanas o aislar las paredes? ¿Cuál harías primero? 🤔\n\n• Las dos pueden entrar en la deducción del IRPF si la casa mejora en eficiencia energética\n• Del 20 % (hasta 1.000 € al año) o del 40 % (hasta 3.000 € al año)\n• La clave: certificado energético antes y después\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 ¿Tú cuál harías primero? Te leo.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#ventanas #aislamiento #deduccionirpf #eficienciaenergetica #reformas"
+}
