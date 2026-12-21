@@ -1,0 +1,46 @@
+{
+ "slides": [
+  {
+   "tipo": "portada",
+   "ceja": "Ayuda abierta · Torrent",
+   "titulo": "Accesibilidad y fachadas de edificios residenciales en Torrent",
+   "sub": "Plazo hasta el 21 de octubre",
+   "cifra": "Hasta 4.000 €"
+  },
+  {
+   "tipo": "lista",
+   "ceja": "Quién puede pedirla",
+   "titulo": "Requisitos",
+   "marcas": "check",
+   "puntos": [
+    "Ser propietario del edificio o de una vivienda del edificio, o ser la comunidad de propietarios si la obra…",
+    "Edificio predominantemente residencial. Para fachadas, construido antes de 1998 según el Catastro",
+    "Accesibilidad: solo en edificios de varias viviendas y en elementos comunes. El ascensor debe ser una primera…",
+    "Obra terminada entre el 16/11/2024 y el último día del plazo de solicitud"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "ceja": "Cómo pedirla",
+   "titulo": "Paso a paso",
+   "puntos": [
+    "Haz la obra con licencia o declaración responsable previa",
+    "Paga las facturas por transferencia bancaria",
+    "Consigue el certificado final de obra",
+    "Espera a que se publique el extracto en el BOP de Valencia"
+   ],
+   "nota": "Fuente: BDNS nº 940941. Obrayuda no es un organismo público."
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Comenta **AYUDA**\ny te paso el enlace oficial",
+   "sub": "Compártelo con quien vaya a hacer obra."
+  }
+ ],
+ "texto": "🏠 Accesibilidad y fachadas de edificios residenciales en Torrent\n\n📍 Torrent (Valencia)\n💶 Hasta el 50 % de la obra, con un máximo de 4.000 € (8.000 € si incluye la primera instalación de ascensor)\n📅 Plazo hasta el 21 de octubre\n\nEl Ayuntamiento de Torrent da subvenciones para mejorar la accesibilidad y restaurar fachadas en edificios residenciales. Presupuesto total de la convocatoria: 200.000 €. El plazo para pedirla empezará cuando se publique el extracto en el Boletín Oficial de la Provincia de Valencia.\n\n💬 Comenta AYUDA y te paso el enlace oficial.\n🔎 Más ayudas de tu zona: obrayuda.es (enlace en el perfil)\n\nFuente: BDNS nº 940941. Obrayuda no es un organismo público.\n\n#ayudasvivienda #subvenciones #accesibilidad #torrent #reformas",
+ "formato": "carrusel",
+ "tipo": "ayuda",
+ "nombre": "bdns-940941",
+ "ayuda": "bdns-940941",
+ "fecha": "2026-12-21"
+}
