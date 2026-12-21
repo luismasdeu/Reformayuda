@@ -1091,40 +1091,42 @@
     "edificio"
    ],
    "importe": 8000,
-   "imp": "Línea 1: el 100 % de la obra, hasta 8.000 € por vivienda. Línea 2: hasta el 50 % de la obra, con un máximo de 10.000 €, o hasta 20.000 € si instalas un ascensor.",
+   "imp": "Línea 1 (vivienda vacía para alquiler social): el 100 % de la obra sin impuestos, hasta 8.000 € por vivienda. Línea 2 (comunidades): el 50 % de la obra sin impuestos, hasta 10.000 € en elementos comunes o hasta 20.000 € si se instala un ascensor.",
    "abre": "2026-12-25",
    "cierra": "2027-02-24",
-   "plazo": "Dos meses desde el día siguiente a la publicación en el BOP de Girona (24/12/2026). Las fechas son aproximadas, así que confirma el cierre en la sede del Ayuntamiento.",
+   "plazo": "Dos meses desde el día siguiente a la publicación de la convocatoria en el BOP de Girona (a 21/12/2026 aún no estaba publicada). Las fechas son aproximadas: confirma el plazo en la sede del Ayuntamiento.",
    "irpf": false,
    "fuente": "BDNS nº 950249",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950249",
-   "resumen": "El Ayuntamiento de Palafrugell tiene dos líneas de ayuda. La línea 1 es para propietarios que rehabiliten una vivienda vacía y la incorporen a la Bolsa Municipal de alquiler social. La línea 2 es para comunidades de propietarios que rehabiliten elementos comunes o instalen ascensores. El presupuesto total es de 250.000 €.",
+   "resumen": "El Ayuntamiento de Palafrugell tiene dos líneas. La línea 1 paga la reforma de viviendas vacías que sus propietarios pongan en la Bolsa Municipal de Alquiler Social. La línea 2 es para comunidades de propietarios que rehabiliten elementos comunes o instalen un ascensor. Solo para el núcleo urbano de Palafrugell (no los núcleos costeros ni rurales). Presupuesto total: 250.000 € (100.000 € línea 1 y 150.000 € línea 2); si no llega para todos, se reparte en proporción.",
    "req": [
-    "Línea 1: ser propietario (persona física o jurídica) de una vivienda vacía que se va a rehabilitar.",
-    "Línea 1: la vivienda se incorporará a la Bolsa Municipal de alquiler social.",
-    "Línea 2: ser una comunidad de propietarios legalmente constituida.",
-    "Línea 2: las obras son de rehabilitación de elementos comunes o de instalación de ascensor en un edificio de viviendas.",
-    "Cumplir las bases generales de subvenciones municipales de 2026."
+    "Solo viviendas y edificios del núcleo de Palafrugell: quedan fuera los núcleos costeros y rurales.",
+    "Las obras deben empezar después de que acabe el plazo de solicitudes.",
+    "Línea 1: ser propietario o usufructuario de una vivienda vacía (sin nadie empadronado) que no esté ya en la Bolsa de Alquiler Social.",
+    "Línea 1: firmar antes la solicitud de inclusión en la Bolsa y alquilarla a través de ella al menos 5 años (7 si eres empresa).",
+    "Línea 2: comunidad de propietarios constituida, en un edificio con división horizontal, con el IITE y el certificado de aptitud en vigor, y con al menos el 50 % de viviendas habituales.",
+    "Estar al corriente con Hacienda, la Generalitat, el Ayuntamiento y la Seguridad Social."
    ],
    "docs": [
     "Modelo de solicitud normalizado, rellenado entero y firmado.",
-    "Documentación que acredite la propiedad de la vivienda o la constitución de la comunidad.",
-    "Presupuesto o descripción de las obras.",
-    "El resto de documentos se detallan en las bases y en la sede electrónica del Ayuntamiento."
+    "Documento que acredite la propiedad (línea 1) o la constitución de la comunidad (línea 2).",
+    "Presupuesto de las obras con fotos del estado actual.",
+    "Línea 1: solicitud firmada de inclusión de la vivienda en la Bolsa de Alquiler Social.",
+    "Si la obra supera 40.000 €, tres presupuestos de empresas distintas."
    ],
    "pasos": [
-    "Consulta las bases y la convocatoria en la sede electrónica del Ayuntamiento.",
-    "Rellena el modelo de solicitud normalizado y fírmalo.",
-    "Línea 1: preséntala por vía telemática. Solo las personas físicas no obligadas a usar medios electrónicos pueden hacerlo en persona, en el Área de Vivienda o en la Oficina de Atención al Ciudadano.",
-    "Línea 2: preséntala por vía telemática en la sede electrónica del Ayuntamiento.",
-    "Haz las obras y justifica el gasto en la forma que digan las bases."
+    "Comprueba que tu vivienda o edificio está en el núcleo de Palafrugell.",
+    "Línea 1: firma primero la solicitud de inclusión en la Bolsa de Alquiler Social.",
+    "Presenta la solicitud en la sede electrónica del Ayuntamiento (las comunidades, siempre por internet; los particulares también pueden hacerlo en persona).",
+    "No empieces la obra hasta que acabe el plazo de solicitudes.",
+    "Justifica la obra: línea 1 hasta el 31/12/2027 y línea 2 hasta el 30/06/2028."
    ],
    "_revisar": {
     "presupuesto_total": 250000,
     "bases_reguladoras": "https://ssl4.ddgi.cat/bopV1/pdf/2026/1/20261012133.pdf",
     "abierta_segun_bdns": false,
     "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
-    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "nota": "Revisada con la convocatoria oficial en español (documento de la BDNS) el 21/12/2026.",
     "bases_no_corresponden": true,
     "ia": {
      "fecha": "2026-12-21",
@@ -1133,10 +1135,7 @@
      "motivo": "Paga obras de rehabilitación de viviendas vacías y de elementos comunes o ascensores en edificios de viviendas."
     },
     "confirmar": [
-     "No se han leído las bases generales ni la convocatoria completa; los datos salen del extracto publicado en el BOP de Girona.",
-     "Comprobar el cierre exacto del plazo (dos meses desde el 25/12/2026) y los documentos exigidos.",
-     "Comprobar los gastos subvencionables, el plazo de ejecución y si la línea 1 exige un compromiso mínimo de tiempo en la Bolsa de alquiler social.",
-     "Aclarar si el máximo de 10.000 € de la línea 2 es por comunidad o por vivienda."
+     "Fecha exacta de publicación en el BOP de Girona: de ella dependen la apertura y el cierre del plazo."
     ]
    },
    "prov": "Girona",
