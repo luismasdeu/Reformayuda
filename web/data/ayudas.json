@@ -1,6 +1,6 @@
 {
  "_leeme": "Ayudas publicadas en la app. Edita con cuidado: el formato se comprueba antes de publicar (scripts/validar.py).",
- "actualizado": "2026-12-03",
+ "actualizado": "2026-12-21",
  "ayudas": [
   {
    "id": "pev-rehab",
@@ -1273,6 +1273,55 @@
    "auto": "2026-12-03",
    "ia": "2026-12-21",
    "sedeTipo": "portada"
+  },
+  {
+   "id": "bdns-950249",
+   "title": "Rehabilitación de viviendas y edificios en Palafrugell",
+   "org": "PALAFRUGELL · AYUNTAMIENTO DE PALAFRUGELL",
+   "scope": "municipal",
+   "ccaa": "Cataluña",
+   "tipo": [
+    "accesibilidad",
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda",
+    "edificio"
+   ],
+   "importe": 8000,
+   "imp": "Línea 1: el 100 % de la obra, hasta 8.000 € por vivienda. Línea 2: hasta el 50 % de la obra, con un máximo de 10.000 €, o hasta 20.000 € si instalas un ascensor.",
+   "abre": "2026-12-25",
+   "cierra": "2027-02-24",
+   "plazo": "Hasta el 24/02/2027",
+   "irpf": false,
+   "fuente": "BDNS nº 950249",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950249",
+   "resumen": "El Ayuntamiento de Palafrugell tiene dos líneas. La línea 1 paga la reforma de viviendas vacías que sus propietarios pongan en la Bolsa Municipal de Alquiler Social. La línea 2 es para comunidades de propietarios que rehabiliten elementos comunes o instalen un ascensor. Solo para el núcleo urbano de Palafrugell (no los núcleos costeros ni rurales). Presupuesto total: 250.000 € (100.000 € línea 1 y 150.000 € línea 2); si no llega para todos, se reparte en proporción.",
+   "req": [
+    "Línea 1: ser propietario (persona física o jurídica) de una vivienda vacía que se va a rehabilitar.",
+    "Línea 1: la vivienda se incorporará a la Bolsa Municipal de alquiler social.",
+    "Línea 2: ser una comunidad de propietarios legalmente constituida.",
+    "Línea 2: las obras son de rehabilitación de elementos comunes o de instalación de ascensor en un edificio de viviendas.",
+    "Cumplir las bases generales de subvenciones municipales de 2026."
+   ],
+   "docs": [
+    "Modelo de solicitud normalizado, rellenado entero y firmado.",
+    "Documentación que acredite la propiedad de la vivienda o la constitución de la comunidad.",
+    "Presupuesto o descripción de las obras.",
+    "El resto de documentos se detallan en las bases y en la sede electrónica del Ayuntamiento."
+   ],
+   "pasos": [
+    "Consulta las bases y la convocatoria en la sede electrónica del Ayuntamiento.",
+    "Rellena el modelo de solicitud normalizado y fírmalo.",
+    "Línea 1: preséntala por vía telemática. Solo las personas físicas no obligadas a usar medios electrónicos pueden hacerlo en persona, en el Área de Vivienda o en la Oficina de Atención al Ciudadano.",
+    "Línea 2: preséntala por vía telemática en la sede electrónica del Ayuntamiento.",
+    "Haz las obras y justifica el gasto en la forma que digan las bases."
+   ],
+   "prov": "Girona",
+   "muni": "Palafrugell",
+   "sede": "https://seu.palafrugell.cat/tramits/habitatge",
+   "sedeTipo": "tramite",
+   "revisada": "2026-12-21"
   }
  ]
 }
