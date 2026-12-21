@@ -1,37 +1,475 @@
 {
  "_nota": "Historias de memes. «obri»: se publican solas (scripts/redes/historias.py), en orden, una al día. «peliculas»: ideas que llegan por Telegram para hacerlas tú a mano con la imagen del meme (imagen fija, sin vídeo ni sonido de la película). Escenas de Obri: congelado, impacto, fiesta, brindis, llora, lupa, espera.",
  "obri": [
-  {"id": "congelado-despues", "escena": "congelado", "arriba": "Cuando te enteras de la subvención…", "abajo": "…después de acabar la obra"},
-  {"id": "fiesta-ingreso", "escena": "fiesta", "arriba": "Cuando te ingresan la ayuda", "abajo": "por hacerlo todo bien"},
-  {"id": "impacto-vecino", "escena": "impacto", "arriba": "Tu cara al saber que el vecino cobró 3.000 €", "abajo": "por las mismas ventanas"},
-  {"id": "lupa-bases", "escena": "lupa", "arriba": "Yo leyendo las bases de la convocatoria", "abajo": "a las 2 de la mañana"},
-  {"id": "congelado-certificado", "escena": "congelado", "arriba": "Cuando te dicen que el certificado energético", "abajo": "había que hacerlo ANTES de empezar"},
-  {"id": "brindis-cunado", "escena": "brindis", "arriba": "Yo viendo a mi cuñado", "abajo": "pagar la obra entera sin pedir ninguna ayuda"},
-  {"id": "llora-plazo", "escena": "llora", "arriba": "Cuando el plazo de la ayuda", "abajo": "cerró ayer"},
-  {"id": "espera-pago", "escena": "espera", "arriba": "Yo esperando", "abajo": "a que paguen la subvención"},
-  {"id": "fiesta-renta", "escena": "fiesta", "arriba": "Cuando haces la renta", "abajo": "y te desgravas el 60 % de las ventanas"},
-  {"id": "impacto-efectivo", "escena": "impacto", "arriba": "Cuando te dicen que si pagaste en efectivo", "abajo": "no te lo desgravas"},
-  {"id": "llora-factura", "escena": "llora", "arriba": "Yo buscando la factura del albañil", "abajo": "que tiré en 2024"},
-  {"id": "brindis-avisos", "escena": "brindis", "arriba": "Los que tienen activados los avisos de Obrayuda", "abajo": "cuando sale una ayuda nueva"},
-  {"id": "congelado-caldera", "escena": "congelado", "arriba": "Mi casa en enero", "abajo": "esperando a que alguien pida la ayuda de aislamiento"},
-  {"id": "lupa-sede", "escena": "lupa", "arriba": "Yo buscando el botón de «Presentar solicitud»", "abajo": "en la sede electrónica"},
-  {"id": "espera-respuesta", "escena": "espera", "arriba": "Cuando pides la ayuda", "abajo": "y te dicen «en 6 meses le contestamos»"},
-  {"id": "fiesta-aprobada", "escena": "fiesta", "arriba": "Cuando llega la carta", "abajo": "y pone «RESOLUCIÓN FAVORABLE»"}
+  {
+   "id": "congelado-despues",
+   "escena": "congelado",
+   "arriba": "Cuando te enteras de la subvención…",
+   "abajo": "…después de acabar la obra"
+  },
+  {
+   "id": "fiesta-ingreso",
+   "escena": "fiesta",
+   "arriba": "Cuando te ingresan la ayuda",
+   "abajo": "por hacerlo todo bien"
+  },
+  {
+   "id": "impacto-vecino",
+   "escena": "impacto",
+   "arriba": "Tu cara al saber que el vecino cobró 3.000 €",
+   "abajo": "por las mismas ventanas"
+  },
+  {
+   "id": "lupa-bases",
+   "escena": "lupa",
+   "arriba": "Yo leyendo las bases de la convocatoria",
+   "abajo": "a las 2 de la mañana"
+  },
+  {
+   "id": "congelado-certificado",
+   "escena": "congelado",
+   "arriba": "Cuando te dicen que el certificado energético",
+   "abajo": "había que hacerlo ANTES de empezar"
+  },
+  {
+   "id": "brindis-cunado",
+   "escena": "brindis",
+   "arriba": "Yo viendo a mi cuñado",
+   "abajo": "pagar la obra entera sin pedir ninguna ayuda"
+  },
+  {
+   "id": "llora-plazo",
+   "escena": "llora",
+   "arriba": "Cuando el plazo de la ayuda",
+   "abajo": "cerró ayer"
+  },
+  {
+   "id": "espera-pago",
+   "escena": "espera",
+   "arriba": "Yo esperando",
+   "abajo": "a que paguen la subvención"
+  },
+  {
+   "id": "fiesta-renta",
+   "escena": "fiesta",
+   "arriba": "Cuando haces la renta",
+   "abajo": "y te desgravas el 40 % de las ventanas nuevas"
+  },
+  {
+   "id": "impacto-efectivo",
+   "escena": "impacto",
+   "arriba": "Cuando te dicen que si pagaste en efectivo",
+   "abajo": "no te lo desgravas"
+  },
+  {
+   "id": "llora-factura",
+   "escena": "llora",
+   "arriba": "Yo buscando la factura del albañil",
+   "abajo": "que tiré en 2024"
+  },
+  {
+   "id": "brindis-avisos",
+   "escena": "brindis",
+   "arriba": "Los que tienen activados los avisos de Obrayuda",
+   "abajo": "cuando sale una ayuda nueva"
+  },
+  {
+   "id": "congelado-caldera",
+   "escena": "congelado",
+   "arriba": "Mi casa en enero",
+   "abajo": "esperando a que alguien pida la ayuda de aislamiento"
+  },
+  {
+   "id": "lupa-sede",
+   "escena": "lupa",
+   "arriba": "Yo buscando el botón de «Presentar solicitud»",
+   "abajo": "en la sede electrónica"
+  },
+  {
+   "id": "espera-respuesta",
+   "escena": "espera",
+   "arriba": "Cuando pides la ayuda",
+   "abajo": "y te dicen «en 6 meses le contestamos»"
+  },
+  {
+   "id": "fiesta-aprobada",
+   "escena": "fiesta",
+   "arriba": "Cuando llega la carta",
+   "abajo": "y pone «RESOLUCIÓN FAVORABLE»"
+  },
+  {
+   "id": "congelado-y-aun-no",
+   "escena": "congelado",
+   "arriba": "Cuando el constructor te dice «empezamos mañana»",
+   "abajo": "y aún no has pedido la ayuda"
+  },
+  {
+   "id": "congelado-el-certificado-energetico",
+   "escena": "congelado",
+   "arriba": "Yo cuando me piden",
+   "abajo": "el certificado energético de DESPUÉS de la obra"
+  },
+  {
+   "id": "congelado-por-orden-de",
+   "escena": "congelado",
+   "arriba": "Cuando descubres que la ayuda era",
+   "abajo": "por orden de llegada… y llegaste el último"
+  },
+  {
+   "id": "congelado-el-dinero-se",
+   "escena": "congelado",
+   "arriba": "Mi cara al leer",
+   "abajo": "«el dinero se ha agotado»"
+  },
+  {
+   "id": "congelado-y-tu-ayuntamiento",
+   "escena": "congelado",
+   "arriba": "Cuando pagas el ICIO entero",
+   "abajo": "y tu ayuntamiento lo bonificaba"
+  },
+  {
+   "id": "congelado-se-podia-rebajar",
+   "escena": "congelado",
+   "arriba": "Cuando te enteras de que el IBI",
+   "abajo": "se podía rebajar con placas solares"
+  },
+  {
+   "id": "congelado-con-las-ventanas",
+   "escena": "congelado",
+   "arriba": "Yo en el salón en diciembre",
+   "abajo": "con las ventanas de 1980"
+  },
+  {
+   "id": "impacto-puede-desgravarse-hasta",
+   "escena": "impacto",
+   "arriba": "Cuando descubres que la comunidad",
+   "abajo": "puede desgravarse hasta el 60 % de la fachada"
+  },
+  {
+   "id": "impacto-tiene-que-ir",
+   "escena": "impacto",
+   "arriba": "Cuando te dicen que la factura",
+   "abajo": "tiene que ir a TU nombre"
+  },
+  {
+   "id": "impacto-tambien-tiene-ayudas",
+   "escena": "impacto",
+   "arriba": "Cuando ves que tu ayuntamiento",
+   "abajo": "también tiene ayudas para obras"
+  },
+  {
+   "id": "impacto-tambien-desgrava-en",
+   "escena": "impacto",
+   "arriba": "Cuando te enteras de que aislar la casa",
+   "abajo": "también desgrava en la renta"
+  },
+  {
+   "id": "impacto-desglosado-partida-por",
+   "escena": "impacto",
+   "arriba": "Cuando te piden el presupuesto",
+   "abajo": "desglosado partida por partida"
+  },
+  {
+   "id": "impacto-para-construir-tu",
+   "escena": "impacto",
+   "arriba": "Cuando descubres que hay ayudas",
+   "abajo": "para construir tu propia casa"
+  },
+  {
+   "id": "impacto-puede-bajar-hasta",
+   "escena": "impacto",
+   "arriba": "Tu cara cuando el ICIO",
+   "abajo": "puede bajar hasta un 95 %"
+  },
+  {
+   "id": "fiesta-antes-de-que",
+   "escena": "fiesta",
+   "arriba": "Cuando tienes todos los papeles",
+   "abajo": "antes de que abra el plazo"
+  },
+  {
+   "id": "fiesta-dos-letras-despues",
+   "escena": "fiesta",
+   "arriba": "Cuando el certificado energético sube",
+   "abajo": "dos letras después de la obra"
+  },
+  {
+   "id": "fiesta-el-primer-dia",
+   "escena": "fiesta",
+   "arriba": "Cuando presentas la solicitud",
+   "abajo": "el primer día del plazo"
+  },
+  {
+   "id": "fiesta-por-poner-placas",
+   "escena": "fiesta",
+   "arriba": "Cuando el ayuntamiento te rebaja el IBI",
+   "abajo": "por poner placas solares"
+  },
+  {
+   "id": "fiesta-y-todos-se",
+   "escena": "fiesta",
+   "arriba": "Cuando la comunidad aprueba la obra",
+   "abajo": "y todos se desgravan su parte"
+  },
+  {
+   "id": "fiesta-en-30-segundos",
+   "escena": "fiesta",
+   "arriba": "Cuando encuentras tu ayuda",
+   "abajo": "en 30 segundos en obrayuda.es"
+  },
+  {
+   "id": "fiesta-dentro-del-plazo",
+   "escena": "fiesta",
+   "arriba": "Cuando justificas la obra",
+   "abajo": "dentro del plazo y sin sustos"
+  },
+  {
+   "id": "brindis-cuando-llega-la",
+   "escena": "brindis",
+   "arriba": "Los que pagaron la obra por transferencia",
+   "abajo": "cuando llega la renta"
+  },
+  {
+   "id": "brindis-antes-de-empezar",
+   "escena": "brindis",
+   "arriba": "Los que pidieron el certificado",
+   "abajo": "ANTES de empezar la obra"
+  },
+  {
+   "id": "brindis-cuando-les-piden",
+   "escena": "brindis",
+   "arriba": "Los que guardaron todas las facturas",
+   "abajo": "cuando les piden justificar"
+  },
+  {
+   "id": "brindis-antes-de-firmar",
+   "escena": "brindis",
+   "arriba": "Los que leyeron las bases",
+   "abajo": "antes de firmar el presupuesto"
+  },
+  {
+   "id": "brindis-viendo-a-los",
+   "escena": "brindis",
+   "arriba": "Los que se enteraron de la ayuda a tiempo",
+   "abajo": "viendo a los que no"
+  },
+  {
+   "id": "brindis-antes-de-reformar",
+   "escena": "brindis",
+   "arriba": "Los que miraron las ayudas de su pueblo",
+   "abajo": "antes de reformar la casa"
+  },
+  {
+   "id": "brindis-este-invierno",
+   "escena": "brindis",
+   "arriba": "Los vecinos que votaron sí a aislar la fachada",
+   "abajo": "este invierno"
+  },
+  {
+   "id": "llora-y-luego-lees",
+   "escena": "llora",
+   "arriba": "Cuando empiezas la obra",
+   "abajo": "y luego lees que había que pedir la ayuda antes"
+  },
+  {
+   "id": "llora-y-ya-no",
+   "escena": "llora",
+   "arriba": "Cuando pagaste en efectivo",
+   "abajo": "y ya no te lo puedes desgravar"
+  },
+  {
+   "id": "llora-a-nombre-de",
+   "escena": "llora",
+   "arriba": "Cuando la factura sale",
+   "abajo": "a nombre de tu cuñado"
+  },
+  {
+   "id": "llora-para-justificar-la",
+   "escena": "llora",
+   "arriba": "Cuando se te pasa el plazo",
+   "abajo": "para justificar la obra"
+  },
+  {
+   "id": "llora-del-antes-de",
+   "escena": "llora",
+   "arriba": "Cuando no hiciste fotos",
+   "abajo": "del antes de la obra"
+  },
+  {
+   "id": "llora-cerro-la-semana",
+   "escena": "llora",
+   "arriba": "Cuando la ayuda de tu comunidad",
+   "abajo": "cerró la semana pasada"
+  },
+  {
+   "id": "llora-y-el-plazo",
+   "escena": "llora",
+   "arriba": "Cuando te falta un papel",
+   "abajo": "y el plazo acaba hoy"
+  },
+  {
+   "id": "lupa-una-ayuda-para",
+   "escena": "lupa",
+   "arriba": "Yo buscando en el BOE",
+   "abajo": "una ayuda para mis ventanas"
+  },
+  {
+   "id": "lupa-con-la-del",
+   "escena": "lupa",
+   "arriba": "Yo comparando la deducción del 20 %",
+   "abajo": "con la del 40 %"
+  },
+  {
+   "id": "lupa-que-obras-entran",
+   "escena": "lupa",
+   "arriba": "Yo buscando en la convocatoria",
+   "abajo": "qué obras entran"
+  },
+  {
+   "id": "lupa-esta-a-mi",
+   "escena": "lupa",
+   "arriba": "Yo revisando si la factura",
+   "abajo": "está a mi nombre"
+  },
+  {
+   "id": "lupa-de-la-subvencion",
+   "escena": "lupa",
+   "arriba": "Yo leyendo la letra pequeña",
+   "abajo": "de la subvención"
+  },
+  {
+   "id": "lupa-en-17-webs",
+   "escena": "lupa",
+   "arriba": "Yo buscando las ayudas de mi pueblo",
+   "abajo": "en 17 webs distintas"
+  },
+  {
+   "id": "lupa-que-caduco-el",
+   "escena": "lupa",
+   "arriba": "Yo buscando el certificado digital",
+   "abajo": "que caducó el mes pasado"
+  },
+  {
+   "id": "espera-a-que-abra",
+   "escena": "espera",
+   "arriba": "Yo esperando",
+   "abajo": "a que abra el plazo de la ayuda"
+  },
+  {
+   "id": "espera-para-poder-empezar",
+   "escena": "espera",
+   "arriba": "Yo esperando el certificado energético",
+   "abajo": "para poder empezar la obra"
+  },
+  {
+   "id": "espera-apruebe-la-obra",
+   "escena": "espera",
+   "arriba": "Yo esperando a que la junta de vecinos",
+   "abajo": "apruebe la obra"
+  },
+  {
+   "id": "espera-la-licencia-de",
+   "escena": "espera",
+   "arriba": "Yo esperando",
+   "abajo": "la licencia de obra"
+  },
+  {
+   "id": "espera-a-que-salga",
+   "escena": "espera",
+   "arriba": "Yo esperando",
+   "abajo": "a que salga la ayuda de mi comunidad autónoma"
+  },
+  {
+   "id": "espera-a-que-el",
+   "escena": "espera",
+   "arriba": "Yo esperando",
+   "abajo": "a que el albañil me mande la factura"
+  }
  ],
  "peliculas": [
-  {"imagen": "Jack Nicholson congelado (El resplandor)", "buscar": "jack nicholson congelado meme", "texto": "Cuando te enteras de la subvención después de acabar la obra", "musica": "algo de suspense o de viento helado (busca «suspense»)"},
-  {"imagen": "Pedro Pascal riendo y luego llorando (El insoportable peso de un talento descomunal)", "buscar": "pedro pascal riendo llorando meme", "texto": "Yo cuando me aprueban la ayuda / Yo cuando leo que la pagan dentro de un año", "musica": "una canción triste de violín (busca «sad violin»)"},
-  {"imagen": "Leonardo DiCaprio con gafas de sol brindando en la fiesta (El gran Gatsby)", "buscar": "dicaprio gatsby brindis meme", "texto": "Brindo por los que pidieron la ayuda a tiempo", "musica": "una de fiesta (busca «party»)"},
-  {"imagen": "Leonardo DiCaprio señalando la tele (Érase una vez en Hollywood)", "buscar": "dicaprio señalando tele meme", "texto": "Yo cuando veo en un reel la ayuda que llevaba meses buscando", "musica": "una animada o de sorpresa (busca «surprise»)"},
-  {"imagen": "Gafas de sol que caen del cielo («deal with it»)", "buscar": "deal with it gafas meme", "texto": "Cuando te ingresan la subvención por hacerlo todo bien", "musica": "una de fiesta o hip hop (busca «party» o «deal with it»)"},
-  {"imagen": "Nicolas Cage «You don't say?»", "buscar": "nicolas cage you don't say meme", "texto": "¿Que hay que guardar las facturas 4 años? No me digas…", "musica": "efecto cómico (busca «funny»)"},
-  {"imagen": "John Travolta confundido mirando a los lados (Pulp Fiction)", "buscar": "travolta confundido meme", "texto": "Yo buscando la convocatoria en la web del ayuntamiento", "musica": "música de ascensor o de espera (busca «elevator»)"},
-  {"imagen": "Gandalf «¡No puedes pasar!» (El señor de los anillos)", "buscar": "gandalf no puedes pasar meme", "texto": "La sede electrónica cuando no tienes certificado digital", "musica": "épica (busca «epic»)"},
-  {"imagen": "Esqueleto esperando en el banco", "buscar": "esqueleto esperando meme", "texto": "Yo esperando a que paguen la subvención", "musica": "música de espera (busca «waiting»)"},
-  {"imagen": "Thanos chasqueando los dedos (Vengadores)", "buscar": "thanos chasquido meme", "texto": "El plazo de la convocatoria cuando aún te falta un papel", "musica": "dramática (busca «dramatic»)"},
-  {"imagen": "Chico distraído mirando a otra chica (foto de stock)", "buscar": "distracted boyfriend meme", "texto": "Tú / la ayuda de ventanas / la de aerotermia que acaba de salir", "musica": "divertida (busca «funny»)"},
-  {"imagen": "Perro «This is fine» en la habitación en llamas (cómic)", "buscar": "this is fine perro meme", "texto": "Yo con las ventanas de 1985 pagando 200 € de calefacción", "musica": "tranquila de cafetería (busca «lofi»)"},
-  {"imagen": "Homer Simpson metiéndose en el arbusto", "buscar": "homer arbusto meme", "texto": "Cuando tu cuñado pregunta si pediste la ayuda de la obra", "musica": "efecto cómico (busca «funny»)"},
-  {"imagen": "Leonardo DiCaprio sonriendo con la copa (Django)", "buscar": "dicaprio django risa meme", "texto": "Yo cuando el técnico me dice que la obra entra en la ayuda", "musica": "una alegre (busca «happy»)"}
+  {
+   "imagen": "Jack Nicholson congelado (El resplandor)",
+   "buscar": "jack nicholson congelado meme",
+   "texto": "Cuando te enteras de la subvención después de acabar la obra",
+   "musica": "algo de suspense o de viento helado (busca «suspense»)"
+  },
+  {
+   "imagen": "Pedro Pascal riendo y luego llorando (El insoportable peso de un talento descomunal)",
+   "buscar": "pedro pascal riendo llorando meme",
+   "texto": "Yo cuando me aprueban la ayuda / Yo cuando leo que la pagan dentro de un año",
+   "musica": "una canción triste de violín (busca «sad violin»)"
+  },
+  {
+   "imagen": "Leonardo DiCaprio con gafas de sol brindando en la fiesta (El gran Gatsby)",
+   "buscar": "dicaprio gatsby brindis meme",
+   "texto": "Brindo por los que pidieron la ayuda a tiempo",
+   "musica": "una de fiesta (busca «party»)"
+  },
+  {
+   "imagen": "Leonardo DiCaprio señalando la tele (Érase una vez en Hollywood)",
+   "buscar": "dicaprio señalando tele meme",
+   "texto": "Yo cuando veo en un reel la ayuda que llevaba meses buscando",
+   "musica": "una animada o de sorpresa (busca «surprise»)"
+  },
+  {
+   "imagen": "Gafas de sol que caen del cielo («deal with it»)",
+   "buscar": "deal with it gafas meme",
+   "texto": "Cuando te ingresan la subvención por hacerlo todo bien",
+   "musica": "una de fiesta o hip hop (busca «party» o «deal with it»)"
+  },
+  {
+   "imagen": "Nicolas Cage «You don't say?»",
+   "buscar": "nicolas cage you don't say meme",
+   "texto": "¿Que hay que guardar las facturas 4 años? No me digas…",
+   "musica": "efecto cómico (busca «funny»)"
+  },
+  {
+   "imagen": "John Travolta confundido mirando a los lados (Pulp Fiction)",
+   "buscar": "travolta confundido meme",
+   "texto": "Yo buscando la convocatoria en la web del ayuntamiento",
+   "musica": "música de ascensor o de espera (busca «elevator»)"
+  },
+  {
+   "imagen": "Gandalf «¡No puedes pasar!» (El señor de los anillos)",
+   "buscar": "gandalf no puedes pasar meme",
+   "texto": "La sede electrónica cuando no tienes certificado digital",
+   "musica": "épica (busca «epic»)"
+  },
+  {
+   "imagen": "Esqueleto esperando en el banco",
+   "buscar": "esqueleto esperando meme",
+   "texto": "Yo esperando a que paguen la subvención",
+   "musica": "música de espera (busca «waiting»)"
+  },
+  {
+   "imagen": "Thanos chasqueando los dedos (Vengadores)",
+   "buscar": "thanos chasquido meme",
+   "texto": "El plazo de la convocatoria cuando aún te falta un papel",
+   "musica": "dramática (busca «dramatic»)"
+  },
+  {
+   "imagen": "Chico distraído mirando a otra chica (foto de stock)",
+   "buscar": "distracted boyfriend meme",
+   "texto": "Tú / la ayuda de ventanas / la de aerotermia que acaba de salir",
+   "musica": "divertida (busca «funny»)"
+  },
+  {
+   "imagen": "Perro «This is fine» en la habitación en llamas (cómic)",
+   "buscar": "this is fine perro meme",
+   "texto": "Yo con las ventanas de 1985 pagando 200 € de calefacción",
+   "musica": "tranquila de cafetería (busca «lofi»)"
+  },
+  {
+   "imagen": "Homer Simpson metiéndose en el arbusto",
+   "buscar": "homer arbusto meme",
+   "texto": "Cuando tu cuñado pregunta si pediste la ayuda de la obra",
+   "musica": "efecto cómico (busca «funny»)"
+  },
+  {
+   "imagen": "Leonardo DiCaprio sonriendo con la copa (Django)",
+   "buscar": "dicaprio django risa meme",
+   "texto": "Yo cuando el técnico me dice que la obra entra en la ayuda",
+   "musica": "una alegre (busca «happy»)"
+  }
  ]
 }
