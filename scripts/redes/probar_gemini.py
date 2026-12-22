@@ -45,9 +45,12 @@ for nombre, voz in VOCES.items():
         if hecho: break
     time.sleep(25)  # el nivel gratuito admite pocas peticiones por minuto
 
-# se transcribe cada muestra para comprobar que dice el guion y nada más
-from faster_whisper import WhisperModel
-w = WhisperModel("small", device="cpu", compute_type="int8")
-for f in sorted(salida.glob("*.mp3")):
-    seg, info = w.transcribe(str(f))
-    print("TRANSCRIPCION", f.stem, f"{info.duration:.1f}s", info.language, "|", " ".join(x.text.strip() for x in seg), flush=True)
+# se transcribe cada muestra para comprobar que dice el guion y nada más (si falla, las muestras se guardan igual)
+try:
+    from faster_whisper import WhisperModel
+    w = WhisperModel("small", device="cpu", compute_type="int8")
+    for f in sorted(salida.glob("*.mp3")):
+        seg, info = w.transcribe(str(f))
+        print("TRANSCRIPCION", f.stem, f"{info.duration:.1f}s", info.language, "|", " ".join(x.text.strip() for x in seg), flush=True)
+except Exception as e:  # noqa: BLE001
+    print("ERROR transcripcion", str(e)[:200])
