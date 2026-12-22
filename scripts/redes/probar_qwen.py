@@ -6,14 +6,18 @@ import torch
 from qwen_tts import Qwen3TTSModel
 
 TEXTO = "¿Frío en tu propio salón? Mira hacia arriba. ¡Se te está escapando el calor por el tejado! Aíslalo, y puede que hasta te desgrave en la renta. Comenta aislar, ¡y mira las ayudas de tu zona!"
-BASE = "Speaks Spanish from Spain (Castilian accent, peninsular). "
+# Descripción sacada de cómo habla la narración de referencia (estilo, no la voz de nadie: no se clona nada).
+BASE = ("Native Spaniard from Madrid speaking Castilian Spanish, with distinction between s and z; no foreign or Latin American accent. "
+        "Friendly educational content creator, like a relatable tutor. Medium to medium-low pitch, warm, clear and rounded timbre, not a radio announcer. "
+        "Audible smile, reassuring and optimistic. Moderately high energy, never salesy, never anxious, never dramatic. Brisk but relaxed pace, about 155 words per minute. "
+        "Conversational intonation: rises on questions, settles calmly on facts. Moderate, natural emphasis only on key words. Short pauses between ideas. "
+        "Close microphone, dry studio sound. ")
 VOCES = {
-    "A-chico-energico": BASE + "Young man, about 28, warm and energetic content creator. Very natural and conversational, strong emphasis on key words, lively intonation, short dramatic pauses.",
-    "B-chica-cercana": BASE + "Young woman, about 27, bright, friendly and expressive, like telling a friend a great tip. Natural rhythm, smiling voice, emphatic.",
-    "C-locutor-intriga": BASE + "Adult man, deep and confident storyteller voice. Starts intriguing and low, then builds excitement, clear emphasis, cinematic.",
-    "D-chica-urgente": BASE + "Woman in her thirties, dynamic social media narrator, fast, urgent and enthusiastic, punchy emphasis, very human.",
+    "E-hombre-30": "Male, about 30 years old. " + BASE,
+    "F-hombre-joven": "Young male, about 23 years old, a bit lighter and fresher voice. " + BASE,
+    "G-mujer": "Female, about 28 years old. " + BASE,
 }
-salida = Path("docs/redes/pruebas/qwen"); salida.mkdir(parents=True, exist_ok=True)
+salida = Path("docs/redes/pruebas/qwen2"); salida.mkdir(parents=True, exist_ok=True)
 modelo = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign", device_map="cpu", dtype=torch.float32)
 for nombre, desc in VOCES.items():
     t0 = time.time()
