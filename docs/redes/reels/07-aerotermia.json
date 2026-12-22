@@ -8,25 +8,25 @@
   },
   {
    "tipo": "golpe",
-   "texto": "Puede darte **deducción** en el IRPF",
-   "voz": "Puede darte derecho a deducción en el IRPF."
+   "texto": "Antes de cambiarla, mira las **ayudas**",
+   "voz": "Antes de cambiarla, mira qué ayudas hay."
   },
   {
    "tipo": "punto",
-   "texto": "Puede entrar en la **deducción del IRPF** por eficiencia energética",
-   "voz": "Puede entrar en la deducción del IRPF por eficiencia energética.",
+   "texto": "Las ayudas de **renovables** de tu comunidad",
+   "voz": "Tu comunidad autónoma puede tener ayudas para renovables, cuando hay convocatoria abierta.",
    "n": 1
   },
   {
    "tipo": "punto",
    "texto": "Necesitas el **certificado energético** de antes y de después",
-   "voz": "Pero necesitas el certificado energético de antes y de después de la obra.",
+   "voz": "Pide el certificado energético de antes y de después de la obra.",
    "n": 2
   },
   {
    "tipo": "punto",
-   "texto": "Y mira si tu **comunidad o ayuntamiento** tiene ayudas abiertas",
-   "voz": "Y mira si tu comunidad o tu ayuntamiento tienen ayudas abiertas para renovables.",
+   "texto": "Y la rebaja del **ICIO** en tu ayuntamiento",
+   "voz": "Y mira si tu ayuntamiento rebaja el impuesto de la obra.",
    "n": 3
   },
   {
@@ -36,5 +36,5 @@
    "palabra": "AYUDA"
   }
  ],
- "texto": "¿Vas a cambiar la caldera por aerotermia? Mira esto antes 🔥\n\n• Puede entrar en la deducción del IRPF por eficiencia energética\n• Necesitas el certificado energético de antes y de después\n• Y mira si tu comunidad o ayuntamiento tiene ayudas abiertas\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta AYUDA y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#aerotermia #eficienciaenergetica #deduccionirpf #ayudasvivienda #calefaccion"
+ "texto": "¿Vas a cambiar la caldera por aerotermia? Mira esto antes 🔥\n\n• Tu comunidad autónoma puede tener ayudas para renovables\n• Necesitas el certificado energético de antes y de después\n• Y tu ayuntamiento puede rebajar el ICIO\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta AYUDA y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#aerotermia #eficienciaenergetica #renovables #ayudasvivienda #calefaccion"
 }

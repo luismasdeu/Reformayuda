@@ -4,41 +4,41 @@
  "escenas": [
   {
    "tipo": "pregunta",
-   "texto": "¿Qué obra te devuelve **más dinero** en la renta?",
-   "voz": "¿Qué obra te devuelve más dinero en la declaración de la renta?"
+   "texto": "¿Cuánto te devuelve en la renta la **obra del edificio**?",
+   "voz": "¿Cuánto te puede devolver en la renta la obra de tu edificio?"
   },
   {
    "tipo": "golpe",
-   "texto": "De **menos a más**, en 3 escalones",
-   "voz": "Te lo ordeno de menos a más, en tres escalones."
+   "texto": "**3 cifras** que tienes que saber",
+   "voz": "Hay tres cifras que tienes que saber."
   },
   {
    "tipo": "punto",
    "emoji": "🥉",
-   "texto": "**20 %**: obras que bajan el gasto en calefacción y frío",
-   "voz": "Tercero: el veinte por ciento, hasta mil euros al año, por obras que bajan lo que gastas en calefacción y aire.",
+   "texto": "**60 %** de lo que pagas en rehabilitación energética",
+   "voz": "Primera: el sesenta por ciento de lo que pagas en la rehabilitación energética.",
    "n": 3
   },
   {
    "tipo": "punto",
    "emoji": "🥈",
-   "texto": "**40 %**: si la casa mejora mucho su consumo de energía",
-   "voz": "Segundo: el cuarenta por ciento, hasta tres mil euros al año, si la vivienda mejora mucho su consumo. Y el primero sorprende.",
+   "texto": "Sobre un máximo de **5.000 € al año**",
+   "voz": "Segunda: se cuenta un máximo de cinco mil euros al año.",
    "n": 2
   },
   {
    "tipo": "punto",
    "emoji": "🥇",
-   "texto": "**60 %**: obras de todo el edificio, hasta 9.000 €",
-   "voz": "Primero: el sesenta por ciento en obras del edificio entero. Hasta nueve mil euros en total por vecino.",
+   "texto": "Hasta **9.000 € de deducción** en total",
+   "voz": "Y tercera: hasta nueve mil euros de deducción en total, con obras hasta finales de dos mil veintisiete.",
    "n": 1
   },
   {
    "tipo": "cta",
    "comentario": true,
-   "texto": "¿Cuál de las tres **te tocaría a ti**?",
-   "voz": "¿Cuál de las tres te tocaría a ti? Te leo en comentarios."
+   "texto": "¿Tu comunidad ha hablado ya de **esta obra**?",
+   "voz": "¿Tu comunidad de vecinos ha hablado ya de esta obra? Te leo en comentarios."
   }
  ],
- "texto": "Qué obra te devuelve más en la renta, de menos a más 🏆\n\n• 20 %: obras que reducen la demanda de calefacción y refrigeración (hasta 1.000 € al año)\n• 40 %: obras que mejoran mucho el consumo de energía de la vivienda (hasta 3.000 € al año)\n• 60 %: obras de eficiencia en el edificio entero (hasta 9.000 € en total)\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 ¿Cuál de las tres te tocaría a ti?\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#deduccionirpf #rentaalaplaza #comunidaddevecinos #eficienciaenergetica #reformas"
+ "texto": "La obra del edificio y la renta: 3 cifras 🏆\n\n• 60 % de lo que pagas en la rehabilitación energética del edificio\n• Sobre un máximo de 5.000 € al año\n• Hasta 9.000 € de deducción en total (obras hasta el 31-12-2027)\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 ¿Tu comunidad ha hablado ya de esta obra?\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#deduccionirpf #comunidaddevecinos #eficienciaenergetica #reformas"
 }

@@ -9,8 +9,8 @@
   },
   {
    "tipo": "golpe",
-   "texto": "Este papel decide si **Hacienda te devuelve dinero**",
-   "voz": "Este papel decide si Hacienda te devuelve dinero."
+   "texto": "Este papel decide si **te dan la ayuda**",
+   "voz": "Este papel puede decidir si te dan la ayuda."
   },
   {
    "tipo": "punto",
@@ -27,8 +27,8 @@
   {
    "tipo": "punto",
    "emoji": "🚫",
-   "texto": "Sin los dos, **no hay deducción** en la renta",
-   "voz": "Sin los dos, no hay deducción en la renta."
+   "texto": "Sin los dos, **no puedes demostrar** la mejora",
+   "voz": "Sin los dos, no puedes demostrar la mejora."
   },
   {
    "tipo": "cta",
@@ -37,5 +37,5 @@
    "palabra": "AYUDA"
   }
  ],
- "texto": "Este papel decide si Hacienda te devuelve dinero por tu obra 📄\n\n• El certificado energético de antes de la obra\n• Otro certificado después, para demostrar la mejora\n• Sin los dos no hay deducción del IRPF por eficiencia energética\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta AYUDA y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#certificadoenergetico #deduccionirpf #ahorroenergetico #ayudasvivienda #reformas"
+ "texto": "Este papel puede decidir si te dan la ayuda para tu obra 📄\n\n• El certificado energético de antes de la obra\n• Otro certificado después, para demostrar la mejora\n• Sin los dos no puedes demostrar la mejora\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta AYUDA y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#certificadoenergetico #deduccionirpf #ahorroenergetico #ayudasvivienda #reformas"
 }

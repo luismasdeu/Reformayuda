@@ -3,13 +3,13 @@
  "escenas": [
   {
    "tipo": "pregunta",
-   "texto": "¿Vas a reformar tu casa y quieres desgravar?",
-   "voz": "¿Vas a reformar tu casa y quieres desgravar?"
+   "texto": "¿Vas a reformar tu casa y quieres **ayudas**?",
+   "voz": "¿Vas a reformar tu casa y quieres pedir ayudas?"
   },
   {
    "tipo": "golpe",
    "texto": "Sin **certificado energético** de antes, nada",
-   "voz": "Sin el certificado energético de antes, no hay deducción."
+   "voz": "Sin el certificado energético de antes, puedes quedarte sin nada."
   },
   {
    "tipo": "punto",
@@ -25,8 +25,8 @@
   },
   {
    "tipo": "punto",
-   "texto": "Y sin eso, **adiós a la deducción** del IRPF",
-   "voz": "Y sin eso, adiós a la deducción del IRPF.",
+   "texto": "Y sin eso, puedes **quedarte sin la ayuda**",
+   "voz": "Y sin eso, puedes quedarte sin la ayuda o sin la deducción.",
    "emoji": "💸"
   },
   {
@@ -36,5 +36,5 @@
    "palabra": "AYUDA"
   }
  ],
- "texto": "Lo primero que tienes que pedir antes de reformar (y casi nadie lo hace) 📄\n\n• El certificado de eficiencia energética de tu vivienda\n• Sin el de antes, no puedes demostrar que la obra mejora\n• Y sin eso, adiós a la deducción del IRPF\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta AYUDA y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#deduccionirpf #rentaweb #ayudasvivienda #eficienciaenergetica #reformas"
+ "texto": "Lo primero que tienes que pedir antes de reformar (y casi nadie lo hace) 📄\n\n• El certificado de eficiencia energética de tu vivienda\n• Sin el de antes, no puedes demostrar que la obra mejora\n• Y sin eso, puedes quedarte sin la ayuda o la deducción\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta AYUDA y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#certificadoenergetico #subvenciones #ayudasvivienda #eficienciaenergetica #reformas"
 }

@@ -15,14 +15,14 @@
   {
    "tipo": "punto",
    "emoji": "🏠",
-   "texto": "En tu vivienda: deducción del **20 % o 40 %**",
-   "voz": "Si la obra es en tu vivienda, la deducción en la renta es del veinte o del cuarenta por ciento."
+   "texto": "En tu vivienda, el 20 y 40 % solo cubren obras **hasta el 31-12-2026**",
+   "voz": "En tu vivienda, el veinte y el cuarenta por ciento solo cubren obras hechas hasta el final de dos mil veintiséis."
   },
   {
    "tipo": "punto",
    "emoji": "🏢",
-   "texto": "En el edificio: hasta el **60 %**",
-   "voz": "Si la obra es de todo el edificio, cada propietario puede llegar al sesenta por ciento."
+   "texto": "En el edificio: hasta el **60 %**, obras hasta fines de 2027",
+   "voz": "Si la obra es de todo el edificio, cada propietario puede llegar al sesenta por ciento, con obras hasta finales de dos mil veintisiete."
   },
   {
    "tipo": "punto",
@@ -37,5 +37,5 @@
    "voz": "Comenta edificio y te digo qué ayudas hay en tu zona."
   }
  ],
- "texto": "¿Obra en tu piso o en todo el edificio? 🏢\n\n• En tu vivienda: deducción del 20 % (hasta 1.000 € al año) o del 40 % (hasta 3.000 € al año)\n• En obras del edificio: hasta el 60 %, con un límite de 9.000 € en total\n• Siempre con certificado energético antes y después\n\nRequisitos y plazos en la Agencia Tributaria. Cada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta EDIFICIO y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#comunidaddevecinos #deduccionirpf #rehabilitacion #eficienciaenergetica #ayudasvivienda"
+ "texto": "¿Obra en tu piso o en todo el edificio? 🏢\n\n• En tu vivienda: el 20 % y el 40 % solo cubren obras hechas hasta el 31 de diciembre de 2026\n• En obras del edificio: hasta el 60 % (obras hasta el 31-12-2027), con un límite de 9.000 € en total\n• Siempre con certificado energético antes y después\n\nRequisitos y plazos en la Agencia Tributaria. Cada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta EDIFICIO y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#comunidaddevecinos #deduccionirpf #rehabilitacion #eficienciaenergetica #ayudasvivienda"
 }

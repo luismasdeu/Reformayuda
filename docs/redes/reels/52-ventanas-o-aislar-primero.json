@@ -5,24 +5,24 @@
   {
    "tipo": "pregunta",
    "texto": "¿**Ventanas** o **aislar** las paredes?",
-   "voz": "Si solo pudieras hacer una obra este año: ¿cambiar las ventanas o aislar las paredes?"
+   "voz": "Si solo pudieras hacer una obra: ¿cambiar las ventanas, o aislar las paredes?"
   },
   {
    "tipo": "golpe",
-   "texto": "Las dos pueden darte **dinero de vuelta**",
-   "voz": "Las dos pueden darte dinero de vuelta en la renta."
+   "texto": "Las dos pueden tener **ayudas**",
+   "voz": "Las dos pueden tener ayudas."
   },
   {
    "tipo": "punto",
    "emoji": "🪟",
-   "texto": "Ventanas: entran si la casa **mejora en eficiencia**",
-   "voz": "Cambiar las ventanas puede entrar en la deducción si la casa mejora en eficiencia energética."
+   "texto": "Mira las de tu **comunidad y ayuntamiento**",
+   "voz": "Mira las de tu comunidad autónoma y las de tu ayuntamiento."
   },
   {
    "tipo": "punto",
    "emoji": "🧱",
-   "texto": "Aislar: lo mismo, del **20 % o 40 %**",
-   "voz": "Aislar, igual: deducción del veinte o del cuarenta por ciento, según cuánto mejore."
+   "texto": "Si es de **todo el edificio**: hasta el 60 % en la renta",
+   "voz": "Y si la obra es de todo el edificio, puede desgravar hasta el sesenta por ciento en la renta."
   },
   {
    "tipo": "punto",
@@ -37,5 +37,5 @@
    "voz": "¿Y tú cuál harías primero? Te leo en comentarios."
   }
  ],
- "texto": "¿Ventanas o aislar las paredes? ¿Cuál harías primero? 🤔\n\n• Las dos pueden entrar en la deducción del IRPF si la casa mejora en eficiencia energética\n• Del 20 % (hasta 1.000 € al año) o del 40 % (hasta 3.000 € al año)\n• La clave: certificado energético antes y después\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 ¿Tú cuál harías primero? Te leo.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#ventanas #aislamiento #deduccionirpf #eficienciaenergetica #reformas"
+ "texto": "¿Ventanas o aislar las paredes? ¿Cuál harías primero? 🤔\n\n• Las dos pueden tener ayudas de tu comunidad o ayuntamiento\n• Si la obra es de todo el edificio: deducción en la renta de hasta el 60 %\n• La clave: certificado energético antes y después\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 ¿Tú cuál harías primero? Te leo.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#ventanas #aislamiento #ayudasvivienda #eficienciaenergetica #reformas"
 }

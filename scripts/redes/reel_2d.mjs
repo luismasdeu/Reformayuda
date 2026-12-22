@@ -69,7 +69,7 @@ const elegidos = await pag.evaluate(([x, g, extra]) => window.preparar(x, g, ext
 console.log("Dibujos:", elegidos.join(", "));
 fs.writeFileSync(path.join(salida, "visuales.json"), JSON.stringify(elegidos) + "\n");
 
-const marca = (s) => s.replace(/\*\*(.+?)\*\*/g, "<em>$1</em>");
+const marca = (s) => s.replace(/ (?=[%€])/g, "\u00a0").replace(/\*\*(.+?)\*\*/g, "<em>$1</em>");
 const fotograma = (t) => pag.evaluate(({ t, esc, total }) => {
   const i = window.pintar(t), s = esc[i], lt = t - s.a;
   const k = Math.min(1, lt / 0.25), tit = document.getElementById("tit");

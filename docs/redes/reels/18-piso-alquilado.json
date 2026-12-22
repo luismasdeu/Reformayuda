@@ -3,18 +3,18 @@
  "escenas": [
   {
    "tipo": "pregunta",
-   "texto": "¿Tienes un piso alquilado y vas a hacerle obra?",
-   "voz": "¿Tienes un piso alquilado y vas a hacerle obra?"
+   "texto": "¿Tienes un piso alquilado y el **edificio** va a hacer obras?",
+   "voz": "¿Tienes un piso alquilado, y el edificio va a hacer obras?"
   },
   {
    "tipo": "golpe",
-   "texto": "También puedes **desgravarte** la obra",
-   "voz": "También puedes desgravarte la obra."
+   "texto": "También puedes **desgravarte** tu parte",
+   "voz": "También puedes desgravarte tu parte."
   },
   {
    "tipo": "punto",
-   "texto": "La deducción del IRPF por eficiencia vale para la vivienda **que alquilas**",
-   "voz": "La deducción del IRPF por eficiencia energética también vale para la vivienda que tienes alquilada.",
+   "texto": "Rehabilitación energética del edificio: hasta el **60 %**",
+   "voz": "La deducción por rehabilitación energética del edificio llega hasta el sesenta por ciento, con obras hasta finales de dos mil veintisiete.",
    "emoji": "🏠"
   },
   {
@@ -36,5 +36,5 @@
    "palabra": "AYUDA"
   }
  ],
- "texto": "¿Tienes un piso alquilado? También puedes desgravarte la obra 🔑\n\n• La deducción del IRPF por eficiencia vale para la vivienda que alquilas\n• Con certificado energético antes y después\n• Y pagando con tarjeta o transferencia\n\nRequisitos en la Agencia Tributaria. Cada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta AYUDA y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#deduccionirpf #rentaweb #ayudasvivienda #eficienciaenergetica #reformas"
+ "texto": "¿Tienes un piso alquilado? Si el edificio hace obras, también puedes desgravarte 🔑\n\n• Rehabilitación energética del edificio: deducción de hasta el 60 % (obras hasta el 31-12-2027)\n• Con certificado energético antes y después\n• Y pagando con tarjeta o transferencia\n\nRequisitos en la Agencia Tributaria. Cada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta AYUDA y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#deduccionirpf #rentaweb #ayudasvivienda #eficienciaenergetica #reformas"
 }

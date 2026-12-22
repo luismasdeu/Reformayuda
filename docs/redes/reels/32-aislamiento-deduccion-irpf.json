@@ -8,8 +8,8 @@
   },
   {
    "tipo": "golpe",
-   "texto": "Aislar puede darte **deducción** en el IRPF",
-   "voz": "Aislar puede darte derecho a una deducción en el IRPF."
+   "texto": "Aislar puede tener **ayudas**",
+   "voz": "Aislar puede tener ayudas."
   },
   {
    "tipo": "punto",
@@ -20,14 +20,14 @@
   {
    "tipo": "punto",
    "emoji": "🧾",
-   "texto": "Hay una **deducción del IRPF** por eficiencia energética",
-   "voz": "Existe una deducción del IRPF por obras de eficiencia energética, del veinte, cuarenta o sesenta por ciento según la mejora."
+   "texto": "Si se aísla **todo el edificio**: hasta un 60 % en la renta",
+   "voz": "Si se aísla todo el edificio, la deducción en la renta puede llegar al sesenta por ciento."
   },
   {
    "tipo": "punto",
    "emoji": "📅",
-   "texto": "Hasta **9.000 €** de deducción, hasta el 31-12-2026",
-   "voz": "Puede llegar hasta nueve mil euros y está abierta hasta el treinta y uno de diciembre de dos mil veintiséis. Revisa las condiciones."
+   "texto": "Obras hasta el **31-12-2027**, máximo 9.000 € de deducción",
+   "voz": "Con obras hasta finales de dos mil veintisiete y un máximo de nueve mil euros. Revisa las condiciones."
   },
   {
    "tipo": "cta",
@@ -36,5 +36,5 @@
    "palabra": "AISLAR"
   }
  ],
- "texto": "🧱 ¿Casa fría en invierno y calurosa en verano?\n• Aislar paredes, suelo o tejado puede bajar la factura\n• Hay deducción del IRPF por eficiencia energética (20, 40 o 60 % según la mejora)\n• Hasta 9.000 € de deducción, abierta hasta el 31 de diciembre de 2026\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n💬 Comenta AISLAR y te lo explicamos.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n#obras #eficienciaenergetica #aislamiento #irpf #ayudas"
+ "texto": "🧱 ¿Casa fría en invierno y calurosa en verano?\n• Aislar paredes, suelo o tejado puede bajar la factura\n• Si se aísla todo el edificio: deducción en la renta de hasta el 60 %\n• Obras hasta el 31 de diciembre de 2027, máximo 9.000 € de deducción\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n💬 Comenta AISLAR y te lo explicamos.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n#obras #eficienciaenergetica #aislamiento #irpf #ayudas"
 }
