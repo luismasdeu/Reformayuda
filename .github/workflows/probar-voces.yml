@@ -6,17 +6,21 @@ permissions:
 jobs:
   voces:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - name: Generar
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox > /dev/null
-          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
-          pip install -q qwen-tts soundfile
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          python scripts/redes/probar_gemini.py
+      - name: Guardar
+        run: |
           git config user.name "reformayuda-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          python scripts/redes/probar_qwen.py
+          git add -f docs/redes/pruebas/gemini 2>/dev/null || exit 0
+          git commit -qm "Redes: comparación de voces" && git push -q
