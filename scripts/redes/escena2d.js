@@ -54,6 +54,8 @@ const cartel = (s, fondo, color, w = 860, tam = 52) => {
   return `<rect x="${-ancho / 2}" y="${-h / 2 + 10}" width="${ancho}" height="${h}" rx="26" fill="rgba(0,0,0,.28)"/><rect x="${-ancho / 2}" y="${-h / 2}" width="${ancho}" height="${h}" rx="26" fill="${fondo}" ${S}/>${lineas.map((l, k) => txt(l, 0, (k - (lineas.length - 1) / 2) * tam * 1.15 + tam * 0.35, tam, color)).join("")}`;
 };
 
+const temas = (s) => `${s.texto} ${s.voz}`.replace(/\*\*/g, "").toLowerCase();
+
 function planear(escenas, evitar) {
   const usadas = new Set(); let cambios = 0;
   return escenas.map((s, i) => {
