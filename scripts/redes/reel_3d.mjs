@@ -7,6 +7,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 const require = createRequire(import.meta.url);
 const { chromium } = require("playwright");
+const PLANO = process.env.ESCENA === "escena2d.js";
 const AQUI = path.dirname(fileURLToPath(import.meta.url)), RAIZ = path.resolve(AQUI, "../..");
 const THREE_DIR = path.resolve(process.env.THREE_DIR || path.join(RAIZ, "node_modules", "three"));
 const [guionF, salida] = process.argv.slice(2);
@@ -42,6 +43,7 @@ body{margin:0;width:${W}px;height:${H}px;overflow:hidden;font-family:Bric;font-w
 #sub span{display:inline-block;margin:0 .1em;padding:0 .12em;border-radius:16px;-webkit-text-stroke:12px #000;paint-order:stroke fill}
 #sub span.on{background:#FFC23D;color:#11302A;-webkit-text-stroke:0}
 #barra{position:absolute;left:0;top:0;height:12px;background:#FFC23D} #flash{position:absolute;inset:0;background:#fff;opacity:0}
+${PLANO ? "#tit{text-transform:uppercase;text-align:center;left:50px;right:50px;font-size:92px;top:215px;-webkit-text-stroke:14px #11302A;paint-order:stroke fill;transform-origin:50% 50%}#o{display:none}" : ""}
 </style></head><body><div id="c"></div><div id="o"></div><div id="barra"></div><div class="marca">⌂ @obrayuda</div><div id="tit"></div><div id="sub"></div><div id="flash"></div>
 <script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>
 <script type="module" src="/escena.js"></script></body></html>`;
@@ -52,15 +54,15 @@ pag.on("pageerror", (e) => { console.error("Error en la escena:", e.message); pr
 await pag.route("http://reel.local/**", (r) => {
   const u = new URL(r.request().url()).pathname;
   if (u === "/") return r.fulfill({ contentType: "text/html", body: html });
-  const f = u === "/escena.js" ? path.join(AQUI, "escena3d.js") : path.join(THREE_DIR, u.replace(/^\/three\//, ""));
-  return r.fulfill({ contentType: "text/javascript", body: fs.readFileSync(f) });
+  const f = u === "/escena.js" ? path.join(AQUI, process.env.ESCENA || "escena3d.js") : path.join(THREE_DIR, u.replace(/^\/three\//, ""));
+  return r.fulfill({ contentType: "text/javascript", body: fs.readFileSync(u === "/mascota.mjs" ? path.join(AQUI, "mascota.mjs") : f) });
 });
 await pag.goto("http://reel.local/");
 await pag.waitForFunction(() => window.listo);
 await pag.evaluate((x) => window.preparar(x), escenas.map((e) => [e.a, e.d]));
 
 const marca = (s) => s.replace(/\*\*(.+?)\*\*/g, "<em>$1</em>");
-const fotograma = (t) => pag.evaluate(({ t, esc, total }) => {
+const fotograma = (t) => pag.evaluate(({ t, esc, total, PLANO }) => {
   const i = window.pintar(t), s = esc[i], lt = t - s.a;
   const k = Math.min(1, lt / 0.25), tit = document.getElementById("tit");
   tit.innerHTML = s.titulo; tit.style.transform = `scale(${1 + 0.25 * (1 - k) ** 2})`; tit.style.opacity = i ? k : 1;
@@ -70,10 +72,10 @@ const fotograma = (t) => pag.evaluate(({ t, esc, total }) => {
   const actual = [...grupos].reverse().find((x) => x[0].ini <= lt) || grupos[0];
   const activa = [...actual].reverse().find((p) => p.ini <= lt);
   document.getElementById("sub").innerHTML = actual.map((p) => `<span class="${p === activa ? "on" : ""}">${p.w}</span>`).join("");
-  document.getElementById("sub").style.top = i === 4 || i === 5 ? "1110px" : "500px";
+  document.getElementById("sub").style.top = PLANO ? "1560px" : i === 4 || i === 5 ? "1110px" : "500px";
   document.getElementById("barra").style.width = `${100 * t / total}%`;
   document.getElementById("flash").style.opacity = i ? Math.max(0, 0.45 - lt * 3) : 0;
-}, { t, esc: escenas.map((e) => ({ a: e.a, pal: e.pal, titulo: marca(e.texto) })), total });
+}, { t, PLANO, esc: escenas.map((e) => ({ a: e.a, pal: e.pal, titulo: marca(e.texto) })), total });
 
 if (process.env.FOTOS) {
   for (const [k, x] of process.env.FOTOS.split(",").entries()) {
@@ -85,6 +87,7 @@ if (process.env.FOTOS) {
 
 // vídeo sin sonido, fotograma a fotograma
 const mudo = path.join(tmp, "mudo.mp4");
+const sonidos = await pag.evaluate(() => window.sonidos || []);
 const ff = spawn("ffmpeg", ["-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", String(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", mudo], { stdio: ["pipe", "inherit", "inherit"] });
 const nf = Math.round(total * FPS), t0 = Date.now();
 for (let n = 0; n < nf; n++) {
@@ -96,12 +99,13 @@ for (let n = 0; n < nf; n++) {
 ff.stdin.end(); await new Promise((ok) => ff.on("close", ok));
 await nav.close();
 
-// sonido: voz por escena, golpes en los cambios y un colchón musical generado
+// sonido: voz por escena, un «pop» por cada elemento que aparece, golpes en los cambios y un colchón musical generado
 const entradas = ["-i", mudo], filtros = [], mezcla = [];
 let n = 1;
 const anadir = (args, filtro, ms) => { entradas.push(...args); filtros.push(`[${n}:a]${filtro},aresample=44100,adelay=${ms}|${ms}[a${n}]`); mezcla.push(`[a${n}]`); n++; };
 for (const e of escenas) if (e.mp3) anadir(["-i", e.mp3], "volume=1.2", Math.round((e.a + 0.1) * 1000));
 for (const e of escenas.slice(1)) anadir(["-f", "lavfi", "-i", "anoisesrc=d=0.45:c=pink:a=0.6"], "highpass=f=500,lowpass=f=7000,afade=t=in:d=0.25,afade=t=out:st=0.25:d=0.2,volume=0.3", Math.max(0, Math.round((e.a - 0.25) * 1000)));
+for (const x of sonidos) anadir(["-f", "lavfi", "-i", "sine=f=1150:d=0.11"], "afade=t=out:st=0.01:d=0.1,volume=0.3", Math.round(x * 1000));
 for (const f of [110, 164.81, 220, 277.18]) anadir(["-f", "lavfi", "-i", `sine=f=${f}:d=${total.toFixed(2)}`], `tremolo=f=2:d=0.5,volume=0.035,afade=t=in:d=1,afade=t=out:st=${(total - 1.5).toFixed(2)}:d=1.5`, 0);
 execFileSync("ffmpeg", ["-y", "-loglevel", "error", ...entradas, "-filter_complex", `${filtros.join(";")};${mezcla.join("")}amix=inputs=${mezcla.length}:normalize=0,apad,atrim=0:${total.toFixed(2)},alimiter=limit=0.95[a]`,
   "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", path.join(salida, "reel.mp4")]);
