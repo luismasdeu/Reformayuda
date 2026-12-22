@@ -105,62 +105,10 @@
   "bdns-949918",
   "bdns-950130",
   "bdns-950140",
-  "bdns-950333"
+  "bdns-950333",
+  "bdns-950559"
  ],
  "ia": [
-  {
-   "id": "bdns-934248",
-   "estado": "descartada",
-   "title": "Gastos de la vivienda habitual en Mieres (no es para obras)",
-   "org": "MIERES · AYUNTAMIENTO DE MIERES (ASTURIAS)",
-   "scope": "municipal",
-   "ccaa": "Asturias",
-   "tipo": [
-    "rehabilitacion"
-   ],
-   "dest": [
-    "vivienda"
-   ],
-   "importe": 0,
-   "imp": "Consulta la convocatoria",
-   "abre": "2026-10-08",
-   "cierra": null,
-   "plazo": "Según la ficha de la BDNS, el plazo es de 10 días hábiles desde el día siguiente a la publicación de la convocatoria. La ficha no da fechas exactas de inicio y fin.",
-   "irpf": false,
-   "fuente": "BDNS nº 934248",
-   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/934248",
-   "resumen": "Ayuda municipal del Ayuntamiento de Mieres para personas con pocos ingresos. Sirve para pagar gastos de mantenimiento de la vivienda habitual. No paga obras ni reformas.",
-   "req": [
-    "Consulta los requisitos en la convocatoria oficial"
-   ],
-   "docs": [
-    "Consulta la documentación en la convocatoria oficial"
-   ],
-   "pasos": [
-    "Lee la convocatoria oficial",
-    "Prepara la documentación",
-    "Presenta la solicitud en la sede del organismo"
-   ],
-   "_revisar": {
-    "presupuesto_total": 20000,
-    "bases_reguladoras": "https://miprincipado.asturias.es/bopa/2026/09/02/2026-07104.pdf",
-    "abierta_segun_bdns": false,
-    "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
-    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
-    "ia": {
-     "fecha": "2026-10-28",
-     "documento": "no se pudo descargar (<urlopen error timed out>)",
-     "recomendacion": "descartar",
-     "motivo": "Es una ayuda social del Ayuntamiento de Mieres para pagar gastos de mantenimiento de la vivienda habitual (obligaciones de la titularidad, como el IBI), no para pagar obras. Las bases oficiales no se han podido abrir y este dato sale de una nota del Ayuntamiento sobre una convocatoria anterior."
-    },
-    "confirmar": [
-     "No se han podido leer las bases (BOPA 2026-07104) ni la convocatoria, así que no hay importes ni requisitos confirmados.",
-     "Comprueba que la ayuda no cubre ningún tipo de obra en la vivienda.",
-     "La fecha de apertura de la BDNS (2026-10-08) es la de recepción de la ficha. El plazo real cuenta desde la publicación en el BOPA."
-    ]
-   },
-   "muni": "Mieres (Asturias)"
-  },
   {
    "id": "bdns-937482",
    "estado": "descartada",
@@ -3266,6 +3214,57 @@
     },
     "confirmar": [
      "Subvención nominativa de concesión directa a un ayuntamiento para un teatro (BIC); no es para viviendas ni abierta al público."
+    ]
+   }
+  },
+  {
+   "id": "bdns-950559",
+   "estado": "descartada",
+   "title": "Decreto n.º 366/2026 de 17 de diciembre, normas especiales reguladoras de la concesión directa de una subvención al Ayuntamiento de Puerto Lumbreras para el inc",
+   "org": "REGIÓN DE MURCIA · CONSEJERÍA DE INFRAESTRUCTURAS Y DESARROLLO TERRITORIAL",
+   "scope": "autonomica",
+   "ccaa": "Región de Murcia",
+   "tipo": [
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-12-21",
+   "cierra": null,
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 950559",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950559",
+   "resumen": "Decreto n.º 366/2026 de 17 de diciembre, normas especiales reguladoras de la concesión directa de una subvención al Ayuntamiento de Puerto Lumbreras para el incremento del parque público de vivienda asequible en régimen de arrendamiento.",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 1998293,
+    "bases_reguladoras": "https://www.borm.es/services/anuncio/ano/2026/numero/6359/pdf",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "ia": {
+     "fecha": "2026-12-22",
+     "documento": "PDF de 18 páginas (texto)",
+     "recomendacion": "descartar",
+     "motivo": "Es una subvención directa a un ayuntamiento concreto (Puerto Lumbreras) para construir 11 viviendas públicas de alquiler; no está abierta a particulares ni a comunidades de propietarios."
+    },
+    "confirmar": [
+     "Ayuda de concesión directa a un ayuntamiento concreto, no abierta al público.",
+     "No hay trámite de solicitud para particulares."
     ]
    }
   }

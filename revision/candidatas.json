@@ -1074,57 +1074,6 @@
     }
    },
    "sedeTipo": "ninguna"
-  },
-  {
-   "id": "bdns-950559",
-   "estado": "descartada",
-   "title": "Decreto n.º 366/2026 de 17 de diciembre, normas especiales reguladoras de la concesión directa de una subvención al Ayuntamiento de Puerto Lumbreras para el inc",
-   "org": "REGIÓN DE MURCIA · CONSEJERÍA DE INFRAESTRUCTURAS Y DESARROLLO TERRITORIAL",
-   "scope": "autonomica",
-   "ccaa": "Región de Murcia",
-   "tipo": [
-    "rehabilitacion"
-   ],
-   "dest": [
-    "vivienda"
-   ],
-   "importe": 0,
-   "imp": "Consulta la convocatoria",
-   "abre": "2026-12-21",
-   "cierra": null,
-   "plazo": "Consulta el plazo en la convocatoria",
-   "irpf": false,
-   "fuente": "BDNS nº 950559",
-   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950559",
-   "resumen": "Decreto n.º 366/2026 de 17 de diciembre, normas especiales reguladoras de la concesión directa de una subvención al Ayuntamiento de Puerto Lumbreras para el incremento del parque público de vivienda asequible en régimen de arrendamiento.",
-   "req": [
-    "Consulta los requisitos en la convocatoria oficial"
-   ],
-   "docs": [
-    "Consulta la documentación en la convocatoria oficial"
-   ],
-   "pasos": [
-    "Lee la convocatoria oficial",
-    "Prepara la documentación",
-    "Presenta la solicitud en la sede del organismo"
-   ],
-   "_revisar": {
-    "presupuesto_total": 1998293,
-    "bases_reguladoras": "https://www.borm.es/services/anuncio/ano/2026/numero/6359/pdf",
-    "abierta_segun_bdns": false,
-    "beneficiarios": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
-    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
-    "ia": {
-     "fecha": "2026-12-22",
-     "documento": "PDF de 18 páginas (texto)",
-     "recomendacion": "descartar",
-     "motivo": "Es una subvención directa a un ayuntamiento concreto (Puerto Lumbreras) para construir 11 viviendas públicas de alquiler; no está abierta a particulares ni a comunidades de propietarios."
-    },
-    "confirmar": [
-     "Ayuda de concesión directa a un ayuntamiento concreto, no abierta al público.",
-     "No hay trámite de solicitud para particulares."
-    ]
-   }
   }
  ],
  "boe": []
