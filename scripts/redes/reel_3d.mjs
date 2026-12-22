@@ -70,6 +70,7 @@ const fotograma = (t) => pag.evaluate(({ t, esc, total }) => {
   const actual = [...grupos].reverse().find((x) => x[0].ini <= lt) || grupos[0];
   const activa = [...actual].reverse().find((p) => p.ini <= lt);
   document.getElementById("sub").innerHTML = actual.map((p) => `<span class="${p === activa ? "on" : ""}">${p.w}</span>`).join("");
+  document.getElementById("sub").style.top = i === 4 || i === 5 ? "1110px" : "500px";
   document.getElementById("barra").style.width = `${100 * t / total}%`;
   document.getElementById("flash").style.opacity = i ? Math.max(0, 0.45 - lt * 3) : 0;
 }, { t, esc: escenas.map((e) => ({ a: e.a, pal: e.pal, titulo: marca(e.texto) })), total });
