@@ -30,11 +30,11 @@
    "texto": "El calor se escapa por el tejado",
    "voz": "El calor sube, y sin aislamiento se escapa por el tejado.",
    "busca": [
-    "attic insulation installation",
-    "roof insulation",
-    "roofer working"
+    "mineral wool insulation",
+    "attic insulation",
+    "insulation worker house"
    ],
-   "pista": "alguien aislando un desván o trabajando en un tejado"
+   "pista": "lana aislante o un obrero colocando aislamiento en una casa; nada de chisteras ni disfraces"
   },
   {
    "tipo": "punto",
@@ -42,8 +42,8 @@
    "voz": "Si lo aíslas y mejora la eficiencia, puedes desgravar un veinte o un cuarenta por ciento en la renta.",
    "busca": [
     "euro banknotes",
-    "euro coins counting",
-    "calculator euro money"
+    "euro coins",
+    "euro money hand"
    ],
    "pista": "billetes o monedas de euro"
   },
@@ -52,21 +52,22 @@
    "texto": "Con certificado antes y después",
    "voz": "Necesitas certificado energético antes y después.",
    "busca": [
-    "signing document",
-    "energy efficiency house",
-    "inspector house documents"
+    "architect house plans",
+    "engineer blueprint house",
+    "technician inspecting house"
    ],
-   "pista": "una persona revisando o firmando documentos de una casa"
+   "pista": "un técnico o unos planos de una casa; nada de mazos de juez"
   },
   {
    "tipo": "cta",
    "texto": "Comenta **AISLAR**",
    "voz": "Comenta aislar y mira las ayudas de tu zona.",
    "busca": [
-    "cozy living room family",
-    "warm home sofa"
+    "cozy living room sofa",
+    "living room interior warm",
+    "family sofa home"
    ],
-   "pista": "un salón acogedor y cálido",
+   "pista": "un salón acogedor",
    "palabra": "AISLAR"
   }
  ]

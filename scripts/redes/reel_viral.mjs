@@ -343,6 +343,12 @@ for (const [i, s] of guion.escenas.entries()) {
     const v = await fondoVideo(s, guion, d / cuantos, tmp, `${i}_${n}`, n);
     if (v) clips.push(v);
   }
+  if (!clips.length && s.busca) {  // la IA no ha aceptado ninguna: se coge la primera del banco antes que dejar el fondo liso
+    const clave = process.env.ANTHROPIC_API_KEY; delete process.env.ANTHROPIC_API_KEY;
+    const v = await fondoVideo(s, guion, d, tmp, `${i}_r`);
+    if (v) clips.push(v);
+    if (clave) process.env.ANTHROPIC_API_KEY = clave;
+  }
   conVideo += clips.length ? 1 : 0;
   const oscuro = s.tipo === "cta" ? "-0.2" : "-0.06";
   const lista_planos = clips.length ? clips : [fondoMarca];
