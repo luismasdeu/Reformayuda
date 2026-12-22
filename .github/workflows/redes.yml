@@ -79,15 +79,14 @@ jobs:
           TZ: Europe/Madrid
           FORZAR: ${{ inputs.forzar && '1' || '' }}
           NOMBRE: ${{ inputs.nombre }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python scripts/redes/redes.py planificar "$FORMATO"
 
       - name: Preparar las herramientas
         if: steps.plan.outputs.carpeta != ''
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
-          pip install --quiet edge-tts==7.3.1 piper-tts==1.8.0
-          mkdir -p ~/piper && cd ~/piper && for f in es_ES-davefx-medium.onnx es_ES-davefx-medium.onnx.json; do curl -sSfL -o $f "https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_ES/davefx/medium/$f"; done && cd - > /dev/null
-          echo "PIPER_MODELO=$HOME/piper/es_ES-davefx-medium.onnx" >> "$GITHUB_ENV"
+          pip install --quiet numpy faster-whisper
           npm install --no-save --silent playwright@1.49.1
           npx playwright install --with-deps chromium > /dev/null
 
@@ -96,11 +95,12 @@ jobs:
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           C="${{ steps.plan.outputs.carpeta }}"
           P="docs/redes/pruebas/${{ inputs.nombre }}.mp4"
           if [ "$FORMATO" = reel ] && [ "${{ inputs.usar_prueba }}" = true ] && [ -f "$P" ]; then cp "$P" "$C/reel.mp4"; echo "Uso el vídeo ya revisado: $P"
-          elif [ "$FORMATO" = reel ]; then node scripts/redes/reel_hf.mjs "$C/spec.json" "$C" || { echo "Falló el reel animado, uso el motor antiguo"; node scripts/redes/reel.mjs "$C/spec.json" "$C"; }; else node scripts/redes/carrusel.mjs "$C/spec.json" "$C"; fi
+          elif [ "$FORMATO" = reel ]; then node scripts/redes/reel_2d.mjs "$C/spec.json" "$C"; else node scripts/redes/carrusel.mjs "$C/spec.json" "$C"; fi
 
       - name: Subir las imágenes (Instagram las descarga desde GitHub)
         if: steps.plan.outputs.carpeta != ''
@@ -108,6 +108,7 @@ jobs:
           git config user.name "reformayuda-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add "${{ steps.plan.outputs.carpeta }}" revision/redes-videos-usados.json 2>/dev/null || git add "${{ steps.plan.outputs.carpeta }}"
+          [ -d docs/redes/voz-cache ] && git add -A docs/redes/voz-cache
           git diff --cached --quiet || (git commit -m "Redes: $FORMATO de $(date +%F)" && (for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break || (git rebase --abort 2>/dev/null; sleep 7); done))
 
       - name: Publicar en Instagram y Facebook
@@ -133,6 +134,26 @@ jobs:
           name: reel
           path: ${{ steps.plan.outputs.carpeta }}/reel.mp4
           retention-days: 14
+
+      - name: Preparar las voces de los próximos reels
+        if: always() && steps.meta.outputs.ok == 'true' && env.FORMATO == 'reel'
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python scripts/redes/voz_gemini.py preparar 6 2
+          git config user.name "reformayuda-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          [ -d docs/redes/voz-cache ] && git add -A docs/redes/voz-cache
+          git diff --cached --quiet || (git commit -q -m "Redes: voces preparadas" && (for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break || (git rebase --abort 2>/dev/null; sleep 7); done))
+
+      - name: Avisar si el reel no ha salido
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          curl -s "https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/sendMessage" --data-urlencode "chat_id=$TELEGRAM_CHAT_ID" --data-urlencode "text=⚠️ Obrayuda: ha fallado la publicación en redes (${{ github.workflow }}). Revisa: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" > /dev/null
 
       - name: Guardar el registro
         if: always() && steps.plan.outputs.carpeta != ''
