@@ -25,7 +25,7 @@ jobs:
       - name: Preparar las herramientas
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
-          pip install --quiet edge-tts==7.3.1 piper-tts==1.8.0 numpy
+          pip install --quiet edge-tts==7.3.1 piper-tts==1.8.0 numpy faster-whisper
           mkdir -p ~/piper && cd ~/piper && for f in es_ES-davefx-medium.onnx es_ES-davefx-medium.onnx.json; do curl -sSfL -o $f "https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_ES/davefx/medium/$f"; done && cd - > /dev/null
           echo "PIPER_MODELO=$HOME/piper/es_ES-davefx-medium.onnx" >> "$GITHUB_ENV"
           npm install --no-save --silent playwright@1.49.1 three@0.180.0
@@ -33,7 +33,7 @@ jobs:
       - name: Generar
         env:
           MOTOR: reel_3d
-          ESCENA: escena2d.js
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           NO_APUNTAR_CLIPS: "1"
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

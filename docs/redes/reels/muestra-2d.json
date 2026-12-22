@@ -1,5 +1,5 @@
 {
- "voz": "es-ES-XimenaNeural",
+ "voz": "gemini-puck",
  "escenas": [
   {
    "texto": "¿**Frío** en tu propio salón?",
@@ -71,5 +71,6 @@
     "calor"
    ]
   }
- ]
+ ],
+ "escena": "escena2d.js"
 }

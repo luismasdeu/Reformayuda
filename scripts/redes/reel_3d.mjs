@@ -7,24 +7,24 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 const require = createRequire(import.meta.url);
 const { chromium } = require("playwright");
-const PLANO = process.env.ESCENA === "escena2d.js";
 const AQUI = path.dirname(fileURLToPath(import.meta.url)), RAIZ = path.resolve(AQUI, "../..");
 const THREE_DIR = path.resolve(process.env.THREE_DIR || path.join(RAIZ, "node_modules", "three"));
 const [guionF, salida] = process.argv.slice(2);
 const guion = JSON.parse(fs.readFileSync(guionF, "utf8"));
+const ESCENA = guion.escena || process.env.ESCENA || "escena3d.js", PLANO = ESCENA === "escena2d.js", GEMINI = guion.voz === "gemini-puck";
 fs.mkdirSync(salida, { recursive: true });
 const tmp = fs.mkdtempSync(path.join(salida, ".tmp-"));
 const FPS = 30, W = 1080, H = 1920;
 const dur = (f) => parseFloat(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]).toString());
 
 let conVoz = false;
-try { execFileSync("python3", [path.join(AQUI, "voz.py"), guionF, tmp], { stdio: "pipe", timeout: 300000 }); conVoz = true; }
-catch (e) { console.error("Sin voz:", String(e.stderr || e).trim().split("\n").pop().slice(0, 160)); }
+try { execFileSync("python3", [path.join(AQUI, GEMINI ? "voz_gemini.py" : "voz.py"), guionF, tmp], { stdio: GEMINI ? ["ignore", "inherit", "inherit"] : "pipe", timeout: 900000 }); conVoz = true; }
+catch (e) { if (GEMINI && !process.env.SIN_VOZ) process.exit(1); console.error("Sin voz:", String(e.stderr || e).trim().split("\n").pop().slice(0, 160)); }
 const escenas = []; let t = 0;
 for (const [i, s] of guion.escenas.entries()) {
   const mp3 = path.join(tmp, `e${i}.mp3`), hayVoz = conVoz && fs.existsSync(mp3);
   const n = s.voz.split(/\s+/).length;
-  const d = Math.max(hayVoz ? dur(mp3) + 0.3 : n / 2.7 + 0.5, s.min || 1.8);
+  const d = Math.max(hayVoz ? dur(mp3) + (GEMINI ? 0.12 : 0.3) : n / 2.7 + 0.5, s.min || 1.8);
   let pal = hayVoz ? JSON.parse(fs.readFileSync(path.join(tmp, `e${i}.json`), "utf8")) : [];
   if (!pal.length) pal = s.voz.split(/\s+/).map((w, k) => ({ w, ini: 0.1 + k * (d - 0.4) / n, fin: 0.1 + (k + 1) * (d - 0.4) / n }));
   escenas.push({ ...s, a: t, d, pal, mp3: hayVoz ? mp3 : null }); t += d;
@@ -54,7 +54,7 @@ pag.on("pageerror", (e) => { console.error("Error en la escena:", e.message); pr
 await pag.route("http://reel.local/**", (r) => {
   const u = new URL(r.request().url()).pathname;
   if (u === "/") return r.fulfill({ contentType: "text/html", body: html });
-  const f = u === "/escena.js" ? path.join(AQUI, process.env.ESCENA || "escena3d.js") : path.join(THREE_DIR, u.replace(/^\/three\//, ""));
+  const f = u === "/escena.js" ? path.join(AQUI, ESCENA) : path.join(THREE_DIR, u.replace(/^\/three\//, ""));
   return r.fulfill({ contentType: "text/javascript", body: fs.readFileSync(u === "/mascota.mjs" ? path.join(AQUI, "mascota.mjs") : f) });
 });
 await pag.goto("http://reel.local/");

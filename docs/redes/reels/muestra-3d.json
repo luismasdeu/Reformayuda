@@ -1,48 +1,76 @@
 {
- "voz": "es-ES-XimenaNeural",
+ "voz": "gemini-puck",
  "escenas": [
   {
    "texto": "¿**Frío** en tu propio salón?",
    "voz": "¿Frío en tu propio salón?",
    "ritmo": "+12%",
-   "tono": "+4Hz"
+   "tono": "+4Hz",
+   "amb": [
+    "golpe",
+    "viento"
+   ]
   },
   {
    "texto": "Mira **hacia arriba**",
    "voz": "Mira… hacia arriba.",
    "ritmo": "+0%",
-   "tono": "-4Hz"
+   "tono": "-4Hz",
+   "amb": [
+    "viento"
+   ]
   },
   {
    "texto": "Tu calor **se escapa**",
    "voz": "¡El calor se está escapando por el tejado!",
    "ritmo": "+16%",
    "tono": "+8Hz",
-   "min": 2.8
+   "min": 2.8,
+   "amb": [
+    "viento",
+    "golpe"
+   ]
   },
   {
    "texto": "**Aíslalo**",
    "voz": "Aíslalo, y se queda en casa.",
    "ritmo": "+8%",
-   "min": 3.2
+   "min": 3.2,
+   "amb": [
+    "subida",
+    "caida",
+    "calor"
+   ]
   },
   {
    "texto": "Y puede **desgravar**",
    "voz": "En la renta: veinte o cuarenta por ciento en tu vivienda, y sesenta en edificios enteros.",
    "ritmo": "+16%",
    "tono": "+4Hz",
-   "min": 3.5
+   "min": 3.5,
+   "amb": [
+    "monedas",
+    "calor"
+   ]
   },
   {
    "texto": "**Certificado** antes y después",
    "voz": "Pide el certificado energético antes y después. Y ojo a los plazos.",
-   "ritmo": "+10%"
+   "ritmo": "+10%",
+   "amb": [
+    "calor"
+   ]
   },
   {
    "texto": "Comenta **AISLAR**",
    "voz": "Comenta aislar, y mira las ayudas de tu zona.",
    "ritmo": "+10%",
-   "tono": "+6Hz"
+   "tono": "+6Hz",
+   "amb": [
+    "fiesta",
+    "calor"
+   ]
   }
- ]
+ ],
+ "escena": "escena3d.js"
 }
