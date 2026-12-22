@@ -12,8 +12,8 @@ from pathlib import Path
 import edge_tts
 
 
-async def una(texto, voz, mp3, palabras_json):
-    com = edge_tts.Communicate(texto, voz, rate="+10%", boundary="WordBoundary")
+async def una(texto, voz, mp3, palabras_json, ritmo="+10%"):
+    com = edge_tts.Communicate(texto, voz, rate=ritmo, boundary="WordBoundary")
     palabras = []
     with open(mp3, "wb") as f:
         async for trozo in com.stream():
@@ -33,7 +33,7 @@ async def main():
         texto = s.get("voz") or s["texto"].replace("**", "")
         for intento in range(3):
             try:
-                await una(texto, voz, carpeta / f"e{i}.mp3", carpeta / f"e{i}.json")
+                await una(texto, voz, carpeta / f"e{i}.mp3", carpeta / f"e{i}.json", guion.get("ritmo") or "+10%")
                 break
             except Exception as ex:  # noqa: BLE001
                 if intento == 2:

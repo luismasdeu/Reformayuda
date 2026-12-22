@@ -1,0 +1,73 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "estilo": "subtitulos",
+ "ritmo": "+18%",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "texto": "¿**Frío** en tu propio salón?",
+   "voz": "¿Frío en tu propio salón?",
+   "busca": [
+    "woman cold blanket sofa",
+    "cold at home blanket",
+    "person freezing home"
+   ],
+   "pista": "una persona con frío en casa, tapada con una manta o frotándose las manos"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "Mira **hacia arriba**",
+   "voz": "Mira hacia arriba.",
+   "busca": [
+    "roof house aerial",
+    "roof tiles house",
+    "old roof"
+   ],
+   "pista": "el tejado de una casa"
+  },
+  {
+   "tipo": "punto",
+   "texto": "El calor se escapa por el tejado",
+   "voz": "El calor sube, y sin aislamiento se escapa por el tejado.",
+   "busca": [
+    "attic insulation installation",
+    "roof insulation",
+    "roofer working"
+   ],
+   "pista": "alguien aislando un desván o trabajando en un tejado"
+  },
+  {
+   "tipo": "punto",
+   "texto": "Aislarlo desgrava en la renta",
+   "voz": "Si lo aíslas y mejora la eficiencia, puedes desgravar un veinte o un cuarenta por ciento en la renta.",
+   "busca": [
+    "euro banknotes",
+    "euro coins counting",
+    "calculator euro money"
+   ],
+   "pista": "billetes o monedas de euro"
+  },
+  {
+   "tipo": "punto",
+   "texto": "Con certificado antes y después",
+   "voz": "Necesitas certificado energético antes y después.",
+   "busca": [
+    "signing document",
+    "energy efficiency house",
+    "inspector house documents"
+   ],
+   "pista": "una persona revisando o firmando documentos de una casa"
+  },
+  {
+   "tipo": "cta",
+   "texto": "Comenta **AISLAR**",
+   "voz": "Comenta aislar y mira las ayudas de tu zona.",
+   "busca": [
+    "cozy living room family",
+    "warm home sofa"
+   ],
+   "pista": "un salón acogedor y cálido",
+   "palabra": "AISLAR"
+  }
+ ]
+}
