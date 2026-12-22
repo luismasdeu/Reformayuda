@@ -1,17 +1,10 @@
 {
- "fecha": "2026-12-22T05:29",
+ "fecha": "2026-12-22T12:44",
  "modelo": "claude-sonnet-5-5",
- "procesadas": [
-  {
-   "id": "bdns-950559",
-   "documento": "PDF de 18 páginas (texto)",
-   "coste_usd": 0.0648,
-   "recomendacion": "descartar"
-  }
- ],
+ "procesadas": [],
  "errores": [],
- "coste_usd": 0.065,
+ "coste_usd": 0.0,
  "pendientes_por_tope": 0,
- "gasto_mes_usd": 14.188,
+ "gasto_mes_usd": 14.19,
  "limite_mes_usd": 20.0
 }

@@ -401,6 +401,32 @@
    "ayuda": "bdns-940941",
    "instagram": "18114522595930389",
    "facebook": "1378134662059664_122115007593563035"
+  },
+  {
+   "fecha": "2026-12-22",
+   "formato": "carrusel",
+   "nombre": "08-papeles-basicos",
+   "tipo": "consejo",
+   "instagram": "18137536177930386",
+   "facebook": "1378134662059664_122115171009563035"
+  },
+  {
+   "fecha": "2026-12-22",
+   "formato": "reel",
+   "nombre": "05a-error-acierto",
+   "tipo": "guion",
+   "instagram": "17996827011084713",
+   "prueba": true
+  },
+  {
+   "fecha": "2026-12-22",
+   "formato": "reel",
+   "nombre": "06-placas-ibi",
+   "tipo": "guion",
+   "instagram": "18113510083954351",
+   "prueba": false,
+   "facebook": "4830106980467854",
+   "youtube": "iQuvql-os0k"
   }
  ],
  "borradas_por_error": [
