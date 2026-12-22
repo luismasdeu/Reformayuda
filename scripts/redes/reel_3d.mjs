@@ -99,15 +99,17 @@ for (let n = 0; n < nf; n++) {
 ff.stdin.end(); await new Promise((ok) => ff.on("close", ok));
 await nav.close();
 
-// sonido: voz por escena, un «pop» por cada elemento que aparece, golpes en los cambios y un colchón musical generado
-const entradas = ["-i", mudo], filtros = [], mezcla = [];
-let n = 1;
-const anadir = (args, filtro, ms) => { entradas.push(...args); filtros.push(`[${n}:a]${filtro},aresample=44100,adelay=${ms}|${ms}[a${n}]`); mezcla.push(`[a${n}]`); n++; };
-for (const e of escenas) if (e.mp3) anadir(["-i", e.mp3], "volume=1.2", Math.round((e.a + 0.1) * 1000));
-for (const e of escenas.slice(1)) anadir(["-f", "lavfi", "-i", "anoisesrc=d=0.45:c=pink:a=0.6"], "highpass=f=500,lowpass=f=7000,afade=t=in:d=0.25,afade=t=out:st=0.25:d=0.2,volume=0.3", Math.max(0, Math.round((e.a - 0.25) * 1000)));
-for (const x of sonidos) anadir(["-f", "lavfi", "-i", "sine=f=1150:d=0.11"], "afade=t=out:st=0.01:d=0.1,volume=0.3", Math.round(x * 1000));
-for (const f of [110, 164.81, 220, 277.18]) anadir(["-f", "lavfi", "-i", `sine=f=${f}:d=${total.toFixed(2)}`], `tremolo=f=2:d=0.5,volume=0.035,afade=t=in:d=1,afade=t=out:st=${(total - 1.5).toFixed(2)}:d=1.5`, 0);
-execFileSync("ffmpeg", ["-y", "-loglevel", "error", ...entradas, "-filter_complex", `${filtros.join(";")};${mezcla.join("")}amix=inputs=${mezcla.length}:normalize=0,apad,atrim=0:${total.toFixed(2)},alimiter=limit=0.95[a]`,
+// sonido: voz + ambiente sintetizado (sonido.py); la música se agacha cuando habla la voz
+const datos = path.join(tmp, "amb.json"), fx = path.join(tmp, "fx.wav");
+fs.writeFileSync(datos, JSON.stringify({ total, pops: sonidos, escenas: escenas.map((e) => ({ a: e.a, d: e.d, amb: e.amb || [] })) }));
+execFileSync("python3", [path.join(AQUI, "sonido.py"), datos, fx], { stdio: "inherit" });
+const conVozF = escenas.filter((e) => e.mp3);
+const entradas = ["-i", mudo, "-i", fx, "-i", path.join(tmp, "fx-musica.wav")];
+conVozF.forEach((e) => entradas.push("-i", e.mp3));
+const filtros = conVozF.map((e, k) => { const ms = Math.round((e.a + 0.1) * 1000); return `[${k + 3}:a]aresample=44100,adelay=${ms}|${ms}[v${k}]`; });
+if (conVozF.length) filtros.push(`${conVozF.map((_, k) => `[v${k}]`).join("")}amix=inputs=${conVozF.length}:normalize=0,volume=1.45,apad,atrim=0:${total.toFixed(2)},asplit=2[voz][guia]`, "[2:a][guia]sidechaincompress=threshold=0.04:ratio=5:attack=20:release=300[mus]", "[voz][mus][1:a]amix=inputs=3:normalize=0,apad,atrim=0:" + total.toFixed(2) + ",alimiter=limit=0.95[a]");
+else filtros.push(`[1:a][2:a]amix=inputs=2:normalize=0,apad,atrim=0:${total.toFixed(2)}[a]`);
+execFileSync("ffmpeg", ["-y", "-loglevel", "error", ...entradas, "-filter_complex", filtros.join(";"),
   "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", path.join(salida, "reel.mp4")]);
 fs.rmSync(tmp, { recursive: true, force: true });
 console.log(`Reel listo: ${total.toFixed(1)} s · voz ${conVoz ? "sí" : "no"}`);
