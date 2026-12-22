@@ -28,11 +28,11 @@ jobs:
           pip install --quiet edge-tts==7.3.1 piper-tts==1.8.0
           mkdir -p ~/piper && cd ~/piper && for f in es_ES-davefx-medium.onnx es_ES-davefx-medium.onnx.json; do curl -sSfL -o $f "https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_ES/davefx/medium/$f"; done && cd - > /dev/null
           echo "PIPER_MODELO=$HOME/piper/es_ES-davefx-medium.onnx" >> "$GITHUB_ENV"
-          npm install --no-save --silent playwright@1.49.1
+          npm install --no-save --silent playwright@1.49.1 three@0.180.0
           npx playwright install --with-deps chromium > /dev/null
       - name: Generar
         env:
-          MOTOR: reel_viral
+          MOTOR: reel_3d
           NO_APUNTAR_CLIPS: "1"
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
