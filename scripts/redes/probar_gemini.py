@@ -5,9 +5,8 @@ from pathlib import Path
 CLAVE = os.environ.get("GEMINI_API_KEY", "").strip()
 if not CLAVE: sys.exit("NO-CLAVE: falta el secreto GEMINI_API_KEY")
 API = "https://generativelanguage.googleapis.com/v1beta"
-ESTILO = ("Lee en español de España, con acento nativo de Madrid (distinguiendo s y z). Eres un creador de contenido de unos 30 años que explica "
-          "con cercanía: cálido, natural, con una sonrisa en la voz, ritmo ágil, énfasis moderado solo en las palabras clave y pausas cortas. "
-          "Sin dramatismo ni prisas:\n\n")
+ESTILO = ("Español de España, acento de Madrid. Creador de unos 30 años que explica con cercanía: cálido, natural, sonriente, "
+          "ritmo ágil, énfasis moderado, sin dramatismo ni prisas.")
 TEXTO = "¿Frío en tu propio salón? Mira hacia arriba. ¡Se te está escapando el calor por el tejado! Aíslalo, y puede que hasta te desgrave en la renta. Comenta aislar, y mira las ayudas de tu zona."
 VOCES = {"H-hombre-Achird": "Achird", "I-hombre-Puck": "Puck", "J-mujer-Sulafat": "Sulafat", "K-mujer-Aoede": "Aoede"}
 
@@ -24,7 +23,7 @@ orden = sorted(modelos, key=lambda n: ("flash" in n, "lite" not in n, n), revers
 salida = Path("docs/redes/pruebas/gemini"); salida.mkdir(parents=True, exist_ok=True)
 modelo = None
 for nombre, voz in VOCES.items():
-    cuerpo = {"contents": [{"parts": [{"text": ESTILO + TEXTO}]}], "generationConfig": {"responseModalities": ["AUDIO"],
+    cuerpo = {"contents": [{"parts": [{"text": TEXTO, "speech_metadata": {"style": ESTILO}}]}], "generationConfig": {"responseModalities": ["AUDIO"],
               "speechConfig": {"languageCode": "es-ES", "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voz}}}}}
     hecho = False
     for m in ([modelo] if modelo else orden):
@@ -45,3 +44,10 @@ for nombre, voz in VOCES.items():
                 print("ERROR", nombre, m, str(e)[:200], flush=True); break
         if hecho: break
     time.sleep(25)  # el nivel gratuito admite pocas peticiones por minuto
+
+# se transcribe cada muestra para comprobar que dice el guion y nada más
+from faster_whisper import WhisperModel
+w = WhisperModel("small", device="cpu", compute_type="int8")
+for f in sorted(salida.glob("*.mp3")):
+    seg, info = w.transcribe(str(f))
+    print("TRANSCRIPCION", f.stem, f"{info.duration:.1f}s", info.language, "|", " ".join(x.text.strip() for x in seg), flush=True)
