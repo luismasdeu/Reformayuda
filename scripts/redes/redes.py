@@ -39,6 +39,9 @@ RAIZ = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(RAIZ / "scripts"))
 from telegram import fecha, lugar  # noqa: E402
 
+sys.path.insert(0, str(RAIZ / "scripts" / "redes"))
+import voz_gemini  # noqa: E402
+
 AYUDAS = RAIZ / "web" / "data" / "ayudas.json"
 REGISTRO = RAIZ / "revision" / "redes.json"
 BANCO = RAIZ / "docs" / "redes" / "banco"
@@ -336,6 +339,14 @@ def planificar_reel():
     else:
         print("No hay reel nuevo que publicar.")
         return
+    try:
+        voz_gemini.asegurar(guion)
+    except voz_gemini.SinVoz as e:
+        print("Hoy no se puede generar la voz:", e)
+        listos = [f for f in guiones if voz_gemini.ruta_voz(json.loads(f.read_text(encoding="utf-8"))).exists()]
+        if not listos:
+            sys.exit("No hay ningún reel con la voz preparada: hoy no se publica reel.")
+        nombre, guion, tipo, ayuda = listos[0].stem, json.loads(listos[0].read_text(encoding="utf-8")), "guion", None
     carpeta = PUBLICADAS / f"{d.isoformat()}-reel-{nombre}"
     carpeta.mkdir(parents=True, exist_ok=True)
     guion.update({"formato": "reel", "tipo": tipo, "nombre": nombre, "ayuda": ayuda, "fecha": d.isoformat()})
