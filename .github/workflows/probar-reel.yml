@@ -33,6 +33,7 @@ jobs:
       - name: Generar
         env:
           MOTOR: reel_3d
+          VOZ_REEL: gemini-puck
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           NO_APUNTAR_CLIPS: "1"
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
