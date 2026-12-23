@@ -97,7 +97,7 @@ const ESCENAS = {
       pista: [[0, 540, 900, 1.7, "encoge"], [0.45, 540, 900, 1.7, "piensa"], [0.72, 540, 1185 + pulsa, 1.45, "celebra", { salto: 320, tarda: 0.32 }]] };
   },
   casa: () => {
-    const papeles = [["LICENCIA", 0.42, 250, C.crema], ["DECLARACIÓN", 0.56, 800, "#fff"], ["RESPONSABLE", 0.64, 780, "#fff"], ["PRESUPUESTO", 0.74, 300, C.crema], ["OBRAS", 0.34, 760, C.amarillo]];
+    const papeles = [["LICENCIA", 0.42, 250, C.crema], ["DECLARACIÓN", 0.56, 800, "#fff"], ["RESPONSABLE", 0.64, 780, "#fff"], ["PRESUPUESTO", 0.74, 300, C.crema], ["REFORMA INTEGRAL", 0.34, 700, C.amarillo]];
     const teja = lt > en(0.2) ? clamp((lt - en(0.2)) / 0.55) : 0;
     return { fondo: `<rect width="1080" height="1920" fill="#9CC7E0"/><circle cx="900" cy="330" r="90" fill="${C.amarillo}"/><path d="M0 1130 Q300 960 620 1120 T1080 1080 V1920 H0 Z" fill="#8DAA5B"/><path d="M0 1350 Q400 1240 1080 1340 V1920 H0 Z" fill="#6F8C45"/>`,
       detras: `<g transform="translate(540 1010) rotate(${lt < en(0.3) ? Math.sin(lt * 40) * 0.6 : 0})"><rect x="-300" y="-80" width="600" height="360" fill="#E9DCC0" ${S}/><path d="M-360 -70 L-40 -290 L80 -240 L360 -70 Z" fill="#A9553A" ${S}/><rect x="-60" y="90" width="120" height="190" fill="#6B4A32" ${S}/><rect x="-240" y="30" width="130" height="120" fill="#3D5566" ${S}/><rect x="130" y="30" width="130" height="120" fill="#3D5566" ${S}/><path d="M-240 30 L-110 150 M130 150 L260 40" stroke="#B9C9D2" stroke-width="7"/><path d="M180 -60 l-30 50 l45 40 l-35 60 M-280 180 l50 20 l-20 50" fill="none" stroke="${C.tinta}" stroke-width="7"/></g>`
@@ -126,7 +126,7 @@ const ESCENAS = {
   agotado: () => {
     const golpe = lt - en(0.68), tiembla = golpe > 0 && golpe < 0.5 ? Math.sin(golpe * 80) * 24 * (1 - golpe * 2) : 0;
     return { fondo: `<rect width="1080" height="1920" fill="${golpe > 0 ? "#3A1420" : "#22304F"}"/>${estrellas()}`, cam: tiembla,
-      detras: pop(0.03, 400, 640, `${caja(640, 260, "#fff", 60)}<path d="M-190 128 l-40 90 l130 -88" fill="#fff" ${S}/>${txt("«¿Las ayudas?", 0, -20, 66)}${txt("Salieron esta semana»", 0, 62, 54)}`)
+      detras: pop(0.03, 400, 640, `${caja(640, 260, "#fff", 60)}<path d="M-190 128 l-40 90 l130 -88" fill="#fff" ${S}/>${txt("«¿La subvención?", 0, -20, 66)}${txt("Salió esta semana»", 0, 62, 54)}`)
         + pop(0.3, 760, 1050, `<rect x="-160" y="-130" width="320" height="270" rx="60" fill="#F08FA8" ${S}/><rect x="-60" y="-150" width="120" height="26" rx="12" fill="${C.tinta}"/>${txt("0 €", 0, 40, 110)}<path d="M-100 140 v40 M100 140 v40" ${S}/>`)
         + (lt > en(0.45) ? `<g transform="translate(${760 + Math.sin(t * 5) * 90} ${830 + Math.sin(t * 8) * 30})"><ellipse cx="-20" rx="22" ry="12" fill="#C9C2AE" transform="rotate(${Math.sin(t * 30) * 30})"/><ellipse cx="20" rx="22" ry="12" fill="#C9C2AE" transform="rotate(${-Math.sin(t * 30) * 30})"/></g>` : ""),
       delante: golpe > 0 ? `<g transform="translate(560 850) rotate(-13) scale(${1 + 1.6 * (1 - suave(golpe / 0.18))})"><rect x="-420" y="-120" width="840" height="240" rx="24" fill="rgba(255,255,255,.93)" stroke="${C.rojo}" stroke-width="24"/>${txt("AGOTADO", 0, 60, 170, C.rojo)}</g>` : "",
@@ -134,7 +134,7 @@ const ESCENAS = {
   },
   solucion: () => {
     const paso = lt < en(0.34) ? 0 : lt < en(0.62) ? 1 : 2, desde = en([0.04, 0.34, 0.62][paso]), v = muelle((lt - desde) / 0.45);
-    const etiqueta = ["Pon dónde vives", "Mira tus ayudas", "Plazo y enlace oficial"][paso];
+    const etiqueta = ["Pon dónde vives", "Mira tus subvenciones", "Plazo y enlace oficial"][paso];
     return { fondo: `<rect width="1080" height="1920" fill="${C.verde}"/>${Array.from({ length: 20 }, (_, k) => { const a = k / 20 * 6.283 + t * 0.12; return `<path d="M540 900 L${540 + Math.cos(a) * 1500} ${900 + Math.sin(a) * 1500} L${540 + Math.cos(a + 0.13) * 1500} ${900 + Math.sin(a + 0.13) * 1500} Z" fill="#fff" opacity=".05"/>`; }).join("")}`,
       detras: lt > en(0.04) ? `<g transform="translate(${(1 - v) * 700} 0)">${telefono("app" + paso, 640, 1015, 495, (paso - 1) * 2)}</g>` : "",
       delante: pop([0.08, 0.38, 0.66][paso], 540, 465, placa(etiqueta, etiqueta.length * 30 + 120, C.tinta, "#fff", 54, 112)) + pop(0.85, 800, 1400, placa("SIN REGISTRO", 440, C.amarillo, C.tinta, 56, 130), -7),
