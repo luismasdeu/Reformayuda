@@ -485,6 +485,17 @@ def _subir_reel_instagram(token, ig, video, texto, prueba=False):
     return publicar_contenedor(token, ig, datos["id"])
 
 
+def publicar_reel_por_url(token, ig, ruta, texto):
+    """Plan B: Instagram se descarga el vídeo desde GitHub, cuando la subida directa da «ProcessingFailedError»."""
+    repo = os.environ.get("GITHUB_REPOSITORY", "luismasdeu/Reformayuda")
+    url = f"https://raw.githubusercontent.com/{repo}/main/{ruta}"
+    esperar_url(url)
+    cont = graph("POST", f"{ig}/media", token, media_type="REELS", video_url=url, caption=texto,
+                 share_to_feed="true", thumb_offset="300")["id"]
+    esperar_contenedor(token, cont)
+    return publicar_contenedor(token, ig, cont)
+
+
 def publicar_video_facebook(token, pagina, video, texto):
     limite = "----obrayuda" + str(int(time.time()))
     partes = []
@@ -572,7 +583,14 @@ def publicar(carpeta):
                 n = len([p for p in leer_registro()["publicadas"] if p.get("formato") == "reel" and p.get("instagram")])
                 modo = os.environ.get("MODO_REEL", "alternos")
                 prueba = modo == "prueba" or (modo == "alternos" and n % 2 == 1)
-                entrada["instagram"] = publicar_reel_instagram(token, ig, video, spec["texto"], prueba)
+                try:
+                    entrada["instagram"] = publicar_reel_instagram(token, ig, video, spec["texto"], prueba)
+                except RuntimeError as ex:
+                    if not spec.get("video") or "ProcessingFailed" not in str(ex):
+                        raise
+                    print("Subida directa fallida, pruebo con la dirección del vídeo")
+                    entrada["instagram"] = publicar_reel_por_url(token, ig, spec["video"], spec["texto"])
+                    prueba = False
                 entrada["prueba"] = prueba
             else:
                 entrada["instagram"] = publicar_instagram(token, ig, urls, spec["texto"], textos_alternativos(spec))
