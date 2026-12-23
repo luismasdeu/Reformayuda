@@ -1,0 +1,46 @@
+{
+ "slides": [
+  {
+   "tipo": "portada",
+   "ceja": "Ayuda abierta · Barlovento",
+   "titulo": "Proyectos de autoconstrucción de primera vivienda en Barlovento",
+   "sub": "Plazo abierto",
+   "cifra": "Hasta 3.000 €"
+  },
+  {
+   "tipo": "lista",
+   "ceja": "Quién puede pedirla",
+   "titulo": "Requisitos",
+   "marcas": "check",
+   "puntos": [
+    "Que sea tu primera vivienda y una construcción nueva",
+    "Estar empadronado y vivir en Barlovento cuando pidas la ayuda y durante el año anterior al periodo…",
+    "Que el proyecto esté visado dentro del periodo que marcan las bases",
+    "Haber pagado los honorarios del técnico antes de que acabe el plazo"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "ceja": "Cómo pedirla",
+   "titulo": "Paso a paso",
+   "puntos": [
+    "Contrata a un técnico competente para redactar el proyecto y haz que se visé",
+    "Paga la factura de honorarios antes de que acabe el plazo",
+    "Mira cuándo se publica el anuncio en el BOP y cuenta 10 días hábiles",
+    "Rellena el modelo de solicitud y reúne los documentos"
+   ],
+   "nota": "Fuente: BDNS nº 937771. Obrayuda no es un organismo público."
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Comenta **AYUDA**\ny te paso el enlace oficial",
+   "sub": "Compártelo con quien vaya a hacer obra."
+  }
+ ],
+ "texto": "🏠 Proyectos de autoconstrucción de primera vivienda en Barlovento\n\n📍 Barlovento (Santa Cruz de Tenerife)\n💶 Hasta el 75 % de los honorarios del proyecto, con un límite de 3.000 €, 5.000 € o 7.000 € según lo que cueste el proyecto (según las bases de 2023)\n📅 Plazo abierto\n\nEl Ayuntamiento de Barlovento (La Palma) paga hasta el 75 % de los honorarios del proyecto técnico para autoconstruir tu primera vivienda. Presupuesto total de la convocatoria: 8.000 €.\n\n💬 Comenta AYUDA y te paso el enlace oficial.\n🔎 Más ayudas de tu zona: obrayuda.es (enlace en el perfil)\n\nFuente: BDNS nº 937771. Obrayuda no es un organismo público.\n\n#ayudasvivienda #subvenciones #barlovento #reformas",
+ "formato": "carrusel",
+ "tipo": "ayuda",
+ "nombre": "bdns-937771",
+ "ayuda": "bdns-937771",
+ "fecha": "2026-12-23"
+}
