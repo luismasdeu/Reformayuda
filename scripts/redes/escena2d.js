@@ -1,6 +1,15 @@
 // Dibujo de los reels (window.pintar(t) pinta el instante t): fondo, dibujo de la biblioteca, gesto y ropa de Obri según lo que se dice.
 import { obriSVG } from "./mascota.mjs";
 import { dibujos, fondos, ropas } from "./dibujos2d.js";
+import { variantesA } from "./dibujos2d_a.js";
+import { variantesB } from "./dibujos2d_b.js";
+
+// cada concepto tiene cuatro escenas distintas: «aerotermia», «aerotermia~2»…
+const catalogo = (h) => {
+  const base = dibujos(h), mas = { ...variantesA(h), ...variantesB(h) };
+  return Object.fromEntries(Object.entries(base).flatMap(([n, [re, f]]) => [[n, [re, f]], ...(mas[n] || []).map((g, k) => [`${n}~${k + 2}`, [re, g]])]));
+};
+const concepto = (v) => v.split("~")[0];
 const C = { verde: "#0D7A63", amarillo: "#FFC23D", coral: "#FF6B4A", crema: "#FFF4E0", tinta: "#11302A", blanco: "#fff", rojo: "#E5322D", noche: "#122747", azul: "#4FB3E8", ok: "#43D17A" };
 const S = `stroke="${C.tinta}" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"`;
 const $ = (id) => document.getElementById(id);
@@ -56,7 +65,7 @@ const temas = (s) => `${s.texto} ${s.voz}`.replace(/\*\*/g, "").toLowerCase();
 // Se elige siempre lo que lleva más tiempo sin salir: primero entre los dibujos que explican la frase
 // y, sin repetir nunca dentro del mismo reel. «vistos» = lo usado en los últimos reels, de antiguo a reciente.
 function planear(escenas, vistos) {
-  const R = { p: () => "", t: 0, C, S, txt, azar }, D = dibujos(R);
+  const R = { p: () => "", t: 0, C, S, txt, azar }, D = catalogo(R);
   const semilla = [...escenas.map((s) => s.voz).join("")].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
   const usados = new Set();
   const elegir = (lista, clave, n) => {
@@ -73,9 +82,11 @@ function planear(escenas, vistos) {
     p.papeles = /certificad|papel|factura|document|bases|convocatoria|solicit|licencia|bolet[ií]n/.test(x);
     if (s.tipo !== "cta" && s.tipo !== "cifra" && !s.veredicto) {
       const encajan = Object.keys(D).filter((n) => D[n][0].test(x));
-      const libres = encajan.filter((n) => !usados.has("d:" + n) && !vistos.slice(-12).includes("d:" + n));
+      const nuevos = (l) => l.filter((n) => !vistos.slice(-150).includes("d:" + n) && ![...usados].some((u) => u.startsWith("d:") && concepto(u.slice(2)) === concepto(n)));
+      const libres = nuevos(encajan);
       // si lo que encaja ya ha salido hace poco, vale cualquiera de los comodines que no haya salido
-      p.dibujo = libres.length ? elegir(libres, "d:", i) : elegir(encajan.length > 2 ? encajan : [...encajan, "duda", "apreton", "herramientas", "bombilla", "semaforo", "lupa-casa"], "d:", i);
+      const comodines = Object.keys(D).filter((n) => ["duda", "apreton", "herramientas", "bombilla", "semaforo", "lupa-casa"].includes(concepto(n)));
+      p.dibujo = elegir(libres.length ? libres : nuevos(comodines).length ? nuevos(comodines) : Object.keys(D), "d:", i);
     }
     p.fondo = s.tipo === "cta" ? "escenario" : elegir(FONDOS, "f:", i);
     p.ropa = p.frio && !usados.has("r:bufanda") ? (usados.add("r:bufanda"), "bufanda") : elegir(Object.keys(ropas(R)).filter((n) => n !== "bufanda"), "r:", i);
@@ -91,7 +102,7 @@ function escena(i) {
   const h = { p: (n, x, y, dentro, giro = 0) => pop(Math.min(0.55, n * 0.11), x, y, dentro, giro), t, C, S, txt, azar };
   const ropa = ropas(h)[p.ropa] || "";
   fondo = p.fondo === "escenario" ? escenario() : fondos(h)[p.fondo]() + (p.dinero && ["verde", "azul", "morado"].includes(p.fondo) ? lluvia(10) : "");
-  if (p.dibujo) cosas = `<g transform="translate(540 870)">${dibujos(h)[p.dibujo][1]()}</g>`;
+  if (p.dibujo) cosas = `<g transform="translate(540 870)">${catalogo(h)[p.dibujo][1]()}</g>`;
   if (p.tipo === "cta") {
     const palabra = (p.palabra || "AYUDA").toUpperCase(), luces = Array.from({ length: 22 }, (_, k) => { const x = k < 9 ? -360 + k * 90 : k < 11 ? 390 : k < 20 ? 360 - (k - 11) * 90 : -390, y = k < 9 ? -150 : k < 11 ? -50 + (k - 9) * 100 : k < 20 ? 150 : 50 - (k - 20) * 100; return `<circle cx="${x}" cy="${y}" r="14" fill="${(k + Math.floor(t * 8)) % 2 ? C.amarillo : "#fff"}"/>`; }).join("");
     const [arriba, abajo] = s.comentario ? ["CUÉNTAMELO", "ABAJO"] : ["COMENTA", palabra];
