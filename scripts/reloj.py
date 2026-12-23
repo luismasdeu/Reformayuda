@@ -26,6 +26,8 @@ REPO = os.environ.get("GITHUB_REPOSITORY", "luismasdeu/Reformayuda")
 MADRID = ZoneInfo("Europe/Madrid")
 DURACION = dt.timedelta(hours=5, minutes=40)
 CADA = 15 * 60
+CADA_PRIVADOS = 2 * 60  # quien pide la guía no puede esperar un cuarto de hora
+ARCHIVOS_REDES = ["revision/redes-interacciones.json", "revision/redes-respuestas.json", "revision/gasto-ia.json"]
 
 # nombre, workflow, hora (España), días de la semana (0 = lunes), datos del lanzamiento
 TAREAS = [
@@ -105,6 +107,14 @@ def tareas_del_dia(estado):
         del estado[d]
 
 
+def atender(*modo):
+    if os.environ.get("META_PAGE_TOKEN"):
+        r = subprocess.run([sys.executable, "scripts/redes/interacciones.py", *modo], cwd=RAIZ, capture_output=True, text=True)
+        salida = (r.stdout + r.stderr).strip()
+        if salida:
+            print(salida[-1500:], flush=True)
+
+
 def main():
     fin = dt.datetime.now(dt.timezone.utc) + DURACION
     while True:
@@ -112,14 +122,17 @@ def main():
         estado = json.loads(ESTADO.read_text(encoding="utf-8")) if ESTADO.exists() else {}
         tareas_del_dia(estado)
         ESTADO.write_text(json.dumps(estado, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-        if os.environ.get("META_PAGE_TOKEN"):
-            r = subprocess.run([sys.executable, "scripts/redes/interacciones.py"], cwd=RAIZ, capture_output=True, text=True)
-            print((r.stdout + r.stderr).strip()[-1500:])
-        guardar_cambios("Reloj: tareas, comentarios y mensajes",
-                        ["revision/reloj.json", "revision/redes-interacciones.json", "revision/redes-respuestas.json", "revision/gasto-ia.json"])
+        atender()
+        guardar_cambios("Reloj: tareas, comentarios y mensajes", ["revision/reloj.json", *ARCHIVOS_REDES])
         if dt.datetime.now(dt.timezone.utc) + dt.timedelta(seconds=CADA) > fin:
             break
-        time.sleep(CADA)
+        siguiente = time.monotonic() + CADA
+        while siguiente - time.monotonic() > CADA_PRIVADOS:
+            time.sleep(CADA_PRIVADOS)
+            actualizar_repo()
+            atender("mensajes")
+            guardar_cambios("Reloj: mensajes", ARCHIVOS_REDES)
+        time.sleep(max(0, siguiente - time.monotonic()))
     lanzar("reloj.yml", {})
     print("Relevo: lanzado el siguiente reloj.")
 

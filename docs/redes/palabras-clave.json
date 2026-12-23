@@ -1,6 +1,7 @@
 {
  "_nota": "Única lista de palabras para «Comenta …». Deben estar TODAS en la automatización de Meta Business Suite (respuesta a comentarios), tanto las principales como las variantes.",
  "principales": [
+  "GUÍA",
   "AYUDA",
   "PLACAS",
   "VENTANAS",
@@ -23,6 +24,7 @@
   "VERDAD"
  ],
  "variantes": [
+  "GUIA",
   "AYUDAS",
   "BANO",
   "INFO",

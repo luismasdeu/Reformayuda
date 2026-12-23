@@ -15,7 +15,9 @@ Comentarios nuevos (de publicaciones de Obrayuda):
   · Spam (enlaces ajenos, cripto, insultos) → se oculta.
   · Preguntas → la IA prepara la respuesta y se envía sola en la misma pasada (desde el 14/12/2026
     Luis no necesita aprobarlas). Como mucho 3 respuestas automáticas por persona y día.
-Mensajes privados nuevos (Instagram) → la IA contesta sola (información general, máximo 3 por persona y día).
+Mensajes privados con «GUÍA» → se manda al momento el enlace de obrayuda.es/guia, en un solo mensaje.
+El Reloj mira los privados cada 2 minutos (modo «mensajes») y todo lo demás cada 15.
+Resto de mensajes privados (Instagram) → la IA contesta sola (información general, máximo 3 por persona y día).
 Solo esperan aprobación en obrayuda.es/revisar/ las que la IA no ha podido escribir (sin IA o tope de gasto)
 y las que pasan del máximo diario; las aprobadas allí se envían en la siguiente pasada.
 
@@ -107,6 +109,41 @@ def es_palabra(texto, claves):
 
 # Mensajes que manda la cuenta sin que los escriba Luis (bot, bienvenida de Instagram, enlaces).
 ES_AUTOMATICO = re.compile(r"Respuesta automática de Obrayuda|Gracias por escribir a Obrayuda|Aquí lo tienes|Te lo mando ahora mismo|síguenos", re.I)
+
+# ---------- la guía ----------
+
+GUIA = f"{DOMINIO}/guia/"
+
+
+def pide_guia(texto):
+    return len(texto) <= 120 and bool(re.search(r"\bguia\b", norm(texto)))
+
+
+def mensaje_guia():
+    return {"text": "¡Hola! 👋 Aquí la tienes: cómo encontrar las ayudas para tu obra, paso a paso.\n\n"
+                    f"📘 {GUIA}\n\n🔔 Avisos de ayudas nuevas: {TELEGRAM}\n\n"
+                    "Y síguenos para no perderte las próximas 🙂\n\n— Respuesta automática de Obrayuda"}
+
+
+def conversaciones(pagina, token, hasta):
+    """Conversaciones de Instagram con algo nuevo desde «hasta», página a página (si un reel se dispara hay cientos)."""
+    todas, extra = [], {}
+    for _ in range(40):  # tope: 1.000 conversaciones por pasada
+        d = graph("GET", f"{pagina}/conversations", token, platform="instagram",
+                  fields="updated_time,messages.limit(20){id,message,from,created_time}", limit=25, **extra)
+        lote = d.get("data", [])
+        todas += lote
+        cursor = d.get("paging", {}).get("cursors", {}).get("after")
+        ultima = lote[-1].get("updated_time") if lote else None
+        if not d.get("paging", {}).get("next") or not cursor or (ultima and fecha_meta(ultima) < hasta):
+            break
+        extra = {"after": cursor}
+    return todas
+
+
+def fecha_meta(ts):
+    return dt.datetime.fromisoformat(ts.replace("Z", "+00:00").replace("+0000", "+00:00"))
+
 
 # ---------- contenido de los mensajes ----------
 
@@ -230,6 +267,7 @@ def avisar(n):
 # ---------- pasada ----------
 
 def main():
+    solo_mensajes = "mensajes" in sys.argv[1:]
     token = os.environ.get("META_PAGE_TOKEN", "").strip()
     if not token:
         print("Sin META_PAGE_TOKEN.")
@@ -239,7 +277,9 @@ def main():
     est.setdefault("desde", ahora.isoformat(timespec="seconds"))  # solo lo que llegue a partir de la primera pasada
     est.setdefault("vistos", [])
     est.setdefault("seguir", {})
-    vistos = set(est["vistos"])
+    vistos = dict.fromkeys(est["vistos"])  # en orden de llegada, para olvidar siempre los más antiguos
+    antes = len(vistos)
+    est.setdefault("guia", {})
     resp = leer(RESPUESTAS, {"respuestas": []})
     gasto = leer(GASTO, {"limite_usd": 20, "meses": {}})
     claves = palabras_clave()
@@ -283,6 +323,8 @@ def main():
         for r in resp["respuestas"]:
             if r.get("estado") != "aprobada":
                 continue
+            if solo_mensajes and not r.get("auto"):
+                continue  # las aprobadas a mano salen en la pasada completa, que sí guarda el estado
             texto = (r.get("final") or r.get("borrador") or "").strip()
             try:
                 if r["tipo"] == "comentario" and r["red"] == "instagram":
@@ -302,17 +344,22 @@ def main():
     enviar_aprobadas()
 
     # 2) Comentarios de Instagram
-    if ig.get("id"):
+    if ig.get("id") and not solo_mensajes:
         for m in graph("GET", f"{ig['id']}/media", token, fields="id,caption,timestamp", limit=20).get("data", []):
             for c in graph("GET", f"{m['id']}/comments", token, fields="id,text,username,timestamp", limit=50).get("data", []):
                 if c["id"] in vistos or c.get("username") == ig.get("username") or not reciente(c["timestamp"]):
                     continue
-                vistos.add(c["id"])
+                vistos[c["id"]] = None
                 t = c.get("text", "")
                 try:
                     if SPAM.search(t):
                         graph("POST", c["id"], token, hide="true")
                         print("Oculto (spam):", t[:60])
+                    elif pide_guia(t):
+                        graph("POST", f"{c['id']}/replies", token, message=random.choice(
+                            ["¡Claro! 🙌", "¡Hecho! 😊", "¡Genial! 🙌"]) + " Mándanos GUÍA por mensaje privado y te la enviamos. "
+                            "También está en obrayuda.es/guia")
+                        print("Guía pedida en comentario por", c.get("username"))
                     elif es_palabra(t, claves):
                         # En Europa Meta no deja mandar el privado automático (ni Business Suite ni nuestra app
                         # sin revisión), así que la respuesta pública lleva ya la información.
@@ -326,13 +373,16 @@ def main():
                 except RuntimeError as ex:
                     print("Error con el comentario", c["id"], ex)
 
-        # 3) Mensajes privados de Instagram
+    # 3) Mensajes privados de Instagram
+    if ig.get("id"):
         try:
-            convs = graph("GET", f"{pagina}/conversations", token, platform="instagram",
-                          fields="participants,messages.limit(20){id,message,from,created_time}", limit=20).get("data", [])
+            # margen de 1 h por si una pasada falló: lo ya contestado no se repite
+            hasta = dt.datetime.fromisoformat(est.get("mensajes_hasta", est["desde"])) - dt.timedelta(hours=1)
+            convs = conversaciones(pagina, token, max(hasta, desde))
             est.pop("aviso_mensajes", None)
-        except RuntimeError as ex:
-            convs = []
+            leidas = True
+        except Exception as ex:  # noqa: BLE001
+            convs, leidas = [], False
             est["aviso_mensajes"] = "Activa en Instagram: Configuración → Mensajes y respuestas a historias → Herramientas conectadas → Permitir acceso a los mensajes."
             print("Mensajes de Instagram no disponibles:", str(ex)[:200])
         for conv in convs:
@@ -346,12 +396,30 @@ def main():
                 de = msg.get("from", {})
                 if msg["id"] in vistos or de.get("id") == ig["id"] or de.get("username") == ig.get("username") or not reciente(msg["created_time"]):
                     continue
+                usuario, t = de.get("username"), msg.get("message", "")
+                if pide_guia(t):  # lo pide expresamente: se manda aunque la conversación la lleve Luis
+                    hoy_ = ahora.date().isoformat()
+                    try:
+                        if est["guia"].get(usuario) != hoy_:
+                            graph("POST", f"{pagina}/messages", token, recipient=json.dumps({"id": de["id"]}),
+                                  message=json.dumps(mensaje_guia()), messaging_type="RESPONSE")
+                            est["guia"][usuario] = hoy_
+                            print("Guía enviada a", usuario)
+                        vistos[msg["id"]] = None
+                        est["vistos"] = list(vistos)[-20000:]
+                        guardar(ESTADO, est)  # al momento, para no repetirla si la pasada se corta
+                    except Exception as ex:  # noqa: BLE001 — sin marcar como visto: se reintenta
+                        print("No se pudo enviar la guía a", usuario, str(ex)[:200])
+                        fallos = est.setdefault("fallos", {})
+                        fallos[msg["id"]] = fallos.get(msg["id"], 0) + 1
+                        if fallos[msg["id"]] >= 5:
+                            vistos[msg["id"]] = None
+                    continue
                 if a_mano:
-                    vistos.add(msg["id"])
+                    vistos[msg["id"]] = None
                     print("Conversación llevada a mano, no contesto a", de.get("username"))
                     continue
-                vistos.add(msg["id"])
-                usuario, t = de.get("username"), msg.get("message", "")
+                vistos[msg["id"]] = None
                 try:
                     pend = est["seguir"].get(usuario)
                     if pend and (SIGO.search(t) or es_palabra(t, claves) or not t.strip()):
@@ -383,19 +451,23 @@ def main():
                             print("Respuesta automática a", usuario)
                         elif not b or b["necesita_respuesta"]:
                             nuevo_borrador("instagram", "mensaje", de["id"], usuario, t, "Mensaje privado a la cuenta de Obrayuda.", auto=False)
-                except RuntimeError as ex:
+                except Exception as ex:  # noqa: BLE001
                     print("Error con el mensaje", msg["id"], ex)
+        if leidas:
+            est["mensajes_hasta"] = ahora.isoformat(timespec="seconds")
 
     # 4) Comentarios de Facebook
-    for post in graph("GET", f"{pagina}/posts", token, fields="id,message", limit=15).get("data", []):
+    for post in ([] if solo_mensajes else graph("GET", f"{pagina}/posts", token, fields="id,message", limit=15).get("data", [])):
         for c in graph("GET", f"{post['id']}/comments", token, fields="id,message,from,created_time", limit=50).get("data", []):
             if c["id"] in vistos or c.get("from", {}).get("id") == pagina or not reciente(c["created_time"]):
                 continue
-            vistos.add(c["id"])
+            vistos[c["id"]] = None
             t = c.get("message", "")
             try:
                 if SPAM.search(t):
                     graph("POST", c["id"], token, is_hidden="true")
+                elif pide_guia(t):
+                    graph("POST", f"{c['id']}/comments", token, message=f"¡Aquí la tienes! 🙌 {GUIA}")
                 elif es_palabra(t, claves):
                     graph("POST", f"{c['id']}/comments", token,
                           message="¡Aquí lo tienes! 🙌\n" + enlaces(t, post["id"]) + "\nY síguenos para no perderte las nuevas 😉")
@@ -409,12 +481,17 @@ def main():
     # 5) Enviar ya las respuestas automáticas de esta pasada
     enviar_aprobadas()
 
+    if solo_mensajes and len(vistos) == antes:
+        return  # nada nuevo: no se toca ningún archivo
+    est["guia"] = {u: d for u, d in est["guia"].items() if d == ahora.date().isoformat()}
+    est["fallos"] = {k: v for k, v in est.get("fallos", {}).items() if k not in vistos}
+
     # Guardar (los pendientes de seguir caducan a los 7 días; se guardan los últimos 3.000 ids vistos)
     limite = (ahora - dt.timedelta(days=7)).isoformat(timespec="minutes")
     est["seguir"] = {u: v for u, v in est["seguir"].items() if v["fecha"] >= limite}
     est["auto_dm"] = {u: v for u, v in est.get("auto_dm", {}).items() if v.get("dia") == ahora.date().isoformat()}
     est["auto_resp"] = {u: v for u, v in est.get("auto_resp", {}).items() if v.get("dia") == ahora.date().isoformat()}
-    est["vistos"] = list(vistos)[-3000:]
+    est["vistos"] = list(vistos)[-20000:]
     est["actualizado"] = ahora.isoformat(timespec="minutes")
     resp["respuestas"] = [r for r in resp["respuestas"] if r["estado"] in ("pendiente", "aprobada", "error")] + \
                          [r for r in resp["respuestas"] if r["estado"] in ("enviada", "descartada")][-50:]
