@@ -1,6 +1,6 @@
 {
  "_leeme": "Ayudas detectadas automáticamente en los boletines. Revísalas: pon \"estado\": \"aprobada\" o \"descartada\". Mira README.md.",
- "ultima_busqueda": "2026-12-22T12:44",
+ "ultima_busqueda": "2026-12-23T05:21",
  "candidatas": [
   {
    "id": "bdns-938584",
@@ -523,29 +523,30 @@
     "edificio"
    ],
    "importe": 0,
-   "imp": "Importe por edificio o vivienda pendiente de confirmar en las bases (presupuesto total: 25.000 €)",
+   "imp": "Importe por edificio o vivienda pendiente de confirmar en las bases (presupuesto total de la convocatoria: 25.000 €)",
    "abre": "2026-11-26",
    "cierra": null,
-   "plazo": "Empieza el día siguiente a la publicación en el BOB y dura 15 días hábiles desde ese día siguiente. La fecha exacta está pendiente de confirmar.",
+   "plazo": "Empieza al día siguiente de publicarse la convocatoria en el BOB y dura 15 días hábiles desde ese día siguiente. La fecha exacta está pendiente de confirmar.",
    "irpf": false,
    "fuente": "BDNS nº 945088",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/945088",
-   "resumen": "El Ayuntamiento de Iurreta ayuda a pagar la rehabilitación de fachadas y cubiertas y la eliminación de barreras arquitectónicas en edificios de viviendas del municipio. El presupuesto total de la convocatoria es de 25.000 €. El importe por edificio o vivienda está pendiente de confirmar en las bases. El plazo empieza al día siguiente de publicarse el anuncio en el BOB y dura 15 días hábiles.",
+   "resumen": "El Ayuntamiento de Iurreta convoca ayudas para rehabilitar fachadas y cubiertas y para quitar barreras arquitectónicas en edificios de viviendas del municipio. El presupuesto total es de 25.000 €. El importe por edificio o vivienda está pendiente de confirmar en las bases. El plazo empieza al día siguiente de publicarse la convocatoria en el BOB y dura 15 días hábiles.",
    "req": [
-    "Ser persona física o comunidad de propietarios de un edificio de uso residencial colectivo en Iurreta.",
-    "Hacer obras de rehabilitación de fachadas, cubiertas o supresión de barreras arquitectónicas.",
-    "Los demás requisitos están pendientes de confirmar en las bases."
+    "El edificio debe ser de uso residencial colectivo y estar en el municipio de Iurreta.",
+    "Quien pide es una persona física o una comunidad de propietarios, según las bases.",
+    "Las obras deben ser de fachadas, cubiertas o supresión de barreras arquitectónicas.",
+    "Consulta en las bases los demás requisitos, como la antigüedad del edificio."
    ],
    "docs": [
-    "Solicitud (Anexo II de la convocatoria).",
-    "El resto de documentos está pendiente de confirmar en las bases."
+    "Solicitud en el modelo oficial (Anexo II).",
+    "Documentación que piden las bases, aún por confirmar."
    ],
    "pasos": [
-    "Consulta las bases en la web del Ayuntamiento de Iurreta.",
+    "Consulta las bases y la convocatoria en la web del Ayuntamiento de Iurreta.",
     "Comprueba la fecha de publicación en el BOB para saber cuándo empieza el plazo.",
-    "Rellena el Anexo II de solicitud y reúne los documentos.",
-    "Preséntala en la sede electrónica del Ayuntamiento antes de que acabe el plazo.",
-    "Justifica la obra cuando te lo pidan."
+    "Rellena el Anexo II de solicitud.",
+    "Presenta la solicitud con la documentación en la sede electrónica del Ayuntamiento.",
+    "Haz las obras y justifica el gasto como indiquen las bases."
    ],
    "_revisar": {
     "presupuesto_total": 25000,
@@ -553,22 +554,23 @@
     "abierta_segun_bdns": false,
     "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
-    "referencia_bases": "Decreto de Alcaldía 1045-26, de 9 de noviembre, y corrección de errores Decreto 1090-26, de 19 de noviembre (publicación en el BOB pendiente de confirmar).",
+    "referencia_bases": "Decreto de Alcaldía 1045-26, de 9 de noviembre, y corrección de errores Decreto 1090-26, de 19 de noviembre; publicación en el BOB pendiente de confirmar.",
     "ia": {
-     "fecha": "2026-12-13",
-     "documento": "no se pudo descargar (<urlopen error timed out>) (extracto; bases en Decreto de Alcaldía 1045-26, de 9 de noviembre, y corrección de errores Decreto 1090-26, de 19 de noviembre (publicación en el BOB pendiente de confirmar).)",
+     "fecha": "2026-12-23",
+     "documento": "no se pudo descargar (<urlopen error timed out>) (extracto; bases en Decreto de Alcaldía 1045-26, de 9 de noviembre, y corrección de errores Decreto 1090-26, de 19 de noviembre; publicación en el BOB pendiente de confirmar.)",
      "recomendacion": "publicar",
-     "motivo": "Subvenciona obras de rehabilitación de fachadas y cubiertas y la eliminación de barreras arquitectónicas en edificios de viviendas (uso residencial colectivo) de Iurreta."
+     "motivo": "Subvenciona obras de fachadas, cubiertas y eliminación de barreras arquitectónicas en edificios de viviendas (uso residencial colectivo) de Iurreta."
     },
     "confirmar": [
-     "No se han podido leer las bases (Decreto 1045-26 y corrección 1090-26); faltan importe por vivienda, requisitos y documentación.",
-     "Hay que confirmar la fecha de publicación en el BOB para fijar apertura y cierre.",
-     "Comprobar quién puede pedirla (comunidades de propietarios o particulares) y la URL del trámite en egoitza.iurreta.eus."
+     "No se han podido consultar las bases oficiales; solo hay datos de la BDNS.",
+     "Faltan importe por vivienda o edificio, porcentaje, requisitos, documentación y fecha de publicación en el BOB.",
+     "Confirmar quién puede pedirla: la BDNS indica personas físicas, pero el destino son edificios colectivos.",
+     "Falta la dirección directa del trámite en la sede electrónica."
     ],
     "espera": {
      "desde": "2026-11-27",
-     "intentos": 4,
-     "proxima": "2026-12-23"
+     "intentos": 5,
+     "proxima": "2027-01-06"
     }
    },
    "prov": "Bizkaia",
@@ -589,29 +591,29 @@
     "vivienda"
    ],
    "importe": 0,
-   "imp": "El importe por vivienda está pendiente de confirmar en las bases (presupuesto total de la convocatoria: 6.000 €)",
+   "imp": "Importe por vivienda pendiente de confirmar en las bases (presupuesto total de la convocatoria: 6.000 €)",
    "abre": "2026-11-27",
    "cierra": null,
-   "plazo": "Empieza el día siguiente a la publicación en el BOB y dura 15 días hábiles. Las fechas exactas dependen de esa publicación.",
+   "plazo": "Empieza al día siguiente de publicarse el extracto en el BOB y dura 15 días hábiles desde ese día. La fecha exacta de publicación en el BOB está pendiente de confirmar.",
    "irpf": false,
    "fuente": "BDNS nº 945337",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/945337",
-   "resumen": "El Ayuntamiento de Iurreta convoca para 2026 subvenciones para instalar y reformar pozos sépticos en viviendas del municipio. Pueden pedirlas personas físicas que no desarrollan actividad económica. El presupuesto total es de 6.000 €. El importe por vivienda y el resto de condiciones están pendientes de confirmar en las bases.",
+   "resumen": "El Ayuntamiento de Iurreta convoca para 2026 subvenciones para instalar o reformar pozos sépticos en viviendas del municipio. Pueden pedirlas personas físicas que no desarrollen actividad económica. El presupuesto total es de 6.000 €. El importe por vivienda y los requisitos están pendientes de confirmar en las bases.",
    "req": [
     "Ser persona física sin actividad económica.",
-    "Tener la vivienda en el término municipal de Iurreta.",
-    "Hacer la obra de instalación o reforma de un pozo séptico.",
-    "Cumplir el resto de condiciones de las bases, pendientes de confirmar."
+    "Tener una vivienda en el término municipal de Iurreta.",
+    "Instalar o reformar un pozo séptico en esa vivienda.",
+    "Otros requisitos pendientes de confirmar en las bases."
    ],
    "docs": [
     "Solicitud en el modelo oficial (Anexo II).",
-    "Documentación de la obra y de la vivienda, pendiente de confirmar en las bases."
+    "Otros documentos pendientes de confirmar en las bases."
    ],
    "pasos": [
-    "Espera a que se publique la convocatoria en el BOB.",
-    "Rellena el Anexo II de solicitud.",
-    "Presenta la solicitud en la sede electrónica del Ayuntamiento o en el registro municipal dentro de los 15 días hábiles.",
-    "Justifica la obra cuando las bases lo pidan."
+    "Espera a que se publique el anuncio en el BOB.",
+    "Descarga y rellena el Anexo II de solicitud.",
+    "Presenta la solicitud en los 15 días hábiles siguientes a la publicación.",
+    "Realiza la obra y justifícala según indiquen las bases."
    ],
    "_revisar": {
     "presupuesto_total": 6000,
@@ -619,22 +621,22 @@
     "abierta_segun_bdns": false,
     "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
-    "referencia_bases": "Bases reguladoras en la web del Ayuntamiento de Iurreta (apartado Subvenciones - Urbanismo); convocatoria en los Decretos 1044-26 y 1087-26 y en el BOB, cuyo número y fecha no he podido ver.",
+    "referencia_bases": "Decreto 1044-26, de 9 de noviembre, y Decreto 1087-26, de 19 de noviembre (corrección de errores), del Ayuntamiento de Iurreta; anuncio en el BOB pendiente de confirmar.",
     "ia": {
-     "fecha": "2026-12-13",
-     "documento": "no se pudo descargar (<urlopen error timed out>)",
+     "fecha": "2026-12-23",
+     "documento": "no se pudo descargar (<urlopen error timed out>) (extracto; bases en Decreto 1044-26, de 9 de noviembre, y Decreto 1087-26, de 19 de noviembre (corrección de errores), del Ayuntamiento de Iurreta; anuncio en el BOB pendiente de confirmar.)",
      "recomendacion": "publicar",
-     "motivo": "Subvención municipal para instalar y reformar pozos sépticos en viviendas de Iurreta, que son obras en la vivienda."
+     "motivo": "Subvenciona la instalación y reforma de pozos sépticos en viviendas de Iurreta, que son obras en la vivienda."
     },
     "confirmar": [
-     "No se han podido leer las bases ni los decretos 1044-26 y 1087-26: faltan importe por vivienda, porcentaje, requisitos y documentación.",
-     "No consta la fecha de publicación en el BOB, por lo que no se sabe el día de apertura ni de cierre.",
-     "La URL de la sede es la portada indicada en la BDNS; no se ha localizado el trámite concreto."
+     "No se han podido leer los decretos 1044-26 y 1087-26; faltan importe por vivienda, porcentaje, requisitos y documentación.",
+     "No consta la fecha de publicación en el BOB, por lo que no se sabe el día de apertura.",
+     "La sede electrónica indicada en la BDNS es egoitza.iurreta.eus; no se ha confirmado el trámite concreto."
     ],
     "espera": {
      "desde": "2026-11-28",
-     "intentos": 4,
-     "proxima": "2026-12-23"
+     "intentos": 5,
+     "proxima": "2027-01-06"
     }
    },
    "prov": "Bizkaia",
@@ -1073,6 +1075,194 @@
      "proxima": "2026-12-24"
     }
    },
+   "sedeTipo": "ninguna"
+  },
+  {
+   "id": "bdns-951015",
+   "estado": "descartada",
+   "title": "Subvenciones para la promoción de viviendas colaborativas 2027",
+   "org": "COMUNIDAD FORAL DE NAVARRA · DEPARTAMENTO DE VIVIENDA, JUVENTUD Y POLÍTICAS MIGRATORIAS",
+   "scope": "autonomica",
+   "ccaa": "Navarra",
+   "tipo": [
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-12-22",
+   "cierra": "2027-07-31",
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 951015",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/951015",
+   "resumen": "Subvenciones para la promoción de viviendas colaborativas 2027",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 100000,
+    "bases_reguladoras": "https://www.navarra.es/es/tramites/on/-/line/subvenciones-para-la-promocion-de-viviendas-colaborativas?back=true&pageBackId=5722676",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "ia": {
+     "fecha": "2026-12-23",
+     "documento": "no se pudo descargar (<urlopen error timed out>)",
+     "recomendacion": "descartar",
+     "motivo": "La convocatoria va dirigida a personas jurídicas sin actividad económica (cooperativas y entidades similares) para promover viviendas colaborativas, no a particulares ni a comunidades de propietarios. No se han podido confirmar las bases oficiales, así que ante la duda se marca como false."
+    },
+    "confirmar": [
+     "No se han podido leer las bases; faltan importe por vivienda, requisitos y documentación.",
+     "Comprobar si los beneficiarios (personas jurídicas sin actividad económica) pueden ser cooperativas de particulares y si financia obras o construcción.",
+     "Comprobar la fecha de publicación en el BON, que determina la apertura real del plazo."
+    ]
+   }
+  },
+  {
+   "id": "bdns-950970",
+   "estado": "espera",
+   "title": "Mejora y embellecimiento de viviendas en Sant Jaume dels Domenys",
+   "org": "SANT JAUME DELS DOMENYS · AYUNTAMIENTO DE SANT JAUME DELS DOMENYS",
+   "scope": "municipal",
+   "ccaa": "Cataluña",
+   "tipo": [
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Importe por vivienda pendiente de confirmar en las bases (presupuesto total de la convocatoria: 6.500 €)",
+   "abre": "2027-01-01",
+   "cierra": "2027-12-31",
+   "plazo": "Del 1 de enero al 31 de diciembre de 2027.",
+   "irpf": false,
+   "fuente": "BDNS nº 950970",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950970",
+   "resumen": "El Ayuntamiento de Sant Jaume dels Domenys (Tarragona) convoca para 2027 subvenciones para mejorar y embellecer viviendas. Los beneficiarios son personas físicas sin actividad económica. El presupuesto total es de 6.500 €. El importe por vivienda, las obras que se pagan y los requisitos están pendientes de confirmar en las bases.",
+   "req": [
+    "Ser persona física que no desarrolla actividad económica.",
+    "Tener una vivienda en Sant Jaume dels Domenys.",
+    "Los demás requisitos están pendientes de confirmar en las bases del Ayuntamiento."
+   ],
+   "docs": [
+    "La documentación exigida está pendiente de confirmar en las bases.",
+    "Normalmente se pide la solicitud y algún documento que acredite la obra, pero esto debe confirmarse."
+   ],
+   "pasos": [
+    "Consulta las bases en la sede electrónica del Ayuntamiento.",
+    "Comprueba que tu obra y tu vivienda cumplen los requisitos.",
+    "Presenta la solicitud entre el 1 de enero y el 31 de diciembre de 2027.",
+    "Justifica la obra realizada según indiquen las bases."
+   ],
+   "_revisar": {
+    "presupuesto_total": 6500,
+    "bases_reguladoras": "https://santjaumedelsdomenys.eadministracio.cat/transparency/3ed01aa9-c9cb-463f-888c-18f7d4b4b02d/",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "ia": {
+     "fecha": "2026-12-23",
+     "documento": "no se pudo descargar (<urlopen error timed out>)",
+     "recomendacion": "publicar",
+     "motivo": "Por el título, la ayuda parece pagar obras de mejora y embellecimiento de viviendas particulares. No se han podido consultar las bases para confirmarlo."
+    },
+    "confirmar": [
+     "No se pudieron leer las bases ni el anuncio de la convocatoria (la web del Ayuntamiento no estaba accesible).",
+     "Faltan el importe o porcentaje por vivienda, las obras subvencionables, los requisitos, los documentos y el procedimiento.",
+     "Comprobar que la ayuda paga obras y no otros gastos.",
+     "Comprobar el trámite concreto de solicitud, porque solo se conoce la portada de la sede."
+    ],
+    "espera": {
+     "desde": "2026-12-23",
+     "intentos": 1,
+     "proxima": "2026-12-26"
+    }
+   },
+   "prov": "Tarragona",
+   "muni": "Sant Jaume Dels Domenys",
+   "sede": "https://santjaumedelsdomenys.eadministracio.cat/info.8",
+   "sedeTipo": "portada"
+  },
+  {
+   "id": "bdns-950579",
+   "estado": "espera",
+   "title": "Obras en fachadas de edificios residenciales en Torrelavega",
+   "org": "TORRELAVEGA · AYUNTAMIENTO DE TORRELAVEGA",
+   "scope": "municipal",
+   "ccaa": "Cantabria",
+   "tipo": [
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda",
+    "edificio"
+   ],
+   "importe": 0,
+   "imp": "Importe por vivienda o edificio pendiente de confirmar en la ordenanza reguladora",
+   "abre": "2026-12-22",
+   "cierra": null,
+   "plazo": "1 mes desde la publicación del extracto en el BOC. La fecha exacta de apertura está pendiente de confirmar.",
+   "irpf": false,
+   "fuente": "BDNS nº 950579",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950579",
+   "resumen": "El Ayuntamiento de Torrelavega convoca subvenciones para obras en fachadas de edificios de uso residencial y de edificios incluidos en el Plan Especial de Protección y Catalogación del Patrimonio Arquitectónico. Pueden pedirlas personas físicas y jurídicas que no desarrollan actividad económica. El presupuesto total es de 50.000 €. El importe por edificio o vivienda está pendiente de confirmar en la ordenanza.",
+   "req": [
+    "Ser persona física o jurídica sin actividad económica.",
+    "Ser propietario o comunidad de propietarios de un edificio residencial o catalogado en Torrelavega.",
+    "Hacer obras en la fachada del edificio.",
+    "Cumplir los requisitos de la ordenanza municipal de fachadas."
+   ],
+   "docs": [
+    "Solicitud en el modelo del Ayuntamiento.",
+    "Documento que acredite la propiedad o la representación.",
+    "Presupuesto de las obras.",
+    "Licencia o comunicación de obra, según corresponda."
+   ],
+   "pasos": [
+    "Consulta la ordenanza y el extracto publicado en el BOC.",
+    "Pide la licencia de obra o presenta la comunicación al Ayuntamiento.",
+    "Presenta la solicitud con la documentación dentro del mes de plazo.",
+    "Espera la resolución del Ayuntamiento.",
+    "Justifica la obra realizada con facturas y comprobantes de pago."
+   ],
+   "_revisar": {
+    "presupuesto_total": 50000,
+    "bases_reguladoras": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=7156",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "referencia_bases": "Ordenanza reguladora de la subvención de obras en fachadas, BOC (anuncio idAnuBlob=7156); modificación en BOC de 22/06/2018.",
+    "ia": {
+     "fecha": "2026-12-23",
+     "documento": "no se pudo descargar (<urlopen error timed out>) (extracto; bases en Ordenanza reguladora de la subvención de obras en fachadas, BOC (anuncio idAnuBlob=7156); modificación en BOC de 22/06/2018.)",
+     "recomendacion": "publicar",
+     "motivo": "Subvenciona obras en fachadas de edificios residenciales y de edificios catalogados en Torrelavega, abierta a personas y comunidades."
+    },
+    "confirmar": [
+     "No se pudo acceder a las bases (BOC idAnuBlob=7156) ni al extracto: faltan importe, porcentaje, requisitos y documentos exactos, que son orientativos.",
+     "Comprobar la fecha de publicación del extracto en el BOC, que marca la apertura del plazo de 1 mes.",
+     "Buscar la sede electrónica de Torrelavega y el trámite de solicitud."
+    ],
+    "espera": {
+     "desde": "2026-12-23",
+     "intentos": 1,
+     "proxima": "2026-12-26"
+    }
+   },
+   "prov": "Cantabria",
+   "muni": "Torrelavega",
    "sedeTipo": "ninguna"
   }
  ],
