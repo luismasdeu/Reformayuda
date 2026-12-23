@@ -5,30 +5,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Burletes, cortinas gordas… y en casa **sigue entrando frío**?",
-   "voz": "Has puesto burletes, cortinas gordas… y en casa sigue entrando frío."
+   "voz": "Has puesto burletes, cortinas gordas… y en casa sigue entrando frío.",
+   "titular": "¿Entra **frío**?"
   },
   {
    "tipo": "golpe",
    "texto": "Quizá el problema es **la ventana**",
-   "voz": "Quizá el problema no es lo que pones delante. Es la ventana."
+   "voz": "Quizá el problema no es lo que pones delante. Es la ventana.",
+   "titular": "Es la **ventana**"
   },
   {
    "tipo": "punto",
    "emoji": "🪟",
    "texto": "Burletes y cortinas ayudan, pero **no arreglan** una ventana vieja",
-   "voz": "Los burletes y las cortinas ayudan un poco. Pero no arreglan una ventana vieja que deja pasar el frío."
+   "voz": "Los burletes y las cortinas ayudan un poco. Pero no arreglan una ventana vieja que deja pasar el frío.",
+   "titular": "No la **arreglan**"
   },
   {
    "tipo": "punto",
    "emoji": "🔥",
    "texto": "Cambiarla puede bajar lo que gastas en **calefacción**",
-   "voz": "Cambiar la ventana puede bajar lo que gastas en calefacción. Y aquí viene lo bueno."
+   "voz": "Cambiar la ventana puede bajar lo que gastas en calefacción. Y aquí viene lo bueno.",
+   "titular": "Menos **calefacción**"
   },
   {
    "tipo": "punto",
    "emoji": "💶",
    "texto": "Y mira si hay **ayudas** para cambiarla",
-   "voz": "Mira si tu comunidad o tu ayuntamiento tienen ayudas para cambiarla. Suelen pedir certificado energético de antes y de después."
+   "voz": "Mira si tu comunidad o tu ayuntamiento tienen ayudas para cambiarla. Suelen pedir certificado energético de antes y de después.",
+   "titular": "Hay **ayudas**"
   },
   {
    "tipo": "cta",

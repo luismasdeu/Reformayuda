@@ -4,30 +4,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Vas a pedir licencia para una obra?",
-   "voz": "¿Vas a pedir licencia para una obra?"
+   "voz": "¿Vas a pedir licencia para una obra?",
+   "titular": "¿Pides **licencia**?"
   },
   {
    "tipo": "golpe",
    "texto": "Pregunta por la **bonificación del ICIO**",
-   "voz": "Pregunta en tu ayuntamiento por la bonificación del ICIO."
+   "voz": "Pregunta en tu ayuntamiento por la bonificación del ICIO.",
+   "titular": "**Rebaja** del ICIO"
   },
   {
    "tipo": "punto",
    "texto": "¿Tenéis **bonificación del ICIO**?",
    "voz": "¿Tenéis bonificación del ICIO?",
-   "emoji": "❓"
+   "emoji": "❓",
+   "titular": "¿La **tenéis**?"
   },
   {
    "tipo": "punto",
    "texto": "Puede llegar **hasta el 95 %** en obras de eficiencia o accesibilidad",
    "voz": "En obras de eficiencia, renovables o accesibilidad, puede llegar hasta el noventa y cinco por ciento.",
-   "emoji": "💶"
+   "emoji": "💶",
+   "titular": "Hasta el **95 %**"
   },
   {
    "tipo": "punto",
    "texto": "Normalmente hay que pedirla **con la licencia**",
    "voz": "Y normalmente hay que pedirla a la vez que la licencia.",
-   "emoji": "📝"
+   "emoji": "📝",
+   "titular": "Con la **licencia**"
   },
   {
    "tipo": "cta",

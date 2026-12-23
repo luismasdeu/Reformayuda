@@ -30,6 +30,20 @@ for (const [i, s] of guion.escenas.entries()) {
 }
 const total = t;
 
+// arriba va solo la idea clave (dos o tres palabras); lo que se dice va en los subtítulos.
+// Los guiones traen «titular»; en los reels que se crean solos (ayudas y noticias) se saca de aquí.
+const titular = (s) => {
+  if (s.titular !== undefined) return s.titular;
+  if (s.tipo === "cta") return "";  // ya está el cartel de «Comenta…»
+  const negrita = [...String(s.texto).matchAll(/\*\*(.+?)\*\*/g)].map((m) => m[1]).join(" ");
+  if (negrita && negrita.length <= 28) return `**${negrita}**`;
+  if (s.veredicto) return "¿**Mito** o verdad?";
+  if (s.tipo === "cifra") return "Puedes **recibir**";
+  const x = `${s.texto} ${s.voz}`.toLowerCase();
+  return /plazo|cierra|días|hasta el \d/.test(x) ? "El **plazo**" : /document|papel/.test(x) ? "Los **papeles**" : /certificad/.test(x) ? "El **certificado**"
+    : s.tipo === "pregunta" ? "¿Vas a **reformar**?" : "**Requisito**";
+};
+
 const fuente = (f) => fs.readFileSync(path.join(RAIZ, "web", "fonts", f)).toString("base64");
 const html = `<html><head><meta charset="utf-8"><style>
 @font-face{font-family:Bricolage;font-weight:800;src:url(data:font/woff2;base64,${fuente("bricolage-grotesque.woff2")})}
@@ -73,7 +87,7 @@ const marca = (s) => s.replace(/ (?=[%€])/g, "\u00a0").replace(/\*\*(.+?)\*\*/
 const fotograma = (t) => pag.evaluate(({ t, esc, total }) => {
   const i = window.pintar(t), s = esc[i], lt = t - s.a;
   const k = Math.min(1, lt / 0.25), tit = document.getElementById("tit");
-  tit.innerHTML = s.titulo; const n = tit.textContent.length; tit.style.fontSize = n > 130 ? "52px" : n > 90 ? "62px" : n > 58 ? "74px" : n > 40 ? "82px" : "92px"; tit.style.transform = `scale(${1 + 0.25 * (1 - k) ** 2})`; tit.style.opacity = i ? k : 1;
+  tit.innerHTML = s.titulo; const n = tit.textContent.length; tit.style.fontSize = n > 24 ? "100px" : n > 14 ? "118px" : "136px"; tit.style.transform = `scale(${1 + 0.25 * (1 - k) ** 2})`; tit.style.opacity = i ? k : 1;
   let g = []; const grupos = [];
   for (const p of s.pal) { g.push(p); if (g.length === 3 || /[.,?!]$/.test(p.w)) { grupos.push(g); g = []; } }
   if (g.length) grupos.push(g);
@@ -82,7 +96,7 @@ const fotograma = (t) => pag.evaluate(({ t, esc, total }) => {
   document.getElementById("sub").innerHTML = actual.map((p) => `<span class="${p === activa ? "on" : ""}">${p.w}</span>`).join("");
   document.getElementById("barra").style.width = `${100 * t / total}%`;
   document.getElementById("flash").style.opacity = i ? Math.max(0, 0.45 - lt * 3) : 0;
-}, { t, esc: escenas.map((e) => ({ a: e.a, pal: e.pal, titulo: marca(e.texto) })), total });
+}, { t, esc: escenas.map((e) => ({ a: e.a, pal: e.pal, titulo: marca(titular(e)) })), total });
 
 if (process.env.FOTOS) {
   for (const [k, x] of process.env.FOTOS.split(",").entries()) {

@@ -5,40 +5,46 @@
   {
    "tipo": "pregunta",
    "texto": "¿Crees que tu **presupuesto de obra** está bien hecho?",
-   "voz": "¿Crees que tu presupuesto de obra está bien hecho?"
+   "voz": "¿Crees que tu presupuesto de obra está bien hecho?",
+   "titular": "¿Buen **presupuesto**?"
   },
   {
    "tipo": "golpe",
    "texto": "Si no está desglosado, **puede costarte la ayuda**",
-   "voz": "Si no está desglosado, puede costarte la ayuda."
+   "voz": "Si no está desglosado, puede costarte la ayuda.",
+   "titular": "Te cuesta **la ayuda**"
   },
   {
    "tipo": "punto",
    "emoji": "",
    "texto": "«**Todo incluido**» en una sola línea",
    "voz": "Así no: todo incluido, en una sola línea.",
-   "marca": "mal"
+   "marca": "mal",
+   "titular": "¿«**Todo incluido**»?"
   },
   {
    "tipo": "punto",
    "emoji": "",
    "texto": "Partidas separadas: **material, mano de obra e IVA**",
    "voz": "Así sí: partidas separadas, con material, mano de obra e IVA.",
-   "marca": "bien"
+   "marca": "bien",
+   "titular": "**Desglosado**"
   },
   {
    "tipo": "punto",
    "emoji": "",
    "texto": "Sin tu **nombre** ni fecha",
    "voz": "Así no: sin tu nombre, ni fecha.",
-   "marca": "mal"
+   "marca": "mal",
+   "titular": "**Sin nombre** ni fecha"
   },
   {
    "tipo": "punto",
    "emoji": "",
    "texto": "A tu nombre y **con fecha**",
    "voz": "Así sí: a tu nombre y con fecha. Igual que las facturas.",
-   "marca": "bien"
+   "marca": "bien",
+   "titular": "**Nombre** y fecha"
   },
   {
    "tipo": "cta",

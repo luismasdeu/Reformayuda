@@ -4,30 +4,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Debes algo a Hacienda y quieres pedir una ayuda?",
-   "voz": "¿Debes algo a Hacienda y quieres pedir una ayuda?"
+   "voz": "¿Debes algo a Hacienda y quieres pedir una ayuda?",
+   "titular": "¿Debes a **Hacienda**?"
   },
   {
    "tipo": "golpe",
    "texto": "Puedes **quedarte sin la subvención**",
-   "voz": "Puedes quedarte sin la subvención."
+   "voz": "Puedes quedarte sin la subvención.",
+   "titular": "**Sin** subvención"
   },
   {
    "tipo": "punto",
    "texto": "Estar **al corriente de pago** es requisito en casi todas",
    "voz": "Estar al corriente de pago es requisito en casi todas las subvenciones.",
-   "emoji": "📋"
+   "emoji": "📋",
+   "titular": "**Al corriente** de pago"
   },
   {
    "tipo": "punto",
    "texto": "Puedes pedir el **certificado** en la sede de Hacienda",
    "voz": "Puedes pedir el certificado en la sede electrónica de Hacienda.",
-   "emoji": "💻"
+   "emoji": "💻",
+   "titular": "Pide el **certificado**"
   },
   {
    "tipo": "punto",
    "texto": "Si tienes algo pendiente, **arréglalo antes** de pedirla",
    "voz": "Si tienes algo pendiente, arréglalo antes de pedir la ayuda.",
-   "emoji": "✅"
+   "emoji": "✅",
+   "titular": "**Arréglalo** antes"
   },
   {
    "tipo": "cta",

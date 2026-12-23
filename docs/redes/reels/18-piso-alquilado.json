@@ -4,30 +4,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Tienes un piso alquilado y el **edificio** va a hacer obras?",
-   "voz": "¿Tienes un piso alquilado, y el edificio va a hacer obras?"
+   "voz": "¿Tienes un piso alquilado, y el edificio va a hacer obras?",
+   "titular": "¿Piso **alquilado**?"
   },
   {
    "tipo": "golpe",
    "texto": "También puedes **desgravarte** tu parte",
-   "voz": "También puedes desgravarte tu parte."
+   "voz": "También puedes desgravarte tu parte.",
+   "titular": "También **desgravas**"
   },
   {
    "tipo": "punto",
    "texto": "Rehabilitación energética del edificio: hasta el **60 %**",
    "voz": "La deducción por rehabilitación energética del edificio llega hasta el sesenta por ciento, con obras hasta finales de dos mil veintisiete.",
-   "emoji": "🏠"
+   "emoji": "🏠",
+   "titular": "Hasta el **60 %**"
   },
   {
    "tipo": "punto",
    "texto": "Con **certificado energético** antes y después",
    "voz": "Con el certificado energético de antes y de después.",
-   "emoji": "📄"
+   "emoji": "📄",
+   "titular": "**Certificado** antes y después"
   },
   {
    "tipo": "punto",
    "texto": "Y pagando con **tarjeta o transferencia**",
    "voz": "Y pagando siempre con tarjeta o transferencia.",
-   "emoji": "💳"
+   "emoji": "💳",
+   "titular": "Nada en **efectivo**"
   },
   {
    "tipo": "cta",

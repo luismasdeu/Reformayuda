@@ -5,30 +5,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Una derrama de **10.000 €** que al final se queda en 4.000?",
-   "voz": "¿Una derrama de diez mil euros, que al final se te queda en cuatro mil?"
+   "voz": "¿Una derrama de diez mil euros, que al final se te queda en cuatro mil?",
+   "titular": "¿**Derrama** de 10.000 €?"
   },
   {
    "tipo": "golpe",
    "texto": "Así funciona la **deducción del 60 %**",
-   "voz": "Así funciona la deducción del sesenta por ciento."
+   "voz": "Así funciona la deducción del sesenta por ciento.",
+   "titular": "Deducción **60 %**"
   },
   {
    "tipo": "punto",
    "emoji": "🧾",
    "texto": "Rehabilitación energética del edificio. Tu parte: **10.000 €**",
-   "voz": "Tu edificio hace una rehabilitación energética, y tu parte son diez mil euros."
+   "voz": "Tu edificio hace una rehabilitación energética, y tu parte son diez mil euros.",
+   "titular": "Tu parte: **10.000 €**"
   },
   {
    "tipo": "punto",
    "emoji": "📈",
    "texto": "Se cuenta hasta **5.000 € al año**: lo demás pasa al siguiente",
-   "voz": "Cada año cuentan como mucho cinco mil euros. Lo que sobra pasa al año siguiente."
+   "voz": "Cada año cuentan como mucho cinco mil euros. Lo que sobra pasa al año siguiente.",
+   "titular": "**5.000 €** al año"
   },
   {
    "tipo": "punto",
    "emoji": "💶",
    "texto": "…y puedes deducirte hasta **6.000 €** en dos declaraciones",
-   "voz": "Puedes deducirte hasta tres mil euros en cada declaración: seis mil en total. Factura a tu nombre y nada de efectivo."
+   "voz": "Puedes deducirte hasta tres mil euros en cada declaración: seis mil en total. Factura a tu nombre y nada de efectivo.",
+   "titular": "Hasta **6.000 €**"
   },
   {
    "tipo": "cta",

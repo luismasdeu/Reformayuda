@@ -5,30 +5,35 @@
   {
    "tipo": "pregunta",
    "texto": "Dos vecinos, el mismo frío… ¿por qué **uno gasta menos**?",
-   "voz": "Dos vecinos, el mismo frío. ¿Por qué uno gasta mucho menos en calefacción?"
+   "voz": "Dos vecinos, el mismo frío. ¿Por qué uno gasta mucho menos en calefacción?",
+   "titular": "¿Quién **gasta menos**?"
   },
   {
    "tipo": "golpe",
    "texto": "Uno sube el termostato. El otro **aísla**",
-   "voz": "Uno sube el termostato. El otro aísla la casa."
+   "voz": "Uno sube el termostato. El otro aísla la casa.",
+   "titular": "El que **aísla**"
   },
   {
    "tipo": "punto",
    "emoji": "🌡️",
    "texto": "Subir la calefacción no arregla el **calor que se escapa**",
-   "voz": "Subir la calefacción no arregla nada si el calor se escapa por paredes y ventanas. Pero hay más."
+   "voz": "Subir la calefacción no arregla nada si el calor se escapa por paredes y ventanas. Pero hay más.",
+   "titular": "El calor se **escapa**"
   },
   {
    "tipo": "punto",
    "emoji": "🧱",
    "texto": "Aislar **todo el edificio** puede desgravar",
-   "voz": "Y si se aísla todo el edificio, cada vecino puede desgravarse hasta el sesenta por ciento de lo que paga."
+   "voz": "Y si se aísla todo el edificio, cada vecino puede desgravarse hasta el sesenta por ciento de lo que paga.",
+   "titular": "El **edificio** desgrava"
   },
   {
    "tipo": "punto",
    "emoji": "📄",
    "texto": "Con **certificado energético** antes y después",
-   "voz": "Eso sí: necesitas el certificado energético de antes y el de después. Sin ellos, no hay deducción."
+   "voz": "Eso sí: necesitas el certificado energético de antes y el de después. Sin ellos, no hay deducción.",
+   "titular": "**Certificado**"
   },
   {
    "tipo": "cta",

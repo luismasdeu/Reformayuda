@@ -4,30 +4,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Quieres pedir dos ayudas para la misma obra?",
-   "voz": "¿Quieres pedir dos ayudas para la misma obra?"
+   "voz": "¿Quieres pedir dos ayudas para la misma obra?",
+   "titular": "¿**Dos** ayudas?"
   },
   {
    "tipo": "golpe",
    "texto": "**Depende** de cada convocatoria",
-   "voz": "Depende de lo que diga cada convocatoria."
+   "voz": "Depende de lo que diga cada convocatoria.",
+   "titular": "**Depende**"
   },
   {
    "tipo": "punto",
    "texto": "Depende: cada convocatoria dice si es **compatible**",
    "voz": "Depende. Cada convocatoria dice si es compatible con otras.",
-   "emoji": "📜"
+   "emoji": "📜",
+   "titular": "¿Son **compatibles**?"
   },
   {
    "tipo": "punto",
    "texto": "Lo normal es que no puedan **superar el coste** de la obra",
    "voz": "Lo normal es que, juntas, no puedan superar el coste de la obra.",
-   "emoji": "⚖️"
+   "emoji": "⚖️",
+   "titular": "Sin pasar el **coste**"
   },
   {
    "tipo": "punto",
    "texto": "En la renta, la parte subvencionada **no se deduce**",
    "voz": "Y en la renta, la parte que te han subvencionado no se puede deducir.",
-   "emoji": "🧾"
+   "emoji": "🧾",
+   "titular": "Renta: **no se deduce**"
   },
   {
    "tipo": "cta",

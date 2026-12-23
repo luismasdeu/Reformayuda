@@ -5,30 +5,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Tardes **frías** en el salón?",
-   "voz": "¿Tardes frías en el salón, aunque tengas la calefacción puesta?"
+   "voz": "¿Tardes frías en el salón, aunque tengas la calefacción puesta?",
+   "titular": "¿Tardes **frías**?"
   },
   {
    "tipo": "golpe",
    "texto": "El problema puede estar **encima de tu cabeza**",
-   "voz": "El problema puede estar justo encima de tu cabeza."
+   "voz": "El problema puede estar justo encima de tu cabeza.",
+   "titular": "Mira **arriba**"
   },
   {
    "tipo": "punto",
    "emoji": "🏠",
    "texto": "El calor sube y se escapa por un **tejado sin aislar**",
-   "voz": "El calor sube. Y si el tejado no está aislado, se escapa por ahí."
+   "voz": "El calor sube. Y si el tejado no está aislado, se escapa por ahí.",
+   "titular": "El **tejado**"
   },
   {
    "tipo": "punto",
    "emoji": "🧱",
    "texto": "Aislar la cubierta del **edificio** puede desgravar",
-   "voz": "Si la cubierta es de todo el edificio, aislarla puede dar una deducción en la renta de hasta el sesenta por ciento."
+   "voz": "Si la cubierta es de todo el edificio, aislarla puede dar una deducción en la renta de hasta el sesenta por ciento.",
+   "titular": "Aislar **desgrava**"
   },
   {
    "tipo": "punto",
    "emoji": "📄",
    "texto": "Con **certificado energético** antes y después",
-   "voz": "Para eso necesitas el certificado energético de antes y el de después de la obra."
+   "voz": "Para eso necesitas el certificado energético de antes y el de después de la obra.",
+   "titular": "**Certificado**"
   },
   {
    "tipo": "cta",

@@ -4,30 +4,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Vas a pagar la obra en efectivo?",
-   "voz": "¿Vas a pagar la obra en efectivo?"
+   "voz": "¿Vas a pagar la obra en efectivo?",
+   "titular": "¿Pagas en **efectivo**?"
   },
   {
    "tipo": "golpe",
    "texto": "Puedes **perder la deducción**",
-   "voz": "Puedes perder la deducción."
+   "voz": "Puedes perder la deducción.",
+   "titular": "**Pierdes** la deducción"
   },
   {
    "tipo": "punto",
    "emoji": "🧾",
    "texto": "Para **desgravar**, el pago tiene que poder comprobarse",
-   "voz": "Para deducir una obra en el IRPF, el pago tiene que poder comprobarse: transferencia, tarjeta o similar."
+   "voz": "Para deducir una obra en el IRPF, el pago tiene que poder comprobarse: transferencia, tarjeta o similar.",
+   "titular": "Que se pueda **comprobar**"
   },
   {
    "tipo": "punto",
    "emoji": "🚫",
    "texto": "El efectivo **puede dejarte sin la deducción**",
-   "voz": "Pagar en efectivo puede dejarte sin la deducción, aunque te hagan un buen descuento."
+   "voz": "Pagar en efectivo puede dejarte sin la deducción, aunque te hagan un buen descuento.",
+   "titular": "**Efectivo** no"
   },
   {
    "tipo": "punto",
    "emoji": "📁",
    "texto": "Guarda **factura y justificante** a tu nombre",
-   "voz": "Guarda la factura y el justificante de cada pago a tu nombre. Hacienda puede pedírtelos."
+   "voz": "Guarda la factura y el justificante de cada pago a tu nombre. Hacienda puede pedírtelos.",
+   "titular": "Guarda **justificantes**"
   },
   {
    "tipo": "cta",

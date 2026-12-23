@@ -5,30 +5,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Pones la calefacción y tu casa **sigue fría**?",
-   "voz": "¿Pones la calefacción, y tu casa sigue fría?"
+   "voz": "¿Pones la calefacción, y tu casa sigue fría?",
+   "titular": "¿Casa **fría**?"
   },
   {
    "tipo": "golpe",
    "texto": "Es muy probable que **se te escape el calor**",
-   "voz": "Es muy probable que se te escape el calor."
+   "voz": "Es muy probable que se te escape el calor.",
+   "titular": "Se **escapa** el calor"
   },
   {
    "tipo": "punto",
    "emoji": "🏠",
    "texto": "Por las **ventanas**, el tejado o las paredes sin aislar",
-   "voz": "Por las ventanas, por el tejado, o por paredes sin aislar."
+   "voz": "Por las ventanas, por el tejado, o por paredes sin aislar.",
+   "titular": "¿Por **dónde**?"
   },
   {
    "tipo": "punto",
    "emoji": "🌡️",
    "texto": "Aislar suele ahorrar más que **subir el termostato**",
-   "voz": "Aislar suele ahorrar más que subir el termostato."
+   "voz": "Aislar suele ahorrar más que subir el termostato.",
+   "titular": "**Aísla**"
   },
   {
    "tipo": "punto",
    "emoji": "💶",
    "texto": "Aislar **todo el edificio** puede desgravar",
-   "voz": "Y si se aísla todo el edificio, puede haber deducción en la renta de hasta el sesenta por ciento."
+   "voz": "Y si se aísla todo el edificio, puede haber deducción en la renta de hasta el sesenta por ciento.",
+   "titular": "El **edificio**"
   },
   {
    "tipo": "cta",

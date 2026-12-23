@@ -4,30 +4,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Buscas subvenciones para tu obra y no sabes dónde?",
-   "voz": "¿Buscas subvenciones para tu obra y no sabes dónde?"
+   "voz": "¿Buscas subvenciones para tu obra y no sabes dónde?",
+   "titular": "¿**Dónde** buscar?"
   },
   {
    "tipo": "golpe",
    "texto": "Hay un registro nacional: la **BDNS**",
-   "voz": "Hay un registro nacional de subvenciones: la BDNS."
+   "voz": "Hay un registro nacional de subvenciones: la BDNS.",
+   "titular": "La **BDNS**"
   },
   {
    "tipo": "punto",
    "texto": "Se llama **BDNS**: Base de Datos Nacional de Subvenciones",
    "voz": "Se llama BDNS. La Base de Datos Nacional de Subvenciones.",
-   "emoji": "🗄️"
+   "emoji": "🗄️",
+   "titular": "Registro **nacional**"
   },
   {
    "tipo": "punto",
    "texto": "Pero tiene **miles** de convocatorias de todo tipo",
    "voz": "El problema es que tiene miles de convocatorias de todo tipo.",
-   "emoji": "😵"
+   "emoji": "😵",
+   "titular": "**Miles** de convocatorias"
   },
   {
    "tipo": "punto",
    "texto": "Obrayuda filtra **solo las de obras** en vivienda",
    "voz": "Obrayuda filtra solo las de obras en vivienda, y te enseña las de tu zona.",
-   "emoji": "🏠"
+   "emoji": "🏠",
+   "titular": "Solo **obras**"
   },
   {
    "tipo": "cta",

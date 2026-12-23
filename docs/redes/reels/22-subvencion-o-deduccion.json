@@ -4,30 +4,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Sabes la diferencia entre subvención y deducción?",
-   "voz": "¿Sabes la diferencia entre subvención y deducción?"
+   "voz": "¿Sabes la diferencia entre subvención y deducción?",
+   "titular": "¿**Subvención** o deducción?"
   },
   {
    "tipo": "golpe",
    "texto": "Confundirlas te puede **costar dinero**",
-   "voz": "Confundirlas te puede costar dinero."
+   "voz": "Confundirlas te puede costar dinero.",
+   "titular": "No las **confundas**"
   },
   {
    "tipo": "punto",
    "texto": "**Subvención**: te dan dinero tras pedirla y justificarla",
    "voz": "La subvención: te dan dinero, después de pedirla y justificarla.",
-   "emoji": "💶"
+   "emoji": "💶",
+   "titular": "**Subvención**: te dan"
   },
   {
    "tipo": "punto",
    "texto": "**Deducción**: pagas menos en la declaración de la renta",
    "voz": "La deducción: pagas menos en la declaración de la renta.",
-   "emoji": "🧾"
+   "emoji": "🧾",
+   "titular": "**Deducción**: pagas menos"
   },
   {
    "tipo": "punto",
    "texto": "A veces se combinan: **mira cómo afecta** una a la otra",
    "voz": "A veces se pueden combinar, pero mira cómo afecta una a la otra.",
-   "emoji": "🔗"
+   "emoji": "🔗",
+   "titular": "¿Se **combinan**?"
   },
   {
    "tipo": "cta",

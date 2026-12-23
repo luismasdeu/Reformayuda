@@ -4,37 +4,43 @@
   {
    "tipo": "pregunta",
    "texto": "¿Tu comunidad va a arreglar la fachada?",
-   "voz": "¿Tu comunidad va a arreglar la fachada?"
+   "voz": "¿Tu comunidad va a arreglar la fachada?",
+   "titular": "¿Obra en la **fachada**?"
   },
   {
    "tipo": "golpe",
    "texto": "Cada vecino puede **desgravarse** su parte",
-   "voz": "Cada vecino puede desgravarse su parte, si cumplís los requisitos."
+   "voz": "Cada vecino puede desgravarse su parte, si cumplís los requisitos.",
+   "titular": "Cada vecino **desgrava**"
   },
   {
    "tipo": "cifra",
    "texto": "Deducción en la renta por obras en el edificio:",
    "cifra": "hasta 60 %",
    "pie": "con límites por año",
-   "voz": "La deducción puede llegar al sesenta por ciento, con unos límites por año."
+   "voz": "La deducción puede llegar al sesenta por ciento, con unos límites por año.",
+   "titular": "En la **renta**"
   },
   {
    "tipo": "punto",
    "texto": "Si la obra **mejora la eficiencia** del edificio…",
    "voz": "Si la obra mejora la eficiencia energética del edificio,",
-   "emoji": "📉"
+   "emoji": "📉",
+   "titular": "Más **eficiencia**"
   },
   {
    "tipo": "punto",
    "texto": "…cada propietario puede deducirse **su parte**",
    "voz": "cada propietario puede deducirse en la renta la parte que paga.",
-   "emoji": "👥"
+   "emoji": "👥",
+   "titular": "**Tu parte**"
   },
   {
    "tipo": "punto",
    "texto": "Necesitáis el **certificado energético** antes y después",
    "voz": "Eso sí, necesitáis el certificado energético de antes y de después.",
-   "emoji": "📄"
+   "emoji": "📄",
+   "titular": "**Certificado** antes y después"
   },
   {
    "tipo": "cta",

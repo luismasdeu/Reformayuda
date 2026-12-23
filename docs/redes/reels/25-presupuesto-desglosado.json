@@ -4,30 +4,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Te han dado un presupuesto «todo incluido»?",
-   "voz": "¿Te han dado un presupuesto todo incluido?"
+   "voz": "¿Te han dado un presupuesto todo incluido?",
+   "titular": "¿«**Todo incluido**»?"
   },
   {
    "tipo": "golpe",
    "texto": "Puede hacerte **perder la ayuda**",
-   "voz": "Puede hacerte perder la ayuda."
+   "voz": "Puede hacerte perder la ayuda.",
+   "titular": "**Pierdes** la ayuda"
   },
   {
    "tipo": "punto",
    "texto": "Muchas convocatorias piden el presupuesto **desglosado**",
    "voz": "Muchas convocatorias piden el presupuesto desglosado, partida por partida.",
-   "emoji": "📋"
+   "emoji": "📋",
+   "titular": "**Desglosado**"
   },
   {
    "tipo": "punto",
    "texto": "Un «todo incluido» **no sirve** para saber qué se subvenciona",
    "voz": "Un todo incluido no sirve para saber qué parte se subvenciona.",
-   "emoji": "❌"
+   "emoji": "❌",
+   "titular": "**No** sirve"
   },
   {
    "tipo": "punto",
    "texto": "Pide al profesional que **separe** materiales y mano de obra",
    "voz": "Pide al profesional que separe materiales, mano de obra e impuestos.",
-   "emoji": "✅"
+   "emoji": "✅",
+   "titular": "**Separa** partidas"
   },
   {
    "tipo": "cta",

@@ -4,30 +4,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Crees que las ayudas son solo para rentas bajas?",
-   "voz": "¿Crees que las ayudas son solo para rentas bajas?"
+   "voz": "¿Crees que las ayudas son solo para rentas bajas?",
+   "titular": "¿Solo **rentas bajas**?"
   },
   {
    "tipo": "golpe",
    "texto": "**No siempre**: depende de las bases",
-   "voz": "No siempre. Depende de las bases de cada ayuda."
+   "voz": "No siempre. Depende de las bases de cada ayuda.",
+   "titular": "**No** siempre"
   },
   {
    "tipo": "punto",
    "emoji": "💰",
    "texto": "Algunas ayudas **sí miran tus ingresos**",
-   "voz": "Algunas convocatorias sí piden no superar un límite de ingresos. Depende de cada una."
+   "voz": "Algunas convocatorias sí piden no superar un límite de ingresos. Depende de cada una.",
+   "titular": "Algunas **sí**"
   },
   {
    "tipo": "punto",
    "emoji": "🏠",
    "texto": "Otras piden **otros requisitos**: tipo de obra o zona",
-   "voz": "Otras no miran tanto tus ingresos, sino el tipo de obra, el edificio o la zona donde vives."
+   "voz": "Otras no miran tanto tus ingresos, sino el tipo de obra, el edificio o la zona donde vives.",
+   "titular": "**Otros** requisitos"
   },
   {
    "tipo": "punto",
    "emoji": "📄",
    "texto": "Lo seguro: **lee las bases** de cada una",
-   "voz": "Lo único seguro es leer las bases de cada convocatoria. No des por hecho que no te toca."
+   "voz": "Lo único seguro es leer las bases de cada convocatoria. No des por hecho que no te toca.",
+   "titular": "Lee las **bases**"
   },
   {
    "tipo": "cta",

@@ -4,30 +4,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Tienes una casa en el pueblo sin arreglar?",
-   "voz": "¿Tienes una casa en el pueblo sin arreglar?"
+   "voz": "¿Tienes una casa en el pueblo sin arreglar?",
+   "titular": "¿Casa en el **pueblo**?"
   },
   {
    "tipo": "golpe",
    "texto": "Hay ayudas para **rehabilitar** en zonas rurales",
-   "voz": "Hay ayudas para rehabilitar en zonas rurales."
+   "voz": "Hay ayudas para rehabilitar en zonas rurales.",
+   "titular": "Hay **ayudas**"
   },
   {
    "tipo": "punto",
    "texto": "Algunas comunidades tienen ayudas para **rehabilitar en zonas rurales**",
    "voz": "Algunas comunidades tienen ayudas para rehabilitar viviendas en zonas rurales.",
-   "emoji": "🌾"
+   "emoji": "🌾",
+   "titular": "Zonas **rurales**"
   },
   {
    "tipo": "punto",
    "texto": "Suelen pedir que sea **vivienda habitual** o que se ponga en alquiler",
    "voz": "Suelen pedir que sea vivienda habitual o que se ponga en alquiler.",
-   "emoji": "🔑"
+   "emoji": "🔑",
+   "titular": "**Para vivir** o alquilar"
   },
   {
    "tipo": "punto",
    "texto": "Mira también las del **ayuntamiento**",
    "voz": "Y mira también las del ayuntamiento del pueblo.",
-   "emoji": "🏛️"
+   "emoji": "🏛️",
+   "titular": "Tu **ayuntamiento**"
   },
   {
    "tipo": "cta",

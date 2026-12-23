@@ -4,30 +4,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Quieres bajar la factura de la luz y la calefacción?",
-   "voz": "¿Quieres bajar la factura de la luz y la calefacción?"
+   "voz": "¿Quieres bajar la factura de la luz y la calefacción?",
+   "titular": "¿**Factura** muy alta?"
   },
   {
    "tipo": "golpe",
    "texto": "No siempre son las **placas** lo que más ayuda",
-   "voz": "No siempre son las placas lo que más ayuda."
+   "voz": "No siempre son las placas lo que más ayuda.",
+   "titular": "¿**Placas**? Espera"
   },
   {
    "tipo": "punto",
    "texto": "Aislar **fachada, cubierta y ventanas** reduce lo que gastas",
    "voz": "Aislar la fachada, la cubierta y las ventanas reduce la energía que necesitas.",
-   "emoji": "🧱"
+   "emoji": "🧱",
+   "titular": "**Aislar** primero"
   },
   {
    "tipo": "punto",
    "texto": "Por eso muchas ayudas priorizan la **envolvente**",
    "voz": "Por eso muchas ayudas priorizan la envolvente del edificio.",
-   "emoji": "🏠"
+   "emoji": "🏠",
+   "titular": "La **envolvente**"
   },
   {
    "tipo": "punto",
    "texto": "Y luego, **renovables**: gastas aún menos",
    "voz": "Y después, las renovables. Así gastas todavía menos.",
-   "emoji": "☀️"
+   "emoji": "☀️",
+   "titular": "Luego, **renovables**"
   },
   {
    "tipo": "cta",

@@ -5,33 +5,38 @@
   {
    "tipo": "pregunta",
    "texto": "¿Vas a hacer obra y quieres **ayuda o deducción**?",
-   "voz": "¿Vas a hacer obra en casa y quieres pedir una ayuda o una deducción?"
+   "voz": "¿Vas a hacer obra en casa y quieres pedir una ayuda o una deducción?",
+   "titular": "¿**Ayuda** o deducción?"
   },
   {
    "tipo": "golpe",
    "texto": "Rompe una de estas **3 reglas** y la pierdes",
-   "voz": "Si rompes una de estas tres reglas, la puedes perder."
+   "voz": "Si rompes una de estas tres reglas, la puedes perder.",
+   "titular": "**3** reglas"
   },
   {
    "tipo": "punto",
    "emoji": "📄",
    "texto": "Pide el **certificado energético** antes de empezar",
    "voz": "Regla tres: pide el certificado energético antes de empezar. Sin el de antes, no puedes demostrar que la casa mejora.",
-   "n": 3
+   "n": 3,
+   "titular": "**Certificado** antes"
   },
   {
    "tipo": "punto",
    "emoji": "🧾",
    "texto": "**Factura a tu nombre**, con todo desglosado",
    "voz": "Regla dos: la factura, siempre a tu nombre y con todo desglosado.",
-   "n": 2
+   "n": 2,
+   "titular": "A **tu nombre**"
   },
   {
    "tipo": "punto",
    "emoji": "💳",
    "texto": "**Nunca en efectivo**: tarjeta o transferencia",
    "voz": "Regla uno: no pagues en efectivo. Para la deducción, el pago tiene que ser con tarjeta o transferencia.",
-   "n": 1
+   "n": 1,
+   "titular": "Nada en **efectivo**"
   },
   {
    "tipo": "cta",

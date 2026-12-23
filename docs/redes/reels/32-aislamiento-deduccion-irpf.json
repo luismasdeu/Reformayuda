@@ -4,30 +4,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Tu casa está fría en invierno y calurosa en verano?",
-   "voz": "¿Tu casa está fría en invierno y calurosa en verano?"
+   "voz": "¿Tu casa está fría en invierno y calurosa en verano?",
+   "titular": "¿Casa **fría**?"
   },
   {
    "tipo": "golpe",
    "texto": "Aislar puede tener **ayudas**",
-   "voz": "Aislar puede tener ayudas."
+   "voz": "Aislar puede tener ayudas.",
+   "titular": "**Aísla**"
   },
   {
    "tipo": "punto",
    "emoji": "🏠",
    "texto": "Aislar paredes, suelo o **tejado** se nota en la factura",
-   "voz": "Aislar paredes, suelo o tejado puede reducir lo que gastas en calefacción y aire acondicionado."
+   "voz": "Aislar paredes, suelo o tejado puede reducir lo que gastas en calefacción y aire acondicionado.",
+   "titular": "Menos **factura**"
   },
   {
    "tipo": "punto",
    "emoji": "🧾",
    "texto": "Si se aísla **todo el edificio**: hasta un 60 % en la renta",
-   "voz": "Si se aísla todo el edificio, la deducción en la renta puede llegar al sesenta por ciento."
+   "voz": "Si se aísla todo el edificio, la deducción en la renta puede llegar al sesenta por ciento.",
+   "titular": "Edificio: **60 %**"
   },
   {
    "tipo": "punto",
    "emoji": "📅",
    "texto": "Obras hasta el **31-12-2027**, máximo 9.000 € de deducción",
-   "voz": "Con obras hasta finales de dos mil veintisiete y un máximo de nueve mil euros. Revisa las condiciones."
+   "voz": "Con obras hasta finales de dos mil veintisiete y un máximo de nueve mil euros. Revisa las condiciones.",
+   "titular": "Hasta **2027**"
   },
   {
    "tipo": "cta",

@@ -5,30 +5,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿**Ventanas** o **aislar** las paredes?",
-   "voz": "Si solo pudieras hacer una obra: ¿cambiar las ventanas, o aislar las paredes?"
+   "voz": "Si solo pudieras hacer una obra: ¿cambiar las ventanas, o aislar las paredes?",
+   "titular": "¿**Ventanas** o aislar?"
   },
   {
    "tipo": "golpe",
    "texto": "Las dos pueden tener **ayudas**",
-   "voz": "Las dos pueden tener ayudas."
+   "voz": "Las dos pueden tener ayudas.",
+   "titular": "Hay **ayudas**"
   },
   {
    "tipo": "punto",
    "emoji": "🪟",
    "texto": "Mira las de tu **comunidad y ayuntamiento**",
-   "voz": "Mira las de tu comunidad autónoma y las de tu ayuntamiento."
+   "voz": "Mira las de tu comunidad autónoma y las de tu ayuntamiento.",
+   "titular": "¿**Dónde** mirar?"
   },
   {
    "tipo": "punto",
    "emoji": "🧱",
    "texto": "Si es de **todo el edificio**: hasta el 60 % en la renta",
-   "voz": "Y si la obra es de todo el edificio, puede desgravar hasta el sesenta por ciento en la renta."
+   "voz": "Y si la obra es de todo el edificio, puede desgravar hasta el sesenta por ciento en la renta.",
+   "titular": "Edificio: **60 %**"
   },
   {
    "tipo": "punto",
    "emoji": "📄",
    "texto": "La clave: el **certificado** antes y después",
-   "voz": "La clave en las dos es el certificado energético de antes y el de después."
+   "voz": "La clave en las dos es el certificado energético de antes y el de después.",
+   "titular": "El **certificado**"
   },
   {
    "tipo": "cta",

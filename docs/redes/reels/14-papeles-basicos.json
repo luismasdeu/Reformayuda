@@ -4,30 +4,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Vas a pedir una subvención para tu obra?",
-   "voz": "¿Vas a pedir una subvención para tu obra?"
+   "voz": "¿Vas a pedir una subvención para tu obra?",
+   "titular": "¿Vas a pedir **subvención**?"
   },
   {
    "tipo": "golpe",
    "texto": "Sin estos **papeles** no te la tramitan",
-   "voz": "Sin estos papeles, casi seguro que no te la tramitan."
+   "voz": "Sin estos papeles, casi seguro que no te la tramitan.",
+   "titular": "Los **papeles**"
   },
   {
    "tipo": "punto",
    "texto": "Tu **DNI** y la **referencia catastral** de la vivienda",
    "voz": "Tu DNI y la referencia catastral de la vivienda.",
-   "n": 1
+   "n": 1,
+   "titular": "**DNI** y catastro"
   },
   {
    "tipo": "punto",
    "texto": "Un **presupuesto desglosado** de la obra",
    "voz": "Un presupuesto desglosado de la obra.",
-   "n": 2
+   "n": 2,
+   "titular": "**Presupuesto** desglosado"
   },
   {
    "tipo": "punto",
    "texto": "Estar **al corriente** con Hacienda y la Seguridad Social",
    "voz": "Y estar al corriente con Hacienda y con la Seguridad Social.",
-   "n": 3
+   "n": 3,
+   "titular": "**Al corriente**"
   },
   {
    "tipo": "cta",

@@ -4,30 +4,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Tu comunidad quiere hacer obra y pedir ayuda?",
-   "voz": "¿Tu comunidad quiere hacer obra y pedir ayuda?"
+   "voz": "¿Tu comunidad quiere hacer obra y pedir ayuda?",
+   "titular": "¿Obra en **comunidad**?"
   },
   {
    "tipo": "golpe",
    "texto": "Muchas piden el **acuerdo de junta**",
-   "voz": "Muchas piden el acuerdo de la junta."
+   "voz": "Muchas piden el acuerdo de la junta.",
+   "titular": "**Acuerdo** de junta"
   },
   {
    "tipo": "punto",
    "emoji": "🏢",
    "texto": "Muchas convocatorias piden el **acuerdo de la junta**",
-   "voz": "Muchas convocatorias de ayudas para edificios piden que la junta de propietarios haya acordado la obra."
+   "voz": "Muchas convocatorias de ayudas para edificios piden que la junta de propietarios haya acordado la obra.",
+   "titular": "Piden el **acuerdo**"
   },
   {
    "tipo": "punto",
    "emoji": "📝",
    "texto": "Debe constar en el **acta** con obra y presupuesto",
-   "voz": "Ese acuerdo debe quedar por escrito en el acta, con la obra y el presupuesto."
+   "voz": "Ese acuerdo debe quedar por escrito en el acta, con la obra y el presupuesto.",
+   "titular": "En el **acta**"
   },
   {
    "tipo": "punto",
    "emoji": "🗣️",
    "texto": "Habla con tu **administrador** con tiempo",
-   "voz": "Habla pronto con el administrador y pide que la obra y la ayuda se traten en la próxima junta."
+   "voz": "Habla pronto con el administrador y pide que la obra y la ayuda se traten en la próxima junta.",
+   "titular": "**Administrador**"
   },
   {
    "tipo": "cta",

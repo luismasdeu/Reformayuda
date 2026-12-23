@@ -4,30 +4,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Vas a pedir una ayuda y no tienes certificado digital?",
-   "voz": "¿Vas a pedir una ayuda y no tienes certificado digital?"
+   "voz": "¿Vas a pedir una ayuda y no tienes certificado digital?",
+   "titular": "¿Sin **certificado digital**?"
   },
   {
    "tipo": "golpe",
    "texto": "Te puede **complicar** mucho el trámite",
-   "voz": "Te puede complicar mucho el trámite."
+   "voz": "Te puede complicar mucho el trámite.",
+   "titular": "Trámite **complicado**"
   },
   {
    "tipo": "punto",
    "texto": "Casi todas se presentan en la **sede electrónica**",
    "voz": "Casi todas se presentan en la sede electrónica del organismo.",
-   "emoji": "💻"
+   "emoji": "💻",
+   "titular": "Sede **electrónica**"
   },
   {
    "tipo": "punto",
    "texto": "Puedes usar **certificado digital** o **Cl@ve**",
    "voz": "Puedes usar certificado digital, o Clave.",
-   "emoji": "🔑"
+   "emoji": "🔑",
+   "titular": "**Cl@ve** también vale"
   },
   {
    "tipo": "punto",
    "texto": "Si no tienes, pide **cita presencial**: muchas lo permiten",
    "voz": "Si no tienes, pide cita presencial. Muchas lo permiten.",
-   "emoji": "🏢"
+   "emoji": "🏢",
+   "titular": "Cita **presencial**"
   },
   {
    "tipo": "cta",

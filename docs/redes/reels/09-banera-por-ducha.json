@@ -4,30 +4,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Quieres cambiar la bañera por un plato de ducha?",
-   "voz": "¿Quieres cambiar la bañera por un plato de ducha?"
+   "voz": "¿Quieres cambiar la bañera por un plato de ducha?",
+   "titular": "¿Bañera por **ducha**?"
   },
   {
    "tipo": "golpe",
    "texto": "Algunos ayuntamientos **te ayudan** a pagarlo",
-   "voz": "Algunos ayuntamientos te ayudan a pagarlo."
+   "voz": "Algunos ayuntamientos te ayudan a pagarlo.",
+   "titular": "Hay **ayudas**"
   },
   {
    "tipo": "punto",
    "texto": "Son ayudas de **accesibilidad** o de adaptación del baño",
    "voz": "Suelen ser ayudas de accesibilidad o de adaptación del baño.",
-   "emoji": "♿"
+   "emoji": "♿",
+   "titular": "**Accesibilidad**"
   },
   {
    "tipo": "punto",
    "texto": "Muchas son para **mayores o personas con discapacidad**",
    "voz": "Muchas son para personas mayores o con discapacidad, pero no todas.",
-   "emoji": "👵"
+   "emoji": "👵",
+   "titular": "**Mayores** y discapacidad"
   },
   {
    "tipo": "punto",
    "texto": "Cada una tiene su plazo: **míralo antes de empezar**",
    "voz": "Cada una tiene su plazo. Míralo antes de empezar la obra.",
-   "emoji": "📅"
+   "emoji": "📅",
+   "titular": "Mira el **plazo**"
   },
   {
    "tipo": "cta",

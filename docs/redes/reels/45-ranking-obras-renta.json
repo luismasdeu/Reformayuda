@@ -5,33 +5,38 @@
   {
    "tipo": "pregunta",
    "texto": "¿Cuánto te devuelve en la renta la **obra del edificio**?",
-   "voz": "¿Cuánto te puede devolver en la renta la obra de tu edificio?"
+   "voz": "¿Cuánto te puede devolver en la renta la obra de tu edificio?",
+   "titular": "¿Obra del **edificio**?"
   },
   {
    "tipo": "golpe",
    "texto": "**3 cifras** que tienes que saber",
-   "voz": "Hay tres cifras que tienes que saber."
+   "voz": "Hay tres cifras que tienes que saber.",
+   "titular": "**3** cifras"
   },
   {
    "tipo": "punto",
    "emoji": "🥉",
    "texto": "**60 %** de lo que pagas en rehabilitación energética",
    "voz": "Primera: el sesenta por ciento de lo que pagas en la rehabilitación energética.",
-   "n": 3
+   "n": 3,
+   "titular": "El **60 %**"
   },
   {
    "tipo": "punto",
    "emoji": "🥈",
    "texto": "Sobre un máximo de **5.000 € al año**",
    "voz": "Segunda: se cuenta un máximo de cinco mil euros al año.",
-   "n": 2
+   "n": 2,
+   "titular": "**5.000 €** al año"
   },
   {
    "tipo": "punto",
    "emoji": "🥇",
    "texto": "Hasta **9.000 € de deducción** en total",
    "voz": "Y tercera: hasta nueve mil euros de deducción en total, con obras hasta finales de dos mil veintisiete.",
-   "n": 1
+   "n": 1,
+   "titular": "Hasta **9.000 €**"
   },
   {
    "tipo": "cta",

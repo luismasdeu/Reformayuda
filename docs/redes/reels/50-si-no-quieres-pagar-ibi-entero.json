@@ -5,30 +5,35 @@
   {
    "tipo": "pregunta",
    "texto": "Si no quieres seguir pagando **el IBI entero**…",
-   "voz": "Si no quieres seguir pagando el IBI entero, mira esto."
+   "voz": "Si no quieres seguir pagando el IBI entero, mira esto.",
+   "titular": "¿Pagas todo el **IBI**?"
   },
   {
    "tipo": "golpe",
    "texto": "Hay ayuntamientos que te lo rebajan **a la mitad**",
-   "voz": "Hay ayuntamientos que te lo rebajan hasta la mitad."
+   "voz": "Hay ayuntamientos que te lo rebajan hasta la mitad.",
+   "titular": "A la **mitad**"
   },
   {
    "tipo": "punto",
    "emoji": "☀️",
    "texto": "Bonificación del IBI de **hasta el 50 %** por placas solares",
-   "voz": "Muchos ayuntamientos bonifican el IBI hasta un cincuenta por ciento si pones placas solares."
+   "voz": "Muchos ayuntamientos bonifican el IBI hasta un cincuenta por ciento si pones placas solares.",
+   "titular": "Hasta **50 %** IBI"
   },
   {
    "tipo": "punto",
    "emoji": "🏗️",
    "texto": "Y el **ICIO** de la licencia, hasta el **95 %** menos",
-   "voz": "Y algunos rebajan hasta un noventa y cinco por ciento el ICIO, el impuesto de la licencia de obra."
+   "voz": "Y algunos rebajan hasta un noventa y cinco por ciento el ICIO, el impuesto de la licencia de obra.",
+   "titular": "Hasta **95 %** ICIO"
   },
   {
    "tipo": "punto",
    "emoji": "🏛️",
    "texto": "Depende de **cada ayuntamiento**: míralo antes",
-   "voz": "Pero depende de cada ayuntamiento. Mira las condiciones del tuyo antes de empezar."
+   "voz": "Pero depende de cada ayuntamiento. Mira las condiciones del tuyo antes de empezar.",
+   "titular": "Según tu **ayuntamiento**"
   },
   {
    "tipo": "cta",

@@ -4,30 +4,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Te han dado una ayuda para tu obra?",
-   "voz": "¿Te han dado una ayuda para tu obra?"
+   "voz": "¿Te han dado una ayuda para tu obra?",
+   "titular": "¿Te dieron la **ayuda**?"
   },
   {
    "tipo": "golpe",
    "texto": "Pueden **quitártela** si no la justificas",
-   "voz": "Te la pueden quitar si no la justificas bien."
+   "voz": "Te la pueden quitar si no la justificas bien.",
+   "titular": "Te la pueden **quitar**"
   },
   {
    "tipo": "punto",
    "texto": "Porque **no se justificó** bien la obra",
    "voz": "Porque no se justificó bien la obra.",
-   "emoji": "📂"
+   "emoji": "📂",
+   "titular": "Hay que **justificar**"
   },
   {
    "tipo": "punto",
    "texto": "Guarda **facturas y justificantes** de pago",
    "voz": "Guarda todas las facturas y los justificantes de pago.",
-   "emoji": "🧾"
+   "emoji": "🧾",
+   "titular": "Guarda las **facturas**"
   },
   {
    "tipo": "punto",
    "texto": "Y presenta todo **dentro del plazo** de justificación",
    "voz": "Y presenta todo dentro del plazo de justificación.",
-   "emoji": "📅"
+   "emoji": "📅",
+   "titular": "Dentro del **plazo**"
   },
   {
    "tipo": "cta",

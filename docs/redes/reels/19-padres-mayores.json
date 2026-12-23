@@ -4,30 +4,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Tus padres son mayores y su casa no está adaptada?",
-   "voz": "¿Tus padres son mayores y su casa no está adaptada?"
+   "voz": "¿Tus padres son mayores y su casa no está adaptada?",
+   "titular": "¿Padres **mayores**?"
   },
   {
    "tipo": "golpe",
    "texto": "Hay ayudas para **adaptar** la vivienda",
-   "voz": "Hay ayudas para adaptar su vivienda."
+   "voz": "Hay ayudas para adaptar su vivienda.",
+   "titular": "**Adaptar** la casa"
   },
   {
    "tipo": "punto",
    "texto": "Hay ayudas para **adaptar el interior** de la vivienda",
    "voz": "Hay ayudas para adaptar el interior de la vivienda.",
-   "emoji": "🛠️"
+   "emoji": "🛠️",
+   "titular": "Por **dentro**"
   },
   {
    "tipo": "punto",
    "texto": "Baño, puertas, **barreras**… según cada convocatoria",
    "voz": "El baño, las puertas, las barreras. Según cada convocatoria.",
-   "emoji": "🚪"
+   "emoji": "🚪",
+   "titular": "Baño y **barreras**"
   },
   {
    "tipo": "punto",
    "texto": "Las dan **ayuntamientos y comunidades**",
    "voz": "Las dan ayuntamientos y comunidades autónomas.",
-   "emoji": "🏛️"
+   "emoji": "🏛️",
+   "titular": "**Dónde** pedirlas"
   },
   {
    "tipo": "cta",

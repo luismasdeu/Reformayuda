@@ -4,30 +4,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Vas a reformar tu casa y quieres **ayudas**?",
-   "voz": "¿Vas a reformar tu casa y quieres pedir ayudas?"
+   "voz": "¿Vas a reformar tu casa y quieres pedir ayudas?",
+   "titular": "¿Vas a **reformar**?"
   },
   {
    "tipo": "golpe",
    "texto": "Sin **certificado energético** de antes, nada",
-   "voz": "Sin el certificado energético de antes, puedes quedarte sin nada."
+   "voz": "Sin el certificado energético de antes, puedes quedarte sin nada.",
+   "titular": "Sin certificado, **nada**"
   },
   {
    "tipo": "punto",
    "texto": "El **certificado de eficiencia energética** de tu vivienda",
    "voz": "El certificado de eficiencia energética de tu vivienda.",
-   "emoji": "📄"
+   "emoji": "📄",
+   "titular": "**Certificado** energético"
   },
   {
    "tipo": "punto",
    "texto": "Sin el de **antes**, no puedes demostrar que la obra mejora",
    "voz": "Sin el certificado de antes, no puedes demostrar que la obra mejora la eficiencia.",
-   "emoji": "⚠️"
+   "emoji": "⚠️",
+   "titular": "El de **antes**"
   },
   {
    "tipo": "punto",
    "texto": "Y sin eso, puedes **quedarte sin la ayuda**",
    "voz": "Y sin eso, puedes quedarte sin la ayuda o sin la deducción.",
-   "emoji": "💸"
+   "emoji": "💸",
+   "titular": "Te quedas **sin ayuda**"
   },
   {
    "tipo": "cta",

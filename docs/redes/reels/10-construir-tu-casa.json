@@ -4,30 +4,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Vas a construir tu propia casa?",
-   "voz": "¿Vas a construir tu propia casa?"
+   "voz": "¿Vas a construir tu propia casa?",
+   "titular": "¿Vas a **construir**?"
   },
   {
    "tipo": "golpe",
    "texto": "Algunos ayuntamientos **bonifican el ICIO**",
-   "voz": "Algunos ayuntamientos bonifican el ICIO, el impuesto de la licencia."
+   "voz": "Algunos ayuntamientos bonifican el ICIO, el impuesto de la licencia.",
+   "titular": "Rebaja del **ICIO**"
   },
   {
    "tipo": "punto",
    "texto": "Algunos ayuntamientos pagan parte del **proyecto** de autoconstrucción",
    "voz": "Algunos ayuntamientos pagan parte del proyecto, si construyes tu primera vivienda.",
-   "emoji": "📐"
+   "emoji": "📐",
+   "titular": "El **proyecto**"
   },
   {
    "tipo": "punto",
    "texto": "Otros **bonifican el ICIO**, el impuesto de la licencia",
    "voz": "Otros bonifican el ICIO, el impuesto de la licencia de obra.",
-   "emoji": "🏛️"
+   "emoji": "🏛️",
+   "titular": "Impuesto de **licencia**"
   },
   {
    "tipo": "punto",
    "texto": "Suelen pedir que sea tu **primera vivienda**",
    "voz": "Suelen pedir que sea tu primera vivienda y que vivas en ella.",
-   "emoji": "🏠"
+   "emoji": "🏠",
+   "titular": "**Primera** vivienda"
   },
   {
    "tipo": "cta",

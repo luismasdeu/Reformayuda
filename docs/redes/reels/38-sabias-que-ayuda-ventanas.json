@@ -5,33 +5,38 @@
   {
    "tipo": "pregunta",
    "texto": "¿Sabías qué ayuda pedir para cambiar las **ventanas**?",
-   "voz": "¿Sabías qué ayuda pedir para cambiar las ventanas de casa?"
+   "voz": "¿Sabías qué ayuda pedir para cambiar las ventanas de casa?",
+   "titular": "¿Cambias **ventanas**?"
   },
   {
    "tipo": "golpe",
    "texto": "Hay **3 vías** y casi nadie las mira todas",
-   "voz": "Hay tres vías, y casi nadie las mira todas."
+   "voz": "Hay tres vías, y casi nadie las mira todas.",
+   "titular": "**3** vías"
   },
   {
    "tipo": "punto",
    "emoji": "🧾",
    "texto": "La **deducción del IRPF** si la obra es de todo el edificio",
    "voz": "Tres. La deducción del IRPF, si las ventanas entran en una rehabilitación energética de todo el edificio.",
-   "n": 3
+   "n": 3,
+   "titular": "La **renta**"
   },
   {
    "tipo": "punto",
    "emoji": "🏛️",
    "texto": "Las ayudas de **tu comunidad** cuando hay convocatoria",
    "voz": "Dos. Las ayudas de tu comunidad autónoma, cuando hay convocatoria abierta.",
-   "n": 2
+   "n": 2,
+   "titular": "Tu **comunidad**"
   },
   {
    "tipo": "punto",
    "emoji": "📝",
    "texto": "La **bonificación del ICIO** de tu ayuntamiento",
    "voz": "Y uno. La bonificación del ICIO de tu ayuntamiento, al pedir la licencia.",
-   "n": 1
+   "n": 1,
+   "titular": "El **ICIO**"
   },
   {
    "tipo": "cta",

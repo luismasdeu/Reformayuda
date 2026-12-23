@@ -104,7 +104,7 @@ function escena(i) {
   if (s.veredicto) { const mito = /mito|falso/i.test(s.veredicto);
     cosas += pop(0.45, 540, 860, `<rect x="-330" y="-130" width="660" height="260" rx="30" fill="#fff" stroke="${mito ? C.rojo : C.verde}" stroke-width="22"/>${txt(limpio(s.veredicto).toUpperCase(), 0, 58, 160, mito ? C.rojo : C.verde)}`, -10); }
   if (s.banner) delante += pop(0.05, 540, 540, cartel(s.banner, C.rojo, "#fff"), -3);
-  if (s.abajo) delante += pop(0.3, lado ? 390 : 690, 1340, cartel(s.abajo, C.amarillo, C.tinta, 640, 46), 2);  // al lado contrario de Obri
+  if (s.abajo && noticia && i === 0) delante += pop(0.3, lado ? 390 : 690, 1340, cartel(s.abajo, C.amarillo, C.tinta, 640, 46), 2);  // al lado contrario de Obri
   if (s.marca) delante += pop(0.35, 930, 640, `<circle r="70" fill="${s.marca === "mal" ? C.rojo : "#2DB36F"}" ${S}/><path d="${s.marca === "mal" ? "M-28 -28 L28 28 M28 -28 L-28 28" : "M-32 2 L-8 26 L34 -24"}" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round"/>`);
   if (noticia) delante += `<rect y="1700" width="1080" height="120" fill="${C.rojo}"/><text x="${1080 - ((t * 190) % (limpio(noticia).length * 30 + 1080))}" y="1778" font-size="52" fill="#fff">${limpio(noticia)}</text><g transform="translate(760 150)"><rect x="-20" y="-44" width="250" height="66" rx="14" fill="${C.rojo}"/><circle cx="14" cy="-11" r="11" fill="#fff" opacity="${Math.floor(t * 2) % 2 ? 1 : 0.2}"/><text x="42" y="3" font-size="38" fill="#fff">EN DIRECTO</text></g>`;
   return { fondo, cosas, delante, ropa, o, cam: [1 + 0.05 * (lt / dur), 540, 900] };

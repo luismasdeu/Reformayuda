@@ -4,30 +4,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Te enteras tarde de las ayudas para obras?",
-   "voz": "¿Te enteras tarde de las ayudas para obras?"
+   "voz": "¿Te enteras tarde de las ayudas para obras?",
+   "titular": "¿Te enteras **tarde**?"
   },
   {
    "tipo": "golpe",
    "texto": "Entérate **el primer día**",
-   "voz": "Entérate el primer día, gratis."
+   "voz": "Entérate el primer día, gratis.",
+   "titular": "El **primer** día"
   },
   {
    "tipo": "punto",
    "texto": "Únete al canal de **Telegram** de Obrayuda",
    "voz": "Únete al canal de Telegram de Obrayuda.",
-   "emoji": "📲"
+   "emoji": "📲",
+   "titular": "Canal de **Telegram**"
   },
   {
    "tipo": "punto",
    "texto": "Cada mañana publicamos las **ayudas nuevas** del boletín",
    "voz": "Cada mañana publicamos las ayudas nuevas que salen en el boletín.",
-   "emoji": "📰"
+   "emoji": "📰",
+   "titular": "**Cada** mañana"
   },
   {
    "tipo": "punto",
    "texto": "Gratis y **sin escribirte con nadie**",
    "voz": "Es gratis, y no tienes que hablar con nadie.",
-   "emoji": "✅"
+   "emoji": "✅",
+   "titular": "**Gratis**"
   },
   {
    "tipo": "cta",

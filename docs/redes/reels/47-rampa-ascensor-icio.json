@@ -5,30 +5,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Tu edificio necesita **rampa o ascensor** y os frena el coste?",
-   "voz": "¿Tu edificio necesita una rampa o un ascensor, y lo que os frena es el coste?"
+   "voz": "¿Tu edificio necesita una rampa o un ascensor, y lo que os frena es el coste?",
+   "titular": "¿**Rampa** o ascensor?"
   },
   {
    "tipo": "golpe",
    "texto": "Hay un impuesto que se puede **rebajar hasta el 95 %**",
-   "voz": "Hay un impuesto de la obra que se puede rebajar hasta el noventa y cinco por ciento."
+   "voz": "Hay un impuesto de la obra que se puede rebajar hasta el noventa y cinco por ciento.",
+   "titular": "Hasta **95 %** menos"
   },
   {
    "tipo": "punto",
    "emoji": "🏛️",
    "texto": "Las obras con licencia pagan el **ICIO**, un impuesto municipal",
-   "voz": "Las obras que piden licencia pagan el ICIO. Es un impuesto del ayuntamiento. Pero ojo."
+   "voz": "Las obras que piden licencia pagan el ICIO. Es un impuesto del ayuntamiento. Pero ojo.",
+   "titular": "El **ICIO**"
   },
   {
    "tipo": "punto",
    "emoji": "♿",
    "texto": "En obras de **accesibilidad**, muchos ayuntamientos lo rebajan",
-   "voz": "En obras de accesibilidad, como una rampa o un ascensor, muchos ayuntamientos lo rebajan."
+   "voz": "En obras de accesibilidad, como una rampa o un ascensor, muchos ayuntamientos lo rebajan.",
+   "titular": "**Accesibilidad**"
   },
   {
    "tipo": "punto",
    "emoji": "📜",
    "texto": "Hasta el **95 %**: míralo en su ordenanza fiscal",
-   "voz": "La rebaja puede llegar al noventa y cinco por ciento. Cada ayuntamiento lo decide en su ordenanza fiscal."
+   "voz": "La rebaja puede llegar al noventa y cinco por ciento. Cada ayuntamiento lo decide en su ordenanza fiscal.",
+   "titular": "Mira la **ordenanza**"
   },
   {
    "tipo": "cta",

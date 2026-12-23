@@ -5,30 +5,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Obra en **tu piso** o en **todo el edificio**?",
-   "voz": "¿Hacer la obra solo en tu piso, o en todo el edificio?"
+   "voz": "¿Hacer la obra solo en tu piso, o en todo el edificio?",
+   "titular": "¿Piso o **edificio**?"
   },
   {
    "tipo": "golpe",
    "texto": "Mucha gente lo descarta… y **deja dinero** en la mesa",
-   "voz": "Mucha gente descarta la del edificio. Y puede que deje dinero en la mesa."
+   "voz": "Mucha gente descarta la del edificio. Y puede que deje dinero en la mesa.",
+   "titular": "No lo **descartes**"
   },
   {
    "tipo": "punto",
    "emoji": "🏠",
    "texto": "En tu vivienda, el 20 y 40 % solo cubren obras **hasta el 31-12-2026**",
-   "voz": "En tu vivienda, el veinte y el cuarenta por ciento solo cubren obras hechas hasta el final de dos mil veintiséis."
+   "voz": "En tu vivienda, el veinte y el cuarenta por ciento solo cubren obras hechas hasta el final de dos mil veintiséis.",
+   "titular": "Tu piso: hasta **2026**"
   },
   {
    "tipo": "punto",
    "emoji": "🏢",
    "texto": "En el edificio: hasta el **60 %**, obras hasta fines de 2027",
-   "voz": "Si la obra es de todo el edificio, cada propietario puede llegar al sesenta por ciento, con obras hasta finales de dos mil veintisiete."
+   "voz": "Si la obra es de todo el edificio, cada propietario puede llegar al sesenta por ciento, con obras hasta finales de dos mil veintisiete.",
+   "titular": "Edificio: **60 %**"
   },
   {
    "tipo": "punto",
    "emoji": "💶",
    "texto": "Con un límite de **9.000 € en total**",
-   "voz": "Con un límite de nueve mil euros en total. Siempre con certificado energético antes y después."
+   "voz": "Con un límite de nueve mil euros en total. Siempre con certificado energético antes y después.",
+   "titular": "Máximo **9.000 €**"
   },
   {
    "tipo": "cta",

@@ -4,30 +4,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Has acabado la obra y no has justificado la ayuda?",
-   "voz": "¿Has acabado la obra y no has justificado la ayuda?"
+   "voz": "¿Has acabado la obra y no has justificado la ayuda?",
+   "titular": "¿Sin **justificar**?"
   },
   {
    "tipo": "golpe",
    "texto": "Puedes **perderla**",
-   "voz": "Puedes perderla."
+   "voz": "Puedes perderla.",
+   "titular": "La puedes **perder**"
   },
   {
    "tipo": "punto",
    "emoji": "🧾",
    "texto": "Muchas ayudas piden **demostrar** la obra y el pago",
-   "voz": "En muchas ayudas tienes que demostrar que hiciste la obra y que la pagaste."
+   "voz": "En muchas ayudas tienes que demostrar que hiciste la obra y que la pagaste.",
+   "titular": "**Demuéstralo**"
   },
   {
    "tipo": "punto",
    "emoji": "⏳",
    "texto": "Mira el **plazo de justificación** de tu convocatoria",
-   "voz": "Cada convocatoria marca un plazo para justificar. Si lo pasas, puedes perder la ayuda aunque la obra esté bien hecha."
+   "voz": "Cada convocatoria marca un plazo para justificar. Si lo pasas, puedes perder la ayuda aunque la obra esté bien hecha.",
+   "titular": "Mira el **plazo**"
   },
   {
    "tipo": "punto",
    "emoji": "📁",
    "texto": "Prepara **facturas, pagos y fotos** desde el día uno",
-   "voz": "Ve guardando facturas, justificantes de pago y fotos desde el primer día."
+   "voz": "Ve guardando facturas, justificantes de pago y fotos desde el primer día.",
+   "titular": "Facturas y **fotos**"
   },
   {
    "tipo": "cta",

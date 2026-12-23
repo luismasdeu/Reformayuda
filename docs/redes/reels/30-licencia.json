@@ -4,30 +4,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Vas a empezar una obra sin licencia?",
-   "voz": "¿Vas a empezar una obra sin licencia?"
+   "voz": "¿Vas a empezar una obra sin licencia?",
+   "titular": "¿Obra **sin licencia**?"
   },
   {
    "tipo": "golpe",
    "texto": "Te pueden **negar la ayuda**",
-   "voz": "Te pueden negar la ayuda."
+   "voz": "Te pueden negar la ayuda.",
+   "titular": "Te la **niegan**"
   },
   {
    "tipo": "punto",
    "texto": "Muchas ayudas piden la **licencia o comunicación** de obra",
    "voz": "Muchas ayudas piden la licencia o la comunicación previa de obra.",
-   "emoji": "📑"
+   "emoji": "📑",
+   "titular": "Piden **licencia**"
   },
   {
    "tipo": "punto",
    "texto": "Pídela **antes de empezar**",
    "voz": "Pídela antes de empezar.",
-   "emoji": "⏳"
+   "emoji": "⏳",
+   "titular": "**Antes** de empezar"
   },
   {
    "tipo": "punto",
    "texto": "Y aprovecha para preguntar por la **rebaja del ICIO**",
    "voz": "Y aprovecha para preguntar si hay rebaja del ICIO.",
-   "emoji": "💶"
+   "emoji": "💶",
+   "titular": "Rebaja del **ICIO**"
   },
   {
    "tipo": "cta",

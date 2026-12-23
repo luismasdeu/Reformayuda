@@ -4,30 +4,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Vas a poner placas solares en casa?",
-   "voz": "¿Vas a poner placas solares en casa?"
+   "voz": "¿Vas a poner placas solares en casa?",
+   "titular": "¿**Placas** solares?"
   },
   {
    "tipo": "golpe",
    "texto": "Hay **3 ahorros** que casi nadie aprovecha",
-   "voz": "Hay tres ahorros que casi nadie aprovecha."
+   "voz": "Hay tres ahorros que casi nadie aprovecha.",
+   "titular": "**3** ahorros"
   },
   {
    "tipo": "punto",
    "texto": "Rebaja del **IBI** en muchos ayuntamientos",
    "voz": "Uno: la rebaja del IBI en muchos ayuntamientos.",
-   "n": 1
+   "n": 1,
+   "titular": "Rebaja del **IBI**"
   },
   {
    "tipo": "punto",
    "texto": "Rebaja del **ICIO** al pedir la licencia",
    "voz": "Dos: la rebaja del ICIO al pedir la licencia.",
-   "n": 2
+   "n": 2,
+   "titular": "Rebaja del **ICIO**"
   },
   {
    "tipo": "punto",
    "texto": "Y las ayudas de **tu comunidad** para renovables",
    "voz": "Y tres: las ayudas de tu comunidad autónoma para renovables, cuando hay convocatoria abierta.",
-   "n": 3
+   "n": 3,
+   "titular": "Ayudas de tu **comunidad**"
   },
   {
    "tipo": "cta",

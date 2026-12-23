@@ -4,30 +4,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Vas a empezar una obra en casa?",
-   "voz": "¿Vas a empezar una obra en casa?"
+   "voz": "¿Vas a empezar una obra en casa?",
+   "titular": "¿Vas a hacer **obra**?"
   },
   {
    "tipo": "golpe",
    "texto": "Haz **fotos del antes** o te las pedirán",
-   "voz": "Haz fotos del antes, porque muchas ayudas te las piden."
+   "voz": "Haz fotos del antes, porque muchas ayudas te las piden.",
+   "titular": "**Fotos** del antes"
   },
   {
    "tipo": "punto",
    "emoji": "📷",
    "texto": "Muchas ayudas piden **fotos del antes**",
-   "voz": "Muchas ayudas piden fotos del estado inicial para comprobar que la obra era necesaria."
+   "voz": "Muchas ayudas piden fotos del estado inicial para comprobar que la obra era necesaria.",
+   "titular": "Te las **piden**"
   },
   {
    "tipo": "punto",
    "emoji": "🔨",
    "texto": "Y también del **durante y el después**",
-   "voz": "Haz fotos mientras avanza la obra y cuando termine, desde los mismos ángulos."
+   "voz": "Haz fotos mientras avanza la obra y cuando termine, desde los mismos ángulos.",
+   "titular": "**Durante** y después"
   },
   {
    "tipo": "punto",
    "emoji": "☁️",
    "texto": "Guárdalas con **fecha** y en la nube",
-   "voz": "Guárdalas con fecha y en la nube, junto a facturas y presupuestos, por si te las piden."
+   "voz": "Guárdalas con fecha y en la nube, junto a facturas y presupuestos, por si te las piden.",
+   "titular": "Con **fecha**"
   },
   {
    "tipo": "cta",

@@ -4,30 +4,35 @@
   {
    "tipo": "pregunta",
    "texto": "¿Vives en una casa antigua?",
-   "voz": "¿Vives en una casa antigua?"
+   "voz": "¿Vives en una casa antigua?",
+   "titular": "¿Casa **antigua**?"
   },
   {
    "tipo": "golpe",
    "texto": "Puedes tener **más ayudas** de las que crees",
-   "voz": "Puedes tener más ayudas de las que crees."
+   "voz": "Puedes tener más ayudas de las que crees.",
+   "titular": "**Más** ayudas"
   },
   {
    "tipo": "punto",
    "texto": "Muchas ayudas son para edificios **de antes de cierto año**",
    "voz": "Muchas ayudas de rehabilitación son para edificios de antes de cierto año.",
-   "emoji": "📅"
+   "emoji": "📅",
+   "titular": "El **año** importa"
   },
   {
    "tipo": "punto",
    "texto": "Cuanto más mejora la obra la eficiencia, **más ayuda**",
    "voz": "Y cuanto más mejora la obra la eficiencia, más ayuda suele haber.",
-   "emoji": "📈"
+   "emoji": "📈",
+   "titular": "Más mejora, **más ayuda**"
   },
   {
    "tipo": "punto",
    "texto": "Revisa el **año de construcción** en el catastro",
    "voz": "Revisa el año de construcción en el catastro.",
-   "emoji": "🗺️"
+   "emoji": "🗺️",
+   "titular": "Mira el **catastro**"
   },
   {
    "tipo": "cta",
