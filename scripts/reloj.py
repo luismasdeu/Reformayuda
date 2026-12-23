@@ -30,6 +30,7 @@ CADA = 15 * 60
 # nombre, workflow, hora (España), días de la semana (0 = lunes), datos del lanzamiento
 TAREAS = [
     ("buscar", "actualizar.yml", "06:17", range(7), {}),
+    ("voces", "redes-voces.yml", "09:19", range(7), {}),  # graba voces de la cola (el cupo gratuito se renueva a las 9:00)
     ("generar", "redes-generar.yml", "07:23", [0], {}),
     ("carrusel", "redes.yml", "12:17", range(6), {"formato": "carrusel"}),
     ("reel-prueba", "redes.yml", "14:37", range(7), {"formato": "reel", "modo": "prueba"}),  # solo para quien no sigue la cuenta

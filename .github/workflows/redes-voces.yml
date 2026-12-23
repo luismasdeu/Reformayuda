@@ -1,0 +1,41 @@
+# Graba por adelantado la voz de los reels de la cola (unas pocas al día: el cupo gratuito es pequeño).
+# La lanza el Reloj cada mañana. Así los reels de la cola ya no dependen de que Google responda ese día.
+name: Redes · grabar voces
+
+on:
+  workflow_dispatch:
+    inputs:
+      maximo:
+        description: "Cuántas voces como mucho en esta pasada"
+        default: "6"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: redes-voces
+  cancel-in-progress: false
+
+jobs:
+  grabar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Grabar las que falten
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MAXIMO: ${{ inputs.maximo || '6' }}
+        run: python scripts/redes/voz_gemini.py preparar 999 "$MAXIMO"
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name "reformayuda-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          [ -d docs/redes/voz-cache ] && git add -A docs/redes/voz-cache
+          git diff --cached --quiet || (git commit -q -m "Redes: voces preparadas" && for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break || (git rebase --abort 2>/dev/null; sleep 7); done)
