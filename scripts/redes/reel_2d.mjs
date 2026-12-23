@@ -59,7 +59,7 @@ body{margin:0;width:${W}px;height:${H}px;overflow:hidden;font-family:Bric;font-w
 #sub span.on{background:#FFC23D;color:#11302A;-webkit-text-stroke:0}
 #barra{position:absolute;left:0;top:0;height:12px;background:#FFC23D} #flash{position:absolute;inset:0;background:#fff;opacity:0}
 </style></head><body><div id="c"></div><div id="barra"></div><div class="marca">⌂ @obrayuda</div><div id="tit"></div><div id="sub"></div><div id="flash"></div>
-<script src="/vendor/gsap-3.14.2.min.js"></script><script type="module" src="/escena.js"></script></body></html>`;
+<script type="module" src="/escena.js"></script></body></html>`;
 
 const nav = await chromium.launch();
 const pag = await nav.newPage({ viewport: { width: W, height: H } });
@@ -75,12 +75,12 @@ await pag.goto("http://reel.local/");
 await pag.waitForFunction(() => window.listo);
 // para que no se repitan los dibujos, se evitan los de los 12 últimos reels publicados
 const publicadas = path.join(RAIZ, "docs/redes/publicadas");
-const evitar = fs.existsSync(publicadas) ? fs.readdirSync(publicadas).filter((d) => d.includes("reel") && path.resolve(publicadas, d) !== path.resolve(salida)).sort().slice(-12)
+const evitar = fs.existsSync(publicadas) ? fs.readdirSync(publicadas).filter((d) => d.includes("reel") && path.resolve(publicadas, d) !== path.resolve(salida)).sort().slice(-30)
   .flatMap((d) => { try { return JSON.parse(fs.readFileSync(path.join(publicadas, d, "visuales.json"), "utf8")); } catch { return []; } }).filter(Boolean) : [];
 const elegidos = await pag.evaluate(([x, g, extra]) => window.preparar(x, g, extra), [escenas.map((e) => [e.a, e.d]),
   escenas.map(({ tipo, texto, voz, palabra, visual, pal, cifra, pie, veredicto, comentario, banner, abajo, marca }) => ({ tipo, texto, voz, palabra, visual, pal, cifra, pie, veredicto, comentario, banner, abajo, marca })),
   { evitar, noticia: guion.noticia ? guion.rotulo || "NUEVA AYUDA PARA OBRAS · OBRAYUDA.ES" : "" }]);
-console.log("Dibujos:", elegidos.join(", "));
+console.log("Dibujos:", elegidos.filter((v) => v.startsWith("d:")).map((v) => v.slice(2)).join(", "));
 fs.writeFileSync(path.join(salida, "visuales.json"), JSON.stringify(elegidos) + "\n");
 
 const marca = (s) => s.replace(/ (?=[%€])/g, "\u00a0").replace(/\*\*(.+?)\*\*/g, "<em>$1</em>");
