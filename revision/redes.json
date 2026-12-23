@@ -444,6 +444,15 @@
    "tipo": "guion",
    "instagram": "17996922039092507",
    "prueba": true
+  },
+  {
+   "fecha": "2026-12-23",
+   "formato": "reel",
+   "nombre": "00-por-que-la-cree",
+   "tipo": "guion",
+   "facebook": "1175778205311942",
+   "error": "Instagram: subida del vídeo: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+   "youtube": "ka5ZuqJ2-eI"
   }
  ],
  "borradas_por_error": [
