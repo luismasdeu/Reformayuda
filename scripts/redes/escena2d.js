@@ -1,7 +1,6 @@
 // Dibujo de los reels (window.pintar(t) pinta el instante t): fondo, dibujo de la biblioteca, gesto y ropa de Obri según lo que se dice.
 import { obriSVG } from "./mascota.mjs";
-import { VISUALES as BASE } from "./visuales.mjs";
-import { EXTRA, elegirVisual } from "./visuales_extra.mjs";
+import { dibujos, fondos, ropas } from "./dibujos2d.js";
 const C = { verde: "#0D7A63", amarillo: "#FFC23D", coral: "#FF6B4A", crema: "#FFF4E0", tinta: "#11302A", blanco: "#fff", rojo: "#E5322D", noche: "#122747", azul: "#4FB3E8", ok: "#43D17A" };
 const S = `stroke="${C.tinta}" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"`;
 const $ = (id) => document.getElementById(id);
@@ -35,8 +34,6 @@ const confeti = (n) => Array.from({ length: n }, (_, k) => { const f = (t * (0.3
 const doc = (titulo, letra, color) => `<rect x="-170" y="-230" width="340" height="460" rx="22" fill="#fff" ${S}/><rect x="-170" y="-230" width="340" height="100" rx="22" fill="${C.tinta}"/>${txt(titulo, 0, -162, 56, "#fff")}${["#1b9e4b", "#8cc63f", "#ffd200", "#f7941d", "#e2001a"].map((c, k) => `<rect x="-130" y="${-95 + k * 46}" width="${100 + k * 40}" height="32" rx="6" fill="${c}"/>`).join("")}<g transform="translate(70 150)"><rect x="-60" y="-60" width="120" height="120" rx="20" fill="${color}" ${S}/>${txt(letra, 0, 30, 90, "#fff")}</g>`;
 const calendario = (dia, anio, pie) => `<rect x="-170" y="-150" width="340" height="300" rx="24" fill="#fff" ${S}/><rect x="-170" y="-150" width="340" height="80" rx="24" fill="${C.rojo}" ${S}/>${txt(`DIC ${anio}`, 0, -92, 50, "#fff")}${txt(dia, 0, 62, 140)}${txt(pie, 0, 122, 40, C.verde)}`;
 
-const VIS = { ...BASE, ...EXTRA };
-const EXTRA_MANO = Object.fromEntries(Object.entries(EXTRA).filter(([k]) => !k.startsWith("gen-")));
 const cont = document.getElementById("c");
 cont.innerHTML = `<svg width="1080" height="1920" viewBox="0 0 1080 1920" font-family="Bric" font-weight="800"><g id="cam"><g id="fondo"></g><g id="cosas"></g><g id="vis"></g><g id="obri">${obriSVG().replace('<g id="o">', '<g>')}<g id="ropa"></g></g><g id="delante"></g></g></svg>`;
 const bufanda = `<path d="M62 278 Q150 312 238 278 L240 302 Q150 340 60 302 Z" fill="${C.rojo}" ${S}/><path d="M196 300 L222 366 L194 372 L172 312 Z" fill="${C.rojo}" ${S}/>`;
@@ -56,39 +53,45 @@ const cartel = (s, fondo, color, w = 860, tam = 52) => {
 
 const temas = (s) => `${s.texto} ${s.voz}`.replace(/\*\*/g, "").toLowerCase();
 
-function planear(escenas, evitar) {
-  const usadas = new Set(); let cambios = 0;
+// Se elige siempre lo que lleva más tiempo sin salir: primero entre los dibujos que explican la frase
+// y, sin repetir nunca dentro del mismo reel. «vistos» = lo usado en los últimos reels, de antiguo a reciente.
+function planear(escenas, vistos) {
+  const R = { p: () => "", t: 0, C, S, txt, azar }, D = dibujos(R);
+  const semilla = [...escenas.map((s) => s.voz).join("")].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
+  const usados = new Set();
+  const elegir = (lista, clave, n) => {
+    const libres = lista.filter((v) => !usados.has(clave + v));
+    const peso = (v) => vistos.lastIndexOf(clave + v) * 1000 + ((semilla + n * 7919 + [...v].reduce((h, c) => h * 33 + c.charCodeAt(0), 5)) % 997);
+    const v = (libres.length ? libres : lista).sort((a, b) => peso(a) - peso(b))[0];
+    usados.add(clave + v); return v;
+  };
+  const FONDOS = Object.keys(fondos(R));
   return escenas.map((s, i) => {
     const x = temas(s), p = { tipo: s.tipo, palabra: s.palabra };
     p.frio = /fr[ií]o|fr[ií]a|calefac|invierno/.test(x);
     p.dinero = /€|euros|dinero|deducci|desgrav|renta|irpf|ahorr|cobr|pagan/.test(x);
     p.papeles = /certificad|papel|factura|document|bases|convocatoria|solicit|licencia|bolet[ií]n/.test(x);
-    // la casa dibujada (con el calor que se escapa o el aislante) cuando se habla de aislar
-    if (/tejado|aisla|se (te )?escapa/.test(x) && !["cta", "cifra"].includes(s.tipo) && !s.veredicto) p.casa = /aisla(r|lo|miento)/.test(x) && !/sin aislar|escapa/.test(x) ? "aislada" : "calor";
-    else if (s.tipo === "pregunta" && p.frio) p.casa = "salon";
-    if (!p.casa && s.tipo !== "cta" && s.tipo !== "cifra" && !s.veredicto) { const giro = i + escenas[0].voz.length;  // primero los dibujos hechos a medida; si ninguno encaja, los de la biblioteca grande
-      p.visual = s.visual || (/certificado energ/.test(x) && !usadas.has("etiqueta") && "etiqueta") || elegirVisual(s, usadas, { ...BASE, ...EXTRA_MANO }, evitar, i === 0, new Set(), giro) || elegirVisual(s, usadas, VIS, evitar, i === 0, new Set(), giro); if (p.visual) usadas.add(p.visual); }
-    p.fondo = s.tipo === "cta" ? "escenario" : p.casa === "salon" ? "salon" : p.casa ? "ciudad" : s.tipo === "golpe" ? "verde" : ["ciudad", "azul", "verde"][cambios++ % 3];
+    if (s.tipo !== "cta" && s.tipo !== "cifra" && !s.veredicto) {
+      const encajan = Object.keys(D).filter((n) => D[n][0].test(x));
+      const libres = encajan.filter((n) => !usados.has("d:" + n) && !vistos.slice(-12).includes("d:" + n));
+      // si lo que encaja ya ha salido hace poco, vale cualquiera de los comodines que no haya salido
+      p.dibujo = libres.length ? elegir(libres, "d:", i) : elegir(encajan.length > 2 ? encajan : [...encajan, "duda", "apreton", "herramientas", "bombilla", "semaforo", "lupa-casa"], "d:", i);
+    }
+    p.fondo = s.tipo === "cta" ? "escenario" : elegir(FONDOS, "f:", i);
+    p.ropa = p.frio && !usados.has("r:bufanda") ? (usados.add("r:bufanda"), "bufanda") : elegir(Object.keys(ropas(R)).filter((n) => n !== "bufanda"), "r:", i);
     return p;
   });
 }
 
 function escena(i) {
   const p = plan[i], s = G[i];
-  let fondo = "", cosas = "", delante = "", ropa = p.frio ? bufanda : p.dinero ? pajarita : p.papeles ? gafas : "";
-  const lado = i % 2, o = { x: lado ? 880 : 200, y: 1500, e: 1.1, brazos: lado ? [12, -8, -12, 8] : [12, -8, -12, 8], boca: "sonrisa", tiembla: 0, salto: 0 };
-  o.brazos = lado ? [130, 30, -12, 8] : [12, -8, -130, -30];  // señala hacia el dibujo
+  let fondo = "", cosas = "", delante = "";
+  const lado = i % 2, o = { x: lado ? 880 : 200, y: 1500, e: 1.1, brazos: lado ? [130, 30, -12, 8] : [12, -8, -130, -30], boca: "sonrisa", tiembla: p.frio && i === 0 ? 6 : 0, salto: 0 };
   o.boca = p.tipo === "pregunta" ? "abierta" : p.tipo === "golpe" ? "grande" : ["sonrisa", "ladeada", "grande"][i % 3];
-  if (p.fondo === "salon") fondo = salon(true);
-  else if (p.fondo === "ciudad") fondo = ciudad();
-  else if (p.fondo === "verde") fondo = rayos(C.verde) + (p.dinero ? lluvia(14) : "");
-  else if (p.fondo === "azul") fondo = rayos("#1F5C8C") + (p.dinero ? lluvia(10) : "");
-  else fondo = escenario();
-  if (p.casa === "salon") { cosas = pop(0, 850, 820, termometro(19 - 5 * suave(lt / dur / 0.8), C.azul)); Object.assign(o, { x: 540, y: 1470, e: 1.8, brazos: [-22, -78, 22, 78], boca: "triste", tiembla: 7 }); }
-  if (p.casa === "calor") cosas = casa(false) + calor(22, 930, 420) + pop(0.3, 880, 720, termometro(14, C.azul));
-  if (p.casa === "aislada") { const cae = muelle((lt - 0.25) / 0.6);
-    cosas = casa(lt > 0.7) + `<g transform="translate(0 ${(1 - cae) * -900})">${Array.from({ length: 8 }, (_, k) => `<rect x="${220 + k * 82}" y="955" width="80" height="62" rx="26" fill="${C.amarillo}" ${S}/>`).join("")}</g>` + pop(0.45, 880, 760, termometro(14 + 7 * suave((lt / dur - 0.45) / 0.4), C.coral)); }
-  if (p.casa && p.casa !== "salon") Object.assign(o, { x: lado ? 870 : 210, y: 1500 });
+  const h = { p: (n, x, y, dentro, giro = 0) => pop(Math.min(0.55, n * 0.11), x, y, dentro, giro), t, C, S, txt, azar };
+  const ropa = ropas(h)[p.ropa] || "";
+  fondo = p.fondo === "escenario" ? escenario() : fondos(h)[p.fondo]() + (p.dinero && ["verde", "azul", "morado"].includes(p.fondo) ? lluvia(10) : "");
+  if (p.dibujo) cosas = `<g transform="translate(540 870)">${dibujos(h)[p.dibujo][1]()}</g>`;
   if (p.tipo === "cta") {
     const palabra = (p.palabra || "AYUDA").toUpperCase(), luces = Array.from({ length: 22 }, (_, k) => { const x = k < 9 ? -360 + k * 90 : k < 11 ? 390 : k < 20 ? 360 - (k - 11) * 90 : -390, y = k < 9 ? -150 : k < 11 ? -50 + (k - 9) * 100 : k < 20 ? 150 : 50 - (k - 20) * 100; return `<circle cx="${x}" cy="${y}" r="14" fill="${(k + Math.floor(t * 8)) % 2 ? C.amarillo : "#fff"}"/>`; }).join("");
     const [arriba, abajo] = s.comentario ? ["CUÉNTAMELO", "ABAJO"] : ["COMENTA", palabra];
@@ -111,31 +114,16 @@ function escena(i) {
 }
 
 window.sonidos = [];
-let linea;
 window.preparar = async (tiempos, escenas, extra = {}) => {
-  T = tiempos; G = escenas; noticia = extra.noticia || ""; plan = planear(escenas, new Set(extra.evitar || [])); await document.fonts.ready;
-  linea = gsap.timeline({ paused: true });
-  let html = ""; const codigo = [], sonidos = [];
-  plan.forEach((p, i) => {
-    const [a, d] = T[i]; sonidos.push(a + 0.08);
-    if (!p.visual) { if (p.casa === "aislada") sonidos.push(a + 0.6, a + d * 0.5); else if (p.tipo === "cta") sonidos.push(a + d * 0.05 + 0.05); return; }
-    const en = (re, frac) => { const w = G[i].pal.find((x) => re.test(x.w)); return Math.round((a + (w ? w.ini : d * frac)) * 1000) / 1000; };
-    const r = VIS[p.visual]({ id: `v${i}`, a, d, en, s: G[i] });
-    html += `<g id="esc${i}" display="none"><svg x="45" y="560" width="990" height="682" viewBox="0 0 900 620" overflow="visible">${r.svg}</svg></g>`;
-    codigo.push(...r.tl); (r.sfx || []).forEach(([, en]) => sonidos.push(en));
-  });
-  $("vis").innerHTML = html;
-  new Function("tl", "gsap", codigo.join("\n"))(linea, gsap);
-  window.sonidos = sonidos;
-  return plan.map((p) => p.visual || null);
+  T = tiempos; G = escenas; noticia = extra.noticia || ""; plan = planear(escenas, extra.evitar || []); await document.fonts.ready;
+  window.sonidos = plan.flatMap((p, i) => { const [a, d] = T[i]; return p.tipo === "cta" ? [a + 0.08, a + d * 0.05 + 0.05] : [a + 0.08, a + d * 0.11 + 0.1, a + d * 0.33 + 0.1]; });
+  return plan.flatMap((p) => [p.dibujo && "d:" + p.dibujo, p.fondo && "f:" + p.fondo, p.ropa && "r:" + p.ropa].filter(Boolean));
 };
 window.pintar = (tt) => {
   t = tt; let i = T.findIndex(([a, d]) => t < a + d); if (i < 0) i = T.length - 1;
   [, dur] = T[i]; lt = t - T[i][0];
   const e = escena(i);
   $("fondo").innerHTML = e.fondo; $("cosas").innerHTML = e.cosas; $("delante").innerHTML = e.delante; $("ropa").innerHTML = e.ropa;
-  plan.forEach((p, k) => $(`esc${k}`)?.setAttribute("display", k === i ? "inline" : "none"));
-  linea.seek(t, false);
   const o = e.o, entra = i ? muelle(lt / 0.4) : 1;
   const x = o.x + Math.sin(t * 40) * o.tiembla, y = o.y - o.salto + (1 - entra) * 260;
   $("obri").setAttribute("transform", `translate(${x} ${y}) scale(${o.e} ${o.e * (1 - 0.015 * Math.sin(t * 5))}) translate(-150 -355)`);
