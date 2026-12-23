@@ -126,7 +126,7 @@ export function variantesB(h) {
     "bloque": [
       () => fila([[-270, 340, "#E9DCC3"], [0, 520, "#E07A4F"], [270, 420, C.crema]], ([x, a, col], k) => p(k, x, 260, r(-115, -a, 230, a, col, 8) + fila(Array.from({ length: Math.floor(a / 100) * 2 }, (_, j) => j), (j) => r(-80 + (j % 2) * 100, -a + 40 + Math.floor(j / 2) * 95, 60, 62, AZ2, 6)))),
       () => p(0, -40, 20, r(-270, -280, 540, 540, "#C9C3B4") + r(-270 , -280, 270 * Math.min(2, t), 540, C.crema, 0) + fila([0, 1, 2, 3, 4, 5, 6, 7, 8], (k) => r(-210 + (k % 3) * 160, -230 + Math.floor(k / 3) * 160, 100, 100, AZ2, 6))) + p(1, 320, 60, persona("#4FB3E8") + casco(0, -100)),
-      () => p(0, 0, 40, r(-220, -270, 440, 520, "#4A6B7A") + fila([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], (k) => r(-180 + (k % 3) * 130, -230 + Math.floor(k / 3) * 105, 90, 76, "#FFD98A", 6))) + p(1, -300, 80, bocadillo(150, "60 %")) + p(2, 300, -100, bocadillo(150, "B")) + p(3, 300, 200, arbol(0, -30)),
+      () => p(0, 0, 40, r(-220, -270, 440, 520, "#4A6B7A") + fila([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], (k) => r(-180 + (k % 3) * 130, -230 + Math.floor(k / 3) * 105, 90, 76, "#FFD98A", 6))) + p(1, -300, 80, bocadillo(150, "%")) + p(2, 300, -100, bocadillo(150, "A+")) + p(3, 300, 200, arbol(0, -30)),
     ],
     "portatil-sede": [
       () => p(0, 0, 0, pantalla(r(-150, -140, 300, 220, "#EEF1F2") + r(-110, -90, 80, 60, C.amarillo, 10) + lineas(-10, -90, 130, 2, 30) + txt("certificado", 0, 40, 42) + r(-90, 100, 180, 36, VE, 10))) + p(1, 300, -210, check),
@@ -155,7 +155,7 @@ export function variantesB(h) {
     ],
     "humedad": [
       () => p(0, 0, 30, r(-320, -260, 640, 520, C.crema) + fila([[-260, -200, 80], [-180, -170, 55], [-250, -110, 45], [230, 190, 90], [150, 215, 55]], ([x, y, rad]) => `<circle cx="${x}" cy="${y}" r="${rad + vaiven(2, 6)}" fill="#6F8F5A" opacity=".75"/>`)) + p(1, 60, 20, persona("#4FB3E8")) + p(2, 250, -170, bocadillo(200, "moho")),
-      () => p(0, -80, 0, ventana(400, 440, "#fff", "#7FA8B8")) + fila([0, 1, 2, 3, 4], (k) => gotas(-230 + k * 70, -80, 1, "#fff")) + p(1, 260, 100, r(-90, -130, 180, 260, "#fff", 40) + txt("85 %", 0, 0, 62, "#2E8BC9") + txt("humedad", 0, 70, 32)),
+      () => p(0, -80, 0, ventana(400, 440, "#fff", "#7FA8B8")) + fila([0, 1, 2, 3, 4], (k) => gotas(-230 + k * 70, -80, 1, "#fff")) + p(1, 260, 100, r(-90, -130, 180, 260, "#fff", 40) + txt("alta", 0, 0, 62, "#2E8BC9") + txt("humedad", 0, 70, 32)),
       () => p(0, 0, 90, r(-340, -60, 680, 180, "#B85B36") + raya("M-340 30 H340", "#8A3F22", 8) + r(-360, 120, 720, 70, "#7A5A40")) + fila([-220, -60, 100, 260], (x, k) => p(k + 1, x, -110 - Math.abs(vaiven(3 + k, 30)), d("M0 -50 Q40 20 0 40 Q-40 20 0 -50 Z", "#4FB3E8"))) + p(5, 0, -260, bocadillo(340, "sube del suelo")),
     ],
     "techo-gotera": [
@@ -184,9 +184,9 @@ export function variantesB(h) {
       () => p(0, 0, 0, c(0, 0, 250, "#4FB3E8") + txt("!", 0, 120, 340, "#fff")) + p(1, 0, 0, `<circle r="${265 + ((t * 90) % 90)}" fill="none" stroke="#fff" stroke-width="12" opacity="${1 - ((t * 90) % 90) / 90}"/>`),
     ],
     "calendario-obra": [
-      () => fila([["2026", -200, C.coral], ["2027", 200, VE]], ([s, x, col], k) => p(k, x, vaiven(2 + k, 10), r(-160, -180, 320, 360, "#fff", 30) + r(-160, -180, 320, 90, col, 30) + txt(s, 0, 60, 110))) + p(2, 0, 250, raya("M-200 0 H200 M170 -26 L204 0 L170 26", C.amarillo, 16)),
-      () => p(0, 0, 0, raya("M-370 40 H370", "#fff", 18) + fila([-300, -100, 100, 300], (x, k) => c(x, 40, 40, k < Math.floor(t * 2.5) % 5 ? C.amarillo : "#fff") + txt(["hoy", "mar", "jun", "dic"][k], x, 150, 58, "#fff"))) + p(1, 300, -120, raya("M0 120 V-60", MAD, 18) + d("M0 -60 L120 -20 L0 30 Z", C.coral)),
-      () => p(0, -90, 20, r(-250, -240, 500, 470, "#fff", 30) + r(-250, -240, 500, 110, "#2B5A9A", 30) + txt("FIN DE PLAZO", 0, -164, 56, "#fff") + txt("31", 0, 90, 200) + txt("diciembre", 0, 180, 56)) + p(1, 270, 140, persona(C.coral)),
+      () => fila([["HOY", -200, C.coral], ["FIN", 200, VE]], ([s, x, col], k) => p(k, x, vaiven(2 + k, 10), r(-160, -180, 320, 360, "#fff", 30) + r(-160, -180, 320, 90, col, 30) + txt(s, 0, 60, 110))) + p(2, 0, 250, raya("M-200 0 H200 M170 -26 L204 0 L170 26", C.amarillo, 16)),
+      () => p(0, 0, 0, raya("M-370 40 H370", "#fff", 18) + fila([-300, -100, 100, 300], (x, k) => c(x, 40, 40, k < Math.floor(t * 2.5) % 5 ? C.amarillo : "#fff") + txt(["abre", "pide", "espera", "fin"][k], x, 150, 58, "#fff"))) + p(1, 300, -120, raya("M0 120 V-60", MAD, 18) + d("M0 -60 L120 -20 L0 30 Z", C.coral)),
+      () => p(0, -90, 20, r(-250, -240, 500, 470, "#fff", 30) + r(-250, -240, 500, 110, "#2B5A9A", 30) + txt("FIN DE PLAZO", 0, -164, 56, "#fff") + txt("?", 0, 90, 200) + txt("míralo", 0, 180, 56)) + p(1, 270, 140, persona(C.coral)),
     ],
     "porcentaje": [
       () => p(0, 0, 0, c(0, 0, 260, "#fff") + `<circle r="190" fill="none" stroke="${G}" stroke-width="80"/><circle r="190" fill="none" stroke="${VE}" stroke-width="80" stroke-dasharray="${1194 * Math.min(0.6, t * 0.5)} 1194" transform="rotate(-90)"/>` + txt("%", 0, 55, 150)),

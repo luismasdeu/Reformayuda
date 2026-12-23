@@ -3,10 +3,13 @@ import { obriSVG } from "./mascota.mjs";
 import { dibujos, fondos, ropas } from "./dibujos2d.js";
 import { variantesA } from "./dibujos2d_a.js";
 import { variantesB } from "./dibujos2d_b.js";
+import { variantesC } from "./dibujos2d_c.js";
+import { variantesD } from "./dibujos2d_d.js";
 
-// cada concepto tiene cuatro escenas distintas: «aerotermia», «aerotermia~2»…
+// cada concepto tiene ocho escenas distintas: «aerotermia», «aerotermia~2»…
 const catalogo = (h) => {
-  const base = dibujos(h), mas = { ...variantesA(h), ...variantesB(h) };
+  const base = dibujos(h), a = { ...variantesA(h), ...variantesB(h) }, b = { ...variantesC(h), ...variantesD(h) };
+  const mas = Object.fromEntries(Object.keys(base).map((n) => [n, [...a[n], ...b[n]]]));
   return Object.fromEntries(Object.entries(base).flatMap(([n, [re, f]]) => [[n, [re, f]], ...(mas[n] || []).map((g, k) => [`${n}~${k + 2}`, [re, g]])]));
 };
 const concepto = (v) => v.split("~")[0];
@@ -82,7 +85,7 @@ function planear(escenas, vistos) {
     p.papeles = /certificad|papel|factura|document|bases|convocatoria|solicit|licencia|bolet[ií]n/.test(x);
     if (s.tipo !== "cta" && s.tipo !== "cifra" && !s.veredicto) {
       const encajan = Object.keys(D).filter((n) => D[n][0].test(x));
-      const nuevos = (l) => l.filter((n) => !vistos.slice(-150).includes("d:" + n) && ![...usados].some((u) => u.startsWith("d:") && concepto(u.slice(2)) === concepto(n)));
+      const nuevos = (l) => l.filter((n) => !vistos.slice(-320).includes("d:" + n) && ![...usados].some((u) => u.startsWith("d:") && concepto(u.slice(2)) === concepto(n)));
       const libres = nuevos(encajan);
       // si lo que encaja ya ha salido hace poco, vale cualquiera de los comodines que no haya salido
       const comodines = Object.keys(D).filter((n) => ["duda", "apreton", "herramientas", "bombilla", "semaforo", "lupa-casa"].includes(concepto(n)));
