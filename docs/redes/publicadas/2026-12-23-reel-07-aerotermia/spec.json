@@ -1,0 +1,50 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "texto": "¿Vas a cambiar la caldera por aerotermia?",
+   "voz": "¿Vas a cambiar la caldera por aerotermia?",
+   "titular": "¿**Aerotermia**?"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "Antes de cambiarla, mira las **ayudas**",
+   "voz": "Antes de cambiarla, mira qué ayudas hay.",
+   "titular": "Mira las **ayudas**"
+  },
+  {
+   "tipo": "punto",
+   "texto": "Las ayudas de **renovables** de tu comunidad",
+   "voz": "Tu comunidad autónoma puede tener ayudas para renovables, cuando hay convocatoria abierta.",
+   "n": 1,
+   "titular": "Ayudas de **renovables**"
+  },
+  {
+   "tipo": "punto",
+   "texto": "Necesitas el **certificado energético** de antes y de después",
+   "voz": "Pide el certificado energético de antes y de después de la obra.",
+   "n": 2,
+   "titular": "**Certificado** antes y después"
+  },
+  {
+   "tipo": "punto",
+   "texto": "Y la rebaja del **ICIO** en tu ayuntamiento",
+   "voz": "Y mira si tu ayuntamiento rebaja el impuesto de la obra.",
+   "n": 3,
+   "titular": "Rebaja del **ICIO**"
+  },
+  {
+   "tipo": "cta",
+   "texto": "Comenta **AYUDA** y te digo las de tu zona",
+   "voz": "Comenta ayuda, y te digo las de tu zona.",
+   "palabra": "AYUDA"
+  }
+ ],
+ "texto": "¿Vas a cambiar la caldera por aerotermia? Mira esto antes 🔥\n\n• Tu comunidad autónoma puede tener ayudas para renovables\n• Necesitas el certificado energético de antes y de después\n• Y tu ayuntamiento puede rebajar el ICIO\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta AYUDA y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#aerotermia #eficienciaenergetica #renovables #ayudasvivienda #calefaccion",
+ "formato": "reel",
+ "tipo": "guion",
+ "nombre": "07-aerotermia",
+ "ayuda": null,
+ "fecha": "2026-12-23"
+}
