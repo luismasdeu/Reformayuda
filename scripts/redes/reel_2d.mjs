@@ -18,7 +18,9 @@ const dur = (f) => parseFloat(execFileSync("ffprobe", ["-v", "error", "-show_ent
 // la voz es siempre la misma: si no se puede generar, no hay reel (SIN_VOZ=1 solo para revisar dibujos)
 let conVoz = false;
 if (!process.env.SIN_VOZ) { execFileSync("python3", [path.join(AQUI, "voz_gemini.py"), guionF, tmp], { stdio: ["ignore", "inherit", "inherit"], timeout: 900000 }); conVoz = true; }
-const escenas = []; let t = 0;
+// portada (segundos): imagen fija antes de empezar, que también es la miniatura del perfil
+const PORTADA = guion.portada || 0;
+const escenas = []; let t = PORTADA;
 for (const [i, s] of guion.escenas.entries()) {
   if (!s.amb) s.amb = s.tipo === "cta" ? ["fiesta", "calor"] : /€|euros|deducci|desgrav|renta|ahorr/i.test(s.voz) ? ["monedas", "calor"] : /frío|fría|calefac/i.test(s.voz) ? ["viento"] : i ? [] : ["golpe"];
   const mp3 = path.join(tmp, `e${i}.mp3`), hayVoz = conVoz && fs.existsSync(mp3);
@@ -67,9 +69,9 @@ pag.on("pageerror", (e) => { console.error("Error en la escena:", e.message); pr
 await pag.route("http://reel.local/**", (r) => {
   const u = new URL(r.request().url()).pathname;
   if (u === "/") return r.fulfill({ contentType: "text/html", body: html });
-  const f = path.join(AQUI, u === "/escena.js" ? "escena2d.js" : u.slice(1));
+  const f = path.join(AQUI, u === "/escena.js" ? guion.motor || "escena2d.js" : u.slice(1));
   if (!f.startsWith(AQUI + path.sep)) return r.abort();
-  return r.fulfill({ contentType: "text/javascript", body: fs.readFileSync(f) });
+  return r.fulfill({ contentType: f.endsWith(".jpg") ? "image/jpeg" : "text/javascript", body: fs.readFileSync(f) });
 });
 await pag.goto("http://reel.local/");
 await pag.waitForFunction(() => window.listo);
@@ -78,14 +80,14 @@ const publicadas = path.join(RAIZ, "docs/redes/publicadas");
 const evitar = fs.existsSync(publicadas) ? fs.readdirSync(publicadas).filter((d) => d.includes("reel") && path.resolve(publicadas, d) !== path.resolve(salida)).sort().slice(-90)
   .flatMap((d) => { try { return JSON.parse(fs.readFileSync(path.join(publicadas, d, "visuales.json"), "utf8")); } catch { return []; } }).filter(Boolean) : [];
 const elegidos = await pag.evaluate(([x, g, extra]) => window.preparar(x, g, extra), [escenas.map((e) => [e.a, e.d]),
-  escenas.map(({ tipo, texto, voz, palabra, visual, pal, cifra, pie, veredicto, comentario, banner, abajo, marca }) => ({ tipo, texto, voz, palabra, visual, pal, cifra, pie, veredicto, comentario, banner, abajo, marca })),
+  escenas.map(({ tipo, texto, voz, palabra, visual, pal, cifra, pie, veredicto, comentario, banner, abajo, marca, escena }) => ({ tipo, texto, voz, palabra, visual, pal, cifra, pie, veredicto, comentario, banner, abajo, marca, escena })),
   { evitar, noticia: guion.noticia ? guion.rotulo || "NUEVA AYUDA PARA OBRAS · OBRAYUDA.ES" : "" }]);
 console.log("Dibujos:", elegidos.filter((v) => v.startsWith("d:")).map((v) => v.slice(2)).join(", "));
 fs.writeFileSync(path.join(salida, "visuales.json"), JSON.stringify(elegidos) + "\n");
 
 const marca = (s) => s.replace(/ (?=[%€])/g, "\u00a0").replace(/\*\*(.+?)\*\*/g, "<em>$1</em>");
-const fotograma = (t) => pag.evaluate(({ t, esc, total }) => {
-  const i = window.pintar(t), s = esc[i], lt = t - s.a;
+const fotograma = (t) => pag.evaluate(({ t, esc, total, portada }) => {
+  const i = window.pintar(t), s = esc[i], lt = Math.max(0, t - s.a);
   const k = Math.min(1, lt / 0.25), tit = document.getElementById("tit");
   tit.innerHTML = s.titulo; const n = tit.textContent.length; tit.style.fontSize = n > 24 ? "100px" : n > 14 ? "118px" : "136px"; tit.style.transform = `scale(${1 + 0.25 * (1 - k) ** 2})`; tit.style.opacity = i ? k : 1;
   let g = []; const grupos = [];
@@ -96,7 +98,9 @@ const fotograma = (t) => pag.evaluate(({ t, esc, total }) => {
   document.getElementById("sub").innerHTML = actual.map((p) => `<span class="${p === activa ? "on" : ""}">${p.w}</span>`).join("");
   document.getElementById("barra").style.width = `${100 * t / total}%`;
   document.getElementById("flash").style.opacity = i ? Math.max(0, 0.45 - lt * 3) : 0;
-}, { t, esc: escenas.map((e) => ({ a: e.a, pal: e.pal, titulo: marca(titular(e)) })), total });
+  for (const x of ["tit", "sub", "barra"]) document.getElementById(x).style.visibility = t < portada ? "hidden" : "visible";
+  document.querySelector(".marca").style.visibility = t < portada ? "hidden" : "visible";
+}, { t, esc: escenas.map((e) => ({ a: e.a, pal: e.pal, titulo: marca(titular(e)) })), total, portada: PORTADA });
 
 if (process.env.FOTOS) {
   for (const [k, x] of process.env.FOTOS.split(",").entries()) {

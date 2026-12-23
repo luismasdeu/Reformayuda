@@ -303,8 +303,15 @@ def reel_de_ayuda(a, d):
 
 
 def planificar_reel():
-    if os.environ.get("NOMBRE"):  # publicar un guion concreto (lanzado a mano)
-        f = REELS / f"{os.environ['NOMBRE']}.json"
+    # Reels reservados para una fecha (docs/redes/programados.json): salen ese día en el turno de la tarde
+    prog = RAIZ / "docs" / "redes" / "programados.json"
+    prog = json.loads(prog.read_text(encoding="utf-8")) if prog.exists() else {}
+    elegido = os.environ.get("NOMBRE")
+    if not elegido and os.environ.get("MODO_REEL") == "normal":
+        ya = {p["nombre"] for p in hechas(leer_registro(), "reel")}
+        elegido = next((n for n, dia in prog.items() if dia == hoy().isoformat() and n not in ya), None)
+    if elegido:  # un guion concreto (programado o lanzado a mano)
+        f = REELS / f"{elegido}.json"
         if not f.exists():
             sys.exit(f"No existe el guion {f.name}")
         d = hoy()
@@ -328,7 +335,7 @@ def planificar_reel():
         return
     ya_guion = {p["nombre"] for p in previas if p.get("tipo") == "guion"}
     ya_ayuda = {p["ayuda"] for p in previas if p.get("ayuda")}
-    guiones = [f for f in sorted(REELS.glob("*.json")) if f.stem not in ya_guion]
+    guiones = [f for f in sorted(REELS.glob("*.json")) if f.stem not in ya_guion and prog.get(f.stem, "") < d.isoformat()]  # los programados esperan su día
     ayudas = candidatas(json.loads(AYUDAS.read_text(encoding="utf-8"))["ayudas"], ya_ayuda, d)
     toca_guion = not previas or len(previas) % 2 == 0  # alterna: guion, ayuda, guion…
     if guiones and (toca_guion or not ayudas):

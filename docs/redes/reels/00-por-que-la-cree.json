@@ -1,0 +1,70 @@
+{
+ "motor": "escena_historia.js",
+ "portada": 0.9,
+ "escenas": [
+  {
+   "escena": "buscador",
+   "titular": "Una web de **subvenciones**",
+   "voz": "He creado una web de subvenciones para hacer obras. ¿Y sabes cómo la he llamado?",
+   "texto": ""
+  },
+  {
+   "escena": "nombre",
+   "titular": "**Obra** + **ayuda**",
+   "voz": "Obra, porque es para obras. Y ayuda, porque es una ayudita para pagarlas.",
+   "texto": ""
+  },
+  {
+   "escena": "coco",
+   "titular": "",
+   "voz": "Sí. No me he comido mucho el coco.",
+   "texto": ""
+  },
+  {
+   "escena": "casa",
+   "titular": "Mi **casa**",
+   "voz": "Tengo una casa antigua en un pueblecito. Y necesita una reforma integral, con sus licencias y declaraciones responsables.",
+   "texto": ""
+  },
+  {
+   "escena": "lupa",
+   "titular": "¿Dónde **están**?",
+   "voz": "Vi un anuncio de unas ayudas. Luego no había manera de encontrarlas.",
+   "texto": ""
+  },
+  {
+   "escena": "laberinto",
+   "titular": "Un **laberinto**",
+   "voz": "Páginas, enlaces, documentos... Es un laberinto. Parece que no quieren que las pidas.",
+   "texto": ""
+  },
+  {
+   "escena": "agotado",
+   "titular": "**Tarde**",
+   "voz": "Y un amigo me dice que la subvención había salido esa semana, y que ya no quedaba dinero.",
+   "texto": ""
+  },
+  {
+   "escena": "solucion",
+   "titular": "obrayuda**.es**",
+   "voz": "Por eso la hice. Pones dónde vives y qué obra quieres, y ves las subvenciones, su plazo y el enlace oficial. No hace falta ni registrarse.",
+   "texto": ""
+  },
+  {
+   "escena": "sorpresa",
+   "titular": "Ni yo lo **sabía**",
+   "voz": "Hasta yo encontré cosas que ni sabía: rebajas del IBI, o hasta un 95% menos en el impuesto de obras, según tu ayuntamiento.",
+   "texto": ""
+  },
+  {
+   "escena": "cta",
+   "tipo": "cta",
+   "titular": "¿Quieres la **guía**?",
+   "voz": "Es gratis. Y para que no te pierdas, mándame GUÍA por mensaje y te la paso.",
+   "texto": ""
+  }
+ ],
+ "titulo": "Me enteré de la subvención cuando ya no quedaba dinero",
+ "video": "docs/redes/pruebas/00-por-que-la-cree.mp4",
+ "texto": "Me enteré de la subvención cuando ya no quedaba dinero. Por eso creé Obrayuda: gratis y sin registro.\n\n📘 Mándame GUÍA por mensaje en Instagram y te explico cómo usarla (también en obrayuda.es/guia).\n\n#ayudasvivienda #subvenciones #reformas #reformacasa #obrayuda"
+}

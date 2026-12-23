@@ -25,6 +25,8 @@ LIMITE = 48 * 1024 * 1024  # los bots de Telegram pueden mandar archivos de hast
 
 
 def titulo(spec):
+    if spec.get("titulo"):
+        return spec["titulo"][:90] + " #shorts"
     e = spec["escenas"][0]
     t = re.sub(r"\*\*", "", e.get("texto", "")).strip()
     if e.get("abajo"):
