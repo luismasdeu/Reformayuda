@@ -106,65 +106,10 @@
   "bdns-950130",
   "bdns-950140",
   "bdns-950333",
-  "bdns-950559"
+  "bdns-950559",
+  "bdns-951015"
  ],
  "ia": [
-  {
-   "id": "bdns-937482",
-   "estado": "descartada",
-   "title": "Rehabilitación de fachada en calle del Areny 20, Lloret de Mar",
-   "org": "LLORET DE MAR · AYUNTAMIENTO DE LLORET DE MAR",
-   "scope": "municipal",
-   "ccaa": "Cataluña",
-   "tipo": [
-    "rehabilitacion"
-   ],
-   "dest": [
-    "edificio"
-   ],
-   "importe": 0,
-   "imp": "Presupuesto total de 2.256,79 € para este edificio. No consta la cantidad por vivienda.",
-   "abre": "2026-10-23",
-   "cierra": null,
-   "plazo": "Sin plazo de solicitud. Es una concesión directa a un edificio concreto.",
-   "irpf": false,
-   "fuente": "BDNS nº 937482",
-   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/937482",
-   "resumen": "El Ayuntamiento de Lloret de Mar concede una ayuda directa para rehabilitar y restaurar la fachada del edificio de la calle del Areny n.º 20, en el casco antiguo. El presupuesto total es de 2.256,79 €. Es una ayuda para un edificio concreto, no una convocatoria abierta a cualquiera.",
-   "req": [
-    "Ser persona física sin actividad económica.",
-    "Ser propietario del edificio de la calle del Areny n.º 20 (Lloret de Mar).",
-    "Hacer obras de rehabilitación o restauración de la fachada."
-   ],
-   "docs": [
-    "Consulta la documentación en la convocatoria oficial"
-   ],
-   "pasos": [
-    "Lee la convocatoria oficial",
-    "Prepara la documentación",
-    "Presenta la solicitud en la sede del organismo"
-   ],
-   "_revisar": {
-    "presupuesto_total": 2256.79,
-    "bases_reguladoras": "https://www.lloret.cat/ajuntament/subvencions-i-ajuts-1",
-    "abierta_segun_bdns": false,
-    "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
-    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
-    "ia": {
-     "fecha": "2026-10-28",
-     "documento": "página web",
-     "recomendacion": "descartar",
-     "motivo": "Es para la fachada de un único edificio concreto (calle del Areny 20), no está abierta al público."
-    },
-    "confirmar": [
-     "No se han podido leer las bases (PDF y DOCX de la BDNS): confirma el importe, los requisitos y los documentos.",
-     "Comprueba si es una concesión directa a un beneficiario concreto, porque entonces no admite solicitudes de terceros.",
-     "Confirma si la ayuda tiene algún efecto en el IRPF y cómo se justifica la obra."
-    ]
-   },
-   "prov": "Girona",
-   "muni": "Lloret De Mar"
-  },
   {
    "id": "bdns-937701",
    "estado": "descartada",
@@ -3265,6 +3210,58 @@
     "confirmar": [
      "Ayuda de concesión directa a un ayuntamiento concreto, no abierta al público.",
      "No hay trámite de solicitud para particulares."
+    ]
+   }
+  },
+  {
+   "id": "bdns-951015",
+   "estado": "descartada",
+   "title": "Subvenciones para la promoción de viviendas colaborativas 2027",
+   "org": "COMUNIDAD FORAL DE NAVARRA · DEPARTAMENTO DE VIVIENDA, JUVENTUD Y POLÍTICAS MIGRATORIAS",
+   "scope": "autonomica",
+   "ccaa": "Navarra",
+   "tipo": [
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-12-22",
+   "cierra": "2027-07-31",
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 951015",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/951015",
+   "resumen": "Subvenciones para la promoción de viviendas colaborativas 2027",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 100000,
+    "bases_reguladoras": "https://www.navarra.es/es/tramites/on/-/line/subvenciones-para-la-promocion-de-viviendas-colaborativas?back=true&pageBackId=5722676",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "ia": {
+     "fecha": "2026-12-23",
+     "documento": "no se pudo descargar (<urlopen error timed out>)",
+     "recomendacion": "descartar",
+     "motivo": "La convocatoria va dirigida a personas jurídicas sin actividad económica (cooperativas y entidades similares) para promover viviendas colaborativas, no a particulares ni a comunidades de propietarios. No se han podido confirmar las bases oficiales, así que ante la duda se marca como false."
+    },
+    "confirmar": [
+     "No se han podido leer las bases; faltan importe por vivienda, requisitos y documentación.",
+     "Comprobar si los beneficiarios (personas jurídicas sin actividad económica) pueden ser cooperativas de particulares y si financia obras o construcción.",
+     "Comprobar la fecha de publicación en el BON, que determina la apertura real del plazo."
     ]
    }
   }

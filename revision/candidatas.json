@@ -1078,58 +1078,6 @@
    "sedeTipo": "ninguna"
   },
   {
-   "id": "bdns-951015",
-   "estado": "descartada",
-   "title": "Subvenciones para la promoción de viviendas colaborativas 2027",
-   "org": "COMUNIDAD FORAL DE NAVARRA · DEPARTAMENTO DE VIVIENDA, JUVENTUD Y POLÍTICAS MIGRATORIAS",
-   "scope": "autonomica",
-   "ccaa": "Navarra",
-   "tipo": [
-    "rehabilitacion"
-   ],
-   "dest": [
-    "vivienda"
-   ],
-   "importe": 0,
-   "imp": "Consulta la convocatoria",
-   "abre": "2026-12-22",
-   "cierra": "2027-07-31",
-   "plazo": "Consulta el plazo en la convocatoria",
-   "irpf": false,
-   "fuente": "BDNS nº 951015",
-   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/951015",
-   "resumen": "Subvenciones para la promoción de viviendas colaborativas 2027",
-   "req": [
-    "Consulta los requisitos en la convocatoria oficial"
-   ],
-   "docs": [
-    "Consulta la documentación en la convocatoria oficial"
-   ],
-   "pasos": [
-    "Lee la convocatoria oficial",
-    "Prepara la documentación",
-    "Presenta la solicitud en la sede del organismo"
-   ],
-   "_revisar": {
-    "presupuesto_total": 100000,
-    "bases_reguladoras": "https://www.navarra.es/es/tramites/on/-/line/subvenciones-para-la-promocion-de-viviendas-colaborativas?back=true&pageBackId=5722676",
-    "abierta_segun_bdns": false,
-    "beneficiarios": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
-    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
-    "ia": {
-     "fecha": "2026-12-23",
-     "documento": "no se pudo descargar (<urlopen error timed out>)",
-     "recomendacion": "descartar",
-     "motivo": "La convocatoria va dirigida a personas jurídicas sin actividad económica (cooperativas y entidades similares) para promover viviendas colaborativas, no a particulares ni a comunidades de propietarios. No se han podido confirmar las bases oficiales, así que ante la duda se marca como false."
-    },
-    "confirmar": [
-     "No se han podido leer las bases; faltan importe por vivienda, requisitos y documentación.",
-     "Comprobar si los beneficiarios (personas jurídicas sin actividad económica) pueden ser cooperativas de particulares y si financia obras o construcción.",
-     "Comprobar la fecha de publicación en el BON, que determina la apertura real del plazo."
-    ]
-   }
-  },
-  {
    "id": "bdns-950970",
    "estado": "espera",
    "title": "Mejora y embellecimiento de viviendas en Sant Jaume dels Domenys",
