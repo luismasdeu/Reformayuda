@@ -23,10 +23,17 @@
   "bdns-946085",
   "bdns-946358",
   "bdns-950249",
+  "bdns-950420",
+  "bdns-951548",
   "irpf-ee",
   "mun-ibi",
   "mun-icio",
   "pev-rehab"
  ],
- "publicadas": []
+ "publicadas": [
+  {
+   "fecha": "2026-12-24",
+   "id": "bdns-950420"
+  }
+ ]
 }
