@@ -67,6 +67,11 @@
 "h": "a234ac8299f09ffc",
 "id": "bdns-941790"
 },
+"/ayudas/obras-de-conservacion-de-vivienda-unifamiliar-en-arucas/": {
+"f": "2026-12-24",
+"h": "ce91a98c2fe4e3dc",
+"id": "bdns-951548"
+},
 "/ayudas/plan-estatal-de-vivienda-2026-2030-rehabilitacion-de-edificios/": {
 "f": "2026-12-23",
 "h": "6d78d095b43b8cd7",
@@ -93,23 +98,23 @@
 "id": "bdns-941340"
 },
 "/ayudas/rehabilitacion-de-viviendas-en-tacoronte/": {
-"f": "2026-12-22",
-"h": "586f97729f7401e4",
+"f": "2026-12-24",
+"h": "d1936329d80378b0",
 "id": "bdns-942439"
 },
 "/ayudas/rehabilitacion-de-viviendas-habituales-en-arrecife/": {
-"f": "2026-12-22",
-"h": "a04753ed2cb6d9ff",
+"f": "2026-12-24",
+"h": "e89972c6f09dfc64",
 "id": "bdns-934466"
 },
 "/ayudas/rehabilitacion-de-viviendas-habituales-en-el-pinar-de-el-hierro/": {
-"f": "2026-12-22",
-"h": "6333892f82464326",
+"f": "2026-12-24",
+"h": "6d180e7f9306e369",
 "id": "bdns-946085"
 },
 "/ayudas/rehabilitacion-de-viviendas-para-personas-vulnerables-en-granadilla/": {
-"f": "2026-12-22",
-"h": "1c5bedc42d4efe4f",
+"f": "2026-12-24",
+"h": "fa2e319c32b284c6",
 "id": "bdns-946358"
 },
 "/ayudas/rehabilitacion-de-viviendas-vacias-en-durango-bizigune/": {
@@ -187,16 +192,16 @@
 "h": "6f94e0ead6615b96"
 },
 "/que-es-obrayuda/": {
-"f": "2026-12-21",
-"h": "6dfdbf4ab42cc4bc"
+"f": "2026-12-24",
+"h": "eccce147ee907725"
 },
 "/subvenciones/": {
-"f": "2026-12-23",
-"h": "39268133c5585ca0"
+"f": "2026-12-24",
+"h": "5fbb10a7a6e032f8"
 },
 "/subvenciones/accesibilidad/": {
-"f": "2026-12-23",
-"h": "b3178783a75022e4"
+"f": "2026-12-24",
+"h": "264be6aa55b163ca"
 },
 "/subvenciones/aerotermia/": {
 "f": "2026-12-13",
@@ -211,12 +216,12 @@
 "h": "f5131a54b585723c"
 },
 "/subvenciones/canarias/": {
-"f": "2026-12-22",
-"h": "03dda460750f45aa"
+"f": "2026-12-24",
+"h": "14f2df173327af06"
 },
 "/subvenciones/canarias/accesibilidad/": {
-"f": "2026-12-14",
-"h": "3b8d573d46c28410"
+"f": "2026-12-24",
+"h": "8a8fcd4cadab6552"
 },
 "/subvenciones/canarias/construir-vivienda/": {
 "f": "2026-12-03",
@@ -227,8 +232,8 @@
 "h": "e6120e1fc7083956"
 },
 "/subvenciones/canarias/rehabilitacion-y-reforma/": {
-"f": "2026-12-22",
-"h": "878e427770765a51"
+"f": "2026-12-24",
+"h": "b80ac857054a2ac8"
 },
 "/subvenciones/cantabria/": {
 "f": "2026-12-13",
@@ -335,8 +340,8 @@
 "h": "f08ad4580132e82b"
 },
 "/subvenciones/rehabilitacion-y-reforma/": {
-"f": "2026-12-23",
-"h": "a76092c248ef0edd"
+"f": "2026-12-24",
+"h": "8602e3dbd43b6611"
 },
 "/subvenciones/ventanas/": {
 "f": "2026-12-12",

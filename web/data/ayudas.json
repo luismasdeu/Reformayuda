@@ -1,6 +1,6 @@
 {
  "_leeme": "Ayudas publicadas en la app. Edita con cuidado: el formato se comprueba antes de publicar (scripts/validar.py).",
- "actualizado": "2026-12-21",
+ "actualizado": "2026-12-24",
  "ayudas": [
   {
    "id": "pev-rehab",
@@ -1325,6 +1325,51 @@
    "sede": "https://seu.palafrugell.cat/tramits/habitatge",
    "sedeTipo": "tramite",
    "revisada": "2026-12-21"
+  },
+  {
+   "id": "bdns-951548",
+   "title": "Obras de conservación de vivienda unifamiliar en Arucas",
+   "org": "ARUCAS · AYUNTAMIENTO DE ARUCAS",
+   "scope": "municipal",
+   "ccaa": "Canarias",
+   "tipo": [
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Importe pendiente de publicar en las bases",
+   "abre": "2026-12-23",
+   "cierra": null,
+   "plazo": "La BDNS indica «sin plazo de solicitud». La fecha de 23/12/2026 es la de registro en la BDNS, no una fecha de apertura confirmada.",
+   "irpf": false,
+   "fuente": "BDNS nº 951548",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/951548",
+   "resumen": "El Ayuntamiento de Arucas ha registrado en la BDNS una subvención directa para pagar obras de conservación de una vivienda unifamiliar. Se dirige a personas físicas. El presupuesto total es de 6.127,60 €. No consta plazo de solicitud. Las condiciones, el importe por vivienda y cómo pedirla están pendientes de confirmar en las bases.",
+   "req": [
+    "Ser persona física sin actividad económica.",
+    "Tener una vivienda unifamiliar en Arucas (Gran Canaria).",
+    "Hacer obras de conservación de la edificación.",
+    "El resto de requisitos están pendientes de confirmar en las bases."
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "prov": "Las Palmas",
+   "muni": "Arucas",
+   "sedeTipo": "ninguna",
+   "pendiente_bases": {
+    "intentos": 1,
+    "proxima": "2026-12-28"
+   },
+   "revisada": "2026-12-24",
+   "auto": "2026-12-24"
   }
  ]
 }
