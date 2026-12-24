@@ -27,12 +27,12 @@
   },
   {
    "tipo": "cta",
-   "texto": "Comenta **AYUDA** y te digo las de tu provincia",
-   "voz": "Comenta ayuda, y te digo las de tu provincia.",
-   "palabra": "AYUDA",
-   "visual": "movil-comenta"
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "voz_antes": "Comenta ayuda, y te digo las de tu provincia."
   }
  ],
- "texto": "El error más caro de las ayudas para obras: empezar sin el certificado energético 🥶\n\nMuchas ayudas (y la deducción del IRPF por eficiencia energética) piden el certificado de ANTES y el de DESPUÉS de la obra. Sin el de antes, no hay ayuda.\n\nEn Obrayuda tienes los requisitos de cada ayuda antes de empezar.\n\n💬 Comenta AYUDA y tu provincia y te digo cuáles hay.\n🔎 obrayuda.es (enlace en el perfil)\n\n#ayudasvivienda #subvenciones #reformas #reformacasa #obrayuda",
+ "texto": "El error más caro de las ayudas para obras: empezar sin el certificado energético 🥶\n\nMuchas ayudas (y la deducción del IRPF por eficiencia energética) piden el certificado de ANTES y el de DESPUÉS de la obra. Sin el de antes, no hay ayuda.\n\nEn Obrayuda tienes los requisitos de cada ayuda antes de empezar.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 obrayuda.es (enlace en el perfil)\n\n#ayudasvivienda #subvenciones #reformas #reformacasa #obrayuda",
  "voz": "es-ES-XimenaNeural"
 }

@@ -36,10 +36,11 @@
   },
   {
    "tipo": "cta",
-   "texto": "Comenta **AYUDA** y te digo las de tu zona",
-   "voz": "Comenta ayuda, y te digo las de tu zona.",
-   "palabra": "AYUDA"
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "voz_antes": "Comenta ayuda, y te digo las de tu zona."
   }
  ],
- "texto": "La obra que más baja la factura no siempre son las placas 🧱\n\n• Aislar fachada, cubierta y ventanas reduce lo que gastas\n• Por eso muchas ayudas priorizan la envolvente\n• Y luego, renovables: gastas aún menos\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta AYUDA y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#eficienciaenergetica #ayudasvivienda #subvenciones #ahorroenergetico #reformas"
+ "texto": "La obra que más baja la factura no siempre son las placas 🧱\n\n• Aislar fachada, cubierta y ventanas reduce lo que gastas\n• Por eso muchas ayudas priorizan la envolvente\n• Y luego, renovables: gastas aún menos\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#eficienciaenergetica #ayudasvivienda #subvenciones #ahorroenergetico #reformas"
 }

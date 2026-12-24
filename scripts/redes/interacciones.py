@@ -155,15 +155,24 @@ def publicacion(media_id):
     return {}
 
 
-def enlaces(texto_comentario, media_id):
-    lineas = []
+def oficiales(media_id):
+    """Los enlaces oficiales de la ayuda de esa publicación (vacío si no va de una ayuda concreta)."""
     pub = publicacion(media_id)
-    if pub.get("ayuda"):
-        a = next((x for x in json.loads(redes.AYUDAS.read_text(encoding="utf-8"))["ayudas"] if x["id"] == pub["ayuda"]), None)
-        if a:
-            lineas.append(f"📄 {a['title']}: {DOMINIO}/?ayuda={a['id']}")
-            if a.get("sede") or a.get("url"):
-                lineas.append(f"🏛️ Convocatoria oficial: {a.get('sede') or a['url']}")
+    if not pub.get("ayuda"):
+        return None, []
+    a = next((x for x in json.loads(redes.AYUDAS.read_text(encoding="utf-8"))["ayudas"] if x["id"] == pub["ayuda"]), None)
+    if not a:
+        return None, []
+    lineas = [f"📄 Enlace oficial: {a['url']}"] if a.get("url") else []
+    if a.get("sede") and a["sede"] != a.get("url"):
+        lineas.append(f"📝 Se pide en: {a['sede']}")
+    return a, lineas
+
+
+def enlaces(texto_comentario, media_id):
+    a, lineas = oficiales(media_id)
+    if a:
+        lineas.insert(0, f"🏠 {a['title']}: {DOMINIO}/?ayuda={a['id']}")
     ccaa = zona_de(texto_comentario)
     if ccaa:
         lineas.append(f"🔎 Ayudas en {ccaa}: {DOMINIO}/subvenciones/{slug(ccaa)}/")
@@ -173,8 +182,11 @@ def enlaces(texto_comentario, media_id):
     return "\n".join(lineas)
 
 
-def respuesta_publica(texto_comentario):
+def respuesta_publica(texto_comentario, media_id):
     """Respuesta pública a quien comenta la palabra clave: lo justo para encontrarlo (los enlaces no se pueden pulsar)."""
+    _, oficial = oficiales(media_id)
+    if oficial:  # la publicación promete el enlace oficial: va tal cual (hay que copiarlo, Instagram no deja pulsarlo)
+        return "¡Aquí lo tienes! 🙌\n" + "\n".join(oficial) + "\n\nMás ayudas de tu zona: obrayuda.es"
     ccaa = zona_de(texto_comentario)
     donde = (f"Las de {ccaa} las tienes en obrayuda.es/subvenciones/{slug(ccaa)}" if ccaa else
              "Entra en obrayuda.es y elige tu provincia")
@@ -345,7 +357,9 @@ def main():
 
     # 2) Comentarios de Instagram
     if ig.get("id") and not solo_mensajes:
-        for m in graph("GET", f"{ig['id']}/media", token, fields="id,caption,timestamp", limit=20).get("data", []):
+        for m in graph("GET", f"{ig['id']}/media", token, fields="id,caption,timestamp,comments_count", limit=60).get("data", []):
+            if not m.get("comments_count", 1):
+                continue
             for c in graph("GET", f"{m['id']}/comments", token, fields="id,text,username,timestamp", limit=50).get("data", []):
                 if c["id"] in vistos or c.get("username") == ig.get("username") or not reciente(c["timestamp"]):
                     continue
@@ -363,7 +377,7 @@ def main():
                     elif es_palabra(t, claves):
                         # En Europa Meta no deja mandar el privado automático (ni Business Suite ni nuestra app
                         # sin revisión), así que la respuesta pública lleva ya la información.
-                        graph("POST", f"{c['id']}/replies", token, message=respuesta_publica(t))
+                        graph("POST", f"{c['id']}/replies", token, message=respuesta_publica(t, m["id"]))
                         print("Palabra clave de", c["username"], ": respuesta pública con los enlaces")
                     elif GRACIAS.match(t):
                         graph("POST", f"{c['id']}/replies", token, message=random.choice(
@@ -457,7 +471,7 @@ def main():
             est["mensajes_hasta"] = ahora.isoformat(timespec="seconds")
 
     # 4) Comentarios de Facebook
-    for post in ([] if solo_mensajes else graph("GET", f"{pagina}/posts", token, fields="id,message", limit=15).get("data", [])):
+    for post in ([] if solo_mensajes else graph("GET", f"{pagina}/posts", token, fields="id,message", limit=40).get("data", [])):
         for c in graph("GET", f"{post['id']}/comments", token, fields="id,message,from,created_time", limit=50).get("data", []):
             if c["id"] in vistos or c.get("from", {}).get("id") == pagina or not reciente(c["created_time"]):
                 continue

@@ -36,10 +36,11 @@
   },
   {
    "tipo": "cta",
-   "texto": "Comenta **AYUDA** y te digo las de tu zona",
-   "voz": "Comenta ayuda, y te digo las de tu zona.",
-   "palabra": "AYUDA"
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "voz_antes": "Comenta ayuda, y te digo las de tu zona."
   }
  ],
- "texto": "Pagaste la obra… pero la factura no está a tu nombre 💳\n\n• La factura debe ir a nombre de quien pide la ayuda\n• Y el pago, desde su cuenta, nunca en efectivo\n• Si es una comunidad, a nombre de la comunidad\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta AYUDA y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#ayudasvivienda #subvenciones #reformas #reformacasa #consejos"
+ "texto": "Pagaste la obra… pero la factura no está a tu nombre 💳\n\n• La factura debe ir a nombre de quien pide la ayuda\n• Y el pago, desde su cuenta, nunca en efectivo\n• Si es una comunidad, a nombre de la comunidad\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#ayudasvivienda #subvenciones #reformas #reformacasa #consejos"
 }

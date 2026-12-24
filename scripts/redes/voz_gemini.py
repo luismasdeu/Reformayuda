@@ -42,8 +42,17 @@ def pedir(texto):
         time.sleep(60)
 
 
+# El cierre «Mándame GUÍA» es igual en todos: se graba una sola vez y no gasta cupo en cada reel
+CTA_VOZ = "Mándame guía por mensaje y te enseño a encontrar tu ayuda."
+CTA_SUELTO = {"escenas": [{"voz": CTA_VOZ}]}
+
+
+def es_cierre(s):
+    return s.get("voz") == CTA_VOZ and len(s) > 1
+
+
 def textos_de(guion):
-    return [s.get("voz") or s["texto"].replace("**", "") for s in guion["escenas"]]
+    return [s.get("voz") or s["texto"].replace("**", "") for s in guion["escenas"] if not es_cierre(s)]
 
 
 def ruta_voz(guion):
@@ -75,7 +84,13 @@ def pendientes():
 
 def preparar(buffer=6, maximo=2):
     cola = [json.loads(f.read_text(encoding="utf-8")) for f in pendientes()]
-    vigentes = {ruta_voz(g) for g in cola}
+    try:
+        asegurar(CTA_SUELTO)  # el cierre común, lo primero: sin él no sale ningún reel
+    except SinVoz as e:
+        print("No he podido grabar el cierre:", e)
+    for g in cola:
+        aprovechar(g)
+    vigentes = {ruta_voz(g) for g in cola} | {ruta_voz(CTA_SUELTO)} | {voz_antigua(g)[0] for g in cola if not ruta_voz(g).exists()}
     for f in CACHE.glob("*.wav"):  # las voces ya publicadas se borran para no engordar el repositorio
         if f not in vigentes:
             f.unlink()
@@ -97,11 +112,8 @@ def preparar(buffer=6, maximo=2):
 limpia = lambda w: re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFD", w.lower()))
 
 
-def main():
-    guion = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
-    carpeta = Path(sys.argv[2])
-    textos = textos_de(guion)
-    wav = asegurar(guion)
+def alinear(textos, wav):
+    """Momento en que se oye cada palabra del guion dentro del audio."""
     import numpy as np
     pcm = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(wav), "-f", "f32le", "-ar", "16000", "-ac", "1", "-"], check=True, capture_output=True).stdout
     audio = np.frombuffer(pcm, dtype=np.float32)
@@ -140,16 +152,62 @@ def main():
         else:
             k += 1
 
+    return palabras, ini, fin, total
+
+
+def cortes_de(textos, palabras, ini, fin, total):
     cortes = [0.0]
     for i in range(1, len(textos)):
         p = next(n for n, (e, _) in enumerate(palabras) if e == i)
         cortes.append(max(cortes[-1] + 0.2, (fin[p - 1] + ini[p]) / 2))
-    cortes.append(total)
-    for i in range(len(textos)):
+    return cortes + [total]
+
+
+def trocear(textos, wav, carpeta, numeros):
+    """Un mp3 y un json de palabras por escena, con el número de escena que le toca a cada texto."""
+    palabras, ini, fin, total = alinear(textos, wav)
+    cortes = cortes_de(textos, palabras, ini, fin, total)
+    for i, num in enumerate(numeros):
         a, b = cortes[i], cortes[i + 1]
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-ss", f"{a:.3f}", "-to", f"{b:.3f}", "-b:a", "192k", str(carpeta / f"e{i}.mp3")], check=True)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-ss", f"{a:.3f}", "-to", f"{b:.3f}", "-b:a", "192k", str(carpeta / f"e{num}.mp3")], check=True)
         lista = [{"w": w, "ini": round(max(ini[n] - a, 0), 3), "fin": round(max(fin[n] - a, 0), 3)} for n, (e, w) in enumerate(palabras) if e == i]
-        (carpeta / f"e{i}.json").write_text(json.dumps(lista, ensure_ascii=False), encoding="utf-8")
+        (carpeta / f"e{num}.json").write_text(json.dumps(lista, ensure_ascii=False), encoding="utf-8")
+
+
+def voz_antigua(guion):
+    """La grabación de cuando el reel acababa en «Comenta…» (guardada en «voz_antes»), si sigue en la caché."""
+    antes = [s["voz_antes"] for s in guion["escenas"] if s.get("voz_antes")]
+    if not antes:
+        return None, []
+    textos = textos_de(guion) + antes
+    wav = ruta_voz({"escenas": [{"voz": t} for t in textos]})
+    return (wav if wav.exists() else None), textos
+
+
+def aprovechar(guion):
+    """Recorta el cierre viejo de una voz ya grabada, para no volver a gastar cupo."""
+    vieja, textos = voz_antigua(guion)
+    nueva = ruta_voz(guion)
+    if vieja is None or nueva.exists():
+        return
+    palabras, ini, fin, total = alinear(textos, vieja)
+    corte = cortes_de(textos, palabras, ini, fin, total)[-2]
+    if not 0.6 * total < corte < total - 1:
+        print(f"Corte dudoso en {vieja.name} ({corte:.1f} de {total:.1f} s): se grabará de nuevo")
+        return
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(vieja), "-t", f"{corte:.3f}", str(nueva)], check=True)
+    print(f"Voz aprovechada: {vieja.name} → {nueva.name} ({corte:.1f} de {total:.1f} s)")
+
+
+def main():
+    guion = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+    carpeta = Path(sys.argv[2])
+    aprovechar(guion)
+    cuerpo_ = [i for i, s in enumerate(guion["escenas"]) if not es_cierre(s)]
+    trocear(textos_de(guion), asegurar(guion), carpeta, cuerpo_)
+    for i, s in enumerate(guion["escenas"]):
+        if es_cierre(s):
+            trocear([CTA_VOZ], asegurar(CTA_SUELTO), carpeta, [i])
 
 
 if __name__ == "__main__":

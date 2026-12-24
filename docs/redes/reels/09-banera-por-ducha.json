@@ -36,10 +36,11 @@
   },
   {
    "tipo": "cta",
-   "texto": "Comenta **BAÑO** y te digo las de tu zona",
-   "voz": "Comenta baño, y te digo las de tu zona.",
-   "palabra": "BAÑO"
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "voz_antes": "Comenta baño, y te digo las de tu zona."
   }
  ],
- "texto": "¿Cambiar la bañera por un plato de ducha? Hay ayuntamientos que lo pagan 🛁\n\n• Son ayudas de accesibilidad o de adaptación del baño\n• Muchas son para mayores o personas con discapacidad\n• Cada una tiene su plazo: míralo antes de empezar\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta BAÑO y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#reformabaño #platodeducha #accesibilidad #ayudasvivienda #subvenciones"
+ "texto": "¿Cambiar la bañera por un plato de ducha? Hay ayuntamientos que lo pagan 🛁\n\n• Son ayudas de accesibilidad o de adaptación del baño\n• Muchas son para mayores o personas con discapacidad\n• Cada una tiene su plazo: míralo antes de empezar\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#reformabaño #platodeducha #accesibilidad #ayudasvivienda #subvenciones"
 }

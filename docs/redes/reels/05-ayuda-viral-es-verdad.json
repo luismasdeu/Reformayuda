@@ -30,11 +30,12 @@
   },
   {
    "tipo": "cta",
-   "texto": "¿Has visto una y dudas? Comenta **VERDAD**",
-   "voz": "¿Has visto una ayuda y dudas? Comenta verdad, y la miramos.",
-   "palabra": "VERDAD"
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "voz_antes": "¿Has visto una ayuda y dudas? Comenta verdad, y la miramos."
   }
  ],
- "texto": "¿Has visto un vídeo de «miles de euros para tu baño»? Antes de ilusionarte, compruébalo 🔍\n\nMuchas son anuncios o borradores. Lo oficial sale en el BOE o en el boletín de tu comunidad o provincia.\n\nEn Obrayuda solo publicamos lo que ya ha salido en el boletín oficial.\n\n💬 ¿Has visto una y dudas? Comenta VERDAD y la miramos.\n\n#bulos #ayudasvivienda #subvenciones #reformabaño #reformas",
+ "texto": "¿Has visto un vídeo de «miles de euros para tu baño»? Antes de ilusionarte, compruébalo 🔍\n\nMuchas son anuncios o borradores. Lo oficial sale en el BOE o en el boletín de tu comunidad o provincia.\n\nEn Obrayuda solo publicamos lo que ya ha salido en el boletín oficial.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n\n#bulos #ayudasvivienda #subvenciones #reformabaño #reformas",
  "voz": "es-ES-XimenaNeural"
 }

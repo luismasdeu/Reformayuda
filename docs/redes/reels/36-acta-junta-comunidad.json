@@ -36,10 +36,11 @@
   },
   {
    "tipo": "cta",
-   "texto": "Comenta **ACTA** y te explicamos los pasos",
-   "voz": "Comenta acta y te cuento los pasos. Más en obrayuda punto es.",
-   "palabra": "ACTA"
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "voz_antes": "Comenta acta y te cuento los pasos. Más en obrayuda punto es."
   }
  ],
- "texto": "📝 ¿Tu comunidad quiere hacer obra? Sin acuerdo, muchas ayudas no se pueden pedir.\n• Muchas convocatorias piden el acuerdo de la junta\n• Debe constar en acta, con la obra y el presupuesto\n• Habla con tu administrador con tiempo\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n💬 Comenta ACTA y te explicamos los pasos.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n#comunidaddevecinos #obras #ayudas #rehabilitacion #administrador"
+ "texto": "📝 ¿Tu comunidad quiere hacer obra? Sin acuerdo, muchas ayudas no se pueden pedir.\n• Muchas convocatorias piden el acuerdo de la junta\n• Debe constar en acta, con la obra y el presupuesto\n• Habla con tu administrador con tiempo\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n#comunidaddevecinos #obras #ayudas #rehabilitacion #administrador"
 }

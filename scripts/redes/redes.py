@@ -120,6 +120,18 @@ def hashtags(a):
     return " ".join(list(dict.fromkeys(tags))[:5])
 
 
+# Todos los reels y carruseles acaban pidiendo la GUÍA por mensaje privado (es lo que se puede mandar solo).
+# La frase es siempre la misma: su voz se graba una vez y sirve para todos (voz_gemini.py).
+CTA_GUIA = {"tipo": "cta", "palabra": "GUÍA", "texto": "Mándame **GUÍA** por mensaje",
+            "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda."}
+PIE_GUIA = "📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí."
+
+
+def con_guia(texto):
+    """Cambia la línea de «Comenta PALABRA…» de un texto de publicación por la de la guía."""
+    return re.sub(r"(?m)^.*\b[Cc]omenta [A-ZÁÉÍÓÚÑ]{3,}\b.*$", lambda _: PIE_GUIA, texto, count=1)
+
+
 def spec_de_ayuda(a, d):
     """Carrusel generado con los datos de la ayuda."""
     sitio = lugar(a)
@@ -143,13 +155,13 @@ def spec_de_ayuda(a, d):
         slides.append({"tipo": "lista", "ceja": "Cómo pedirla", "titulo": "Paso a paso",
                        "puntos": [corta(p, 100) for p in pasos[:4]],
                        "nota": f"Fuente: {a.get('fuente', 'convocatoria oficial')}. Obrayuda no es un organismo público."})
-    slides.append({"tipo": "cta", "titulo": "Comenta **AYUDA**\ny te paso el enlace oficial",
-                   "sub": "Compártelo con quien vaya a hacer obra."})
+    slides.append({"tipo": "cta", "titulo": "Mándanos **GUÍA**\npor mensaje",
+                   "sub": "Y te enseñamos a encontrar tu ayuda."})
     bloques = [
         f"🏠 {a['title']}",
         "\n".join(filter(None, [f"📍 {sitio}", f"💶 {a['imp']}" if a.get("imp") else "", f"📅 {plazo_texto(a, d)}"])),
         corta(a["resumen"], 600) + "." if a.get("resumen") else "",
-        "💬 Comenta AYUDA y te paso el enlace oficial.\n🔎 Más ayudas de tu zona: obrayuda.es (enlace en el perfil)",
+        PIE_GUIA + "\n🔎 Más ayudas de tu zona: obrayuda.es (enlace en el perfil)",
         f"Fuente: {a.get('fuente', 'convocatoria oficial')}. Obrayuda no es un organismo público.",
         hashtags(a)]
     texto = "\n\n".join(b for b in bloques if b)
@@ -265,8 +277,6 @@ def reel_de_ayuda(a, d):
     # en medio y con qué se cierra (todo según la ayuda, para que dos reels no salgan iguales)
     h = sum((k + 1) * ord(ch) for k, ch in enumerate(a["id"]))
     tipos = a.get("tipo", [])
-    palabra = ("PLACAS" if "solar" in tipos else "VENTANAS" if "ventanas" in tipos else
-               "EDIFICIO" if a.get("dest") == "edificio" else "AYUDA")
     c = cifra(a)
     if c:
         escenas.append({"tipo": "cifra", "texto": a["title"], "cifra": c,
@@ -292,13 +302,11 @@ def reel_de_ayuda(a, d):
                             "voz": pt + ". Que no te pille tarde."})
         else:
             escenas.append({"tipo": "punto", "emoji": ["📅", "⏳", "🗓️"][h % 3], "texto": pt, "voz": pt + ". Mejor no esperes al último día."})
-    cta = {"tipo": "cta", "texto": f"Comenta **{palabra}** y te paso el enlace oficial", "palabra": palabra,
-           "voz": f"Comenta {palabra.lower()}, y te paso el enlace oficial."}
+    cta = dict(CTA_GUIA)
     if h % 3 == 1:  # a veces se cierra con Obri en vez del móvil
-        cta.update({"meme": ["brindis", "fiesta", "telediario"][h % 2 if h % 5 else 2], "variante": h % 30 + 1,
-                    "texto": f"Comenta **{palabra}**", "abajo": "y te paso el enlace oficial"})
+        cta.update({"meme": ["brindis", "fiesta", "telediario"][h % 2 if h % 5 else 2], "variante": h % 30 + 1})
     escenas.append(cta)
-    texto = spec_de_ayuda(a, d)["texto"].replace("Comenta AYUDA", f"Comenta {palabra}")
+    texto = spec_de_ayuda(a, d)["texto"]
     return {"voz": "es-ES-XimenaNeural", "escenas": escenas, "texto": texto}
 
 

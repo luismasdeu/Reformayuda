@@ -36,10 +36,11 @@
   },
   {
    "tipo": "cta",
-   "texto": "Guárdalo y comenta **AYUDA**",
-   "voz": "Guárdalo, y comenta ayuda para ver las de tu zona.",
-   "palabra": "AYUDA"
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "voz_antes": "Guárdalo, y comenta ayuda para ver las de tu zona."
   }
  ],
- "texto": "Los papeles que te van a pedir en casi cualquier subvención 🗂️\n\n• Tu DNI y la referencia catastral de la vivienda\n• Un presupuesto desglosado de la obra\n• Estar al corriente con Hacienda y la Seguridad Social\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Guárdalo y comenta AYUDA.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#ayudasvivienda #subvenciones #reformas #reformacasa #consejos"
+ "texto": "Los papeles que te van a pedir en casi cualquier subvención 🗂️\n\n• Tu DNI y la referencia catastral de la vivienda\n• Un presupuesto desglosado de la obra\n• Estar al corriente con Hacienda y la Seguridad Social\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#ayudasvivienda #subvenciones #reformas #reformacasa #consejos"
 }

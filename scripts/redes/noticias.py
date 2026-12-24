@@ -67,8 +67,7 @@ def guion(a, d):
         escenas.append({"tipo": "punto", "texto": f"**{redes.plazo_texto(a, d)}**", "voz": redes.plazo_texto(a, d) + ". No lo dejes para el final."})
     escenas.append({"tipo": "golpe", "meme": "congelado", "texto": "Cuando te enteras de esta ayuda…", "abajo": "y ya ha cerrado",
                     "voz": "Estas ayudas vuelan: muchas cierran en semanas o cuando se acaba el dinero. Que no te pase."})
-    escenas.append({"tipo": "cta", "texto": "Comenta **AYUDA** y te paso el enlace oficial", "palabra": "AYUDA",
-                    "voz": "Comenta ayuda, y te paso el enlace oficial."})
+    escenas.append(dict(redes.CTA_GUIA))
     rotulo = " · ".join(x for x in ["NUEVA AYUDA", a["title"].upper(), zona.upper(), (c or "").upper(), "OBRAYUDA.ES"] if x)
     texto = "🚨 ÚLTIMA HORA: ha salido una ayuda nueva\n\n" + redes.spec_de_ayuda(a, d)["texto"]
     return {"voz": "es-ES-XimenaNeural", "noticia": True, "rotulo": rotulo, "escenas": escenas, "texto": texto}

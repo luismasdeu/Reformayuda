@@ -25,11 +25,12 @@
   },
   {
    "tipo": "cta",
-   "texto": "Comenta **IBI** y tu municipio",
-   "voz": "Comenta IBI y tu municipio, y te decimos dónde mirarlo.",
-   "palabra": "IBI"
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "voz_antes": "Comenta IBI y tu municipio, y te decimos dónde mirarlo."
   }
  ],
- "texto": "¿Placas solares y sigues pagando el IBI entero? ☀️\n\nMuchos ayuntamientos bonifican el IBI hasta un 50 % durante varios años por instalar placas. Cada municipio decide si lo aplica y cuánto: míralo en sus ordenanzas fiscales.\n\n💬 Comenta IBI y tu municipio y te decimos dónde mirarlo.\n🔎 Más ayudas de tu zona: obrayuda.es\n\n#placassolares #ibi #autoconsumo #ayudasvivienda #ahorro",
+ "texto": "¿Placas solares y sigues pagando el IBI entero? ☀️\n\nMuchos ayuntamientos bonifican el IBI hasta un 50 % durante varios años por instalar placas. Cada municipio decide si lo aplica y cuánto: míralo en sus ordenanzas fiscales.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Más ayudas de tu zona: obrayuda.es\n\n#placassolares #ibi #autoconsumo #ayudasvivienda #ahorro",
  "voz": "es-ES-XimenaNeural"
 }

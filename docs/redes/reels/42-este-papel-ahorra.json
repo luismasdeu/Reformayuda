@@ -37,10 +37,11 @@
   },
   {
    "tipo": "cta",
-   "texto": "Comenta **AYUDA** y te digo qué más hay en tu zona",
-   "voz": "Comenta ayuda, y te digo qué más hay en tu zona.",
-   "palabra": "AYUDA"
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "voz_antes": "Comenta ayuda, y te digo qué más hay en tu zona."
   }
  ],
- "texto": "Este papel puede decidir si te dan la ayuda para tu obra 📄\n\n• El certificado energético de antes de la obra\n• Otro certificado después, para demostrar la mejora\n• Sin los dos no puedes demostrar la mejora\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta AYUDA y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#certificadoenergetico #deduccionirpf #ahorroenergetico #ayudasvivienda #reformas"
+ "texto": "Este papel puede decidir si te dan la ayuda para tu obra 📄\n\n• El certificado energético de antes de la obra\n• Otro certificado después, para demostrar la mejora\n• Sin los dos no puedes demostrar la mejora\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#certificadoenergetico #deduccionirpf #ahorroenergetico #ayudasvivienda #reformas"
 }

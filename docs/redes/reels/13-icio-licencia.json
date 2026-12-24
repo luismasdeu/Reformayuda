@@ -36,10 +36,11 @@
   },
   {
    "tipo": "cta",
-   "texto": "Comenta **ICIO** y tu municipio",
-   "voz": "Comenta ICIO y tu municipio, y te decimos dónde mirarlo.",
-   "palabra": "ICIO"
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "voz_antes": "Comenta ICIO y tu municipio, y te decimos dónde mirarlo."
   }
  ],
- "texto": "Antes de pedir la licencia de obra, pregunta esto en tu ayuntamiento 🏛️\n\n• ¿Tenéis bonificación del ICIO?\n• Puede llegar hasta el 95 % en obras de eficiencia o accesibilidad\n• Normalmente hay que pedirla con la licencia\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta ICIO y tu municipio.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#licenciadeobra #icio #reformas #ayudasvivienda #ahorro"
+ "texto": "Antes de pedir la licencia de obra, pregunta esto en tu ayuntamiento 🏛️\n\n• ¿Tenéis bonificación del ICIO?\n• Puede llegar hasta el 95 % en obras de eficiencia o accesibilidad\n• Normalmente hay que pedirla con la licencia\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#licenciadeobra #icio #reformas #ayudasvivienda #ahorro"
 }

@@ -149,8 +149,8 @@ def a_guion(r):
     if r.get("final") == "pregunta" and r.get("pregunta_final"):
         esc.append({"tipo": "cta", "comentario": True, "texto": r["pregunta_final"], "voz": r.get("voz_pregunta_final") or r["pregunta_final"].replace("**", "")})
     else:
-        esc.append({"tipo": "cta", "texto": r["cta"], "voz": r["voz_cta"], "palabra": r["palabra"].upper()})
-    return {"voz": "es-ES-XimenaNeural", "estilo": r.get("estilo", "subtitulos"), "escenas": esc, "texto": r["texto_publicacion"]}
+        esc.append(dict(redes.CTA_GUIA))
+    return {"voz": "es-ES-XimenaNeural", "estilo": r.get("estilo", "subtitulos"), "escenas": esc, "texto": redes.con_guia(r["texto_publicacion"])}
 
 
 def metricas():

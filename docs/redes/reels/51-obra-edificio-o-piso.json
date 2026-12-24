@@ -37,10 +37,11 @@
   },
   {
    "tipo": "cta",
-   "palabra": "EDIFICIO",
-   "texto": "Comenta **EDIFICIO** y te digo las de tu zona",
-   "voz": "Comenta edificio y te digo qué ayudas hay en tu zona."
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "voz_antes": "Comenta edificio y te digo qué ayudas hay en tu zona."
   }
  ],
- "texto": "¿Obra en tu piso o en todo el edificio? 🏢\n\n• En tu vivienda: el 20 % y el 40 % solo cubren obras hechas hasta el 31 de diciembre de 2026\n• En obras del edificio: hasta el 60 % (obras hasta el 31-12-2027), con un límite de 9.000 € en total\n• Siempre con certificado energético antes y después\n\nRequisitos y plazos en la Agencia Tributaria. Cada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta EDIFICIO y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#comunidaddevecinos #deduccionirpf #rehabilitacion #eficienciaenergetica #ayudasvivienda"
+ "texto": "¿Obra en tu piso o en todo el edificio? 🏢\n\n• En tu vivienda: el 20 % y el 40 % solo cubren obras hechas hasta el 31 de diciembre de 2026\n• En obras del edificio: hasta el 60 % (obras hasta el 31-12-2027), con un límite de 9.000 € en total\n• Siempre con certificado energético antes y después\n\nRequisitos y plazos en la Agencia Tributaria. Cada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#comunidaddevecinos #deduccionirpf #rehabilitacion #eficienciaenergetica #ayudasvivienda"
 }

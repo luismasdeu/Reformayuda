@@ -35,12 +35,12 @@
   },
   {
    "tipo": "cta",
-   "texto": "Comenta **AYUDA** y te digo las de tu provincia",
-   "voz": "Comenta ayuda, y te digo las de tu provincia.",
-   "palabra": "AYUDA",
-   "visual": "movil-comenta"
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "voz_antes": "Comenta ayuda, y te digo las de tu provincia."
   }
  ],
- "texto": "Hay ayudas para tu obra… y casi nadie se entera a tiempo 👀\n\nVentanas, aislamiento, placas, baño adaptado, fachada, ascensor… Cada semana salen ayudas nuevas en decenas de boletines distintos.\n\nObrayuda los revisa cada mañana y te enseña solo las de tu zona.\n\n💬 Comenta AYUDA y tu provincia y te digo cuáles hay.\n🔎 obrayuda.es (enlace en el perfil)\n\n#ayudasvivienda #subvenciones #reformas #reformacasa #rehabilitacion",
+ "texto": "Hay ayudas para tu obra… y casi nadie se entera a tiempo 👀\n\nVentanas, aislamiento, placas, baño adaptado, fachada, ascensor… Cada semana salen ayudas nuevas en decenas de boletines distintos.\n\nObrayuda los revisa cada mañana y te enseña solo las de tu zona.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 obrayuda.es (enlace en el perfil)\n\n#ayudasvivienda #subvenciones #reformas #reformacasa #rehabilitacion",
  "voz": "es-ES-XimenaNeural"
 }

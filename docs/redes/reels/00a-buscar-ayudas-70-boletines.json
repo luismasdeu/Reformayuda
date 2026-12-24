@@ -27,12 +27,12 @@
   },
   {
    "tipo": "cta",
-   "texto": "Comenta **AYUDA** y te digo las de tu provincia",
-   "voz": "Comenta ayuda, y te digo las de tu provincia.",
-   "palabra": "AYUDA",
-   "visual": "movil-comenta"
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "voz_antes": "Comenta ayuda, y te digo las de tu provincia."
   }
  ],
- "texto": "Buscar ayudas para tu obra no debería ser un trabajo a tiempo completo 😅\n\nEl Estado, tu comunidad, tu diputación y tu ayuntamiento publican cada uno en su boletín, con su plazo y sus requisitos. Cuando te enteras, muchas ya han cerrado.\n\nObrayuda los revisa todos cada mañana y te enseña solo las de tu zona. Gratis y sin registro.\n\n💬 Comenta AYUDA y tu provincia y te digo cuáles hay.\n🔎 obrayuda.es (enlace en el perfil)\n\n#ayudasvivienda #subvenciones #reformas #reformacasa #obrayuda",
+ "texto": "Buscar ayudas para tu obra no debería ser un trabajo a tiempo completo 😅\n\nEl Estado, tu comunidad, tu diputación y tu ayuntamiento publican cada uno en su boletín, con su plazo y sus requisitos. Cuando te enteras, muchas ya han cerrado.\n\nObrayuda los revisa todos cada mañana y te enseña solo las de tu zona. Gratis y sin registro.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 obrayuda.es (enlace en el perfil)\n\n#ayudasvivienda #subvenciones #reformas #reformacasa #obrayuda",
  "voz": "es-ES-XimenaNeural"
 }

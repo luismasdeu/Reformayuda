@@ -37,10 +37,11 @@
   },
   {
    "tipo": "cta",
-   "palabra": "AISLAR",
-   "texto": "Comenta **AISLAR** y te digo las de tu zona",
-   "voz": "Comenta aislar y te digo qué ayudas hay en tu zona."
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "voz_antes": "Comenta aislar y te digo qué ayudas hay en tu zona."
   }
  ],
- "texto": "¿Tardes frías en el salón aunque pongas la calefacción? 🥶\n\n• El calor sube y se escapa por un tejado sin aislar\n• Aislar la cubierta de todo el edificio puede dar una deducción de hasta el 60 % en el IRPF\n• Necesitas el certificado energético de antes y el de después\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta AISLAR y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#aislamiento #tejado #deduccionirpf #calefaccion #reformas"
+ "texto": "¿Tardes frías en el salón aunque pongas la calefacción? 🥶\n\n• El calor sube y se escapa por un tejado sin aislar\n• Aislar la cubierta de todo el edificio puede dar una deducción de hasta el 60 % en el IRPF\n• Necesitas el certificado energético de antes y el de después\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#aislamiento #tejado #deduccionirpf #calefaccion #reformas"
 }

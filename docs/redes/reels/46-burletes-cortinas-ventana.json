@@ -37,10 +37,11 @@
   },
   {
    "tipo": "cta",
-   "texto": "Comenta **VENTANAS** y te digo cómo pedirlo",
-   "voz": "Comenta ventanas, y te digo cómo pedirlo.",
-   "palabra": "VENTANAS"
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "voz_antes": "Comenta ventanas, y te digo cómo pedirlo."
   }
  ],
- "texto": "Burletes, cortinas gordas… y sigue entrando frío 🪟\n\n• Burletes y cortinas ayudan, pero no arreglan una ventana vieja\n• Cambiar las ventanas puede bajar lo que gastas en calefacción\n• Puede haber ayudas de tu comunidad o ayuntamiento: guarda el certificado energético de antes y el de después\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta VENTANAS y te digo cómo pedirlo.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#ventanas #aislamiento #ayudasvivienda #ahorroenergetico #reformas"
+ "texto": "Burletes, cortinas gordas… y sigue entrando frío 🪟\n\n• Burletes y cortinas ayudan, pero no arreglan una ventana vieja\n• Cambiar las ventanas puede bajar lo que gastas en calefacción\n• Puede haber ayudas de tu comunidad o ayuntamiento: guarda el certificado energético de antes y el de después\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#ventanas #aislamiento #ayudasvivienda #ahorroenergetico #reformas"
 }

@@ -36,10 +36,11 @@
   },
   {
    "tipo": "cta",
-   "texto": "Comenta **AYUDA** y te digo las de tu zona",
-   "voz": "Comenta ayuda, y te digo las de tu zona.",
-   "palabra": "AYUDA"
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "voz_antes": "Comenta ayuda, y te digo las de tu zona."
   }
  ],
- "texto": "Este presupuesto te puede hacer perder la ayuda 📋\n\n• Muchas convocatorias piden el presupuesto desglosado\n• Un «todo incluido» no sirve para saber qué se subvenciona\n• Pide al profesional que separe materiales y mano de obra\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta AYUDA y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#ayudasvivienda #subvenciones #reformas #reformacasa #consejos"
+ "texto": "Este presupuesto te puede hacer perder la ayuda 📋\n\n• Muchas convocatorias piden el presupuesto desglosado\n• Un «todo incluido» no sirve para saber qué se subvenciona\n• Pide al profesional que separe materiales y mano de obra\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#ayudasvivienda #subvenciones #reformas #reformacasa #consejos"
 }

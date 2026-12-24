@@ -36,10 +36,11 @@
   },
   {
    "tipo": "cta",
-   "texto": "Comenta **BASES** y te enseñamos a leerlas",
-   "voz": "Comenta bases y te explico qué mirar. Más en obrayuda punto es.",
-   "palabra": "BASES"
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "voz_antes": "Comenta bases y te explico qué mirar. Más en obrayuda punto es."
   }
  ],
- "texto": "🤔 ¿Las ayudas son solo para rentas bajas? No siempre.\n• Algunas convocatorias sí piden un límite de ingresos\n• Otras miran el tipo de obra, el edificio o la zona\n• No des por hecho que no te toca: lee las bases\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n💬 Comenta BASES y te contamos qué mirar.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n#ayudas #subvenciones #obras #reformas #mitos"
+ "texto": "🤔 ¿Las ayudas son solo para rentas bajas? No siempre.\n• Algunas convocatorias sí piden un límite de ingresos\n• Otras miran el tipo de obra, el edificio o la zona\n• No des por hecho que no te toca: lee las bases\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n#ayudas #subvenciones #obras #reformas #mitos"
 }

@@ -37,10 +37,11 @@
   },
   {
    "tipo": "cta",
-   "palabra": "PLACAS",
-   "texto": "Comenta **PLACAS** y te digo cómo va en tu zona",
-   "voz": "Comenta placas y te digo cómo va en tu zona."
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "voz_antes": "Comenta placas y te digo cómo va en tu zona."
   }
  ],
- "texto": "Si no quieres seguir pagando el IBI entero, mira esto ☀️\n\n• Muchos ayuntamientos bonifican el IBI hasta un 50 % si pones placas solares\n• Algunos rebajan hasta un 95 % el ICIO de la licencia de obra\n• Depende de cada ayuntamiento: mira las condiciones antes de empezar\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta PLACAS y te digo cómo va en tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#placassolares #ibi #autoconsumo #ahorro #ayudasvivienda"
+ "texto": "Si no quieres seguir pagando el IBI entero, mira esto ☀️\n\n• Muchos ayuntamientos bonifican el IBI hasta un 50 % si pones placas solares\n• Algunos rebajan hasta un 95 % el ICIO de la licencia de obra\n• Depende de cada ayuntamiento: mira las condiciones antes de empezar\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#placassolares #ibi #autoconsumo #ahorro #ayudasvivienda"
 }

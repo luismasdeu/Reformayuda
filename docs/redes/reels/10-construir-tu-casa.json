@@ -36,10 +36,11 @@
   },
   {
    "tipo": "cta",
-   "texto": "Comenta **CONSTRUIR** y te digo las de tu zona",
-   "voz": "Comenta construir, y te digo las de tu zona.",
-   "palabra": "CONSTRUIR"
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "voz_antes": "Comenta construir, y te digo las de tu zona."
   }
  ],
- "texto": "¿Vas a construir tu casa? Hay ayudas que casi nadie conoce 🏗️\n\n• Algunos ayuntamientos pagan parte del proyecto de autoconstrucción\n• Otros bonifican el ICIO, el impuesto de la licencia\n• Suelen pedir que sea tu primera vivienda\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta CONSTRUIR y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#autoconstruccion #construirunacasa #primeravivienda #ayudasvivienda #subvenciones"
+ "texto": "¿Vas a construir tu casa? Hay ayudas que casi nadie conoce 🏗️\n\n• Algunos ayuntamientos pagan parte del proyecto de autoconstrucción\n• Otros bonifican el ICIO, el impuesto de la licencia\n• Suelen pedir que sea tu primera vivienda\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#autoconstruccion #construirunacasa #primeravivienda #ayudasvivienda #subvenciones"
 }

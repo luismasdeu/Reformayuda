@@ -108,9 +108,10 @@ function escena(i) {
   if (p.dibujo) cosas = `<g transform="translate(540 870)">${catalogo(h)[p.dibujo][1]()}</g>`;
   if (p.tipo === "cta") {
     const palabra = (p.palabra || "AYUDA").toUpperCase(), luces = Array.from({ length: 22 }, (_, k) => { const x = k < 9 ? -360 + k * 90 : k < 11 ? 390 : k < 20 ? 360 - (k - 11) * 90 : -390, y = k < 9 ? -150 : k < 11 ? -50 + (k - 9) * 100 : k < 20 ? 150 : 50 - (k - 20) * 100; return `<circle cx="${x}" cy="${y}" r="14" fill="${(k + Math.floor(t * 8)) % 2 ? C.amarillo : "#fff"}"/>`; }).join("");
-    const [arriba, abajo] = s.comentario ? ["CUÉNTAMELO", "ABAJO"] : ["COMENTA", palabra];
-    cosas = pop(0.05, 540, 720, `<rect x="-420" y="-180" width="840" height="360" rx="40" fill="${C.tinta}" ${S}/>${luces}${txt(arriba, 0, -20, 100, "#fff")}${txt(abajo, 0, 105, abajo.length > 7 ? 110 : 140, C.amarillo)}`);
-    delante = confeti(50); Object.assign(o, { x: 540, y: 1470, e: 1.8, brazos: [12, -8, -130 - Math.sin(t * 10) * 18, -40], boca: "grande" }); }
+    const guia = palabra === "GUÍA";
+    const [arriba, abajo] = s.comentario ? ["CUÉNTAMELO", "ABAJO"] : [guia ? "MÁNDAME" : "COMENTA", palabra];
+    cosas = pop(0.05, 540, guia ? 670 : 720, `<rect x="-420" y="-180" width="840" height="360" rx="40" fill="${C.tinta}" ${S}/>${luces}${txt(arriba, 0, -20, 100, "#fff")}${txt(abajo, 0, 105, abajo.length > 7 ? 110 : 140, C.amarillo)}${guia ? `<rect x="-300" y="190" width="600" height="96" rx="48" fill="${C.amarillo}" ${S}/>${txt("POR MENSAJE", 0, 258, 60, C.tinta)}` : ""}`);
+    delante = confeti(50); Object.assign(o, { x: 540, y: guia ? 1535 : 1470, e: guia ? 1.62 : 1.8, brazos: [12, -8, -130 - Math.sin(t * 10) * 18, -40], boca: "grande" }); }
   if (s.tipo === "cifra") {
     const c = String(s.cifra || ""), m = c.match(/\d{1,3}(?:\.\d{3})+|\d+/), v = suave(lt / 0.9);
     const ahora = m ? c.slice(0, m.index) + Math.round(+m[0].replace(/\./g, "") * v).toLocaleString("es-ES", { useGrouping: "always" }) + c.slice(m.index + m[0].length) : c;

@@ -36,10 +36,11 @@
   },
   {
    "tipo": "cta",
-   "texto": "Comenta **AYUDA** y te digo las de tu zona",
-   "voz": "Comenta ayuda, y te digo las de tu zona.",
-   "palabra": "AYUDA"
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "voz_antes": "Comenta ayuda, y te digo las de tu zona."
   }
  ],
- "texto": "Sin licencia de obra, te pueden negar la ayuda 📑\n\n• Muchas ayudas piden la licencia o comunicación de obra\n• Pídela antes de empezar\n• Y aprovecha para preguntar por la rebaja del ICIO\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta AYUDA y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#licenciadeobra #reformas #ayudasvivienda #subvenciones #consejos"
+ "texto": "Sin licencia de obra, te pueden negar la ayuda 📑\n\n• Muchas ayudas piden la licencia o comunicación de obra\n• Pídela antes de empezar\n• Y aprovecha para preguntar por la rebaja del ICIO\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#licenciadeobra #reformas #ayudasvivienda #subvenciones #consejos"
 }

@@ -36,10 +36,11 @@
   },
   {
    "tipo": "cta",
-   "texto": "Comenta **MAYORES** y te digo las de su zona",
-   "voz": "Comenta mayores, y te digo las de su zona.",
-   "palabra": "MAYORES"
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "voz_antes": "Comenta mayores, y te digo las de su zona."
   }
  ],
- "texto": "¿Tus padres tienen más de 70 y su casa no está adaptada? 👵\n\n• Hay ayudas para adaptar el interior de la vivienda\n• Baño, puertas, barreras… según cada convocatoria\n• Las dan ayuntamientos y comunidades\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta MAYORES y te digo las de su zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#accesibilidad #personasmayores #adaptarvivienda #ayudasvivienda #subvenciones"
+ "texto": "¿Tus padres tienen más de 70 y su casa no está adaptada? 👵\n\n• Hay ayudas para adaptar el interior de la vivienda\n• Baño, puertas, barreras… según cada convocatoria\n• Las dan ayuntamientos y comunidades\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#accesibilidad #personasmayores #adaptarvivienda #ayudasvivienda #subvenciones"
 }

@@ -19,7 +19,7 @@ const dur = (f) => parseFloat(execFileSync("ffprobe", ["-v", "error", "-show_ent
 let conVoz = false;
 if (!process.env.SIN_VOZ) { execFileSync("python3", [path.join(AQUI, "voz_gemini.py"), guionF, tmp], { stdio: ["ignore", "inherit", "inherit"], timeout: 900000 }); conVoz = true; }
 // portada (segundos): imagen fija antes de empezar, que también es la miniatura del perfil
-const PORTADA = guion.portada || 0;
+const PORTADA = guion.portada || (guion.motor ? 0 : 0.6);
 const escenas = []; let t = PORTADA;
 for (const [i, s] of guion.escenas.entries()) {
   if (!s.amb) s.amb = s.tipo === "cta" ? ["fiesta", "calor"] : /€|euros|deducci|desgrav|renta|ahorr/i.test(s.voz) ? ["monedas", "calor"] : /frío|fría|calefac/i.test(s.voz) ? ["viento"] : i ? [] : ["golpe"];
@@ -86,8 +86,9 @@ console.log("Dibujos:", elegidos.filter((v) => v.startsWith("d:")).map((v) => v.
 fs.writeFileSync(path.join(salida, "visuales.json"), JSON.stringify(elegidos) + "\n");
 
 const marca = (s) => s.replace(/ (?=[%€])/g, "\u00a0").replace(/\*\*(.+?)\*\*/g, "<em>$1</em>");
-const fotograma = (t) => pag.evaluate(({ t, esc, total, portada }) => {
-  const i = window.pintar(t), s = esc[i], lt = Math.max(0, t - s.a);
+const fotograma = (t) => pag.evaluate(({ t, esc, total, portada, fija }) => {
+  // en la portada se ve la primera escena ya montada (con su titular), sin subtítulos
+  const cubierta = t < portada, i = window.pintar(cubierta && fija ? esc[0].a + fija : t), s = esc[i], lt = cubierta && fija ? fija : Math.max(0, t - s.a);
   const k = Math.min(1, lt / 0.25), tit = document.getElementById("tit");
   tit.innerHTML = s.titulo; const n = tit.textContent.length; tit.style.fontSize = n > 24 ? "100px" : n > 14 ? "118px" : "136px"; tit.style.transform = `scale(${1 + 0.25 * (1 - k) ** 2})`; tit.style.opacity = i ? k : 1;
   let g = []; const grupos = [];
@@ -98,9 +99,10 @@ const fotograma = (t) => pag.evaluate(({ t, esc, total, portada }) => {
   document.getElementById("sub").innerHTML = actual.map((p) => `<span class="${p === activa ? "on" : ""}">${p.w}</span>`).join("");
   document.getElementById("barra").style.width = `${100 * t / total}%`;
   document.getElementById("flash").style.opacity = i ? Math.max(0, 0.45 - lt * 3) : 0;
-  for (const x of ["tit", "sub", "barra"]) document.getElementById(x).style.visibility = t < portada ? "hidden" : "visible";
+  for (const x of ["tit", "sub", "barra"]) document.getElementById(x).style.visibility = cubierta && !(fija && x === "tit") ? "hidden" : "visible";
+  tit.style.top = cubierta ? "300px" : "215px";  // el perfil de Instagram recorta 240 px por arriba
   document.querySelector(".marca").style.visibility = t < portada ? "hidden" : "visible";
-}, { t, esc: escenas.map((e) => ({ a: e.a, pal: e.pal, titulo: marca(titular(e)) })), total, portada: PORTADA });
+}, { t, esc: escenas.map((e) => ({ a: e.a, pal: e.pal, titulo: marca(titular(e)) })), total, portada: PORTADA, fija: guion.motor ? 0 : Math.min(1.2, escenas[0].d * 0.6) });
 
 if (process.env.FOTOS) {
   for (const [k, x] of process.env.FOTOS.split(",").entries()) {

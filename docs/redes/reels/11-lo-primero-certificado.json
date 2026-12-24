@@ -36,10 +36,11 @@
   },
   {
    "tipo": "cta",
-   "texto": "Comenta **AYUDA** y te digo las de tu zona",
-   "voz": "Comenta ayuda, y te digo las de tu zona.",
-   "palabra": "AYUDA"
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "voz_antes": "Comenta ayuda, y te digo las de tu zona."
   }
  ],
- "texto": "Lo primero que tienes que pedir antes de reformar (y casi nadie lo hace) 📄\n\n• El certificado de eficiencia energética de tu vivienda\n• Sin el de antes, no puedes demostrar que la obra mejora\n• Y sin eso, puedes quedarte sin la ayuda o la deducción\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta AYUDA y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#certificadoenergetico #subvenciones #ayudasvivienda #eficienciaenergetica #reformas"
+ "texto": "Lo primero que tienes que pedir antes de reformar (y casi nadie lo hace) 📄\n\n• El certificado de eficiencia energética de tu vivienda\n• Sin el de antes, no puedes demostrar que la obra mejora\n• Y sin eso, puedes quedarte sin la ayuda o la deducción\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#certificadoenergetico #subvenciones #ayudasvivienda #eficienciaenergetica #reformas"
 }

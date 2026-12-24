@@ -36,10 +36,11 @@
   },
   {
    "tipo": "cta",
-   "texto": "Comenta **AYUDA** y te digo las de tu zona",
-   "voz": "Comenta ayuda, y te digo las de tu zona.",
-   "palabra": "AYUDA"
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "voz_antes": "Comenta ayuda, y te digo las de tu zona."
   }
  ],
- "texto": "¿Vas a cambiar la caldera por aerotermia? Mira esto antes 🔥\n\n• Tu comunidad autónoma puede tener ayudas para renovables\n• Necesitas el certificado energético de antes y de después\n• Y tu ayuntamiento puede rebajar el ICIO\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta AYUDA y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#aerotermia #eficienciaenergetica #renovables #ayudasvivienda #calefaccion"
+ "texto": "¿Vas a cambiar la caldera por aerotermia? Mira esto antes 🔥\n\n• Tu comunidad autónoma puede tener ayudas para renovables\n• Necesitas el certificado energético de antes y de después\n• Y tu ayuntamiento puede rebajar el ICIO\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#aerotermia #eficienciaenergetica #renovables #ayudasvivienda #calefaccion"
 }

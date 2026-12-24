@@ -36,10 +36,11 @@
   },
   {
    "tipo": "cta",
-   "texto": "Comenta **HUMEDAD** y te ayudamos a buscar",
-   "voz": "Comenta humedad y te cuento qué ayudas mirar. Y busca las de tu zona en obrayuda punto es.",
-   "palabra": "HUMEDAD"
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "voz_antes": "Comenta humedad y te cuento qué ayudas mirar. Y busca las de tu zona en obrayuda punto es."
   }
  ],
- "texto": "💧 ¿Humedades? Pintar encima no las arregla.\n• Averigua primero de dónde viene el agua\n• Arreglar la causa puede entrar en alguna ayuda, según el caso\n• Pregunta por las ayudas antes de empezar la obra\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n💬 Comenta HUMEDAD y te ayudamos a buscar.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n#obras #reformas #humedades #ayudas #rehabilitacion"
+ "texto": "💧 ¿Humedades? Pintar encima no las arregla.\n• Averigua primero de dónde viene el agua\n• Arreglar la causa puede entrar en alguna ayuda, según el caso\n• Pregunta por las ayudas antes de empezar la obra\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n#obras #reformas #humedades #ayudas #rehabilitacion"
 }

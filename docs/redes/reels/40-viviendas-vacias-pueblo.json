@@ -38,10 +38,11 @@
   },
   {
    "tipo": "cta",
-   "texto": "Comenta **PUEBLO** y te digo si hay ayudas en tu zona",
-   "voz": "Comenta pueblo, y te digo si hay ayudas en tu zona.",
-   "palabra": "PUEBLO"
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "voz_antes": "Comenta pueblo, y te digo si hay ayudas en tu zona."
   }
  ],
- "texto": "¿Tienes una casa en el pueblo cerrada? 🏚️\n\n• En España hay más de 3 millones de viviendas vacías (Censo INE 2021)\n• Algunas comunidades y ayuntamientos ayudan a rehabilitarlas\n• Suelen pedir que sea vivienda habitual o que se ponga en alquiler\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta PUEBLO y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#casadepueblo #rehabilitacion #viviendavacia #ayudasvivienda #mundorural"
+ "texto": "¿Tienes una casa en el pueblo cerrada? 🏚️\n\n• En España hay más de 3 millones de viviendas vacías (Censo INE 2021)\n• Algunas comunidades y ayuntamientos ayudan a rehabilitarlas\n• Suelen pedir que sea vivienda habitual o que se ponga en alquiler\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#casadepueblo #rehabilitacion #viviendavacia #ayudasvivienda #mundorural"
 }

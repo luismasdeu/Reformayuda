@@ -36,10 +36,11 @@
   },
   {
    "tipo": "cta",
-   "texto": "Comenta **PLACAS** y te digo las de tu zona",
-   "voz": "Comenta placas, y te digo las de tu zona.",
-   "palabra": "PLACAS"
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "voz_antes": "Comenta placas, y te digo las de tu zona."
   }
  ],
- "texto": "Placas solares: 3 ahorros que casi nadie aprovecha ☀️\n\n• Rebaja del IBI en muchos ayuntamientos\n• Rebaja del ICIO al pedir la licencia\n• Y las ayudas de tu comunidad autónoma para renovables\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta PLACAS y te digo las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#placassolares #autoconsumo #ibi #ayudasvivienda #ahorroenergetico"
+ "texto": "Placas solares: 3 ahorros que casi nadie aprovecha ☀️\n\n• Rebaja del IBI en muchos ayuntamientos\n• Rebaja del ICIO al pedir la licencia\n• Y las ayudas de tu comunidad autónoma para renovables\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#placassolares #autoconsumo #ibi #ayudasvivienda #ahorroenergetico"
 }

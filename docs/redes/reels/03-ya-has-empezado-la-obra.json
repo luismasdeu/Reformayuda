@@ -35,12 +35,12 @@
   },
   {
    "tipo": "cta",
-   "texto": "Comenta **AYUDA** y te digo cuáles hay en tu zona",
-   "voz": "Comenta ayuda, y te digo cuáles hay en tu zona.",
-   "palabra": "AYUDA",
-   "visual": "movil-comenta"
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "voz_antes": "Comenta ayuda, y te digo cuáles hay en tu zona."
   }
  ],
- "texto": "El error que más subvenciones hace perder: empezar la obra antes de pedirla 🚧\n\nEn muchas ayudas, la obra no puede haber empezado cuando presentas la solicitud. Primero se pide, luego se empieza.\n\nCada ayuda tiene sus bases, así que revísalas antes de contratar.\n\n💬 Comenta AYUDA y te digo cuáles hay en tu zona.\n🔎 obrayuda.es (enlace en el perfil)\n\n#subvenciones #reformas #reformacasa #ayudasvivienda #consejos",
+ "texto": "El error que más subvenciones hace perder: empezar la obra antes de pedirla 🚧\n\nEn muchas ayudas, la obra no puede haber empezado cuando presentas la solicitud. Primero se pide, luego se empieza.\n\nCada ayuda tiene sus bases, así que revísalas antes de contratar.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 obrayuda.es (enlace en el perfil)\n\n#subvenciones #reformas #reformacasa #ayudasvivienda #consejos",
  "voz": "es-ES-XimenaNeural"
 }

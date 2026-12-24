@@ -36,10 +36,11 @@
   },
   {
    "tipo": "cta",
-   "texto": "Comenta **PAGO** y te damos la lista",
-   "voz": "Comenta pago y te cuento cómo pagar la obra sin perder ayudas. Más en obrayuda punto es.",
-   "palabra": "PAGO"
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "voz_antes": "Comenta pago y te cuento cómo pagar la obra sin perder ayudas. Más en obrayuda punto es."
   }
  ],
- "texto": "💶 ¿Pagar la obra en efectivo? Ojo.\n• Para desgravar, el pago tiene que poder comprobarse\n• El efectivo puede dejarte sin la deducción\n• Guarda factura y justificante de cada pago a tu nombre\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n💬 Comenta PAGO y te contamos más.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n#obras #reformas #irpf #deducciones #ayudas"
+ "texto": "💶 ¿Pagar la obra en efectivo? Ojo.\n• Para desgravar, el pago tiene que poder comprobarse\n• El efectivo puede dejarte sin la deducción\n• Guarda factura y justificante de cada pago a tu nombre\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n#obras #reformas #irpf #deducciones #ayudas"
 }

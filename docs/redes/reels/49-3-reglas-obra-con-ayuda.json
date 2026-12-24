@@ -40,10 +40,11 @@
   },
   {
    "tipo": "cta",
-   "palabra": "PRESUPUESTO",
-   "texto": "Comenta **PRESUPUESTO** y te mando la lista",
-   "voz": "Comenta presupuesto y te mando la lista completa."
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "voz_antes": "Comenta presupuesto y te mando la lista completa."
   }
  ],
- "texto": "3 reglas para no perder la ayuda o la deducción de tu obra 👇\n\n3️⃣ Pide el certificado energético antes de empezar\n2️⃣ Factura a tu nombre y con todo desglosado\n1️⃣ Nunca en efectivo: tarjeta o transferencia\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta PRESUPUESTO y te mando la lista.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#reformas #deduccionirpf #ayudasvivienda #obras #consejos"
+ "texto": "3 reglas para no perder la ayuda o la deducción de tu obra 👇\n\n3️⃣ Pide el certificado energético antes de empezar\n2️⃣ Factura a tu nombre y con todo desglosado\n1️⃣ Nunca en efectivo: tarjeta o transferencia\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#reformas #deduccionirpf #ayudasvivienda #obras #consejos"
 }
