@@ -50,7 +50,8 @@ def grande(a):
 def guion(a, d):
     zona = lugar(a)
     en = "" if a["ccaa"] == "all" else f" en {a.get('muni') or a.get('prov') or a['ccaa']}"
-    que = next((OBRA[x] for x in a.get("tipo", []) if x in OBRA), "reformar tu casa")
+    tipos = sorted(a.get("tipo", []), key=lambda x: x != "rehabilitacion")  # una rehabilitación no se anuncia como «aislamiento»
+    que = next((OBRA[x] for x in tipos if x in OBRA), "reformar tu casa")
     c = redes.cifra(a)
     escenas = [{"tipo": "golpe", "meme": "telediario", "texto": "Ha salido una **ayuda nueva**", "abajo": redes.corta(a.get("muni") or a.get("prov") or ("Para toda España" if a["ccaa"] == "all" else a["ccaa"]), 34),
                 "voz": f"Última hora: ha salido una nueva ayuda para {que}{en}."}]
@@ -58,7 +59,9 @@ def guion(a, d):
         escenas.append({"tipo": "cifra", "texto": a["title"], "cifra": c, "voz": f"{a['title']}. {c}."})
     else:
         escenas.append({"tipo": "punto", "texto": a["title"], "voz": a["title"] + "."})
-    for r in [r for r in a.get("req", []) if not redes.GENERICO.match(r)][:2]:
+    reqs = [r for r in a.get("req", []) if not redes.GENERICO.match(r) and not r.startswith("Ser persona física")]
+    reqs.sort(key=lambda r: "vacía" not in r)  # lo que más descarta, primero
+    for r in reqs[:2]:
         escenas.append({"tipo": "punto", "marca": "bien", "texto": redes.corta(r, 95), "voz": redes.corta(r, 160) + "."})
     if a.get("cierra"):
         escenas.append({"tipo": "punto", "texto": f"**{redes.plazo_texto(a, d)}**", "voz": redes.plazo_texto(a, d) + ". No lo dejes para el final."})

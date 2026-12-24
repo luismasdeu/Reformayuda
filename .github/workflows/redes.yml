@@ -70,7 +70,7 @@ jobs:
           git config user.name "reformayuda-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/redes revision/redes-propuestas.json 2>/dev/null || true
-          git diff --cached --quiet || (git commit -m "Redes: incorpora contenido aprobado" && (for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break || (git rebase --abort 2>/dev/null; sleep 7); done))
+          git diff --cached --quiet || (git commit -m "Redes: incorpora contenido aprobado" && (for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break || (git rebase --abort 2>/dev/null || true; sleep 7); done))
 
       - name: Decidir qué toca hoy
         if: steps.meta.outputs.ok == 'true'
@@ -111,7 +111,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add "${{ steps.plan.outputs.carpeta }}" revision/redes-videos-usados.json 2>/dev/null || git add "${{ steps.plan.outputs.carpeta }}"
           [ -d docs/redes/voz-cache ] && git add -A docs/redes/voz-cache
-          git diff --cached --quiet || (git commit -m "Redes: $FORMATO de $(date +%F)" && (for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break || (git rebase --abort 2>/dev/null; sleep 7); done))
+          git diff --cached --quiet || (git commit -m "Redes: $FORMATO de $(date +%F)" && (for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break || (git rebase --abort 2>/dev/null || true; sleep 7); done))
 
       - name: Publicar en Instagram y Facebook
         if: steps.plan.outputs.carpeta != ''
@@ -147,7 +147,7 @@ jobs:
           git config user.name "reformayuda-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           [ -d docs/redes/voz-cache ] && git add -A docs/redes/voz-cache
-          git diff --cached --quiet || (git commit -q -m "Redes: voces preparadas" && (for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break || (git rebase --abort 2>/dev/null; sleep 7); done))
+          git diff --cached --quiet || (git commit -q -m "Redes: voces preparadas" && (for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break || (git rebase --abort 2>/dev/null || true; sleep 7); done))
 
       - name: Avisar si el reel no ha salido
         if: failure()
@@ -161,4 +161,4 @@ jobs:
         if: always() && steps.plan.outputs.carpeta != ''
         run: |
           git add revision/redes.json 2>/dev/null || true
-          git diff --cached --quiet || (git commit -m "Redes: registro $(date +%F)" && (for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break || (git rebase --abort 2>/dev/null; sleep 7); done))
+          git diff --cached --quiet || (git commit -m "Redes: registro $(date +%F)" && (for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break || (git rebase --abort 2>/dev/null || true; sleep 7); done))

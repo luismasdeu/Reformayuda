@@ -38,4 +38,4 @@ jobs:
           git config user.name "reformayuda-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           [ -d docs/redes/voz-cache ] && git add -A docs/redes/voz-cache
-          git diff --cached --quiet || (git commit -q -m "Redes: voces preparadas" && for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break || (git rebase --abort 2>/dev/null; sleep 7); done)
+          git diff --cached --quiet || (git commit -q -m "Redes: voces preparadas" && for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break || (git rebase --abort 2>/dev/null || true; sleep 7); done)

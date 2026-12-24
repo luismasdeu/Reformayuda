@@ -49,7 +49,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add web/data revision
           # Si mientras tanto has guardado otra revisión desde el móvil, esa nueva publicación lo recoge.
-          git diff --cached --quiet || (git commit -m "Publica ayudas revisadas" && (git push || (git pull --rebase -q && git push) || (git rebase --abort 2>/dev/null; echo "Se guardará en la siguiente publicación")))
+          git diff --cached --quiet || (git commit -m "Publica ayudas revisadas" && (git push || (git pull --rebase -q && git push) || (git rebase --abort 2>/dev/null || true; echo "Se guardará en la siguiente publicación")))
 
       - uses: actions/configure-pages@v5
 
@@ -89,7 +89,7 @@ jobs:
       - name: Guardar el registro de notificaciones
         run: |
           git add revision/telegram.json 2>/dev/null || true; git add revision/notificadas.json; git add revision/diagnostico-notificaciones.json 2>/dev/null || true; git add revision/estadisticas.json 2>/dev/null || true
-          git diff --cached --quiet || (git commit -m "Registro de notificaciones $(date +%F)" && (git pull --rebase -q && git push || (git rebase --abort 2>/dev/null; echo "Registro no guardado esta vez")))
+          git diff --cached --quiet || (git commit -m "Registro de notificaciones $(date +%F)" && (git pull --rebase -q && git push || (git rebase --abort 2>/dev/null || true; echo "Registro no guardado esta vez")))
 
       - name: Avisar a Bing de las páginas que han cambiado (IndexNow)
         run: sleep 60 && python scripts/seo/indexnow.py

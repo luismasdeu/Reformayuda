@@ -41,7 +41,7 @@ jobs:
           git config user.name "reformayuda-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add revision/noticias.json
-          git diff --cached --quiet || (git commit -q -m "Noticias: ayudas vistas" && (for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break || (git rebase --abort 2>/dev/null; sleep 7); done))
+          git diff --cached --quiet || (git commit -q -m "Noticias: ayudas vistas" && (for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break || (git rebase --abort 2>/dev/null || true; sleep 7); done))
       - name: Preparar las herramientas
         if: steps.plan.outputs.carpeta != ''
         run: |
@@ -58,7 +58,7 @@ jobs:
         if: steps.plan.outputs.carpeta != ''
         run: |
           git add "${{ steps.plan.outputs.carpeta }}"
-          git diff --cached --quiet || (git commit -q -m "Noticia: reel de $(date +%F)" && (for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break || (git rebase --abort 2>/dev/null; sleep 7); done))
+          git diff --cached --quiet || (git commit -q -m "Noticia: reel de $(date +%F)" && (for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break || (git rebase --abort 2>/dev/null || true; sleep 7); done))
       - name: Publicar en Instagram y Facebook
         if: steps.plan.outputs.carpeta != ''
         env:
@@ -93,4 +93,4 @@ jobs:
         if: always() && steps.plan.outputs.carpeta != ''
         run: |
           git add revision/redes.json 2>/dev/null || true
-          git diff --cached --quiet || (git commit -q -m "Noticia: registro $(date +%F)" && (for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break || (git rebase --abort 2>/dev/null; sleep 7); done))
+          git diff --cached --quiet || (git commit -q -m "Noticia: registro $(date +%F)" && (for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break || (git rebase --abort 2>/dev/null || true; sleep 7); done))
