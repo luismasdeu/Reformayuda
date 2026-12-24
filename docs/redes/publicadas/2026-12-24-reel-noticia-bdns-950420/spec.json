@@ -1,0 +1,56 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "noticia": true,
+ "rotulo": "NUEVA AYUDA · REHABILITACIÓN DE VIVIENDAS EN EL RURAL DE GALICIA (2027) · GALICIA · HASTA 30.000 € · OBRAYUDA.ES",
+ "escenas": [
+  {
+   "tipo": "golpe",
+   "meme": "telediario",
+   "texto": "Ha salido una **ayuda nueva**",
+   "abajo": "Galicia",
+   "voz": "Última hora: ha salido una nueva ayuda para rehabilitar tu casa o tu edificio en Galicia."
+  },
+  {
+   "tipo": "cifra",
+   "texto": "Rehabilitación de viviendas en el rural de Galicia (2027)",
+   "cifra": "Hasta 30.000 €",
+   "voz": "Rehabilitación de viviendas en el rural de Galicia (2027). Hasta 30.000 €."
+  },
+  {
+   "tipo": "punto",
+   "marca": "bien",
+   "texto": "La vivienda tiene que estar vacía al presentar la solicitud: sin nadie empadronado",
+   "voz": "La vivienda tiene que estar vacía al presentar la solicitud: sin nadie empadronado."
+  },
+  {
+   "tipo": "punto",
+   "marca": "bien",
+   "texto": "Estar en un municipio de Galicia de menos de 5.000 habitantes (en municipios fusionados, mira…",
+   "voz": "Estar en un municipio de Galicia de menos de 5.000 habitantes (en municipios fusionados, mira las condiciones de las bases)."
+  },
+  {
+   "tipo": "punto",
+   "texto": "**Plazo hasta el 11 de marzo**",
+   "voz": "Plazo hasta el 11 de marzo. No lo dejes para el final."
+  },
+  {
+   "tipo": "golpe",
+   "meme": "congelado",
+   "texto": "Cuando te enteras de esta ayuda…",
+   "abajo": "y ya ha cerrado",
+   "voz": "Estas ayudas vuelan: muchas cierran en semanas o cuando se acaba el dinero. Que no te pase."
+  },
+  {
+   "tipo": "cta",
+   "texto": "Comenta **AYUDA** y te paso el enlace oficial",
+   "palabra": "AYUDA",
+   "voz": "Comenta ayuda, y te paso el enlace oficial."
+  }
+ ],
+ "texto": "🚨 ÚLTIMA HORA: ha salido una ayuda nueva\n\n🏠 Rehabilitación de viviendas en el rural de Galicia (2027)\n\n📍 Galicia\n💶 Hasta el 75 % del presupuesto protegido de la obra, con un máximo de 30.000 € por vivienda\n📅 Plazo hasta el 11 de marzo\n\nEl IGVS paga obras en viviendas vacías de municipios gallegos de menos de 5.000 habitantes: rehabilitarlas, terminarlas, ampliarlas o convertir locales y entreplantas en vivienda. Cubre el 75 % del presupuesto protegido, hasta 30.000 € por vivienda. Se conceden por orden de llegada de las solicitudes completas, con 5 millones para 2027 y 2028. Después, la casa debe ser tu vivienda habitual o alquilarse al menos 5 años.\n\n💬 Comenta AYUDA y te paso el enlace oficial.\n🔎 Más ayudas de tu zona: obrayuda.es (enlace en el perfil)\n\nFuente: BDNS nº 950420. Obrayuda no es un organismo público.\n\n#ayudasvivienda #subvenciones #eficienciaenergetica #galicia #reformas",
+ "formato": "reel",
+ "tipo": "noticia",
+ "nombre": "noticia-bdns-950420",
+ "ayuda": "bdns-950420",
+ "fecha": "2026-12-24"
+}
