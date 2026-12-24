@@ -1,10 +1,65 @@
 {
- "fecha": "2026-12-23T12:22",
+ "fecha": "2026-12-24T05:31",
  "modelo": "claude-sonnet-5-5",
- "procesadas": [],
+ "procesadas": [
+  {
+   "id": "bdns-946358",
+   "documento": "12 de 341 páginas",
+   "coste_usd": 0.0628,
+   "recomendacion": "corregida"
+  },
+  {
+   "id": "bdns-951548",
+   "documento": "sin enlace a las bases (extracto; bases en Ordenanza reguladora de la concesión de subvenciones del Ayuntamiento de Arucas (www.arucas.org))",
+   "coste_usd": 0.3317,
+   "recomendacion": "publicada sola (sin bases)"
+  },
+  {
+   "id": "bdns-951537",
+   "documento": "sin enlace a las bases",
+   "coste_usd": 0.0988,
+   "recomendacion": "descartar"
+  },
+  {
+   "id": "bdns-951509",
+   "documento": "sin enlace a las bases",
+   "coste_usd": 0.1371,
+   "recomendacion": "descartar"
+  },
+  {
+   "id": "bdns-951496",
+   "documento": "sin enlace a las bases (descartada con la pregunta rápida)",
+   "coste_usd": 0.006,
+   "recomendacion": "descartar"
+  },
+  {
+   "id": "bdns-951428",
+   "documento": "sin enlace a las bases",
+   "coste_usd": 0.1657,
+   "recomendacion": "descartar"
+  },
+  {
+   "id": "bdns-951416",
+   "documento": "sin enlace a las bases",
+   "coste_usd": 0.1374,
+   "recomendacion": "descartar"
+  },
+  {
+   "id": "bdns-948704",
+   "documento": "página web (no eran las bases de esta ayuda: buscada en internet)",
+   "coste_usd": 0.3305,
+   "recomendacion": "publicar"
+  },
+  {
+   "id": "bdns-950420",
+   "documento": "página web (no eran las bases de esta ayuda: buscada en internet)",
+   "coste_usd": 0.4683,
+   "recomendacion": "publicar"
+  }
+ ],
  "errores": [],
- "coste_usd": 0.0,
+ "coste_usd": 1.738,
  "pendientes_por_tope": 0,
- "gasto_mes_usd": 15.406,
+ "gasto_mes_usd": 17.144,
  "limite_mes_usd": 20.0
 }

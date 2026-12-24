@@ -1,6 +1,6 @@
 {
  "_leeme": "Ayudas detectadas automáticamente en los boletines. Revísalas: pon \"estado\": \"aprobada\" o \"descartada\". Mira README.md.",
- "ultima_busqueda": "2026-12-23T12:22",
+ "ultima_busqueda": "2026-12-24T05:31",
  "candidatas": [
   {
    "id": "bdns-938584",
@@ -872,7 +872,7 @@
   {
    "id": "bdns-948704",
    "estado": "espera",
-   "title": "Rehabilitación integral de edificios y viviendas en Galicia",
+   "title": "Rehabilitación de edificios y viviendas en Galicia (IGVS 2027)",
    "org": "GALICIA · INSTITUTO GALLEGO DE LA VIVIENDA Y SUELO (IGVS)",
    "scope": "autonomica",
    "ccaa": "Galicia",
@@ -886,32 +886,36 @@
     "edificio"
    ],
    "importe": 0,
-   "imp": "Importe por vivienda pendiente de confirmar en las bases",
+   "imp": "Línea B: hasta el 80 % de la obra de accesibilidad (15.000 € por vivienda, o 18.000 € si hay una discapacidad del 65 % o más) y hasta el 40 % de la obra en la envolvente del edificio (7.500 € por vivienda). Hasta el 100 % en casos de vulnerabilidad. El importe de la línea A está pendiente de confirmar en las bases.",
    "abre": "2027-01-11",
    "cierra": "2027-03-11",
-   "plazo": "Desde las 9:00 del 11/01/2027 hasta las 14:00 del 11/03/2027. Solicitud solo electrónica.",
+   "plazo": "Desde las 9:00 h del 11 de enero de 2027 hasta las 14:00 h del 11 de marzo de 2027. Puede cerrar antes si se agota el crédito, y el plazo puede ampliarse. Las solicitudes fuera de plazo y de horario no se admiten.",
    "irpf": false,
    "fuente": "BDNS nº 948704",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/948704",
-   "resumen": "El Instituto Gallego de la Vivienda y Suelo (IGVS) convoca para 2027 ayudas para rehabilitar de forma integral edificios de viviendas y viviendas unifamiliares. Las obras deben mejorar la seguridad, la accesibilidad, la habitabilidad y la sostenibilidad. La solicitud se hace solo por vía electrónica. El presupuesto total de la convocatoria es de 19.705.000 €. La cuantía por vivienda está pendiente de confirmar en las bases.",
+   "resumen": "El Instituto Gallego de la Vivienda y Suelo (IGVS) ayuda a pagar obras de rehabilitación. Hay dos líneas. La línea A es para la rehabilitación integral de edificios de viviendas, incluidas las unifamiliares. La línea B es para obras dentro de viviendas de edificios colectivos, en accesibilidad, habitabilidad y sostenibilidad. Las solicitudes se presentan del 11 de enero al 11 de marzo de 2027, o hasta que se agote el crédito.",
    "req": [
-    "Ser propietario, comunidad de propietarios o titular de la vivienda o del edificio. También pueden pedirla empresas arrendatarias o concesionarias con contrato que les permita hacer las obras.",
-    "El edificio debe ser existente y de uso principalmente residencial, o una vivienda unifamiliar.",
-    "La obra debe ser una rehabilitación integral, no una reforma suelta.",
-    "Los demás requisitos (año de construcción, ingresos, nivel de mejora) están pendientes de confirmar en las bases."
+    "Línea A: ser propietario o usufructuario de una vivienda unifamiliar o de un edificio residencial. También pueden pedirla comunidades de propietarios, agrupaciones de comunidades y cooperativas.",
+    "Línea B: ser persona física propietaria, usufructuaria, arrendataria o cesionaria de una vivienda en un edificio de vivienda colectiva.",
+    "Línea B: que la vivienda sea tu domicilio habitual al pedir la ayuda. Se acredita con un certificado o volante de empadronamiento.",
+    "Que el edificio o la vivienda ya existan y estén en Galicia.",
+    "Para la ayuda del 100 % hay que acreditar una situación de vulnerabilidad. Las condiciones están en las bases.",
+    "Presentar la solicitud por vía electrónica."
    ],
    "docs": [
-    "Solicitud electrónica del procedimiento VI406L.",
-    "Documentos que acrediten quién eres y la propiedad o el derecho a hacer las obras.",
-    "Proyecto o memoria técnica de la rehabilitación.",
-    "La lista completa de documentos está pendiente de confirmar en las bases."
+    "Certificado o volante de empadronamiento (línea B).",
+    "Documento que acredite que eres propietario, usufructuario, arrendatario o cesionario.",
+    "Certificado de discapacidad, si pides la ayuda de accesibilidad por esa causa.",
+    "Proyecto o memoria técnica y presupuesto de las obras.",
+    "Acuerdo de la comunidad de propietarios, si es una obra de edificio."
    ],
    "pasos": [
-    "Consulta las bases y el extracto en el DOG del 17/12/2026.",
-    "Prepara el proyecto técnico y la documentación.",
-    "Presenta la solicitud por vía electrónica entre el 11/01/2027 y el 11/03/2027.",
-    "Espera la resolución del IGVS.",
-    "Haz las obras y justifícalas en el plazo que fijen las bases."
+    "Consulta las bases y comprueba qué línea te corresponde (A o B).",
+    "Reúne los documentos y el presupuesto de la obra.",
+    "Presenta la solicitud por vía electrónica en la sede de la Xunta, del 11/01/2027 al 11/03/2027.",
+    "Espera la resolución de concesión antes de empezar la obra.",
+    "Ejecuta la obra en el plazo que fije la resolución. En la línea B son 12 meses como máximo desde la concesión.",
+    "Justifica la obra con facturas y documentos de pago para cobrar la ayuda."
    ],
    "_revisar": {
     "presupuesto_total": 19705000,
@@ -921,24 +925,25 @@
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "bases_no_corresponden": true,
     "ia": {
-     "fecha": "2026-12-19",
+     "fecha": "2026-12-24",
      "documento": "página web (no eran las bases de esta ayuda: buscada en internet)",
      "recomendacion": "publicar",
-     "motivo": "Paga obras de rehabilitación integral (seguridad, accesibilidad, habitabilidad y sostenibilidad) en edificios de viviendas y en viviendas unifamiliares."
+     "motivo": "Paga obras de rehabilitación, accesibilidad y mejora de la sostenibilidad en viviendas y en edificios de viviendas de Galicia."
     },
     "confirmar": [
-     "No se ha podido leer el texto íntegro de las bases: faltan importe por vivienda, porcentaje, máximos, requisitos y documentación.",
-     "Confirmar si los particulares pueden pedirla y las condiciones de la rehabilitación integral.",
-     "Confirmar la URL del formulario electrónico (sede electrónica de la Xunta) y la fecha de publicación en el DOG (la web del IGVS indica 17/12/2026)."
+     "No se ha podido abrir el texto íntegro de las bases en el DOG. Los datos de la línea B vienen de la ficha del IGVS, que es orientativa.",
+     "Faltan las cuantías por vivienda y los porcentajes de la línea A (VI406L), y su trámite propio en la sede (solo se ha localizado el de la línea B).",
+     "Comprobar los documentos exigidos, los requisitos de vulnerabilidad y las actuaciones concretas subvencionables.",
+     "La página del IGVS indica por error 2027 como año de publicación en el DOG. El extracto se publicó el 17/12/2026."
     ],
     "espera": {
      "desde": "2026-12-16",
-     "intentos": 2,
-     "proxima": "2026-12-24"
+     "intentos": 3,
+     "proxima": "2026-12-31"
     }
    },
    "sedeTipo": "tramite",
-   "sede": "https://igvs.xunta.gal/es/ayudas/programa-de-rehabilitacion-integral-de-edificios-de-viviendas-y-viviendas-unifamiliares-2027-vi406l"
+   "sede": "https://sede.xunta.gal/detalle-procedemento?codtram=VI406M&ano=2026&numpub=1&lang=gl"
   },
   {
    "id": "bdns-948702",
@@ -1016,39 +1021,50 @@
   },
   {
    "id": "bdns-950420",
-   "estado": "espera",
-   "title": "Rehabilitación de viviendas en el rural en Galicia (2027)",
+   "estado": "pendiente",
+   "title": "Rehabilitación de viviendas en el rural de Galicia (2027)",
    "org": "GALICIA · INSTITUTO GALLEGO DE LA VIVIENDA Y SUELO (IGVS)",
    "scope": "autonomica",
    "ccaa": "Galicia",
    "tipo": [
+    "eficiencia",
+    "accesibilidad",
     "rehabilitacion"
    ],
    "dest": [
     "vivienda"
    ],
-   "importe": 0,
-   "imp": "Importe por vivienda pendiente de confirmar en las bases",
+   "importe": 30000,
+   "imp": "Hasta el 75 % del presupuesto protegido de la obra, con un máximo de 30.000 € por vivienda",
    "abre": "2027-01-11",
    "cierra": "2027-03-11",
-   "plazo": "Del 11 de enero al 11 de marzo de 2027, según la BDNS.",
+   "plazo": "Del 11 de enero al 11 de marzo de 2027.",
    "irpf": false,
    "fuente": "BDNS nº 950420",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950420",
-   "resumen": "El Instituto Gallego de la Vivienda y Suelo (IGVS) convoca para 2027 ayudas para rehabilitar viviendas en el rural gallego. La convocatoria es plurianual y tiene un presupuesto total de 5.000.000 €. La solicitud se puede presentar del 11 de enero al 11 de marzo de 2027. El importe por vivienda y los requisitos están pendientes de confirmar en las bases.",
+   "resumen": "El IGVS da ayudas a particulares para rehabilitar, terminar o ampliar viviendas en municipios gallegos de menos de 5.000 habitantes. Cubre hasta el 75 % del presupuesto protegido de las obras. La convocatoria es plurianual (2027 y 2028) y tiene 5 millones de euros. Se puede pedir del 11 de enero al 11 de marzo de 2027.",
    "req": [
-    "Ser persona física sin actividad económica.",
-    "La vivienda debe estar en el medio rural de Galicia.",
-    "Los requisitos concretos están pendientes de confirmar en las bases."
+    "Ser persona física propietaria o usufructuaria de la vivienda.",
+    "La vivienda debe estar en un municipio de Galicia de menos de 5.000 habitantes.",
+    "Destinarla a tu residencia habitual y permanente, o a alquiler durante un mínimo de 5 años.",
+    "Si es tu residencia habitual, tus ingresos no pueden superar 6,5 veces el IPREM.",
+    "No haber empezado las obras antes de la publicación de la convocatoria.",
+    "No recibir otra ayuda de rehabilitación del IGVS para la misma vivienda."
    ],
    "docs": [
-    "Consulta la documentación en la convocatoria oficial"
+    "Solicitud con el modelo del procedimiento VI435E.",
+    "Documento que acredite que eres propietario o usufructuario.",
+    "Proyecto o memoria técnica y presupuesto de las obras.",
+    "Documentación de ingresos si la vivienda será tu residencia habitual.",
+    "Licencia o comunicación de obras del ayuntamiento, cuando corresponda."
    ],
    "pasos": [
-    "Consulta las bases publicadas en el DOG del 24 de noviembre de 2026.",
-    "Comprueba que tu vivienda y tus obras cumplen los requisitos.",
-    "Presenta la solicitud en el plazo indicado.",
-    "Justifica las obras realizadas cuando lo indiquen las bases."
+    "Comprueba que tu municipio tiene menos de 5.000 habitantes.",
+    "Pide presupuesto o proyecto de las obras y no las empieces antes de la convocatoria.",
+    "Reúne la documentación que piden las bases.",
+    "Presenta la solicitud por la sede electrónica de la Xunta entre el 11 de enero y el 11 de marzo de 2027.",
+    "Haz las obras cuando te concedan la ayuda.",
+    "Justifica las obras y los pagos ante el IGVS en los plazos de la resolución."
    ],
    "_revisar": {
     "presupuesto_total": 5000000,
@@ -1058,24 +1074,19 @@
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "bases_no_corresponden": true,
     "ia": {
-     "fecha": "2026-12-21",
+     "fecha": "2026-12-24",
      "documento": "página web (no eran las bases de esta ayuda: buscada en internet)",
      "recomendacion": "publicar",
-     "motivo": "Según la BDNS, es un programa de subvenciones a personas físicas para rehabilitar viviendas en el rural de Galicia."
+     "motivo": "Subvenciona obras de rehabilitación, terminación o ampliación de viviendas en municipios rurales de Galicia."
     },
     "confirmar": [
-     "No se han podido consultar las bases del DOG; falta el importe por vivienda, los requisitos, los documentos y el procedimiento.",
-     "Falta la URL del trámite en la sede electrónica de la Xunta (probable procedimiento del IGVS).",
-     "Fechas y presupuesto tomados de la BDNS; comprobar contra el DOG de 24/11/2026.",
-     "Confirmar si 'rural' limita por tamaño de municipio o por zona."
-    ],
-    "espera": {
-     "desde": "2026-12-21",
-     "intentos": 1,
-     "proxima": "2026-12-24"
-    }
+     "No se ha podido leer el texto oficial de la convocatoria de 2027. Los importes y requisitos vienen de la edición de 2026 en la web del IGVS y de webs municipales que citan la de 2027.",
+     "Comprobar en el DOG (23/12/2026, aunque la BDNS cita el DOG de 24/11/2026) los requisitos, la documentación y la forma de justificar.",
+     "Confirmar la dirección del trámite VI435E, que se ha deducido del código del procedimiento."
+    ]
    },
-   "sedeTipo": "ninguna"
+   "sedeTipo": "tramite",
+   "sede": "https://sede.xunta.gal/detalle-procedemento?codtram=VI435E"
   },
   {
    "id": "bdns-950970",
@@ -1212,6 +1223,336 @@
    "prov": "Cantabria",
    "muni": "Torrelavega",
    "sedeTipo": "ninguna"
+  },
+  {
+   "id": "bdns-951548",
+   "estado": "aprobada",
+   "title": "Obras de conservación de vivienda unifamiliar en Arucas",
+   "org": "ARUCAS · AYUNTAMIENTO DE ARUCAS",
+   "scope": "municipal",
+   "ccaa": "Canarias",
+   "tipo": [
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Importe pendiente de publicar en las bases",
+   "abre": "2026-12-23",
+   "cierra": null,
+   "plazo": "La BDNS indica «sin plazo de solicitud». La fecha de 23/12/2026 es la de registro en la BDNS, no una fecha de apertura confirmada.",
+   "irpf": false,
+   "fuente": "BDNS nº 951548",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/951548",
+   "resumen": "El Ayuntamiento de Arucas ha registrado en la BDNS una subvención directa para pagar obras de conservación de una vivienda unifamiliar. Se dirige a personas físicas. El presupuesto total es de 6.127,60 €. No consta plazo de solicitud. Las condiciones, el importe por vivienda y cómo pedirla están pendientes de confirmar en las bases.",
+   "req": [
+    "Ser persona física sin actividad económica.",
+    "Tener una vivienda unifamiliar en Arucas (Gran Canaria).",
+    "Hacer obras de conservación de la edificación.",
+    "El resto de requisitos están pendientes de confirmar en las bases."
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 6127.6,
+    "bases_reguladoras": "www.arucas.org",
+    "abierta_segun_bdns": true,
+    "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "referencia_bases": "Ordenanza reguladora de la concesión de subvenciones del Ayuntamiento de Arucas (www.arucas.org)",
+    "ia": {
+     "fecha": "2026-12-24",
+     "documento": "sin enlace a las bases (extracto; bases en Ordenanza reguladora de la concesión de subvenciones del Ayuntamiento de Arucas (www.arucas.org))",
+     "recomendacion": "publicada sola (sin bases)",
+     "motivo": "Subvención directa del Ayuntamiento de Arucas para obras de conservación de una vivienda unifamiliar, dirigida a personas físicas. Falta confirmar en las bases si está abierta al público o si se concede a un beneficiario ya decidido."
+    },
+    "confirmar": [
+     "No se han podido leer las bases ni el acuerdo (certificado del expediente 26776-2026). La búsqueda en fuentes oficiales no ha dado resultados.",
+     "Comprobar si es una subvención abierta al público o para un beneficiario concreto (concesión directa instrumental). En ese caso no sería una ayuda abierta.",
+     "Faltan el importe por vivienda, el plazo, los requisitos, los documentos y la forma de solicitud.",
+     "La BDNS remite a la ordenanza general de subvenciones del Ayuntamiento de Arucas (www.arucas.org)."
+    ]
+   },
+   "prov": "Las Palmas",
+   "muni": "Arucas",
+   "sedeTipo": "ninguna",
+   "pendiente_bases": {
+    "intentos": 1,
+    "proxima": "2026-12-28"
+   }
+  },
+  {
+   "id": "bdns-951537",
+   "estado": "descartada",
+   "title": "SUBVENCIÓN DIRECTA PARA LA REALIZACIÓN DE OBRAS DE CONSERVACIÓN DE LA EDIFICACIÓN DE LA VIVIENDA UNIFAMILIAR",
+   "org": "ARUCAS · AYUNTAMIENTO DE ARUCAS",
+   "scope": "municipal",
+   "ccaa": "Canarias",
+   "tipo": [
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-12-23",
+   "cierra": null,
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 951537",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/951537",
+   "resumen": "SUBVENCIÓN DIRECTA PARA LA REALIZACIÓN DE OBRAS DE CONSERVACIÓN DE LA EDIFICACIÓN DE LA VIVIENDA UNIFAMILIAR",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 6141.06,
+    "bases_reguladoras": "www.arucas.org",
+    "abierta_segun_bdns": true,
+    "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "ia": {
+     "fecha": "2026-12-24",
+     "documento": "sin enlace a las bases",
+     "recomendacion": "descartar",
+     "motivo": "Es una concesión directa con un presupuesto de solo 6.141,06 €. Parece destinada a una vivienda o beneficiario concreto ya decidido, no a una convocatoria abierta al público. No se han podido confirmar las bases oficiales."
+    },
+    "confirmar": [
+     "No se han encontrado las bases ni el acuerdo en fuentes oficiales; la búsqueda solo devolvió una página antigua de 2018 sobre ayudas del Gobierno de Canarias.",
+     "El presupuesto total (6.141,06 €) y el tipo «concesión directa - instrumental» indican un beneficiario concreto, no una convocatoria abierta.",
+     "Hay que revisar el acuerdo (CERT.ACUERDO EXPTE 26769-2026) para ver quién es el beneficiario y si hay importe por vivienda."
+    ]
+   },
+   "prov": "Las Palmas",
+   "muni": "Arucas"
+  },
+  {
+   "id": "bdns-951509",
+   "estado": "descartada",
+   "title": "SUBVENCIÓN DIRECTA PARA LA REALIZACIÓN DE LAS OBRAS DE CONSERVACIÓN DE LA EDIFICACIÓN DE LA VIVIENDA UNIFAMILIAR",
+   "org": "ARUCAS · AYUNTAMIENTO DE ARUCAS",
+   "scope": "municipal",
+   "ccaa": "Canarias",
+   "tipo": [
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-12-23",
+   "cierra": null,
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 951509",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/951509",
+   "resumen": "SUBVENCIÓN DIRECTA PARA LA REALIZACIÓN DE LAS OBRAS DE CONSERVACIÓN DE LA EDIFICACIÓN DE LA VIVIENDA UNIFAMILIAR",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 4565.05,
+    "bases_reguladoras": "www.arucas.org",
+    "abierta_segun_bdns": true,
+    "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "ia": {
+     "fecha": "2026-12-24",
+     "documento": "sin enlace a las bases",
+     "recomendacion": "descartar",
+     "motivo": "Es una concesión directa instrumental con presupuesto de 4.565,05 €, que parece destinada a una vivienda o beneficiario concreto y no abierta al público. No se han encontrado las bases oficiales que lo desmientan."
+    },
+    "confirmar": [
+     "No se ha podido acceder al documento de la convocatoria (certificado de acuerdo del expediente 27532-2026) ni a bases oficiales.",
+     "Presupuesto total de 4.565,05 €, con concesión directa y sin plazo de solicitud: parece una ayuda a un beneficiario concreto y no abierta al público.",
+     "Falta el importe por vivienda, los requisitos y la forma de solicitar."
+    ]
+   },
+   "prov": "Las Palmas",
+   "muni": "Arucas"
+  },
+  {
+   "id": "bdns-951496",
+   "estado": "descartada",
+   "title": "SUBVENCIÓN DIRECTA PARA LA REALIZACIÓN DE LAS OBRAS DE CONSERVACIÓN DE LA EDIFICACIÓN DE LA VIVIENDA UNIFAMILIAR",
+   "org": "ARUCAS · AYUNTAMIENTO DE ARUCAS",
+   "scope": "municipal",
+   "ccaa": "Canarias",
+   "tipo": [
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-12-23",
+   "cierra": null,
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 951496",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/951496",
+   "resumen": "SUBVENCIÓN DIRECTA PARA LA REALIZACIÓN DE LAS OBRAS DE CONSERVACIÓN DE LA EDIFICACIÓN DE LA VIVIENDA UNIFAMILIAR",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 1577.32,
+    "bases_reguladoras": "www.arucas.org",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "ia": {
+     "fecha": "2026-12-24",
+     "documento": "sin enlace a las bases (descartada con la pregunta rápida)",
+     "recomendacion": "descartar",
+     "motivo": "Es una concesión directa instrumental, sin plazo de solicitud y con un presupuesto de solo 1.577 €, lo que apunta a un beneficiario ya decidido y no a una convocatoria abierta al público, aunque las obras de conservación de una vivienda unifamiliar sí serían subvencionables."
+    },
+    "confirmar": []
+   },
+   "prov": "Las Palmas",
+   "muni": "Arucas"
+  },
+  {
+   "id": "bdns-951428",
+   "estado": "descartada",
+   "title": "SUBVENCIÓN DIRECTA PARA LA REALIZACIÓN DE OBRAS DE CONSERVACIÓN DE LA EDIFICACIÓN EN LA VIVIENDA UNIFAMILIAR",
+   "org": "ARUCAS · AYUNTAMIENTO DE ARUCAS",
+   "scope": "municipal",
+   "ccaa": "Canarias",
+   "tipo": [
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-12-23",
+   "cierra": null,
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 951428",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/951428",
+   "resumen": "SUBVENCIÓN DIRECTA PARA LA REALIZACIÓN DE OBRAS DE CONSERVACIÓN DE LA EDIFICACIÓN EN LA VIVIENDA UNIFAMILIAR",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 5174.26,
+    "bases_reguladoras": "www.arucas.org",
+    "abierta_segun_bdns": true,
+    "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "ia": {
+     "fecha": "2026-12-24",
+     "documento": "sin enlace a las bases",
+     "recomendacion": "descartar",
+     "motivo": "Es una concesión directa con un presupuesto muy pequeño (5.174,26 €) y no se ha localizado el acuerdo ni las bases. Parece destinada a un beneficiario ya decidido y no abierta al público."
+    },
+    "confirmar": [
+     "No se ha podido leer el acuerdo (CERT.ACUERDO EXPTE 13837-2026) ni se han encontrado las bases en fuentes oficiales.",
+     "La concesión directa con 5.174,26 € de presupuesto sugiere un beneficiario concreto; comprobar si es abierta al público.",
+     "Faltan importe por vivienda, requisitos y cómo se solicita."
+    ]
+   },
+   "prov": "Las Palmas",
+   "muni": "Arucas"
+  },
+  {
+   "id": "bdns-951416",
+   "estado": "descartada",
+   "title": "SUBVENCION DIRECTA PARA LA REALIZACIÓN DE OBRAS DE CONSERVACIÓN DE LA EDIFICACIÓN DE LA VIVIENDA UNIFAMILIAR",
+   "org": "ARUCAS · AYUNTAMIENTO DE ARUCAS",
+   "scope": "municipal",
+   "ccaa": "Canarias",
+   "tipo": [
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-12-23",
+   "cierra": null,
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 951416",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/951416",
+   "resumen": "SUBVENCION DIRECTA PARA LA REALIZACIÓN DE OBRAS DE CONSERVACIÓN DE LA EDIFICACIÓN DE LA VIVIENDA UNIFAMILIAR",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 2062.27,
+    "bases_reguladoras": "www.arucas.org",
+    "abierta_segun_bdns": true,
+    "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "ia": {
+     "fecha": "2026-12-24",
+     "documento": "sin enlace a las bases",
+     "recomendacion": "descartar",
+     "motivo": "Es una subvención de concesión directa de solo 2.062,27 € en total. Parece destinada a una vivienda unifamiliar concreta y no a una convocatoria abierta al público. No se han podido confirmar las bases."
+    },
+    "confirmar": [
+     "No se han podido localizar las bases ni el acuerdo (expte. 13992-2026). La búsqueda en internet no dio resultados oficiales.",
+     "El presupuesto total de 2.062,27 € sugiere un beneficiario concreto ya decidido. Hay que comprobarlo en el certificado del acuerdo.",
+     "Faltan importe por vivienda, requisitos y forma de solicitud."
+    ]
+   },
+   "prov": "Las Palmas",
+   "muni": "Arucas"
   }
  ],
  "boe": []
