@@ -486,6 +486,17 @@
    "tipo": "guion",
    "instagram": "18124646093278981",
    "prueba": true
+  },
+  {
+   "fecha": "2026-12-24",
+   "formato": "reel",
+   "nombre": "noticia-bdns-950420",
+   "tipo": "noticia",
+   "ayuda": "bdns-950420",
+   "instagram": "17921511369474000",
+   "prueba": false,
+   "facebook": "1482357303986042",
+   "youtube": "mZuzLikTQcg"
   }
  ],
  "borradas_por_error": [
