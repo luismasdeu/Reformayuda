@@ -1389,33 +1389,36 @@
    "imp": "Hasta el 75 % del presupuesto protegido de la obra, con un máximo de 30.000 € por vivienda",
    "abre": "2027-01-11",
    "cierra": "2027-03-11",
-   "plazo": "Hasta el 11/03/2027",
+   "plazo": "Del 11 de enero (9:00) al 11 de marzo de 2027 (14:00), o antes si se agota el dinero.",
    "irpf": false,
    "fuente": "BDNS nº 950420",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950420",
    "resumen": "El IGVS paga obras en viviendas vacías de municipios gallegos de menos de 5.000 habitantes: rehabilitarlas, terminarlas, ampliarlas o convertir locales y entreplantas en vivienda. Cubre el 75 % del presupuesto protegido, hasta 30.000 € por vivienda. Se conceden por orden de llegada de las solicitudes completas, con 5 millones para 2027 y 2028. Después, la casa debe ser tu vivienda habitual o alquilarse al menos 5 años.",
    "req": [
-    "Ser persona física propietaria o usufructuaria de la vivienda.",
-    "La vivienda debe estar en un municipio de Galicia de menos de 5.000 habitantes.",
-    "Destinarla a tu residencia habitual y permanente, o a alquiler durante un mínimo de 5 años.",
-    "Si es tu residencia habitual, tus ingresos no pueden superar 6,5 veces el IPREM.",
+    "Ser persona física propietaria o usufructuaria de la vivienda o del local.",
+    "Estar en un municipio de Galicia de menos de 5.000 habitantes (en municipios fusionados, mira las condiciones de las bases).",
+    "La vivienda tiene que estar vacía al presentar la solicitud: sin nadie empadronado.",
+    "Destinarla después, al menos 5 años, a tu residencia habitual o a alquiler dentro del programa Fogar Vivo.",
+    "Si vas a vivir en ella, ingresos de 2025 no superiores a 6,5 veces el IPREM. Para alquiler no hay límite.",
     "No haber empezado las obras antes de la publicación de la convocatoria.",
-    "No recibir otra ayuda de rehabilitación del IGVS para la misma vivienda."
+    "No es compatible con otras ayudas de rehabilitación del IGVS ni del Plan Estatal de Vivienda 2026-2030."
    ],
    "docs": [
-    "Solicitud con el modelo del procedimiento VI435E.",
-    "Documento que acredite que eres propietario o usufructuario.",
-    "Proyecto o memoria técnica y presupuesto de las obras.",
-    "Documentación de ingresos si la vivienda será tu residencia habitual.",
-    "Licencia o comunicación de obras del ayuntamiento, cuando corresponda."
+    "Solicitud (procedimiento VI435E).",
+    "Certificado o volante de empadronamiento colectivo que acredite que no hay nadie empadronado (de los últimos 3 meses).",
+    "Fotos en color del estado actual.",
+    "Memoria de la actuación con presupuesto detallado, mediciones, planos, precios y calendario (firmada por técnico cuando corresponda).",
+    "Licencia o comunicación de obras solicitada, o compromiso de pedirla en 3 meses desde la concesión.",
+    "Escritura o nota simple si no figuras como titular en el Catastro.",
+    "Autorización y declaraciones de los demás propietarios, si los hay."
    ],
    "pasos": [
-    "Comprueba que tu municipio tiene menos de 5.000 habitantes.",
-    "Pide presupuesto o proyecto de las obras y no las empieces antes de la convocatoria.",
-    "Reúne la documentación que piden las bases.",
-    "Presenta la solicitud por la sede electrónica de la Xunta entre el 11 de enero y el 11 de marzo de 2027.",
-    "Haz las obras cuando te concedan la ayuda.",
-    "Justifica las obras y los pagos ante el IGVS en los plazos de la resolución."
+    "Comprueba que tu municipio tiene menos de 5.000 habitantes y que la vivienda está vacía.",
+    "No empieces las obras antes.",
+    "Prepara antes del 11 de enero la memoria, el presupuesto, las fotos y el volante de empadronamiento: cuenta el orden de llegada de la solicitud completa.",
+    "Preséntala en la sede electrónica de la Xunta (mejor con Chave365 o certificado) o en un registro, desde las 9:00 del 11 de enero.",
+    "Acepta la concesión y haz las obras en el plazo que te marquen (máximo 18 meses). Puedes pedir un anticipo de hasta el 50 %.",
+    "Justifica con facturas pagadas por banco, fotos con el cartel de la Xunta y certificado final, en 15 días hábiles y antes de acabar noviembre del año que toque."
    ],
    "sedeTipo": "tramite",
    "sede": "https://sede.xunta.gal/detalle-procedemento?codtram=VI435E",
