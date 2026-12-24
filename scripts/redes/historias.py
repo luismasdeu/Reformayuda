@@ -61,6 +61,10 @@ def planificar():
         meme = min(memes, key=lambda m: (m["escena"] in recientes, ultima.get(m["id"], -1), memes.index(m)))
     # Cada vez que se repite una escena, el dibujo cambia (colores, postura, accesorios): nunca dos iguales
     meme = dict(meme, variante=sum(1 for p in r["publicadas"] if escena_de.get(p["id"]) == meme["escena"]))
+    CELEBRAS = ("salto", "cobrado", "fiesta", "brindis")
+    if meme["escena"] in CELEBRAS:  # las celebraciones se van turnando: nunca dos seguidas iguales
+        n = sum(1 for p in r["publicadas"] if escena_de.get(p["id"]) in CELEBRAS)
+        meme.update(escena=CELEBRAS[n % len(CELEBRAS)], variante=n // len(CELEBRAS))
     carpeta = CARPETA / f"{hoy().isoformat()}-{meme['id']}"
     carpeta.mkdir(parents=True, exist_ok=True)
     (carpeta / "meme.json").write_text(json.dumps(meme, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

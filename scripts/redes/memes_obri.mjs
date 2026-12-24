@@ -44,10 +44,24 @@ export const ESCENAS = {
       <rect x="0" y="1380" width="1080" height="540" fill="#C98A4B"/>
       <rect x="780" y="620" width="220" height="300" rx="12" fill="#fff" stroke="${T}" stroke-width="8"/><rect x="805" y="645" width="170" height="250" fill="#9BD4C5"/>
       <rect x="60" y="960" width="960" height="400" rx="70" fill="#0D7A63"/><rect x="40" y="1100" width="1000" height="300" rx="60" fill="#0B6553"/>`,
-    pose: { ...G.reposo, b: [12, -8, -70, -96], boca: "ladeada", ojos: "normal", cejas: [0, 0, -10, -8], mirar: [-6, 0] },
+    pose: { ...G.reposo, b: [12, -8, -70, -96], boca: "grande", ojos: "felices", cejas: [-6, 0, -8, -6], mirar: [0, 0] },
     extras: ["gorro", "cadena"],
-    mano: `<g transform="translate(0 30) rotate(-10)"><path d="M-22 -52 H22 L16 6 Q0 18 -16 6 Z" fill="#FFF4E0" fill-opacity=".7" stroke="${T}" stroke-width="5"/>
+    mano: `<g transform="rotate(174) translate(0 -30)"><path d="M-22 -52 H22 L16 6 Q0 18 -16 6 Z" fill="#FFF4E0" fill-opacity=".7" stroke="${T}" stroke-width="5"/>
       <path d="M-19 -30 H19 L15 4 Q0 14 -15 4 Z" fill="#FFC23D"/><path d="M0 14 V46 M-16 48 H16" stroke="${T}" stroke-width="6" stroke-linecap="round"/></g>`,
+  },
+  salto: {
+    fondo: `<rect width="1080" height="1920" fill="#5FC3E8"/>
+      ${[[170, 640, "#FF6B4A"], [330, 500, "#FFC23D"], [860, 560, "#43D17A"], [930, 760, "#FF6B4A"], [130, 900, "#fff"]].map(([x, y, c]) => `<g class="papel"><path d="M${x} ${y + 86} q-26 90 8 180" stroke="${T}" stroke-width="4" fill="none"/><ellipse cx="${x}" cy="${y}" rx="68" ry="86" fill="${c}" stroke="${T}" stroke-width="7"/><path d="M${x - 34} ${y - 30} q6 -30 28 -40" stroke="#fff" stroke-width="10" stroke-linecap="round" fill="none" opacity=".7"/></g>`).join("")}
+      <rect x="0" y="1380" width="1080" height="540" fill="#7BC96F"/><ellipse cx="540" cy="1400" rx="150" ry="24" fill="#11302A" opacity=".22"/>
+      ${confeti(60)}`,
+    pose: { ...G.celebra }, extras: ["gorro", "cadena"], suelo: 1290,
+  },
+  cobrado: {
+    fondo: `<rect width="1080" height="1920" fill="#0D7A63"/>
+      ${Array.from({ length: 26 }, (_, k) => { const x = (k * 263) % 1000 + 40, y = (k * 197) % 900 + 440; return k % 3 ? `<g class="papel"><circle cx="${x}" cy="${y}" r="34" fill="#FFC23D" stroke="${T}" stroke-width="5"/><text x="${x}" y="${y + 15}" text-anchor="middle" font-family="B" font-weight="800" font-size="44" fill="${T}">€</text></g>` : `<g transform="rotate(${(k * 41) % 50 - 25} ${x} ${y})"><rect x="${x - 60}" y="${y - 32}" width="120" height="64" rx="8" fill="#BFF0D2" stroke="${T}" stroke-width="5"/><text x="${x}" y="${y + 14}" text-anchor="middle" font-family="B" font-weight="800" font-size="40" fill="${T}">€</text></g>`; }).join("")}
+      <rect x="0" y="1380" width="1080" height="540" fill="#0A5C4A"/>
+      ${[[150, 5], [930, 7]].map(([x, n]) => Array.from({ length: n }, (_, k) => `<ellipse cx="${x}" cy="${1390 - k * 24}" rx="80" ry="24" fill="#FFC23D" stroke="${T}" stroke-width="5"/>`).join("")).join("")}`,
+    pose: { ...G.pulgar }, extras: ["gorro", "cadena"],
   },
   llora: {
     fondo: `<rect width="1080" height="1920" fill="#6E8796"/>
