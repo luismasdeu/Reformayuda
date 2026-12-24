@@ -1,0 +1,50 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "texto": "¿Había una ayuda abierta y te quedaste sin ella?",
+   "voz": "¿Había una ayuda abierta y te quedaste sin ella?",
+   "titular": "¿Te quedaste **sin ayuda**?"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "Muchas se **agotan** antes del plazo",
+   "voz": "Muchas se agotan antes de que acabe el plazo.",
+   "titular": "Se **agotan**"
+  },
+  {
+   "tipo": "punto",
+   "texto": "Muchas se reparten **por orden de llegada**",
+   "voz": "Muchas ayudas se reparten por orden de llegada.",
+   "n": 1,
+   "titular": "**Orden** de llegada"
+  },
+  {
+   "tipo": "punto",
+   "texto": "Cuando se acaba el dinero, **se cierran** aunque quede plazo",
+   "voz": "Cuando se acaba el dinero, se cierran, aunque quede plazo.",
+   "n": 2,
+   "titular": "Se acaba **el dinero**"
+  },
+  {
+   "tipo": "punto",
+   "texto": "Ten los papeles listos **antes** de que abra",
+   "voz": "Por eso conviene tener los papeles listos antes de que abra.",
+   "n": 3,
+   "titular": "Papeles **listos**"
+  },
+  {
+   "tipo": "cta",
+   "texto": "Comenta **AYUDA** y te aviso de las de tu zona",
+   "voz": "Comenta ayuda, y te aviso de las de tu zona.",
+   "palabra": "AYUDA"
+  }
+ ],
+ "texto": "La ayuda estaba abierta… y te quedaste sin ella ⏱️\n\n• Muchas se reparten por orden de llegada\n• Cuando se acaba el dinero, se cierran aunque quede plazo\n• Ten los papeles listos antes de que abra\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 Comenta AYUDA y te aviso de las de tu zona.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#ayudasvivienda #subvenciones #reformas #reformacasa #consejos",
+ "formato": "reel",
+ "tipo": "guion",
+ "nombre": "08-orden-de-llegada",
+ "ayuda": null,
+ "fecha": "2026-12-24"
+}
