@@ -53,8 +53,8 @@
 "id": "bdns-933993"
 },
 "/ayudas/deduccion-irpf-por-obras-de-eficiencia-energetica-20-40-y-60/": {
-"f": "2026-12-13",
-"h": "d47e9b7926638f8e",
+"f": "2026-12-24",
+"h": "f09f166324c2e755",
 "id": "irpf-ee"
 },
 "/ayudas/fachadas-de-piedra-natural-en-vilalba-dels-arcs/": {
@@ -96,6 +96,11 @@
 "f": "2026-12-23",
 "h": "136351e03d7be7e6",
 "id": "bdns-941340"
+},
+"/ayudas/rehabilitacion-de-viviendas-en-el-rural-de-galicia-2027/": {
+"f": "2026-12-24",
+"h": "c5fdf2d0fc607cd0",
+"id": "bdns-950420"
 },
 "/ayudas/rehabilitacion-de-viviendas-en-tacoronte/": {
 "f": "2026-12-24",
@@ -193,15 +198,15 @@
 },
 "/que-es-obrayuda/": {
 "f": "2026-12-24",
-"h": "eccce147ee907725"
+"h": "3857c5ad05415917"
 },
 "/subvenciones/": {
 "f": "2026-12-24",
-"h": "5fbb10a7a6e032f8"
+"h": "256a4a3310f358b0"
 },
 "/subvenciones/accesibilidad/": {
 "f": "2026-12-24",
-"h": "264be6aa55b163ca"
+"h": "6c72a1df6827e81e"
 },
 "/subvenciones/aerotermia/": {
 "f": "2026-12-13",
@@ -308,8 +313,24 @@
 "h": "0aa7ad0c2c5ce395"
 },
 "/subvenciones/eficiencia-energetica/": {
-"f": "2026-12-12",
-"h": "126b363aad5ad3af"
+"f": "2026-12-24",
+"h": "53662a62f87ab737"
+},
+"/subvenciones/galicia/": {
+"f": "2026-12-24",
+"h": "b0546b4a83ee3a1a"
+},
+"/subvenciones/galicia/accesibilidad/": {
+"f": "2026-12-24",
+"h": "4a40a1db083e14ee"
+},
+"/subvenciones/galicia/eficiencia-energetica/": {
+"f": "2026-12-24",
+"h": "a91c3c631e48b4a5"
+},
+"/subvenciones/galicia/rehabilitacion-y-reforma/": {
+"f": "2026-12-24",
+"h": "e49b5572b3e1aef6"
 },
 "/subvenciones/la-rioja/": {
 "f": "2026-12-13",
@@ -341,7 +362,7 @@
 },
 "/subvenciones/rehabilitacion-y-reforma/": {
 "f": "2026-12-24",
-"h": "8602e3dbd43b6611"
+"h": "df801f45f7d9f50d"
 },
 "/subvenciones/ventanas/": {
 "f": "2026-12-12",
