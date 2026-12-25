@@ -1,10 +1,10 @@
 {
- "fecha": "2026-12-25T05:23",
+ "fecha": "2026-12-25T12:17",
  "modelo": "claude-sonnet-5-5",
  "procesadas": [],
  "errores": [],
  "coste_usd": 0.0,
  "pendientes_por_tope": 0,
- "gasto_mes_usd": 17.145,
+ "gasto_mes_usd": 17.146,
  "limite_mes_usd": 20.0
 }
