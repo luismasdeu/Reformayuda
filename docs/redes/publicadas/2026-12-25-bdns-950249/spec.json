@@ -1,0 +1,46 @@
+{
+ "slides": [
+  {
+   "tipo": "portada",
+   "ceja": "Ayuda abierta · Palafrugell",
+   "titulo": "Rehabilitación de viviendas y edificios en Palafrugell",
+   "sub": "Plazo hasta el 24 de febrero",
+   "cifra": "Hasta 8.000 €"
+  },
+  {
+   "tipo": "lista",
+   "ceja": "Quién puede pedirla",
+   "titulo": "Requisitos",
+   "marcas": "check",
+   "puntos": [
+    "Línea 1: ser propietario (persona física o jurídica) de una vivienda vacía que se va a rehabilitar",
+    "Línea 1: la vivienda se incorporará a la Bolsa Municipal de alquiler social",
+    "Línea 2: ser una comunidad de propietarios legalmente constituida",
+    "Línea 2: las obras son de rehabilitación de elementos comunes o de instalación de ascensor en un edificio de…"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "ceja": "Cómo pedirla",
+   "titulo": "Paso a paso",
+   "puntos": [
+    "Consulta las bases y la convocatoria en la sede electrónica del Ayuntamiento",
+    "Rellena el modelo de solicitud normalizado y fírmalo",
+    "Línea 1: preséntala por vía telemática. Solo las personas físicas no obligadas a usar medios…",
+    "Línea 2: preséntala por vía telemática en la sede electrónica del Ayuntamiento"
+   ],
+   "nota": "Fuente: BDNS nº 950249. Obrayuda no es un organismo público."
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Mándanos **GUÍA**\npor mensaje",
+   "sub": "Y te enseñamos a encontrar tu ayuda."
+  }
+ ],
+ "texto": "🏠 Rehabilitación de viviendas y edificios en Palafrugell\n\n📍 Palafrugell (Girona)\n💶 Línea 1: el 100 % de la obra, hasta 8.000 € por vivienda. Línea 2: hasta el 50 % de la obra, con un máximo de 10.000 €, o hasta 20.000 € si instalas un ascensor.\n📅 Plazo hasta el 24 de febrero\n\nEl Ayuntamiento de Palafrugell tiene dos líneas. La línea 1 paga la reforma de viviendas vacías que sus propietarios pongan en la Bolsa Municipal de Alquiler Social. La línea 2 es para comunidades de propietarios que rehabiliten elementos comunes o instalen un ascensor. Solo para el núcleo urbano de Palafrugell (no los núcleos costeros ni rurales). Presupuesto total: 250.000 € (100.000 € línea 1 y 150.000 € línea 2); si no llega para todos, se reparte en proporción.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Más ayudas de tu zona: obrayuda.es (enlace en el perfil)\n\nFuente: BDNS nº 950249. Obrayuda no es un organismo público.\n\n#ayudasvivienda #subvenciones #accesibilidad #palafrugell #reformas",
+ "formato": "carrusel",
+ "tipo": "ayuda",
+ "nombre": "bdns-950249",
+ "ayuda": "bdns-950249",
+ "fecha": "2026-12-25"
+}
