@@ -1,10 +1,41 @@
 {
- "fecha": "2026-12-25T12:17",
+ "fecha": "2026-12-26T05:20",
  "modelo": "claude-sonnet-5-5",
- "procesadas": [],
+ "procesadas": [
+  {
+   "id": "bdns-942250",
+   "documento": "PDF de 33 páginas (texto) (no eran las bases de esta ayuda: buscada en internet)",
+   "coste_usd": 0.1429,
+   "recomendacion": "publicar"
+  },
+  {
+   "id": "bdns-948063",
+   "documento": "PDF de 6 páginas (texto)",
+   "coste_usd": 0.0449,
+   "recomendacion": "publicar"
+  },
+  {
+   "id": "bdns-948702",
+   "documento": "página web (no eran las bases de esta ayuda: buscada en internet)",
+   "coste_usd": 0.0689,
+   "recomendacion": "publicar"
+  },
+  {
+   "id": "bdns-950970",
+   "documento": "no se pudo descargar (<urlopen error timed out>)",
+   "coste_usd": 0.2456,
+   "recomendacion": "descartar"
+  },
+  {
+   "id": "bdns-950579",
+   "documento": "no se pudo descargar (<urlopen error timed out>) (extracto; bases en Ordenanza reguladora de la subvención de obras en fachadas, publicada en el BOC (modificación en BOC de 22/06/2018); extracto de la convocatoria publicado en el BOC.)",
+   "coste_usd": 0.4679,
+   "recomendacion": "publicar"
+  }
+ ],
  "errores": [],
- "coste_usd": 0.0,
+ "coste_usd": 0.97,
  "pendientes_por_tope": 0,
- "gasto_mes_usd": 17.146,
+ "gasto_mes_usd": 18.116,
  "limite_mes_usd": 20.0
 }
