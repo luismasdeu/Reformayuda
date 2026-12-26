@@ -1,0 +1,51 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "texto": "¿Vas a construir tu propia casa?",
+   "voz": "¿Vas a construir tu propia casa?",
+   "titular": "¿Vas a **construir**?"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "Algunos ayuntamientos **bonifican el ICIO**",
+   "voz": "Algunos ayuntamientos bonifican el ICIO, el impuesto de la licencia.",
+   "titular": "Rebaja del **ICIO**"
+  },
+  {
+   "tipo": "punto",
+   "texto": "Algunos ayuntamientos pagan parte del **proyecto** de autoconstrucción",
+   "voz": "Algunos ayuntamientos pagan parte del proyecto, si construyes tu primera vivienda.",
+   "emoji": "📐",
+   "titular": "El **proyecto**"
+  },
+  {
+   "tipo": "punto",
+   "texto": "Otros **bonifican el ICIO**, el impuesto de la licencia",
+   "voz": "Otros bonifican el ICIO, el impuesto de la licencia de obra.",
+   "emoji": "🏛️",
+   "titular": "Impuesto de **licencia**"
+  },
+  {
+   "tipo": "punto",
+   "texto": "Suelen pedir que sea tu **primera vivienda**",
+   "voz": "Suelen pedir que sea tu primera vivienda y que vivas en ella.",
+   "emoji": "🏠",
+   "titular": "**Primera** vivienda"
+  },
+  {
+   "tipo": "cta",
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "voz_antes": "Comenta construir, y te digo las de tu zona."
+  }
+ ],
+ "texto": "¿Vas a construir tu casa? Hay ayudas que casi nadie conoce 🏗️\n\n• Algunos ayuntamientos pagan parte del proyecto de autoconstrucción\n• Otros bonifican el ICIO, el impuesto de la licencia\n• Suelen pedir que sea tu primera vivienda\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#autoconstruccion #construirunacasa #primeravivienda #ayudasvivienda #subvenciones",
+ "formato": "reel",
+ "tipo": "guion",
+ "nombre": "10-construir-tu-casa",
+ "ayuda": null,
+ "fecha": "2026-12-26"
+}
