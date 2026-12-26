@@ -107,6 +107,7 @@
   "bdns-950140",
   "bdns-950333",
   "bdns-950559",
+  "bdns-950970",
   "bdns-951015",
   "bdns-951416",
   "bdns-951428",
@@ -115,60 +116,6 @@
   "bdns-951537"
  ],
  "ia": [
-  {
-   "id": "bdns-938749",
-   "estado": "descartada",
-   "title": "Edificio de 33 viviendas protegidas para afectados del volcán (La Palma)",
-   "org": "CABILDO INSULAR DE TENERIFE · CABILDO INSULAR DE TENERIFE",
-   "scope": "provincial",
-   "ccaa": "Canarias",
-   "tipo": [
-    "rehabilitacion"
-   ],
-   "dest": [
-    "vivienda",
-    "edificio"
-   ],
-   "importe": 0,
-   "imp": "Consulta la convocatoria",
-   "abre": "2026-10-29",
-   "cierra": null,
-   "plazo": "Consulta el plazo en la convocatoria",
-   "irpf": false,
-   "fuente": "BDNS nº 938749",
-   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/938749",
-   "resumen": "Concesión de una subvención directa para la ejecución del Proyecto social denominado “EDIFICIO RESIDENCIAL DE 33 VIVIENDAS Y GARAJES DESTINADO A VIVIENDA PROTEGIDA\" para asignar a personas afectadas por la erupción volcánica en la zona de Cumbre Vieja",
-   "req": [
-    "Consulta los requisitos en la convocatoria oficial"
-   ],
-   "docs": [
-    "Consulta la documentación en la convocatoria oficial"
-   ],
-   "pasos": [
-    "Lee la convocatoria oficial",
-    "Prepara la documentación",
-    "Presenta la solicitud en la sede del organismo"
-   ],
-   "_revisar": {
-    "presupuesto_total": 4125118.66,
-    "bases_reguladoras": "https://www.bopsantacruzdetenerife.es/bopsc2/index.php",
-    "abierta_segun_bdns": false,
-    "beneficiarios": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
-    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
-    "bases_no_corresponden": true,
-    "ia": {
-     "fecha": "2026-10-30",
-     "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada)",
-     "recomendacion": "descartar",
-     "motivo": "Es una subvención directa a una entidad para construir un edificio de 33 viviendas protegidas que se asignarán a personas afectadas por el volcán. No está abierta a particulares para hacer obras en su vivienda."
-    },
-    "confirmar": [
-     "No se han leído las bases ni el acuerdo de concesión.",
-     "La subvención es directa e instrumental, con un beneficiario ya decidido, y no se abre a particulares."
-    ]
-   },
-   "prov": "Santa Cruz de Tenerife"
-  },
   {
    "id": "bdns-938979",
    "estado": "descartada",
@@ -3262,6 +3209,67 @@
    },
    "prov": "Las Palmas",
    "muni": "Arucas"
+  },
+  {
+   "id": "bdns-950970",
+   "estado": "descartada",
+   "title": "Mejora y embellecimiento de viviendas en Sant Jaume dels Domenys",
+   "org": "SANT JAUME DELS DOMENYS · AYUNTAMIENTO DE SANT JAUME DELS DOMENYS",
+   "scope": "municipal",
+   "ccaa": "Cataluña",
+   "tipo": [
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Importe por vivienda pendiente de confirmar en las bases (presupuesto total de la convocatoria: 6.500 €)",
+   "abre": "2027-01-01",
+   "cierra": "2027-12-31",
+   "plazo": "Del 1 de enero al 31 de diciembre de 2027.",
+   "irpf": false,
+   "fuente": "BDNS nº 950970",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950970",
+   "resumen": "El Ayuntamiento de Sant Jaume dels Domenys (Tarragona) convoca para 2027 subvenciones para mejorar y embellecer viviendas. Los beneficiarios son personas físicas sin actividad económica. El presupuesto total es de 6.500 €. El importe por vivienda, las obras que se pagan y los requisitos están pendientes de confirmar en las bases.",
+   "req": [
+    "Ser persona física que no desarrolla actividad económica.",
+    "Tener una vivienda en Sant Jaume dels Domenys.",
+    "Los demás requisitos están pendientes de confirmar en las bases del Ayuntamiento."
+   ],
+   "docs": [
+    "La documentación exigida está pendiente de confirmar en las bases.",
+    "Normalmente se pide la solicitud y algún documento que acredite la obra, pero esto debe confirmarse."
+   ],
+   "pasos": [
+    "Consulta las bases en la sede electrónica del Ayuntamiento.",
+    "Comprueba que tu obra y tu vivienda cumplen los requisitos.",
+    "Presenta la solicitud entre el 1 de enero y el 31 de diciembre de 2027.",
+    "Justifica la obra realizada según indiquen las bases."
+   ],
+   "_revisar": {
+    "presupuesto_total": 6500,
+    "bases_reguladoras": "https://santjaumedelsdomenys.eadministracio.cat/transparency/3ed01aa9-c9cb-463f-888c-18f7d4b4b02d/",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "ia": {
+     "fecha": "2026-12-26",
+     "documento": "no se pudo descargar (<urlopen error timed out>)",
+     "recomendacion": "descartar",
+     "motivo": "No se han podido consultar las bases. Por el título («mejora y embellecimiento de viviendas») podría pagar obras en viviendas, pero no consta qué obras se subvencionan. Ante la duda, no se marca como ayuda para obras."
+    },
+    "confirmar": [
+     "No se ha podido leer el texto de las bases ni de la convocatoria (PDF del anuncio en la BDNS y bases en la sede electrónica).",
+     "Faltan el importe por vivienda, los requisitos, la documentación, las obras subvencionables y cómo se solicita.",
+     "El presupuesto total es de 6.500 €; hay que comprobar si «embellecimiento» incluye obras como fachadas.",
+     "La URL de la sede es la indicada en la BDNS; falta localizar el trámite concreto."
+    ]
+   },
+   "prov": "Tarragona",
+   "muni": "Sant Jaume Dels Domenys",
+   "sede": "https://santjaumedelsdomenys.eadministracio.cat/info.8",
+   "sedeTipo": "portada"
   }
  ]
 }

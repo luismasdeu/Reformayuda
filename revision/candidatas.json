@@ -1012,67 +1012,6 @@
    "sede": "https://igvs.xunta.gal/es/ayudas/programa-de-rehabilitacion-integral-de-edificios-de-viviendas-y-viviendas-unifamiliares-2027-vi406l"
   },
   {
-   "id": "bdns-950970",
-   "estado": "descartada",
-   "title": "Mejora y embellecimiento de viviendas en Sant Jaume dels Domenys",
-   "org": "SANT JAUME DELS DOMENYS · AYUNTAMIENTO DE SANT JAUME DELS DOMENYS",
-   "scope": "municipal",
-   "ccaa": "Cataluña",
-   "tipo": [
-    "rehabilitacion"
-   ],
-   "dest": [
-    "vivienda"
-   ],
-   "importe": 0,
-   "imp": "Importe por vivienda pendiente de confirmar en las bases (presupuesto total de la convocatoria: 6.500 €)",
-   "abre": "2027-01-01",
-   "cierra": "2027-12-31",
-   "plazo": "Del 1 de enero al 31 de diciembre de 2027.",
-   "irpf": false,
-   "fuente": "BDNS nº 950970",
-   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950970",
-   "resumen": "El Ayuntamiento de Sant Jaume dels Domenys (Tarragona) convoca para 2027 subvenciones para mejorar y embellecer viviendas. Los beneficiarios son personas físicas sin actividad económica. El presupuesto total es de 6.500 €. El importe por vivienda, las obras que se pagan y los requisitos están pendientes de confirmar en las bases.",
-   "req": [
-    "Ser persona física que no desarrolla actividad económica.",
-    "Tener una vivienda en Sant Jaume dels Domenys.",
-    "Los demás requisitos están pendientes de confirmar en las bases del Ayuntamiento."
-   ],
-   "docs": [
-    "La documentación exigida está pendiente de confirmar en las bases.",
-    "Normalmente se pide la solicitud y algún documento que acredite la obra, pero esto debe confirmarse."
-   ],
-   "pasos": [
-    "Consulta las bases en la sede electrónica del Ayuntamiento.",
-    "Comprueba que tu obra y tu vivienda cumplen los requisitos.",
-    "Presenta la solicitud entre el 1 de enero y el 31 de diciembre de 2027.",
-    "Justifica la obra realizada según indiquen las bases."
-   ],
-   "_revisar": {
-    "presupuesto_total": 6500,
-    "bases_reguladoras": "https://santjaumedelsdomenys.eadministracio.cat/transparency/3ed01aa9-c9cb-463f-888c-18f7d4b4b02d/",
-    "abierta_segun_bdns": false,
-    "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
-    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
-    "ia": {
-     "fecha": "2026-12-26",
-     "documento": "no se pudo descargar (<urlopen error timed out>)",
-     "recomendacion": "descartar",
-     "motivo": "No se han podido consultar las bases. Por el título («mejora y embellecimiento de viviendas») podría pagar obras en viviendas, pero no consta qué obras se subvencionan. Ante la duda, no se marca como ayuda para obras."
-    },
-    "confirmar": [
-     "No se ha podido leer el texto de las bases ni de la convocatoria (PDF del anuncio en la BDNS y bases en la sede electrónica).",
-     "Faltan el importe por vivienda, los requisitos, la documentación, las obras subvencionables y cómo se solicita.",
-     "El presupuesto total es de 6.500 €; hay que comprobar si «embellecimiento» incluye obras como fachadas.",
-     "La URL de la sede es la indicada en la BDNS; falta localizar el trámite concreto."
-    ]
-   },
-   "prov": "Tarragona",
-   "muni": "Sant Jaume Dels Domenys",
-   "sede": "https://santjaumedelsdomenys.eadministracio.cat/info.8",
-   "sedeTipo": "portada"
-  },
-  {
    "id": "bdns-950579",
    "estado": "espera",
    "title": "Obras en fachadas de edificios residenciales en Torrelavega",
