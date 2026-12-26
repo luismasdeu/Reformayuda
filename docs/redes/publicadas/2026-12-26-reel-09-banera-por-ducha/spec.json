@@ -1,0 +1,51 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "texto": "¿Quieres cambiar la bañera por un plato de ducha?",
+   "voz": "¿Quieres cambiar la bañera por un plato de ducha?",
+   "titular": "¿Bañera por **ducha**?"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "Algunos ayuntamientos **te ayudan** a pagarlo",
+   "voz": "Algunos ayuntamientos te ayudan a pagarlo.",
+   "titular": "Hay **ayudas**"
+  },
+  {
+   "tipo": "punto",
+   "texto": "Son ayudas de **accesibilidad** o de adaptación del baño",
+   "voz": "Suelen ser ayudas de accesibilidad o de adaptación del baño.",
+   "emoji": "♿",
+   "titular": "**Accesibilidad**"
+  },
+  {
+   "tipo": "punto",
+   "texto": "Muchas son para **mayores o personas con discapacidad**",
+   "voz": "Muchas son para personas mayores o con discapacidad, pero no todas.",
+   "emoji": "👵",
+   "titular": "**Mayores** y discapacidad"
+  },
+  {
+   "tipo": "punto",
+   "texto": "Cada una tiene su plazo: **míralo antes de empezar**",
+   "voz": "Cada una tiene su plazo. Míralo antes de empezar la obra.",
+   "emoji": "📅",
+   "titular": "Mira el **plazo**"
+  },
+  {
+   "tipo": "cta",
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "voz_antes": "Comenta baño, y te digo las de tu zona."
+  }
+ ],
+ "texto": "¿Cambiar la bañera por un plato de ducha? Hay ayuntamientos que lo pagan 🛁\n\n• Son ayudas de accesibilidad o de adaptación del baño\n• Muchas son para mayores o personas con discapacidad\n• Cada una tiene su plazo: míralo antes de empezar\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#reformabaño #platodeducha #accesibilidad #ayudasvivienda #subvenciones",
+ "formato": "reel",
+ "tipo": "guion",
+ "nombre": "09-banera-por-ducha",
+ "ayuda": null,
+ "fecha": "2026-12-26"
+}
