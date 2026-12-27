@@ -49,6 +49,16 @@ Tema de la semana: **sigue el frío** y el «sin obra / sin gastar mucho». Lo q
 - «X sin obra: 4 productos y listo. ¿Lo harías?» + pregunta final A/B — @davidmoure98, 145 K (7×); @_kasa26, 221 K (6×)
 - «Desde mañana ya se pueden pedir las ayudas de…» (noticia con fecha) — @valenciamedianoticias, 153 K (42×). En Obrayuda, solo con convocatorias comprobadas.
 
+## Fórmulas nuevas (semana del 21 de diciembre de 2026)
+Lo que más destaca: animaciones explicativas que corrigen una costumbre o responden una duda muy concreta de casa.
+- «No hagas obra SIN SABER ESTO» + consejo contrario a la moda + pregunta final — @cristina_mamboswing, 135 K (3×)
+- «Seguro que llevas toda la vida haciendo X» + corte animado de lo mal y lo bien — @neofitos.es, 1,2 M (553×)
+- «¿Puede un solo X servir para dos Y?» + demostración paso a paso y vuelta a la pregunta — @friobajocontrol, 102 K (5×)
+- «¿Qué pasa si…?» + solución que destapa otro problema + mejora final — @el_portal_de_la_contruccion, 74 K (12×)
+- «Te sobran 10.000 €: ¿A o B?» (dilema con cifra) — @flamatmalgrat, 158 K (8×)
+- «Guarda esto antes de comprar X» (regla corta para cada caso) — @pinturerias_colormix, 62 K (46×)
+- «¿Cuántos X lleva un Y?» + cuenta que se va sumando — @todocurioso31, 72 K (8×)
+
 ## Ejemplos para Obrayuda
 - Pregunta: «¿Pensabas pedir una subvención para tu reforma… y ya has empezado la obra?» → Golpe: «Puede que ya hayas perdido la ayuda.»
 - Pregunta: «¿Vas a cambiar las ventanas este año?» → Golpe: «Hacienda te devuelve hasta 3.000 €… si haces esto antes.»
