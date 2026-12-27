@@ -1,0 +1,46 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "estilo": "subtitulos",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "texto": "¿Sabes ese **impuesto** que pagas al hacer obra?",
+   "voz": "¿Sabes ese impuesto del ayuntamiento que se paga al hacer una obra?",
+   "titular": "¿Ese **impuesto**?"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "Puede bajar hasta el **95 %**",
+   "voz": "En algunas obras puede bajar hasta el noventa y cinco por ciento.",
+   "titular": "Hasta **95 %**"
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🏛️",
+   "texto": "Se llama **ICIO**",
+   "voz": "Se llama ICIO, y lo cobra tu ayuntamiento sobre el coste de la obra.",
+   "titular": "El **ICIO**"
+  },
+  {
+   "tipo": "punto",
+   "emoji": "♿",
+   "texto": "**Ahorro de energía**, renovables o accesibilidad",
+   "voz": "La rebaja puede tocar en obras de ahorro de energía, energías renovables o accesibilidad.",
+   "titular": "¿Qué **obras**?"
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🙋",
+   "texto": "Depende de **tu ayuntamiento**: pídela",
+   "voz": "Depende de cada ayuntamiento y hay que pedirla. Pregunta antes de pagar.",
+   "titular": "**Pídela**"
+  },
+  {
+   "tipo": "cta",
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda."
+  }
+ ],
+ "texto": "🏛️ El impuesto de la obra puede tener rebaja\n\n• Se llama ICIO\n• Puede bajar hasta el 95 % en ahorro de energía, renovables o accesibilidad\n• Depende de cada ayuntamiento y hay que pedirlo\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#licenciadeobra #reformas #accesibilidad #eficienciaenergetica #ayudasvivienda"
+}

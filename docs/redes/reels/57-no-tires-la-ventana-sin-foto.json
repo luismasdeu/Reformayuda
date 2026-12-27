@@ -1,0 +1,46 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "estilo": "pov",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "texto": "¿Vas a quitar las **ventanas viejas**?",
+   "voz": "¿Vas a quitar las ventanas viejas de casa?",
+   "titular": "¿**Ventanas** viejas?"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "Para: primero **una foto**",
+   "voz": "Para un momento. Antes, hazles una foto.",
+   "titular": "Antes, **foto**"
+  },
+  {
+   "tipo": "punto",
+   "emoji": "📸",
+   "texto": "Se ven **enteras** y por dentro",
+   "voz": "Que se vean enteras, por dentro y por fuera.",
+   "titular": "Que se **vean**"
+  },
+  {
+   "tipo": "punto",
+   "emoji": "📄",
+   "texto": "Y el **certificado energético** de antes",
+   "voz": "Si vas a pedir ayuda por ahorro de energía, haz también el certificado energético antes de cambiarlas.",
+   "titular": "El **certificado**"
+  },
+  {
+   "tipo": "punto",
+   "emoji": "⏳",
+   "texto": "Después **ya no se puede**",
+   "voz": "Porque una vez quitadas, ya no hay manera de demostrar cómo estaban.",
+   "titular": "Luego es **tarde**"
+  },
+  {
+   "tipo": "cta",
+   "comentario": true,
+   "texto": "¿Te hiciste **fotos de antes**?",
+   "voz": "¿Tú hiciste fotos de antes en tu última obra?"
+  }
+ ],
+ "texto": "📸 Antes de quitar las ventanas viejas, para\n\n• Fotos por dentro y por fuera\n• Certificado energético antes del cambio\n• Después ya no se puede demostrar\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 ¿Te hiciste fotos de antes? Cuéntamelo.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#reformas #antesydespues #ayudasvivienda #subvenciones #ventanas"
+}

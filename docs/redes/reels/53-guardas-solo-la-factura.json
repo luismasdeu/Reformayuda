@@ -1,0 +1,49 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "estilo": "error",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "texto": "¿De tu obra guardas solo la **factura**?",
+   "voz": "¿De tu obra guardas solo la factura?",
+   "titular": "¿Solo la **factura**?"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "Puede que **no te baste**",
+   "voz": "Pues para una ayuda puede que no te baste.",
+   "titular": "No **basta**"
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🏦",
+   "texto": "Pagado **por banco**, no en efectivo",
+   "voz": "Guarda el justificante del pago por banco. El efectivo te puede dejar sin ayuda.",
+   "marca": "bien",
+   "titular": "Pago por **banco**"
+  },
+  {
+   "tipo": "punto",
+   "emoji": "📋",
+   "texto": "La **licencia** o declaración responsable",
+   "voz": "Ten a mano la licencia de obra o la declaración responsable del ayuntamiento.",
+   "marca": "bien",
+   "titular": "La **licencia**"
+  },
+  {
+   "tipo": "punto",
+   "emoji": "📸",
+   "texto": "Fotos de **antes y después**",
+   "voz": "Y haz fotos de antes y de después: hay cosas que luego ya no se pueden enseñar.",
+   "marca": "bien",
+   "titular": "Haz **fotos**"
+  },
+  {
+   "tipo": "cta",
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda."
+  }
+ ],
+ "texto": "🧾 ¿Solo guardas la factura de tu obra?\n\n• Justificante de pago por banco\n• Licencia o declaración responsable\n• Fotos de antes y después\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#reformas #ayudasvivienda #subvenciones #obras #facturas"
+}

@@ -1,0 +1,46 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "estilo": "subtitulos",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "texto": "¿Puede una sola ayuda cubrir **dos obras**?",
+   "voz": "¿Puede una sola ayuda cubrir dos obras, como las ventanas y el aislamiento?",
+   "titular": "¿**Dos obras**, una ayuda?"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "Depende de la **letra pequeña**",
+   "voz": "A veces sí. Depende de la letra pequeña.",
+   "titular": "**Depende**"
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🔎",
+   "texto": "Mira qué **actuaciones** incluye",
+   "voz": "Busca en la convocatoria la lista de obras que incluye. Muchas admiten varias a la vez.",
+   "titular": "Qué **incluye**"
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🧮",
+   "texto": "Cada obra, **separada** en el presupuesto",
+   "voz": "Pide que cada obra venga separada en el presupuesto.",
+   "titular": "**Separa** las obras"
+  },
+  {
+   "tipo": "punto",
+   "emoji": "✋",
+   "texto": "La misma partida **no se paga dos veces**",
+   "voz": "Y ojo: una misma partida no te la pueden pagar dos veces.",
+   "titular": "**Ojo** con esto"
+  },
+  {
+   "tipo": "cta",
+   "comentario": true,
+   "texto": "¿Qué **dos obras** harías tú?",
+   "voz": "¿Qué dos obras harías tú? Te leo."
+  }
+ ],
+ "texto": "🪟 ¿Una sola ayuda para dos obras?\n\n• Mira qué obras incluye la convocatoria\n• Pide el presupuesto con cada obra separada\n• La misma partida no se paga dos veces\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 ¿Qué dos obras harías tú? Cuéntamelo.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#ayudasvivienda #subvenciones #reformas #ventanas #aislamiento"
+}

@@ -1,0 +1,49 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "estilo": "lista",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "texto": "¿Cuántos **papeles** lleva pedir una ayuda?",
+   "voz": "¿Cuántos papeles lleva pedir una ayuda para tu obra?",
+   "titular": "¿Cuántos **papeles**?"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "Menos sustos si tienes **estos 3**",
+   "voz": "Cambia según la ayuda, pero con estos tres vas adelantado.",
+   "titular": "Estos **3**"
+  },
+  {
+   "tipo": "punto",
+   "emoji": "🧮",
+   "texto": "Un **presupuesto** detallado",
+   "voz": "Uno: un presupuesto detallado, partida por partida.",
+   "n": 1,
+   "titular": "El **presupuesto**"
+  },
+  {
+   "tipo": "punto",
+   "emoji": "📄",
+   "texto": "El **certificado energético** de antes",
+   "voz": "Dos: si la obra es para ahorrar energía, el certificado energético de antes de empezar.",
+   "n": 2,
+   "titular": "El **certificado**"
+  },
+  {
+   "tipo": "punto",
+   "emoji": "📋",
+   "texto": "La **licencia** o declaración responsable",
+   "voz": "Tres: la licencia de obra o la declaración responsable.",
+   "n": 3,
+   "titular": "La **licencia**"
+  },
+  {
+   "tipo": "cta",
+   "comentario": true,
+   "texto": "¿Qué papel se te ha **atascado**?",
+   "voz": "¿Y a ti qué papel se te ha atascado? Cuéntamelo."
+  }
+ ],
+ "texto": "📂 ¿Cuántos papeles lleva pedir una ayuda?\n\n• Presupuesto detallado\n• Certificado energético de antes, si es obra de ahorro de energía\n• Licencia o declaración responsable\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n💬 ¿Qué papel se te ha atascado? Cuéntamelo.\n🔎 Busca las ayudas de tu zona en obrayuda.es (enlace en el perfil)\n\n#ayudasvivienda #subvenciones #reformas #papeleo #vivienda"
+}
