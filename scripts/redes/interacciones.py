@@ -371,8 +371,8 @@ def main():
                         print("Oculto (spam):", t[:60])
                     elif pide_guia(t):
                         graph("POST", f"{c['id']}/replies", token, message=random.choice(
-                            ["¡Claro! 🙌", "¡Hecho! 😊", "¡Genial! 🙌"]) + " Mándanos GUÍA por mensaje privado y te la enviamos. "
-                            "También está en obrayuda.es/guia")
+                            ["¡Claro! 🙌", "¡Hecho! 😊", "¡Genial! 🙌"]) + " Aquí la tienes: obrayuda.es/guia "
+                            "(o entra en el enlace de nuestro perfil y pulsa «Cómo usarla»)")
                         print("Guía pedida en comentario por", c.get("username"))
                     elif es_palabra(t, claves):
                         # En Europa Meta no deja mandar el privado automático (ni Business Suite ni nuestra app
