@@ -34,7 +34,7 @@ TAREAS = [
     ("buscar", "actualizar.yml", "06:17", range(7), {}),
     ("voces", "redes-voces.yml", "09:19", range(7), {}),  # graba voces de la cola (el cupo gratuito se renueva a las 9:00)
     ("generar", "redes-generar.yml", "07:23", [0], {}),
-    ("carrusel", "redes.yml", "12:17", range(6), {"formato": "carrusel"}),
+    ("carrusel", "redes.yml", "12:17", (1, 4), {"formato": "carrusel"}),  # martes y viernes: que no tapen los vídeos
     ("reel-prueba", "redes.yml", "14:37", range(7), {"formato": "reel", "modo": "prueba"}),  # solo para quien no sigue la cuenta
     ("reel", "redes.yml", "19:43", range(7), {"formato": "reel", "modo": "normal"}),
     ("calentar", "calentar.yml", "09:53", range(7), {}),  # qué comentar hoy en Reddit, Instagram y Facebook
