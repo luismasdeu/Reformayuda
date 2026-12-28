@@ -5,13 +5,13 @@
   {
    "escena": "p_hielo",
    "titular": "",
-   "voz": "Yo, esperando una subvención para mi reforma.",
+   "voz": "Puede que haya dinero para tu obra, y no te estés enterando.",
    "texto": ""
   },
   {
    "escena": "p_hola",
    "titular": "",
-   "voz": "¡Hola! Soy Obri, y estoy aquí para que no te pase.",
+   "voz": "¡Hola! Soy Obri, y estoy aquí para avisarte.",
    "texto": ""
   },
   {
@@ -35,17 +35,17 @@
   {
    "escena": "p_megafono",
    "titular": "Te **aviso**",
-   "voz": "Y cuando salga una nueva, te aviso por Telegram.",
+   "voz": "Y cuando salga una nueva, te aviso al móvil o por Telegram.",
    "texto": ""
   },
   {
    "escena": "p_fiesta",
    "titular": "",
-   "voz": "¡Síguenos! Que yo ya me he quedado helado una vez.",
+   "voz": "¡Síguenos, y que no se te pase ninguna!",
    "texto": "",
    "tipo": "cta"
   }
  ],
  "titulo": "Hola, soy Obri: que no se te pase la subvención",
- "texto": "Hola, soy Obri 👋 Reviso cada mañana el BOE y los boletines para que no se te pase la ayuda para tu obra.\n\n🔎 Las de tu zona, gratis y sin registro: obrayuda.es\n🔔 Avisos en Telegram: t.me/obrayuda\n📘 Mándame GUÍA por mensaje y te explico cómo usarla.\n\n#ayudasvivienda #subvenciones #reformas #reformacasa #obrayuda"
+ "texto": "Hola, soy Obri 👋 Reviso cada mañana el BOE y los boletines para que no se te pase la ayuda para tu obra.\n\n🔎 Las de tu zona, gratis y sin registro: obrayuda.es\n🔔 Avisos de ayudas nuevas: activa las notificaciones en la web o la app, o únete a t.me/obrayuda\n📘 Mándame GUÍA por mensaje y te explico cómo usarla.\n\n#ayudasvivienda #subvenciones #reformas #reformacasa #obrayuda"
 }

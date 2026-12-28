@@ -191,15 +191,13 @@ const ESCENAS = {
   },
   p_megafono: () => ({
     fondo: rayos("#B8442E"),
-    detras: pop(0.25, 540, 630, `${caja(820, 210, "#fff", 60)}<g transform="translate(-300 0)"><circle r="66" fill="#2AA6DF"/><path d="M-32 0 L34 -28 L18 30 L2 12 L-10 24 L-8 6 Z" fill="#fff"/></g>${txt("¡Ayuda nueva!", 80, -5, 66)}${txt("Telegram", 80, 66, 46, "#2AA6DF")}`, -3),
+    detras: pop(0.25, 540, 630, `${caja(860, 210, "#fff", 60)}<g transform="translate(-320 0)"><circle r="66" fill="${C.coral}"/><path d="M-30 20 Q-20 10 -20 -10 Q-18 -34 0 -34 Q18 -34 20 -10 Q20 10 30 20 Z M-9 28 Q0 40 9 28 Z" fill="#fff"/></g>${txt("¡Ayuda nueva!", 75, -5, 66)}${txt("Móvil o Telegram", 75, 66, 46, "#2AA6DF")}`, -3),
     delante: `<g transform="translate(560 1130) rotate(-12)"><path d="M0 -40 L250 -130 V130 L0 40 Z" fill="${C.amarillo}" ${S}/><rect x="-80" y="-42" width="90" height="84" rx="22" fill="#fff" ${S}/>${[0, 1, 2].map((k) => { const f = (t * 1.5 + k / 3) % 1; return `<path d="M${290 + f * 120} ${-90 - f * 50} Q${350 + f * 160} 0 ${290 + f * 120} ${90 + f * 50}" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" opacity="${1 - f}"/>`; }).join("")}</g>`,
     pista: [[0, 330, 1440, 1.45, "senala"]] }),
-  p_fiesta: () => {
-    const frio = lt > en(0.6);
-    return { fondo: frio ? `<rect width="1080" height="1920" fill="#1D4E7A"/>${nieve(90)}` : rayos("#5B2A86"),
-      delante: frio ? hielo(540, 1450, suave((lt - en(0.6)) / 0.3)) : confeti(60) + pop(0.05, 540, 630, placa("¡SÍGUENOS!", 700, C.amarillo, C.tinta, 100, 200), -5),
-      pista: [[0, 540, 1440, 1.7, "celebra"], [0.6, 540, 1440, 1.7, "encoge", { quieto: true }]] };
-  },
+  p_fiesta: () => ({
+    fondo: rayos("#5B2A86"),
+    delante: confeti(60) + pop(0.05, 540, 630, placa("¡SÍGUENOS!", 700, C.amarillo, C.tinta, 100, 200), -5),
+    pista: [[0, 540, 1440, 1.7, "celebra"], [0.55, 540, 1440, 1.7, "saluda"]] }),
 };
 
 const nieve = (n) => Array.from({ length: n }, (_, k) => `<circle cx="${(azar(k) * 1080 + Math.sin(t + k) * 20) % 1080}" cy="${(azar(k + 4) * 1920 + t * 90 * (0.5 + azar(k + 8))) % 1920}" r="${3 + azar(k + 2) * 6}" fill="#fff" opacity=".85"/>`).join("");
@@ -226,7 +224,7 @@ window.sonidos = [];
 window.preparar = async (tiempos, escenas) => {
   T = tiempos; E = { lista: escenas, s: escenas[0] }; await document.fonts.ready;
   await Promise.all([0, 1, 2].map((k) => new Promise((ok, mal) => { const i = new Image(); i.onload = ok; i.onerror = mal; i.src = `/historia/app${k}.jpg`; })));
-  window.sonidos = T.flatMap(([a, d], i) => ({ buscador: [0.45, 0.6], nombre: [0.26, 0.72, 0.86], coco: [0.3, 0.78], casa: [0.34, 0.42, 0.56, 0.74], lupa: [0.04, 0.52], laberinto: [0.2, 0.4, 0.55, 0.7], agotado: [0.03, 0.68], solucion: [0.04, 0.34, 0.62, 0.85], sorpresa: [0.3, 0.55], cta: [0.04, 0.32, 0.55, 0.84], p_hielo: [0.45], p_hola: [0.05, 0.25], p_lupa: [0.02, 0.1, 0.45], p_papeles: [0.1, 0.3, 0.6], p_movil: [0.05, 0.35, 0.65], p_megafono: [0.25], p_fiesta: [0.05, 0.6] }[escenas[i].escena] || []).map((f) => a + d * f));
+  window.sonidos = T.flatMap(([a, d], i) => ({ buscador: [0.45, 0.6], nombre: [0.26, 0.72, 0.86], coco: [0.3, 0.78], casa: [0.34, 0.42, 0.56, 0.74], lupa: [0.04, 0.52], laberinto: [0.2, 0.4, 0.55, 0.7], agotado: [0.03, 0.68], solucion: [0.04, 0.34, 0.62, 0.85], sorpresa: [0.3, 0.55], cta: [0.04, 0.32, 0.55, 0.84], p_hielo: [0.45], p_hola: [0.05, 0.25], p_lupa: [0.02, 0.1, 0.45], p_papeles: [0.1, 0.3, 0.6], p_movil: [0.05, 0.35, 0.65], p_megafono: [0.25], p_fiesta: [0.05] }[escenas[i].escena] || []).map((f) => a + d * f));
   return [];
 };
 window.pintar = (tt) => {
