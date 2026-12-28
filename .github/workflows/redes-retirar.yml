@@ -1,0 +1,43 @@
+# Borra de Facebook y YouTube los reels antiguos (voz antigua). Solo a mano.
+name: Redes · retirar reels antiguos
+
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "ver (no toca nada) o borrar"
+        default: "ver"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: redes
+  cancel-in-progress: false
+
+jobs:
+  retirar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Retirar
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          MODO: ${{ inputs.modo }}
+        run: python scripts/redes/retirar_antiguos.py "$MODO"
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name "reformayuda-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add revision/redes.json
+          git diff --cached --quiet || (git commit -q -m "Redes: retirados los reels antiguos" && for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break || (git rebase --abort 2>/dev/null || true; sleep 7); done)
