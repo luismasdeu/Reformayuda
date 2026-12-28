@@ -1,6 +1,6 @@
 {
  "motor": "escena_historia.js",
- "portada": 0.9,
+ "miniatura": true,
  "escenas": [
   {
    "escena": "p_cartera",
