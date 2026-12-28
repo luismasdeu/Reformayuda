@@ -19,6 +19,8 @@ const dur = (f) => parseFloat(execFileSync("ffprobe", ["-v", "error", "-show_ent
 let conVoz = false;
 if (!process.env.SIN_VOZ) { execFileSync("python3", [path.join(AQUI, "voz_gemini.py"), guionF, tmp], { stdio: ["ignore", "inherit", "inherit"], timeout: 900000 }); conVoz = true; }
 // portada (segundos): imagen fija antes de empezar, que también es la miniatura del perfil
+// Instagram enseña esta imagen en el perfil y en el inicio antes de reproducir: tiene que ser la primera escena del
+// propio vídeo (si es otra imagen, se ve un salto). Y sin marca «@obrayuda» arriba: la tapa el nombre de la cuenta.
 const PORTADA = guion.portada || (guion.motor ? 0 : 0.6);
 const escenas = []; let t = PORTADA;
 for (const [i, s] of guion.escenas.entries()) {
@@ -53,14 +55,13 @@ const html = `<html><head><meta charset="utf-8"><style>
 @font-face{font-family:Bric;font-weight:800;src:url(data:font/woff2;base64,${fuente("bricolage-grotesque.woff2")})}
 body{margin:0;width:${W}px;height:${H}px;overflow:hidden;font-family:Bric;font-weight:800;color:#fff}
 #c{position:absolute;inset:0}
-.marca{position:absolute;left:60px;top:130px;font-size:38px;opacity:.9}
 #tit{position:absolute;left:50px;right:50px;top:215px;font-size:92px;line-height:1.02;letter-spacing:-2px;text-align:center;text-transform:uppercase;text-shadow:0 8px 30px rgba(0,0,0,.6);-webkit-text-stroke:14px #11302A;paint-order:stroke fill}
 #tit em{font-style:normal;color:#FFC23D}
 #sub{position:absolute;left:60px;right:120px;top:1550px;text-align:center;font-size:76px;line-height:1.15;text-transform:uppercase}
 #sub span{display:inline-block;margin:0 .1em;padding:0 .12em;border-radius:16px;-webkit-text-stroke:12px #000;paint-order:stroke fill}
 #sub span.on{background:#FFC23D;color:#11302A;-webkit-text-stroke:0}
 #barra{position:absolute;left:0;top:0;height:12px;background:#FFC23D} #flash{position:absolute;inset:0;background:#fff;opacity:0}
-</style></head><body><div id="c"></div><div id="barra"></div><div class="marca">⌂ @obrayuda</div><div id="tit"></div><div id="sub"></div><div id="flash"></div>
+</style></head><body><div id="c"></div><div id="barra"></div><div id="tit"></div><div id="sub"></div><div id="flash"></div>
 <script type="module" src="/escena.js"></script></body></html>`;
 
 const nav = await chromium.launch();
@@ -101,7 +102,6 @@ const fotograma = (t) => pag.evaluate(({ t, esc, total, portada, fija }) => {
   document.getElementById("flash").style.opacity = i ? Math.max(0, 0.45 - lt * 3) : 0;
   for (const x of ["tit", "sub", "barra"]) document.getElementById(x).style.visibility = cubierta && !(fija && x === "tit") ? "hidden" : "visible";
   tit.style.top = cubierta ? "300px" : "215px";  // el perfil de Instagram recorta 240 px por arriba
-  document.querySelector(".marca").style.visibility = t < portada ? "hidden" : "visible";
 }, { t, esc: escenas.map((e) => ({ a: e.a, pal: e.pal, titulo: marca(titular(e)) })), total, portada: PORTADA, fija: guion.motor ? 0 : Math.min(1.2, escenas[0].d * 0.6) });
 
 // «miniatura»: la foto del perfil va aparte (portada.jpg) y el vídeo empieza directamente en la primera escena
