@@ -1,0 +1,56 @@
+{
+ "motor": "escena_historia.js",
+ "portada": 0.9,
+ "escenas": [
+  {
+   "escena": "p_cartera",
+   "titular": "",
+   "voz": "Puede que haya dinero para tu obra, y no te estés enterando.",
+   "texto": ""
+  },
+  {
+   "escena": "p_hola",
+   "titular": "",
+   "voz": "¡Hola! Soy Obri, y estoy aquí para avisarte.",
+   "texto": ""
+  },
+  {
+   "escena": "p_lupa",
+   "titular": "Yo lo **reviso**",
+   "voz": "Cada mañana reviso el BOE y los boletines oficiales.",
+   "texto": ""
+  },
+  {
+   "escena": "p_papeles",
+   "titular": "¿Qué **piden**?",
+   "voz": "Te cuento qué piden, sin que acabes así.",
+   "texto": ""
+  },
+  {
+   "escena": "p_movil",
+   "titular": "obrayuda**.es**",
+   "voz": "En obrayuda.es tienes las de tu zona. Gratis y sin registro.",
+   "texto": ""
+  },
+  {
+   "escena": "p_megafono",
+   "titular": "Te **aviso**",
+   "voz": "Y cuando salga una nueva, te aviso al móvil o por Telegram.",
+   "texto": ""
+  },
+  {
+   "escena": "p_fiesta",
+   "titular": "",
+   "voz": "¡Síguenos, y que no se te pase ninguna!",
+   "texto": "",
+   "tipo": "cta"
+  }
+ ],
+ "titulo": "Hola, soy Obri: que no se te pase la subvención",
+ "texto": "Hola, soy Obri 👋 Reviso cada mañana el BOE y los boletines para que no se te pase la ayuda para tu obra.\n\n🔎 Las de tu zona, gratis y sin registro: obrayuda.es\n🔔 Avisos de ayudas nuevas: activa las notificaciones en la web o la app, o únete a t.me/obrayuda\n📘 Mándame GUÍA por mensaje y te explico cómo usarla.\n\n#ayudasvivienda #subvenciones #reformas #reformacasa #obrayuda",
+ "formato": "reel",
+ "tipo": "guion",
+ "nombre": "00-soy-obri",
+ "ayuda": null,
+ "fecha": "2026-12-28"
+}
