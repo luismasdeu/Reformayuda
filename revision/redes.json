@@ -89,18 +89,6 @@
   },
   {
    "fecha": "2026-12-07",
-   "formato": "reel",
-   "nombre": "pev-rehab",
-   "tipo": "ayuda",
-   "ayuda": "pev-rehab",
-   "instagram": "18140514730654837",
-   "prueba": true,
-   "facebook": "1675729864354961",
-   "youtube": "lvNJILKxDgg",
-   "facebook_borrado": true
-  },
-  {
-   "fecha": "2026-12-07",
    "formato": "carrusel",
    "nombre": "irpf-ee",
    "tipo": "ayuda",
@@ -126,18 +114,6 @@
    "tipo": "consejo",
    "instagram": "18116615930524127",
    "facebook": "1378134662059664_122109416079563035"
-  },
-  {
-   "fecha": "2026-12-08",
-   "formato": "reel",
-   "nombre": "bdns-940275",
-   "tipo": "ayuda",
-   "ayuda": "bdns-940275",
-   "instagram": "17987425443103497",
-   "prueba": true,
-   "facebook": "1866109774424066",
-   "youtube": "HFEYsiEPFUo",
-   "facebook_borrado": true
   },
   {
    "fecha": "2026-12-08",
@@ -175,15 +151,6 @@
   {
    "fecha": "2026-12-10",
    "formato": "reel",
-   "nombre": "bdns-935742",
-   "tipo": "ayuda",
-   "ayuda": "bdns-935742",
-   "instagram": "18123025681781975",
-   "prueba": true
-  },
-  {
-   "fecha": "2026-12-10",
-   "formato": "reel",
    "nombre": "00e-el-vecino-cobro",
    "tipo": "guion",
    "instagram": "18235709905331967",
@@ -191,15 +158,6 @@
    "facebook": "1679494033578878",
    "youtube": "KQHBURrIVFE",
    "facebook_borrado": true
-  },
-  {
-   "fecha": "2026-12-11",
-   "formato": "reel",
-   "nombre": "bdns-937771",
-   "tipo": "ayuda",
-   "ayuda": "bdns-937771",
-   "instagram": "17924719983536160",
-   "prueba": true
   },
   {
    "fecha": "2026-12-11",
@@ -233,16 +191,6 @@
    "facebook_borrado": true
   },
   {
-   "fecha": "2026-12-13",
-   "formato": "reel",
-   "nombre": "bdns-940941",
-   "tipo": "ayuda",
-   "ayuda": "bdns-940941",
-   "facebook": "1193444220197464",
-   "error": "Instagram: subida del vídeo: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-   "youtube": "GMMOBYRx8Gw"
-  },
-  {
    "fecha": "2026-12-14",
    "formato": "carrusel",
    "nombre": "pev-rehab",
@@ -258,26 +206,6 @@
    "tipo": "consejo",
    "instagram": "17999368908064869",
    "facebook": "1378134662059664_122112514179563035"
-  },
-  {
-   "fecha": "2026-12-15",
-   "formato": "reel",
-   "nombre": "bdns-940941",
-   "tipo": "ayuda",
-   "ayuda": "bdns-940941",
-   "facebook": "1193444220197464",
-   "error": "Instagram: subida del vídeo: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-  },
-  {
-   "fecha": "2026-12-15",
-   "formato": "reel",
-   "nombre": "bdns-940941",
-   "tipo": "ayuda",
-   "ayuda": "bdns-940941",
-   "instagram": "18114522595930389",
-   "prueba": false,
-   "facebook": "1193444220197464",
-   "facebook_borrado": true
   },
   {
    "fecha": "2026-12-16",
@@ -348,15 +276,6 @@
   {
    "fecha": "2026-12-18",
    "formato": "reel",
-   "nombre": "mun-ibi",
-   "tipo": "ayuda",
-   "ayuda": "mun-ibi",
-   "instagram": "17982467250176738",
-   "prueba": true
-  },
-  {
-   "fecha": "2026-12-18",
-   "formato": "reel",
    "nombre": "04-edificio-sin-ascensor",
    "tipo": "guion",
    "instagram": "18225472384348603",
@@ -372,15 +291,6 @@
    "tipo": "consejo",
    "instagram": "18607777945068960",
    "facebook": "1378134662059664_122114133747563035"
-  },
-  {
-   "fecha": "2026-12-19",
-   "formato": "reel",
-   "nombre": "mun-icio",
-   "tipo": "ayuda",
-   "ayuda": "mun-icio",
-   "instagram": "18114587636263146",
-   "prueba": true
   },
   {
    "fecha": "2026-12-19",
@@ -841,6 +751,105 @@
    "youtube": "QiWBRnBcN90",
    "facebook_borrado": true,
    "motivo": "copia repetida por un reintento (en Facebook ya no existía)"
+  },
+  {
+   "fecha": "2026-12-07",
+   "formato": "reel",
+   "nombre": "pev-rehab",
+   "tipo": "ayuda",
+   "ayuda": "pev-rehab",
+   "instagram": "18140514730654837",
+   "prueba": true,
+   "facebook": "1675729864354961",
+   "youtube": "lvNJILKxDgg",
+   "facebook_borrado": true,
+   "motivo": "retirado (voz antigua): la ayuda sigue abierta y se vuelve a anunciar"
+  },
+  {
+   "fecha": "2026-12-08",
+   "formato": "reel",
+   "nombre": "bdns-940275",
+   "tipo": "ayuda",
+   "ayuda": "bdns-940275",
+   "instagram": "17987425443103497",
+   "prueba": true,
+   "facebook": "1866109774424066",
+   "youtube": "HFEYsiEPFUo",
+   "facebook_borrado": true,
+   "motivo": "retirado (voz antigua): la ayuda sigue abierta y se vuelve a anunciar"
+  },
+  {
+   "fecha": "2026-12-10",
+   "formato": "reel",
+   "nombre": "bdns-935742",
+   "tipo": "ayuda",
+   "ayuda": "bdns-935742",
+   "instagram": "18123025681781975",
+   "prueba": true,
+   "motivo": "retirado (voz antigua): la ayuda sigue abierta y se vuelve a anunciar"
+  },
+  {
+   "fecha": "2026-12-11",
+   "formato": "reel",
+   "nombre": "bdns-937771",
+   "tipo": "ayuda",
+   "ayuda": "bdns-937771",
+   "instagram": "17924719983536160",
+   "prueba": true,
+   "motivo": "retirado (voz antigua): la ayuda sigue abierta y se vuelve a anunciar"
+  },
+  {
+   "fecha": "2026-12-13",
+   "formato": "reel",
+   "nombre": "bdns-940941",
+   "tipo": "ayuda",
+   "ayuda": "bdns-940941",
+   "facebook": "1193444220197464",
+   "error": "Instagram: subida del vídeo: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+   "youtube": "GMMOBYRx8Gw",
+   "motivo": "retirado (voz antigua): la ayuda sigue abierta y se vuelve a anunciar"
+  },
+  {
+   "fecha": "2026-12-15",
+   "formato": "reel",
+   "nombre": "bdns-940941",
+   "tipo": "ayuda",
+   "ayuda": "bdns-940941",
+   "facebook": "1193444220197464",
+   "error": "Instagram: subida del vídeo: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+   "motivo": "retirado (voz antigua): la ayuda sigue abierta y se vuelve a anunciar"
+  },
+  {
+   "fecha": "2026-12-15",
+   "formato": "reel",
+   "nombre": "bdns-940941",
+   "tipo": "ayuda",
+   "ayuda": "bdns-940941",
+   "instagram": "18114522595930389",
+   "prueba": false,
+   "facebook": "1193444220197464",
+   "facebook_borrado": true,
+   "motivo": "retirado (voz antigua): la ayuda sigue abierta y se vuelve a anunciar"
+  },
+  {
+   "fecha": "2026-12-18",
+   "formato": "reel",
+   "nombre": "mun-ibi",
+   "tipo": "ayuda",
+   "ayuda": "mun-ibi",
+   "instagram": "17982467250176738",
+   "prueba": true,
+   "motivo": "retirado (voz antigua): la ayuda sigue abierta y se vuelve a anunciar"
+  },
+  {
+   "fecha": "2026-12-19",
+   "formato": "reel",
+   "nombre": "mun-icio",
+   "tipo": "ayuda",
+   "ayuda": "mun-icio",
+   "instagram": "18114587636263146",
+   "prueba": true,
+   "motivo": "retirado (voz antigua): la ayuda sigue abierta y se vuelve a anunciar"
   }
  ]
 }
