@@ -156,10 +156,62 @@ const ESCENAS = {
       delante: burbuja ? confeti(36) : "",
       pista: [[0, 540, 1520, 1.1, "celebra"], [0.34, 170, 1470, 1.05, "senala", { salto: 200 }], [0.8, 870, 1470, 1.05, "pulgar", { salto: 260 }]] };
   },
+  // ---------- presentación de Obri («Hola, soy Obri») ----------
+  p_hielo: () => ({
+    fondo: `<rect width="1080" height="1920" fill="#1D4E7A"/>${nieve(90)}<path d="M0 1430 Q270 1370 560 1420 T1080 1400 V1920 H0 Z" fill="#EAF6FF"/>`,
+    delante: hielo(540, 1440, 1) + pop(0.45, 830, 640, placa("Siglos después…", 440, "#fff", C.tinta, 48, 110), 7),
+    pista: [[0, 540, 1430, 1.7, "encoge", { quieto: true }]] }),
+  p_hola: () => {
+    const v = clamp((lt - 0.15) / 0.55);
+    return { fondo: `${rayos(C.verde)}`,
+      delante: (v < 1 ? Array.from({ length: 14 }, (_, k) => { const a = k / 14 * 6.283; return `<path d="M-40 -30 L45 -12 L5 48 Z" fill="#CDEBFA" ${S} opacity="${1 - v}" transform="translate(${540 + Math.cos(a) * 560 * v} ${1100 + Math.sin(a) * 560 * v + 500 * v * v}) rotate(${a * 57 + v * 300})"/>`; }).join("") : "")
+        + pop(0.25, 540, 610, placa("¡Hola! Soy Obri", 760, C.amarillo, C.tinta, 76, 160), -4),
+      pista: [[0, 540, 1430, 1.7, "celebra"], [0.34, 540, 1430, 1.7, "saluda"], [0.75, 540, 1440, 1.6, "senala"]] };
+  },
+  p_lupa: () => ({
+    fondo: noche("#3A2370"),
+    detras: pop(0.1, 300, 640, `${caja(380, 380, "#fff")}${txt("BOE", 0, -40, 120, C.verde)}${[40, 85, 130].map((y) => `<rect x="-140" y="${y}" width="280" height="18" rx="9" fill="#C5D6CF"/>`).join("")}`, -7)
+      + pop(0.45, 780, 720, `${caja(380, 380, "#fff")}${txt("Boletines", 0, -70, 66, C.coral)}${[0, 45, 90, 135].map((y) => `<rect x="-140" y="${y - 20}" width="280" height="18" rx="9" fill="#C5D6CF"/>`).join("")}`, 7)
+      + pop(0.02, 540, 440, placa("Cada mañana ☀", 520, C.amarillo, C.tinta, 52, 110), -3),
+    delante: `<g transform="translate(${540 + Math.sin(t * 2.2) * 260} ${860 + Math.cos(t * 3) * 70}) scale(.9)">${lupa}</g>`,
+    pista: [[0, 260, 1430, 1.25, "senala"], [0.5, 800, 1430, 1.25, "piensa", { salto: 200 }]] }),
+  p_papeles: () => {
+    const sube = suave(lt / (dur * 0.6));
+    return { fondo: `<rect width="1080" height="1920" fill="#2F5D62"/>`,
+      delante: Array.from({ length: 46 }, (_, k) => { const x = 70 + azar(k) * 940, fin = 1500 - (k % 9) * 52 - azar(k + 3) * 60, v = clamp((lt - azar(k + 7) * dur * 0.55) / 0.6); return v ? `<g transform="translate(${x} ${mezcla(-150, fin, v * v)}) rotate(${(azar(k + 1) - 0.5) * 70})"><rect x="-90" y="-115" width="180" height="230" rx="10" fill="#fff" ${S}/>${[-60, -20, 20, 60].map((y) => `<rect x="-60" y="${y}" width="120" height="12" rx="6" fill="#B9CDC6"/>`).join("")}</g>` : ""; }).join("")
+        + pop(0.6, 540, 640, placa("Te lo cuento claro", 760, C.amarillo, C.tinta, 68, 150), -4),
+      pista: [[0, 540, 1330 - sube * 40, 1.35, "ohno"]] };
+  },
+  p_movil: () => {
+    const paso = lt < dur / 2 ? 0 : 1, v = muelle((lt - (paso ? dur / 2 : 0.05)) / 0.45);
+    return { fondo: rayos(C.verde),
+      detras: `<g transform="translate(${(1 - v) * 700} 0)">${telefono("app" + paso, 690, 960, 440, paso ? 3 : -2)}</g>`,
+      delante: pop(0.35, 300, 640, placa("GRATIS", 370, C.amarillo, C.tinta, 72, 140), -8) + pop(0.65, 320, 820, placa("Sin registro", 430, "#fff", C.tinta, 56, 120), 5),
+      pista: [[0, 210, 1430, 1.15, "senala"], [0.6, 220, 1430, 1.2, "pulgar"]] };
+  },
+  p_megafono: () => ({
+    fondo: rayos("#B8442E"),
+    detras: pop(0.25, 540, 630, `${caja(820, 210, "#fff", 60)}<g transform="translate(-300 0)"><circle r="66" fill="#2AA6DF"/><path d="M-32 0 L34 -28 L18 30 L2 12 L-10 24 L-8 6 Z" fill="#fff"/></g>${txt("¡Ayuda nueva!", 80, -5, 66)}${txt("Telegram", 80, 66, 46, "#2AA6DF")}`, -3),
+    delante: `<g transform="translate(560 1130) rotate(-12)"><path d="M0 -40 L250 -130 V130 L0 40 Z" fill="${C.amarillo}" ${S}/><rect x="-80" y="-42" width="90" height="84" rx="22" fill="#fff" ${S}/>${[0, 1, 2].map((k) => { const f = (t * 1.5 + k / 3) % 1; return `<path d="M${290 + f * 120} ${-90 - f * 50} Q${350 + f * 160} 0 ${290 + f * 120} ${90 + f * 50}" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" opacity="${1 - f}"/>`; }).join("")}</g>`,
+    pista: [[0, 330, 1440, 1.45, "senala"]] }),
+  p_fiesta: () => {
+    const frio = lt > en(0.6);
+    return { fondo: frio ? `<rect width="1080" height="1920" fill="#1D4E7A"/>${nieve(90)}` : rayos("#5B2A86"),
+      delante: frio ? hielo(540, 1450, suave((lt - en(0.6)) / 0.3)) : confeti(60) + pop(0.05, 540, 630, placa("¡SÍGUENOS!", 700, C.amarillo, C.tinta, 100, 200), -5),
+      pista: [[0, 540, 1440, 1.7, "celebra"], [0.6, 540, 1440, 1.7, "encoge", { quieto: true }]] };
+  },
 };
+
+const nieve = (n) => Array.from({ length: n }, (_, k) => `<circle cx="${(azar(k) * 1080 + Math.sin(t + k) * 20) % 1080}" cy="${(azar(k + 4) * 1920 + t * 90 * (0.5 + azar(k + 8))) % 1920}" r="${3 + azar(k + 2) * 6}" fill="#fff" opacity=".85"/>`).join("");
+const rayos = (c) => `<rect width="1080" height="1920" fill="${c}"/>${Array.from({ length: 20 }, (_, k) => { const a = k / 20 * 6.283 + t * 0.12; return `<path d="M540 1000 L${540 + Math.cos(a) * 1600} ${1000 + Math.sin(a) * 1600} L${540 + Math.cos(a + 0.13) * 1600} ${1000 + Math.sin(a + 0.13) * 1600} Z" fill="#fff" opacity=".07"/>`; }).join("")}`;
+// bloque de hielo alrededor de Obri (pies en y)
+const hielo = (x, y, v) => v <= 0 ? "" : `<g transform="translate(${x} ${y + 40}) scale(1 ${v})"><rect x="-330" y="-720" width="660" height="720" rx="70" fill="#BFE6FA" fill-opacity=".42" stroke="#fff" stroke-width="14"/><path d="M-270 -650 L-170 -690 M-280 -580 L-250 -600 M250 -130 L290 -210 M200 -80 L225 -110" stroke="#fff" stroke-width="16" stroke-linecap="round"/>${[-250, -130, 40, 190, 280].map((px, k) => `<path d="M${px - 26} -712 L${px} ${-712 + 60 + (k % 3) * 30} L${px + 26} -712 Z" fill="#fff" opacity=".9"/>`).join("")}</g>`;
 
 // portada: lo primero que se ve (y la miniatura del perfil). Todo dentro del recorte 3:4 (y de 240 a 1680)
 function portada() {
+  if (E.lista[0].escena === "p_hielo") return { fondo: `<rect width="1080" height="1920" fill="#1D4E7A"/>${nieve(70)}`, detras: "",
+    delante: hielo(540, 1420, 1) + txt("¿NADIE TE", 540, 440, 150, "#fff", `stroke="${C.tinta}" stroke-width="20" paint-order="stroke"`) + txt("AVISA?", 540, 590, 170, C.amarillo, `stroke="${C.tinta}" stroke-width="20" paint-order="stroke"`)
+      + `<g transform="translate(540 1590)">${placa("Soy Obri 👋", 560, C.tinta, "#fff", 68, 140)}</g>`, hielo: true };
   return { fondo: `<rect width="1080" height="1920" fill="${C.verde}"/>${Array.from({ length: 24 }, (_, k) => { const a = k / 24 * 6.283; return `<path d="M540 1100 L${540 + Math.cos(a) * 1600} ${1100 + Math.sin(a) * 1600} L${540 + Math.cos(a + 0.12) * 1600} ${1100 + Math.sin(a + 0.12) * 1600} Z" fill="#fff" opacity=".07"/>`; }).join("")}`,
     detras: `<g transform="translate(540 430)">${caja(900, 210, C.crema, 50)}<text text-anchor="middle" y="50" font-size="150" fill="${C.tinta}">Obr<tspan fill="${C.coral}">ayuda</tspan></text></g>`
       + `<g transform="translate(540 650) rotate(-3)">${placa("AYUDAS PARA TU OBRA", 930, C.amarillo, C.tinta, 70, 160)}</g>`
@@ -174,7 +226,7 @@ window.sonidos = [];
 window.preparar = async (tiempos, escenas) => {
   T = tiempos; E = { lista: escenas, s: escenas[0] }; await document.fonts.ready;
   await Promise.all([0, 1, 2].map((k) => new Promise((ok, mal) => { const i = new Image(); i.onload = ok; i.onerror = mal; i.src = `/historia/app${k}.jpg`; })));
-  window.sonidos = T.flatMap(([a, d], i) => ({ buscador: [0.45, 0.6], nombre: [0.26, 0.72, 0.86], coco: [0.3, 0.78], casa: [0.34, 0.42, 0.56, 0.74], lupa: [0.04, 0.52], laberinto: [0.2, 0.4, 0.55, 0.7], agotado: [0.03, 0.68], solucion: [0.04, 0.34, 0.62, 0.85], sorpresa: [0.3, 0.55], cta: [0.04, 0.32, 0.55, 0.84] }[escenas[i].escena] || []).map((f) => a + d * f));
+  window.sonidos = T.flatMap(([a, d], i) => ({ buscador: [0.45, 0.6], nombre: [0.26, 0.72, 0.86], coco: [0.3, 0.78], casa: [0.34, 0.42, 0.56, 0.74], lupa: [0.04, 0.52], laberinto: [0.2, 0.4, 0.55, 0.7], agotado: [0.03, 0.68], solucion: [0.04, 0.34, 0.62, 0.85], sorpresa: [0.3, 0.55], cta: [0.04, 0.32, 0.55, 0.84], p_hielo: [0.45], p_hola: [0.05, 0.25], p_lupa: [0.02, 0.1, 0.45], p_papeles: [0.1, 0.3, 0.6], p_movil: [0.05, 0.35, 0.65], p_megafono: [0.25], p_fiesta: [0.05, 0.6] }[escenas[i].escena] || []).map((f) => a + d * f));
   return [];
 };
 window.pintar = (tt) => {
@@ -183,7 +235,8 @@ window.pintar = (tt) => {
   [, dur] = T[i]; lt = Math.max(0, t - T[i][0]); E.s = E.lista[i];
   const e = enPortada ? portada() : ESCENAS[E.s.escena]();
   $("fondo").innerHTML = e.fondo; $("detras").innerHTML = e.detras || ""; $("delante").innerHTML = e.delante || "";
-  if (enPortada) { const g = G.saluda; obri([[0, 540, 1430, 2.0, "saluda", { quieto: true }]]); $("o-pupilas").setAttribute("transform", `translate(${g.mirar[0]} 0)`); $("o-ojos").setAttribute("opacity", 1); $("o-ojosf").setAttribute("opacity", 0); }
+  if (enPortada && e.hielo) obri([[0, 540, 1410, 1.7, "encoge", { quieto: true }]]);
+  else if (enPortada) { const g = G.saluda; obri([[0, 540, 1430, 2.0, "saluda", { quieto: true }]]); $("o-pupilas").setAttribute("transform", `translate(${g.mirar[0]} 0)`); $("o-ojos").setAttribute("opacity", 1); $("o-ojosf").setAttribute("opacity", 0); }
   else obri(e.pista);
   const z = enPortada ? 1 : (1 + 0.05 * (lt / dur)) * (i ? 1 + 0.1 * (1 - suave(lt / 0.25)) : 1);
   $("cam").setAttribute("transform", `translate(${540 + (e.cam || 0)} 960) scale(${z}) translate(-540 -960)`);
