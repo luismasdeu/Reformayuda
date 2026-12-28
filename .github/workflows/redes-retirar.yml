@@ -7,6 +7,9 @@ on:
       modo:
         description: "ver (no toca nada) o borrar"
         default: "ver"
+      nombre:
+        description: "Con modo «uno»: el reel que se borra"
+        default: ""
 
 permissions:
   contents: write
@@ -33,7 +36,8 @@ jobs:
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           MODO: ${{ inputs.modo }}
-        run: python scripts/redes/retirar_antiguos.py "$MODO"
+          NOMBRE: ${{ inputs.nombre }}
+        run: python scripts/redes/retirar_antiguos.py "$MODO" "$NOMBRE"
       - name: Guardar
         if: always()
         run: |

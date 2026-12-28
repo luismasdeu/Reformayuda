@@ -458,6 +458,17 @@ def esperar_contenedor(token, contenedor, intentos=60, pausa=10, que="el vídeo"
     raise RuntimeError(f"Instagram tarda demasiado en procesar {que}")
 
 
+def url_portada(ruta_video):
+    """Imagen propia para el perfil (portada.jpg junto al vídeo), si el reel la trae."""
+    portada = Path(ruta_video).resolve().parent / "portada.jpg"
+    if not portada.exists():
+        return {}
+    repo = os.environ.get("GITHUB_REPOSITORY", "luismasdeu/Reformayuda")
+    url = f"https://raw.githubusercontent.com/{repo}/main/{portada.relative_to(RAIZ.resolve()).as_posix()}"
+    esperar_url(url)
+    return {"cover_url": url}
+
+
 def publicar_reel_instagram(token, ig, video, texto, prueba=False):
     # Instagram a veces falla al procesar un vídeo sin motivo («ProcessingFailedError»): se reintenta con otra subida
     for intento in range(3):
@@ -471,7 +482,7 @@ def publicar_reel_instagram(token, ig, video, texto, prueba=False):
 
 
 def _subir_reel_instagram(token, ig, video, texto, prueba=False):
-    base = dict(media_type="REELS", upload_type="resumable", caption=texto, share_to_feed="true", thumb_offset="300")
+    base = dict(media_type="REELS", upload_type="resumable", caption=texto, share_to_feed="true", thumb_offset="300", **url_portada(video))
     datos = None
     if prueba:
         # Reel de prueba: Instagram lo enseña primero solo a quien no te sigue y, si funciona, lo pasa al perfil solo
@@ -499,7 +510,7 @@ def publicar_reel_por_url(token, ig, ruta, texto):
     url = f"https://raw.githubusercontent.com/{repo}/main/{ruta}"
     esperar_url(url)
     cont = graph("POST", f"{ig}/media", token, media_type="REELS", video_url=url, caption=texto,
-                 share_to_feed="true", thumb_offset="300")["id"]
+                 share_to_feed="true", thumb_offset="300", **url_portada(RAIZ / ruta))["id"]
     esperar_contenedor(token, cont)
     return publicar_contenedor(token, ig, cont)
 

@@ -104,6 +104,9 @@ const fotograma = (t) => pag.evaluate(({ t, esc, total, portada, fija }) => {
   document.querySelector(".marca").style.visibility = t < portada ? "hidden" : "visible";
 }, { t, esc: escenas.map((e) => ({ a: e.a, pal: e.pal, titulo: marca(titular(e)) })), total, portada: PORTADA, fija: guion.motor ? 0 : Math.min(1.2, escenas[0].d * 0.6) });
 
+// «miniatura»: la foto del perfil va aparte (portada.jpg) y el vídeo empieza directamente en la primera escena
+if (guion.miniatura) { await fotograma(-1); await pag.screenshot({ path: path.join(salida, "portada.jpg"), type: "jpeg", quality: 92 }); }
+
 if (process.env.FOTOS) {
   for (const [k, x] of process.env.FOTOS.split(",").entries()) {
     const [i, f] = x.split(":").map(Number); await fotograma(escenas[i].a + escenas[i].d * f);

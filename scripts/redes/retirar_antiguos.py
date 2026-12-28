@@ -20,7 +20,25 @@ from shorts import token_youtube  # noqa: E402
 HASTA = "2026-12-22"
 
 
+def uno(nombre):
+    """Borra de Facebook la última publicación de un reel y lo deja libre para volver a publicarlo."""
+    reg = redes.leer_registro()
+    p = [p for p in reg["publicadas"] if p.get("formato") == "reel" and p["nombre"] == nombre][-1]
+    token = os.environ["META_PAGE_TOKEN"].strip()
+    pagina = redes.graph("GET", "me", token, fields="id,name")
+    if "obrayuda" not in pagina["name"].lower():
+        sys.exit(f"El token es de «{pagina['name']}», no de Obrayuda. No borro nada.")
+    redes.graph("DELETE", p["facebook"], token)
+    print("Borrado de Facebook:", p["fecha"], p["nombre"], p["facebook"])
+    p["facebook_borrado"] = True
+    reg["publicadas"].remove(p)
+    reg.setdefault("archivadas", []).append(p)
+    redes.REGISTRO.write_text(json.dumps(reg, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
 def main():
+    if sys.argv[1:2] == ["uno"]:
+        return uno(sys.argv[2])
     borrar = sys.argv[1:2] == ["borrar"]
     reg = redes.leer_registro()
     viejos = [p for p in reg["publicadas"] + reg.get("archivadas", []) if p.get("formato") == "reel" and p["fecha"] <= HASTA]

@@ -241,11 +241,12 @@ window.preparar = async (tiempos, escenas) => {
 };
 window.pintar = (tt) => {
   t = tt; let i = T.findIndex(([a, d]) => t < a + d); if (i < 0) i = T.length - 1;
-  const enPortada = t < T[0][0];
+  const enPortada = tt < (T[0][0] || 0);
+  if (enPortada) t = 0.6;  // la imagen fija, con el confeti ya repartido
   [, dur] = T[i]; lt = Math.max(0, t - T[i][0]); E.s = E.lista[i];
   const e = enPortada ? portada() : ESCENAS[E.s.escena]();
   $("fondo").innerHTML = e.fondo; $("detras").innerHTML = e.detras || ""; $("delante").innerHTML = e.delante || "";
-  if (enPortada && e.fiesta) obri([[0, 540, 1470, 2.0, "celebra", { quieto: true }]]);
+  if (enPortada && e.fiesta) { obri([[0, 540, 1470, 2.0, "celebra", { quieto: true }]]); ["sonrisa", "abierta", "grande", "plana", "triste", "ladeada"].forEach((n) => $(`o-b-${n}`).setAttribute("opacity", n === "grande" ? 1 : 0)); }
   else if (enPortada) { const g = G.saluda; obri([[0, 540, 1430, 2.0, "saluda", { quieto: true }]]); $("o-pupilas").setAttribute("transform", `translate(${g.mirar[0]} 0)`); $("o-ojos").setAttribute("opacity", 1); $("o-ojosf").setAttribute("opacity", 0); }
   else obri(e.pista);
   const conCartera = !enPortada && E.s.escena === "p_cartera";  // en esa escena los brazos los dibuja la cartera
