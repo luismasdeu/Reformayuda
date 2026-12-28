@@ -1,0 +1,45 @@
+{
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "texto": "¿Has visto que dan miles de euros para reformar el baño?",
+   "voz": "¿Has visto que dan miles de euros para reformar el baño?",
+   "titular": "¿Ayuda para el **baño**?"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "Muchas son **bulos o borradores**",
+   "voz": "Muchas son bulos o simples borradores, no ayudas abiertas.",
+   "titular": "**Bulos**"
+  },
+  {
+   "tipo": "punto",
+   "n": 1,
+   "texto": "Muchas son **anuncios o borradores**, no ayudas abiertas",
+   "voz": "Muchas son anuncios o borradores, no ayudas que ya puedas pedir.",
+   "titular": "**Borradores**"
+  },
+  {
+   "tipo": "punto",
+   "n": 2,
+   "texto": "Lo oficial sale en el **BOE** o en el boletín de tu comunidad",
+   "voz": "Lo oficial sale en el BOE, o en el boletín de tu comunidad o de tu provincia.",
+   "titular": "El **boletín**"
+  },
+  {
+   "tipo": "punto",
+   "n": 3,
+   "texto": "En Obrayuda **solo publicamos** lo que ya está en el boletín",
+   "voz": "Por eso en Obrayuda solo publicamos lo que ya está en el boletín oficial.",
+   "titular": "Solo **oficial**"
+  },
+  {
+   "tipo": "cta",
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda."
+  }
+ ],
+ "texto": "¿Has visto un vídeo de «miles de euros para tu baño»? Antes de ilusionarte, compruébalo 🔍\n\nMuchas son anuncios o borradores. Lo oficial sale en el BOE o en el boletín de tu comunidad o provincia.\n\nEn Obrayuda solo publicamos lo que ya ha salido en el boletín oficial.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n\n#bulos #ayudasvivienda #subvenciones #reformabaño #reformas",
+ "voz": "es-ES-XimenaNeural"
+}

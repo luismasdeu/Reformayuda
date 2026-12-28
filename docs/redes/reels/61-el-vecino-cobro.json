@@ -1,0 +1,38 @@
+{
+ "escenas": [
+  {
+   "tipo": "golpe",
+   "meme": "impacto",
+   "texto": "Cuando te enteras de que el vecino **cobró la ayuda**",
+   "abajo": "por las mismas ventanas",
+   "voz": "Cuando te enteras de que tu vecino cobró una ayuda por cambiar las mismas ventanas que tú.",
+   "titular": "El **vecino**"
+  },
+  {
+   "tipo": "punto",
+   "texto": "No es suerte: **se enteró a tiempo**",
+   "voz": "No es suerte. Simplemente se enteró a tiempo.",
+   "titular": "A **tiempo**"
+  },
+  {
+   "tipo": "punto",
+   "texto": "Las ayudas salen y cierran **en pocas semanas**",
+   "voz": "Las ayudas salen sin avisar y muchas cierran en pocas semanas, o cuando se acaba el dinero.",
+   "titular": "Cierran **pronto**"
+  },
+  {
+   "tipo": "punto",
+   "texto": "Con los avisos te enteras **a tiempo**",
+   "voz": "Con Obrayuda puedes enterarte a tiempo: activa los avisos y te llegan las ayudas nuevas de tu zona.",
+   "titular": "**Avisos**"
+  },
+  {
+   "tipo": "cta",
+   "comentario": true,
+   "texto": "¿Qué obra tienes pendiente en casa?",
+   "voz": "¿Y tú, qué obra tienes pendiente en casa? Cuéntamelo."
+  }
+ ],
+ "texto": "Tu vecino no tuvo suerte: se enteró a tiempo 👀\n\nLas ayudas para ventanas, aislamiento, placas o baño salen sin avisar y muchas cierran en semanas o cuando se acaba el dinero.\n\nActiva los avisos de Obrayuda y te enteras a tiempo. Gratis.\n\n💬 ¿Y tú, qué obra tienes pendiente en casa? Cuéntamelo.\n🔔 t.me/obrayuda\n\n#ayudasvivienda #subvenciones #reformas #reformacasa #obrayuda",
+ "voz": "es-ES-XimenaNeural"
+}

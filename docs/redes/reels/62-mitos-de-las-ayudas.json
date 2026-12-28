@@ -1,0 +1,46 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "estilo": "mito",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "texto": "¿Crees que las ayudas para obras no son para ti?",
+   "voz": "¿Crees que las ayudas para obras no son para ti?",
+   "titular": "¿Para **ti** no?"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "Hay **mitos** que te hacen perder dinero",
+   "voz": "Hay mitos que te pueden hacer perder dinero.",
+   "titular": "Los **mitos**"
+  },
+  {
+   "tipo": "punto",
+   "texto": "«Las ayudas son solo para casas particulares»",
+   "voz": "Las ayudas son solo para casas particulares. Mito. También hay ayudas para edificios y comunidades de vecinos.",
+   "veredicto": "MITO",
+   "titular": "¿Solo **casas**?"
+  },
+  {
+   "tipo": "punto",
+   "texto": "«Si ya empecé la obra, puedo perderla»",
+   "voz": "Si ya empecé la obra, puedo perderla. Verdad. En muchas, la obra no puede haber empezado.",
+   "veredicto": "VERDAD",
+   "titular": "Obra **empezada**"
+  },
+  {
+   "tipo": "punto",
+   "texto": "«Con guardar la factura ya basta»",
+   "voz": "Con guardar la factura ya basta. Mito. Suelen pedir también el justificante de pago y la licencia.",
+   "veredicto": "MITO",
+   "titular": "¿Solo la **factura**?"
+  },
+  {
+   "tipo": "cta",
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda."
+  }
+ ],
+ "texto": "¿Mito o verdad? 3 cosas que todo el mundo dice de las ayudas para obras 🤔\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 obrayuda.es (enlace en el perfil)\n\n#mitoverdad #ayudasvivienda #subvenciones #reformas #comunidaddevecinos"
+}
