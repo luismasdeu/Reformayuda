@@ -205,7 +205,7 @@ const billetes = (v) => Array.from({ length: Math.round(26 * v) }, (_, k) => { c
 // cartera de las de abrir, sujeta con las dos manos de Obri (se dibuja en sus coordenadas; v: 0 cerrada, 1 abierta)
 const cartera = (y, v, e = 1.9) => {
   const cuero = "#8A5533", claro = "#B07548", r = `stroke="${C.tinta}" stroke-width="4" stroke-linejoin="round"`;
-  const mano = (x) => `<circle cx="${x}" cy="326" r="15" fill="${C.crema}" stroke="${C.tinta}" stroke-width="6"/>`;
+  const mano = (x) => `<path d="M${x < 150 ? 66 : 234} 222 Q${x < 150 ? x - 22 : x + 22} 262 ${x} 326" fill="none" stroke="${C.tinta}" stroke-width="12" stroke-linecap="round"/><circle cx="${x}" cy="326" r="15" fill="${C.crema}" stroke="${C.tinta}" stroke-width="6"/>`;
   const media = (lado) => `<g transform="translate(150 0) scale(${lado * Math.max(0.02, v)} 1)"><rect x="0" y="288" width="122" height="118" rx="12" fill="${cuero}" ${r}/><rect x="5" y="293" width="112" height="108" rx="8" fill="${claro}" stroke="#E2B98F" stroke-width="2" stroke-dasharray="7 5"/></g>`;
   // arriba, el hueco de los billetes (vacío, con su silueta a puntos); abajo, tarjetas y monedero, también vacíos
   const dentro = v > 0.95 ? `<rect x="38" y="298" width="224" height="52" rx="6" fill="#2A160A" ${r}/><rect x="96" y="305" width="108" height="38" rx="5" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="8 6"/><text x="150" y="333" text-anchor="middle" font-size="27" fill="#fff">0 €</text>`
@@ -220,9 +220,8 @@ const mosca = (v) => { const x = 540 + Math.sin(v * 9) * 260 * v + Math.sin(t * 
 
 // portada: lo primero que se ve (y la miniatura del perfil). Todo dentro del recorte 3:4 (y de 240 a 1680)
 function portada() {
-  if (E.lista[0].escena === "p_cartera") return { fondo: `<rect width="1080" height="1920" fill="#22385C"/>`, detras: billetes(1),
-    delante: cartera(1360, 1) + `<g transform="translate(830 900) scale(1.1)">${mosca(0).replace(/translate\([^)]*\)/, "translate(0 0)")}</g>` + txt("¿NADIE TE", 540, 440, 150, "#fff", `stroke="${C.tinta}" stroke-width="20" paint-order="stroke"`) + txt("AVISA?", 540, 590, 170, C.amarillo, `stroke="${C.tinta}" stroke-width="20" paint-order="stroke"`)
-      + `<g transform="translate(540 1590)">${placa("Soy Obri 👋", 560, C.tinta, "#fff", 68, 140)}</g>`, triste: true };
+  if (E.lista[0].escena === "p_cartera") return { fondo: rayos("#5B2A86"), detras: confeti(50),
+    delante: txt("¡SOY OBRI!", 540, 480, 170, C.amarillo, `stroke="${C.tinta}" stroke-width="22" paint-order="stroke"`) + `<g transform="translate(540 640) rotate(-3)">${placa("Estoy para ayudarte", 860, "#fff", C.tinta, 72, 150)}</g>`, fiesta: true };
   return { fondo: `<rect width="1080" height="1920" fill="${C.verde}"/>${Array.from({ length: 24 }, (_, k) => { const a = k / 24 * 6.283; return `<path d="M540 1100 L${540 + Math.cos(a) * 1600} ${1100 + Math.sin(a) * 1600} L${540 + Math.cos(a + 0.12) * 1600} ${1100 + Math.sin(a + 0.12) * 1600} Z" fill="#fff" opacity=".07"/>`; }).join("")}`,
     detras: `<g transform="translate(540 430)">${caja(900, 210, C.crema, 50)}<text text-anchor="middle" y="50" font-size="150" fill="${C.tinta}">Obr<tspan fill="${C.coral}">ayuda</tspan></text></g>`
       + `<g transform="translate(540 650) rotate(-3)">${placa("AYUDAS PARA TU OBRA", 930, C.amarillo, C.tinta, 70, 160)}</g>`
@@ -246,9 +245,11 @@ window.pintar = (tt) => {
   [, dur] = T[i]; lt = Math.max(0, t - T[i][0]); E.s = E.lista[i];
   const e = enPortada ? portada() : ESCENAS[E.s.escena]();
   $("fondo").innerHTML = e.fondo; $("detras").innerHTML = e.detras || ""; $("delante").innerHTML = e.delante || "";
-  if (enPortada && e.triste) obri([[0, 540, 1360, 1.9, "triste", { quieto: true }]]);
+  if (enPortada && e.fiesta) obri([[0, 540, 1470, 2.0, "celebra", { quieto: true }]]);
   else if (enPortada) { const g = G.saluda; obri([[0, 540, 1430, 2.0, "saluda", { quieto: true }]]); $("o-pupilas").setAttribute("transform", `translate(${g.mirar[0]} 0)`); $("o-ojos").setAttribute("opacity", 1); $("o-ojosf").setAttribute("opacity", 0); }
   else obri(e.pista);
+  const conCartera = !enPortada && E.s.escena === "p_cartera";  // en esa escena los brazos los dibuja la cartera
+  ["o-ls", "o-rs"].forEach((id) => $(id).setAttribute("display", conCartera ? "none" : "inline"));
   const z = enPortada ? 1 : (1 + 0.05 * (lt / dur)) * (i ? 1 + 0.1 * (1 - suave(lt / 0.25)) : 1);
   $("cam").setAttribute("transform", `translate(${540 + (e.cam || 0)} 960) scale(${z}) translate(-540 -960)`);
   return i;
