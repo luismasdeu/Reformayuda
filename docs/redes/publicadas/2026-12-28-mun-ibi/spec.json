@@ -1,0 +1,45 @@
+{
+ "slides": [
+  {
+   "tipo": "portada",
+   "ceja": "Ayuda abierta · Toda España",
+   "titulo": "Bonificación del IBI por energía solar o aerotermia",
+   "sub": "Hasta el 50 % del IBI, si tu ayuntamiento la tiene aprobada · Plazo abierto"
+  },
+  {
+   "tipo": "lista",
+   "ceja": "Quién puede pedirla",
+   "titulo": "Requisitos",
+   "marcas": "check",
+   "puntos": [
+    "Que la ordenanza fiscal de tu ayuntamiento recoja esta bonificación e incluya tu tipo de instalación",
+    "Instalación de energía solar o de aerotermia que cumpla la normativa aplicable y las condiciones de la…",
+    "La ley exige que la instalación cuente con \"la correspondiente homologación de la Administración competente\":…",
+    "Los demás requisitos que fije la ordenanza (por ejemplo, un rendimiento mínimo del equipo o que sea el…"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "ceja": "Cómo pedirla",
+   "titulo": "Paso a paso",
+   "puntos": [
+    "Comprueba en la ordenanza fiscal de tu ayuntamiento si existe la bonificación, si incluye tu tipo…",
+    "Instala y legaliza la instalación conforme a la normativa",
+    "Solicítala en el ayuntamiento o en el organismo que gestiona el IBI, en el plazo que marque la…",
+    "Comprueba desde qué recibo se aplica"
+   ],
+   "nota": "Fuente: BOE · art. 74.5 de la Ley de Haciendas Locales y ordenanza fiscal municipal. Obrayuda no es un organismo público."
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Mándanos **GUÍA**\npor mensaje",
+   "sub": "Y te enseñamos a encontrar tu ayuda."
+  }
+ ],
+ "texto": "🏠 Bonificación del IBI por energía solar o aerotermia\n\n📍 Toda España\n💶 Hasta el 50 % del IBI, si tu ayuntamiento la tiene aprobada\n📅 Plazo abierto\n\nNo es una ayuda estatal ni existe en todos los municipios. Desde el 22 de marzo de 2026, la ley permite a cada ayuntamiento rebajar hasta el 50 % del IBI de los inmuebles con sistemas que aprovechan la energía del sol (placas solares térmicas o fotovoltaicas) o la energía ambiente, como la aerotermia: una bomba de calor que toma el calor del aire exterior para dar calefacción o agua caliente. Solo se aplica si la ordenanza fiscal de tu ayuntamiento la recoge para tu tipo de instalación. El porcentaje, la duración, los requisitos técnicos y la forma de pedirla los fija cada ordenanza, y pueden….\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Más ayudas de tu zona: obrayuda.es (enlace en el perfil)\n\nFuente: BOE · art. 74.5 de la Ley de Haciendas Locales y ordenanza fiscal municipal. Obrayuda no es un organismo público.\n\n#ayudasvivienda #subvenciones #placassolares #reformas",
+ "formato": "carrusel",
+ "tipo": "ayuda",
+ "nombre": "mun-ibi",
+ "ayuda": "mun-ibi",
+ "fecha": "2026-12-28"
+}
