@@ -66,9 +66,14 @@ def main():
 
     # Por si hay algún vídeo antiguo en la página que no esté apuntado (solo se enseña)
     try:
-        quedan = [v for v in redes.graph("GET", f"{pagina['id']}/video_reels", token, fields="id,created_time", limit=100).get("data", [])
+        quedan = [v for v in redes.graph("GET", f"{pagina['id']}/video_reels", token, fields="id,created_time,description", limit=100).get("data", [])
                   if v.get("created_time", "9") < "2026-12-23"]
         print("Reels antiguos que Facebook sigue mostrando:", len(quedan), [v["id"] for v in quedan][:40])
+        for v in quedan:
+            print("  Suelto:", v["created_time"][:10], (v.get("description") or "")[:80].replace("\n", " "))
+            if borrar:
+                redes.graph("DELETE", v["id"], token)
+                print("Borrado de Facebook (suelto):", v["id"])
     except RuntimeError as ex:
         print("No he podido listar los reels de Facebook:", str(ex)[:200])
 
