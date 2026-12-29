@@ -3,11 +3,11 @@
  "escenas": [
   {
    "tipo": "golpe",
-   "meme": "brindis",
-   "texto": "Yo, que pedí la ayuda **antes** de la obra",
-   "abajo": "para reformar tu casa",
+   "meme": "boletines",
+   "texto": "Buscando ayudas para **reformar tu casa** boletín a boletín",
+   "abajo": "o mirarlo en un solo sitio",
    "voz": "Hasta 30.000 € para reformar tu casa en el rural de Galicia.",
-   "variante": 3,
+   "variante": 4,
    "cubierta": {
     "cifra": "30.000 €",
     "para": "para reformar tu casa",
@@ -35,6 +35,7 @@
    "tipo": "golpe",
    "meme": "papeleo",
    "variante": 7,
+   "dibujo": "montana-papeles",
    "texto": "Los papeles: **7 documentos**",
    "abajo": "prepáralos antes de empezar",
    "voz": "Te pedirán 7 documentos: prepáralos antes de empezar la obra."
