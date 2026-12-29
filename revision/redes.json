@@ -540,6 +540,17 @@
    "ayuda": "pev-rehab",
    "instagram": "17908408704608789",
    "prueba": true
+  },
+  {
+   "fecha": "2026-12-29",
+   "formato": "reel",
+   "nombre": "noticia-bdns-946695",
+   "tipo": "noticia",
+   "ayuda": "bdns-946695",
+   "instagram": "17992303209103205",
+   "prueba": false,
+   "facebook": "1183405577996874",
+   "youtube": "lQH9O33bQsw"
   }
  ],
  "borradas_por_error": [
