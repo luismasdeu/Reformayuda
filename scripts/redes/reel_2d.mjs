@@ -57,7 +57,7 @@ const cubiertaHTML = (c) => {
   const rayos = Array.from({ length: 18 }, (_, k) => `<path d="M0 0 L-130 -1900 L130 -1900 Z" fill="#108A71" transform="rotate(${k * 20})"/>`).join("");
   return `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}"><rect width="${W}" height="${H}" fill="#0D7A63"/><g transform="translate(540 1230)">${rayos}</g>
     <ellipse cx="540" cy="1498" rx="230" ry="30" fill="#11302A" opacity=".3"/><g transform="translate(${540 - 150 * 1.6} ${1500 - 350 * 1.6}) scale(1.6)">${obriPosado("fiesta")}</g></svg>
-  <div class="ct"><div class="h">${c.cifra ? "Hasta" : "Hay una"}</div><div class="n${c.cifra ? "" : " s"}">${c.cifra ? e(c.cifra) : "ayuda abierta"}</div>
+  <div class="ct"><div class="h">${c.cifra ? "Hasta" : "Nueva"}</div><div class="n${c.cifra ? "" : " s"}">${c.cifra ? e(c.cifra) : "ayuda"}</div>
     <div class="p">${e(c.para)}</div><div class="q">${e(c.quien)}</div>${c.plazo ? `<div class="f">${e(c.plazo)}</div>` : ""}</div>`;
 };
 const fuente = (f) => fs.readFileSync(path.join(RAIZ, "web", "fonts", f)).toString("base64");

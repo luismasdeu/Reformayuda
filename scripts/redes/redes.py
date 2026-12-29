@@ -266,7 +266,10 @@ def reel_de_ayuda(a, d):
     zona = a.get("muni") or a.get("prov") or ("España" if a["ccaa"] == "all" else a["ccaa"])
     obra = {"ventanas": "cambiar las ventanas", "solar": "poner placas solares", "aerotermia": "cambiar la calefacción",
             "accesibilidad": "adaptar tu casa", "eficiencia": "mejorar el aislamiento", "construccion": "construir tu casa"}
-    que = next((obra[x] for x in a.get("tipo", []) if x in obra), "reformar tu casa")
+    que = next((obra[x] for x in a.get("tipo", []) if x in obra), "reformar tu casa") if len(a.get("tipo", [])) == 1 else "reformar tu casa"
+    # Si todavía no se puede pedir, no se dice que está abierta
+    abre = fecha(a["abre"]) if a.get("abre") and a["abre"] > d.isoformat() else ""
+    hay = f"se abre una ayuda el {abre}" if abre else "hay una ayuda abierta"
     # El gancho cambia de un reel a otro (según la ayuda) para que no empiecen todos igual
     en = "" if a["ccaa"] == "all" else f" en {zona}"
     ganchos = [f"¿Vas a {que}?" if not en else f"¿Vives en {zona} y vas a {que}?",
@@ -275,35 +278,36 @@ def reel_de_ayuda(a, d):
                f"Antes de {que}{en}, para un momento",
                f"Ojo{(', ' + zona) if en else ''}: hay dinero para {que}"]
     pregunta = ganchos[sum(map(ord, a["id"])) % len(ganchos)]
-    c0 = cifra(a)
+    cub = portada_de_ayuda(a)
+    c0 = f"Hasta {cub['cifra']}" if cub["cifra"] else None  # la voz dice la misma cifra que la portada
     golpes = [f"Te pueden dar **{c0.replace('Hasta ', 'hasta ')}**", f"Hasta **{c0.replace('Hasta ', '')}** para tu obra",
-              f"**{c0}** que mucha gente deja sin pedir"] if c0 else ["Hay una **ayuda abierta** ahora", "Ahora mismo hay **una ayuda abierta**"]
+              f"**{c0}** para hacer la obra"] if c0 else [f"**{hay.capitalize()}**"]
     golpe = golpes[sum(map(ord, a["id"][::-1])) % len(golpes)]
     # Empieza con un meme de Obri (dibujo a pantalla completa): engancha más que una pregunta sola
     cuanto = c0.replace("Hasta ", "hasta ") if c0 else "dinero"
     pregunta = pregunta if pregunta[-1] in "?.!" else pregunta + "."
     memes = [{"meme": "impacto", "texto": f"Tu cara al saber que te dan **{cuanto}**", "abajo": f"por {que}",
               "voz": f"{pregunta} Te pueden dar {cuanto}."},
-             {"meme": "lupa", "texto": f"Yo buscando ayudas para **{que}**", "abajo": f"y{en or ' en España'} hay una abierta",
-              "voz": f"{pregunta} Pues ahora mismo{en} hay una ayuda abierta."},
-             {"meme": "fiesta", "texto": f"Cuando descubres que te pagan **parte de la obra**", "abajo": f"{c0}" if c0 else "y aún está abierta",
+             {"meme": "lupa", "texto": f"Yo buscando ayudas para **{que}**", "abajo": f"y{en or ' en España'}: {hay}",
+              "voz": f"{pregunta} Pues{en} {hay}."},
+             {"meme": "fiesta", "texto": f"Cuando descubres que te pagan **parte de la obra**", "abajo": f"{c0}" if c0 else hay,
               "voz": f"{pregunta} {golpe.replace('**', '')}."},
              {"meme": "brindis", "texto": f"Yo, que pedí la ayuda **antes** de la obra", "abajo": f"para {que}",
               "voz": f"{pregunta} {golpe.replace('**', '')}."},
              {"meme": "boletines", "texto": f"Buscando ayudas para **{que}** boletín a boletín", "abajo": "o mirarlo en un solo sitio",
-              "voz": f"{pregunta} Pues ahora mismo{en} hay una ayuda abierta."}]
+              "voz": f"{pregunta} Pues{en} {hay}."}]
     # Sin repetir el meme con el que empezaron los últimos reels; y aunque se repita la escena otro día,
     # el dibujo cambia (variante: colores, postura, accesorios)
     recientes = memes_de_inicio()
     orden = sorted(range(len(memes)), key=lambda k: (memes[k]["meme"] in recientes[-4:], (k - sum(map(ord, a["id"]))) % len(memes)))
     gancho = dict(memes[orden[0]])
     gancho["variante"] = recientes.count(gancho["meme"]) + 1
-    escenas = [{"tipo": "golpe", **gancho, "cubierta": portada_de_ayuda(a)}]
+    escenas = [{"tipo": "golpe", **gancho, "cubierta": cub}]
     # A partir de aquí también cambia de un reel a otro: iconos, cómo se cuenta el plazo, si hay meme
     # en medio y con qué se cierra (todo según la ayuda, para que dos reels no salgan iguales)
     h = sum((k + 1) * ord(ch) for k, ch in enumerate(a["id"]))
     tipos = a.get("tipo", [])
-    c = cifra(a)
+    c = c0
     if c:
         escenas.append({"tipo": "cifra", "texto": a["title"], "cifra": c,
                         "voz": f"{a['title']}. {c.replace('Hasta', 'Hasta')}."})
