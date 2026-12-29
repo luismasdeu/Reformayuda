@@ -1,0 +1,58 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "escenas": [
+  {
+   "tipo": "golpe",
+   "meme": "brindis",
+   "texto": "Yo, que pedí la ayuda **antes** de la obra",
+   "abajo": "para reformar tu casa",
+   "voz": "Si vas a reformar tu casa en Galicia, mira esto. Hasta 30.000 € para hacer la obra.",
+   "variante": 3,
+   "cubierta": {
+    "cifra": "30.000 €",
+    "para": "para reformar tu casa",
+    "quien": "En el rural de Galicia",
+    "plazo": "Se abre el 11 de enero"
+   }
+  },
+  {
+   "tipo": "cifra",
+   "texto": "Rehabilitación de viviendas en el rural de Galicia (2027)",
+   "cifra": "Hasta 30.000 €",
+   "voz": "Rehabilitación de viviendas en el rural de Galicia (2027). Hasta 30.000 €."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "✅",
+   "texto": "Ser persona física propietaria o usufructuaria de la vivienda o del local",
+   "voz": "Ser persona física propietaria o usufructuaria de la vivienda o del local."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "📌",
+   "texto": "Estar en un municipio de Galicia de menos de 5.000 habitantes (en municipios fusionados, mira…",
+   "voz": "Estar en un municipio de Galicia de menos de 5.000 habitantes (en municipios fusionados, mira las condiciones de las bases)."
+  },
+  {
+   "tipo": "golpe",
+   "meme": "papeleo",
+   "variante": 7,
+   "texto": "Los papeles: **7 documentos**",
+   "abajo": "prepáralos antes de empezar",
+   "voz": "Te pedirán 7 documentos: prepáralos antes de empezar la obra."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "📅",
+   "texto": "Plazo hasta el 11 de marzo",
+   "voz": "Plazo hasta el 11 de marzo. Mejor no esperes al último día."
+  },
+  {
+   "tipo": "cta",
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda."
+  }
+ ],
+ "texto": "🏠 Rehabilitación de viviendas en el rural de Galicia (2027)\n\n📍 Galicia\n💶 Hasta el 75 % del presupuesto protegido de la obra, con un máximo de 30.000 € por vivienda\n📅 Plazo hasta el 11 de marzo\n\nEl IGVS paga obras en viviendas vacías de municipios gallegos de menos de 5.000 habitantes: rehabilitarlas, terminarlas, ampliarlas o convertir locales y entreplantas en vivienda. Cubre el 75 % del presupuesto protegido, hasta 30.000 € por vivienda. Se conceden por orden de llegada de las solicitudes completas, con 5 millones para 2027 y 2028. Después, la casa debe ser tu vivienda habitual o alquilarse al menos 5 años.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Más ayudas de tu zona: obrayuda.es (enlace en el perfil)\n\nFuente: BDNS nº 950420. Obrayuda no es un organismo público.\n\n#ayudasvivienda #subvenciones #eficienciaenergetica #galicia #reformas"
+}
