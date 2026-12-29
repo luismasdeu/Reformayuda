@@ -47,6 +47,14 @@ jobs:
             echo "Sin ANTHROPIC_API_KEY: las candidatas quedan sin rellenar."
           fi
 
+      - name: Avisar por Telegram si la IA no funciona
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scripts/aviso_ia.py
+
       - name: Guardar las candidatas
         run: |
           git config user.name "reformayuda-bot"
