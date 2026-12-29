@@ -6,7 +6,7 @@
    "meme": "brindis",
    "texto": "Yo, que pedí la ayuda **antes** de la obra",
    "abajo": "para reformar tu casa",
-   "voz": "Si vas a reformar tu casa en Galicia, mira esto. Hasta 30.000 € para hacer la obra.",
+   "voz": "Hasta 30.000 € para reformar tu casa en el rural de Galicia.",
    "variante": 3,
    "cubierta": {
     "cifra": "30.000 €",
@@ -16,22 +16,20 @@
    }
   },
   {
-   "tipo": "cifra",
-   "texto": "Rehabilitación de viviendas en el rural de Galicia (2027)",
-   "cifra": "Hasta 30.000 €",
-   "voz": "Rehabilitación de viviendas en el rural de Galicia (2027). Hasta 30.000 €."
-  },
-  {
    "tipo": "punto",
    "emoji": "✅",
+   "titular": "Ser **propietario**",
+   "dibujo": "llaves",
    "texto": "Ser persona física propietaria o usufructuaria de la vivienda o del local",
    "voz": "Ser persona física propietaria o usufructuaria de la vivienda o del local."
   },
   {
    "tipo": "punto",
    "emoji": "📌",
-   "texto": "Estar en un municipio de Galicia de menos de 5.000 habitantes (en municipios fusionados, mira…",
-   "voz": "Estar en un municipio de Galicia de menos de 5.000 habitantes (en municipios fusionados, mira las condiciones de las bases)."
+   "titular": "Menos de **5.000** habitantes",
+   "dibujo": "casa-pueblo",
+   "texto": "Estar en un municipio de Galicia de menos de 5.000 habitantes",
+   "voz": "Estar en un municipio de Galicia de menos de 5.000 habitantes."
   },
   {
    "tipo": "golpe",
