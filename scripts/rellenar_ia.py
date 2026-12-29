@@ -2,7 +2,7 @@
 """Rellena las candidatas con la API de Claude leyendo la ficha de la BDNS y las bases oficiales.
 
 Para cada candidata pendiente que aún no se ha procesado:
-  1. Descarga la ficha de la BDNS y el documento de bases (PDF o página web).
+  1. Descarga la ficha de la BDNS, sus documentos adjuntos (convocatoria, bases) y el enlace de bases.
   2. Pide a Claude que extraiga título claro, importe, plazo, requisitos, documentos, pasos,
      tipo de obra, edad, etc., y que diga si de verdad es una ayuda para obras en una vivienda.
   3. Lo guarda en la candidata, con lo que no ha podido confirmar en «_revisar.confirmar».
@@ -40,6 +40,7 @@ MODELO = os.environ.get("CLAUDE_MODEL") or "claude-sonnet-5-5"
 PRECIO = {"claude-opus-5-5": (4, 20), "claude-sonnet-5-5": (2, 10), "claude-haiku-5-5": (0.10, 0.50)}  # $ por millón (entrada, salida)
 MAX_PDF_PAGINAS = 40      # más páginas (p. ej. un boletín entero): solo se envía el texto de las páginas que hablan de la ayuda
 MAX_TEXTO = 80_000        # caracteres (unos 20.000 tokens)
+MAX_ADJUNTOS = 150_000    # caracteres entre todos los documentos adjuntos en la BDNS
 TIPOS = ["eficiencia", "solar", "aerotermia", "ventanas", "accesibilidad", "rehabilitacion", "construccion"]
 
 INSTRUCCIONES = """Ayudas a Obrayuda, una web gratuita que explica en lenguaje sencillo las ayudas públicas españolas para reformar o construir una vivienda. Recibes la ficha de la Base de Datos Nacional de Subvenciones (BDNS) de una convocatoria y, si se ha podido descargar, el texto de sus bases o del anuncio oficial.
@@ -61,8 +62,9 @@ Extrae los datos para una ficha que leerán particulares sin conocimientos legal
 - «dudas»: lo que la persona que revisa debe comprobar en las bases (máximo 4 frases).
 - «referencia_bases»: si el documento es solo un extracto que remite a las bases publicadas en otro sitio (p. ej. «texto íntegro en el BOP nº 126 de 16/10/2026»), escribe dónde están (boletín, número y fecha). Si no, vacío.
 - «datos_no_oficiales»: true si algún dato de la ficha (importe, plazo, requisitos…) lo has sacado de prensa, blogs o webs no oficiales, o si solo lo has encontrado ahí.
-- «documento_corresponde»: false si el documento adjunto no contiene las bases ni la convocatoria de ESTA ayuda (por ejemplo, un boletín que solo nombra al municipio por otro asunto). En ese caso no saques datos de él.
+- «documento_corresponde»: false si ninguno de los documentos adjuntos contiene las bases, la convocatoria ni el extracto de ESTA ayuda (por ejemplo, un boletín que solo nombra al municipio por otro asunto). En ese caso no saques datos de él.
 - «pendiente_publicacion»: true si el plazo empieza cuando se publique el extracto o la convocatoria en un boletín y no has visto esa publicación con su fecha (aunque se conozca la fecha de cierre), de modo que no se sabe con certeza el día de apertura. false si el plazo ya está abierto o tiene fecha de apertura conocida.
+- Si el plazo de la BDNS no cuadra con el de la convocatoria o el extracto (p. ej. «20 días hábiles»), manda el documento oficial: apunta la diferencia en «dudas».
 - «comunidad»: la comunidad autónoma donde está el organismo que la convoca (p. ej. Villa del Prado → «Comunidad de Madrid»). Vacío solo si es estatal.
 - «claridad»: «clara» solo si has leído las bases o la convocatoria oficial y en ellas constan el importe por vivienda (o el porcentaje con su máximo), el plazo (fecha final o «hasta agotar fondos»), los requisitos y cómo se pide, y no hay nada importante que dudar. Si te falta cualquiera de esas cosas o has tenido que suponer algo, «dudosa». Las claras se publican sin revisión humana: ante la duda, «dudosa»."""
 
@@ -189,6 +191,55 @@ def bloques_documento(url, pistas):
     if not texto:
         return [], f"PDF de {len(pdf.pages)} páginas sin texto útil"
     return [{"type": "text", "text": f"Páginas del boletín ({url}) que mencionan la convocatoria:\n\n{texto}"}], f"{len(elegidas)} de {len(pdf.pages)} páginas"
+
+
+# Formularios para rellenar y certificados: no explican la ayuda. Y no hace falta la copia en otro idioma.
+FORMULARIO = re.compile(r"anexo|annex|modelo|model\b|formulari|solicitud|sol.licitud|eskaera|certificat", re.I)
+NORMA = re.compile(r"bases|convocat|extracto|extracte|decreto|decret|anunci|edicto|edicte|ordenanza|dog|boletin|acuerdo", re.I)
+OTRO_IDIOMA = re.compile(r"_gal|_catala|_cat\b|\bcat\.pdf|euskera|valencia", re.I)
+CASTELLANO = re.compile(r"_cas|castell|\bcast\b|español", re.I)
+
+
+def elegir_adjuntos(docs):
+    """De los documentos de la ficha BDNS, los que pueden decir qué se paga, a quién y cuándo."""
+    utiles = [d for d in docs or [] if NORMA.search(d.get("nombreFic") or "") or not FORMULARIO.search(d.get("nombreFic") or "")]
+    if any(CASTELLANO.search(d.get("nombreFic") or "") for d in utiles):
+        utiles = [d for d in utiles if not OTRO_IDIOMA.search(d.get("nombreFic") or "")]
+    return utiles[:4]
+
+
+def bloques_adjuntos(ficha):
+    """Los documentos oficiales adjuntos en la propia BDNS. Es la fuente que casi nunca falla,
+    aunque el enlace de «bases reguladoras» sea genérico o la web del organismo no responda."""
+    bloques, leidos, vistos, queda = [], 0, set(), MAX_ADJUNTOS
+    for d in elegir_adjuntos((ficha or {}).get("documentos")):
+        datos = None
+        for base in BDNS_BASES:
+            try:
+                datos = descargar(f"{base}/convocatorias/documentos?idDocumento={d['id']}")
+                break
+            except Exception:  # noqa: BLE001
+                continue
+        if not datos or datos[:4] != b"%PDF" or queda <= 0:
+            continue
+        try:
+            from pypdf import PdfReader
+            pdf = PdfReader(io.BytesIO(datos))
+            texto = "\n\n".join((pg.extract_text() or "").strip() for pg in pdf.pages).strip()
+        except Exception:  # noqa: BLE001
+            continue
+        if len(texto) > 500:
+            if texto in vistos:  # el mismo documento subido dos veces
+                continue
+            vistos.add(texto)
+            bloques.append({"type": "text", "text": f"Documento oficial adjunto en la BDNS «{d.get('nombreFic')}»:\n\n{texto[:queda]}"})
+            queda -= len(texto)
+            leidos += 1
+        elif len(pdf.pages) <= 10 and len(datos) < 5_000_000:  # escaneado: va como imagen
+            bloques.append({"type": "document", "source": {"type": "base64", "media_type": "application/pdf",
+                                                           "data": base64.standard_b64encode(datos).decode()}})
+            leidos += 1
+    return bloques, leidos
 
 
 def ficha_bdns(c):
@@ -424,6 +475,10 @@ def procesar(cliente, c, completa, informe):
     bloques, como = bloques_documento(url_bases, [c.get("muni"), c.get("org", "").split("·")[0].strip(), c.get("title", "")[:40]])
     if enlace_generico(url_bases):
         r["bases_no_corresponden"] = True
+    adjuntos, n = bloques_adjuntos(ficha)
+    if adjuntos:
+        bloques = adjuntos + bloques
+        como = f"{n} documentos de la BDNS; enlace de bases: {como}"
     ya_clasificada = (r.get("ia") or {}).get("recomendacion") in ("publicar", "recuperada", "publicada sola")
     if completa and not bases_utiles(bloques) and not ya_clasificada:
         k, uso = clasificar(cliente, c, ficha)
@@ -440,9 +495,9 @@ def procesar(cliente, c, completa, informe):
         # El enlace de bases de la BDNS lleva a otro documento: se busca la convocatoria buena.
         como += " (no eran las bases de esta ayuda: buscada en internet)"
         r["bases_no_corresponden"] = True
-        d, uso2 = preguntar(cliente, c, ficha, [], buscar=True)
+        d, uso2 = preguntar(cliente, c, ficha, adjuntos, buscar=True)
         uso = {k: uso[k] + uso2[k] for k in uso}
-    elif d.get("referencia_bases") and not d.get("importe"):
+    elif d.get("referencia_bases") and not d.get("importe") and sum(len(b.get("text", "")) for b in adjuntos) < 25_000:
         # Era solo el extracto: las bases están en otro boletín. Se buscan una vez para sacar importe y requisitos.
         r["referencia_bases"] = d["referencia_bases"]
         como += f" (extracto; bases en {d['referencia_bases']})"

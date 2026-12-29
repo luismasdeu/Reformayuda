@@ -67,9 +67,9 @@
      "Comprobar que el enlace del trámite corresponde a esta convocatoria."
     ],
     "espera": {
-     "desde": "2026-11-05",
-     "intentos": 6,
-     "proxima": "2027-01-04"
+     "desde": "2026-12-29",
+     "intentos": 0,
+     "proxima": "2026-12-29"
     },
     "datos_no_oficiales": true
    },
@@ -137,9 +137,9 @@
      "La URL es el listado de trámites de la sede, donde aparece «Subvenciones a la rehabilitación de edificios 2026»; falta el enlace directo."
     ],
     "espera": {
-     "desde": "2026-11-05",
-     "intentos": 6,
-     "proxima": "2027-01-05"
+     "desde": "2026-12-29",
+     "intentos": 0,
+     "proxima": "2026-12-29"
     },
     "referencia_bases": "Bases reguladoras publicadas en el BOB de 21/03/2018 (anuncio II-1292); convocatoria 2026 en el BOB, fecha pendiente de confirmar."
    },
@@ -211,9 +211,9 @@
     ],
     "datos_no_oficiales": true,
     "espera": {
-     "desde": "2026-11-17",
-     "intentos": 6,
-     "proxima": "2027-01-16"
+     "desde": "2026-12-29",
+     "intentos": 0,
+     "proxima": "2026-12-29"
     }
    },
    "prov": "Alicante",
@@ -282,9 +282,9 @@
      "La URL es la portada de la sede electrónica; falta localizar el trámite concreto."
     ],
     "espera": {
-     "desde": "2026-11-20",
-     "intentos": 5,
-     "proxima": "2027-01-01"
+     "desde": "2026-12-29",
+     "intentos": 0,
+     "proxima": "2026-12-29"
     }
    },
    "muni": "Peligros",
@@ -359,9 +359,9 @@
      "Comprobar los requisitos, la documentación y el enlace directo al trámite de esta convocatoria en la sede electrónica."
     ],
     "espera": {
-     "desde": "2026-11-25",
-     "intentos": 5,
-     "proxima": "2027-01-04"
+     "desde": "2026-12-29",
+     "intentos": 0,
+     "proxima": "2026-12-29"
     }
    },
    "muni": "Getafe",
@@ -428,9 +428,9 @@
      "Falta la URL del trámite en la sede electrónica."
     ],
     "espera": {
-     "desde": "2026-11-26",
-     "intentos": 5,
-     "proxima": "2027-01-04"
+     "desde": "2026-12-29",
+     "intentos": 0,
+     "proxima": "2026-12-29"
     },
     "referencia_bases": "Bases en la sede electrónica de Valsequillo de Gran Canaria (apartado de transparencia); extracto previsto en el BOP de Las Palmas."
    },
@@ -498,9 +498,9 @@
      "Falta la dirección directa del trámite en la sede electrónica."
     ],
     "espera": {
-     "desde": "2026-11-27",
-     "intentos": 5,
-     "proxima": "2027-01-06"
+     "desde": "2026-12-29",
+     "intentos": 0,
+     "proxima": "2026-12-29"
     }
    },
    "prov": "Bizkaia",
@@ -564,9 +564,9 @@
      "La sede electrónica indicada en la BDNS es egoitza.iurreta.eus; no se ha confirmado el trámite concreto."
     ],
     "espera": {
-     "desde": "2026-11-28",
-     "intentos": 5,
-     "proxima": "2027-01-06"
+     "desde": "2026-12-29",
+     "intentos": 0,
+     "proxima": "2026-12-29"
     }
    },
    "prov": "Bizkaia",
@@ -634,8 +634,8 @@
      "Comprobar el trámite concreto de solicitud en la sede electrónica."
     ],
     "espera": {
-     "desde": "2026-12-04",
-     "intentos": 4,
+     "desde": "2026-12-29",
+     "intentos": 0,
      "proxima": "2026-12-29"
     }
    },
@@ -713,9 +713,9 @@
      "Comprobar si las bases siguen vigentes sin modificaciones y el presupuesto de 25.000 €."
     ],
     "espera": {
-     "desde": "2026-12-11",
-     "intentos": 4,
-     "proxima": "2027-01-05"
+     "desde": "2026-12-29",
+     "intentos": 0,
+     "proxima": "2026-12-29"
     }
    },
    "prov": "Tarragona",
@@ -790,9 +790,9 @@
      "La página del IGVS indica por error 2027 como año de publicación en el DOG. El extracto se publicó el 17/12/2026."
     ],
     "espera": {
-     "desde": "2026-12-16",
-     "intentos": 3,
-     "proxima": "2026-12-31"
+     "desde": "2026-12-29",
+     "intentos": 0,
+     "proxima": "2026-12-29"
     }
    },
    "sedeTipo": "tramite",
@@ -859,9 +859,9 @@
      "Confirma las fechas de apertura y cierre y la publicación en el DOG."
     ],
     "espera": {
-     "desde": "2026-12-16",
-     "intentos": 3,
-     "proxima": "2027-01-02"
+     "desde": "2026-12-29",
+     "intentos": 0,
+     "proxima": "2026-12-29"
     }
    },
    "sedeTipo": "tramite",
@@ -931,9 +931,9 @@
      "Hay que localizar el trámite de solicitud en la sede electrónica del Ayuntamiento de Torrelavega."
     ],
     "espera": {
-     "desde": "2026-12-23",
-     "intentos": 2,
-     "proxima": "2026-12-31"
+     "desde": "2026-12-29",
+     "intentos": 0,
+     "proxima": "2026-12-29"
     }
    },
    "prov": "Cantabria",
