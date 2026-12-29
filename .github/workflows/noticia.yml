@@ -53,7 +53,9 @@ jobs:
         if: steps.plan.outputs.carpeta != ''
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: node scripts/redes/reel_2d.mjs "${{ steps.plan.outputs.carpeta }}/spec.json" "${{ steps.plan.outputs.carpeta }}"
+        run: |
+          node scripts/redes/reel_2d.mjs "${{ steps.plan.outputs.carpeta }}/spec.json" "${{ steps.plan.outputs.carpeta }}"
+          python scripts/redes/validar_reel.py "${{ steps.plan.outputs.carpeta }}"  # si falla, no se publica y llega el aviso
       - name: Subir el reel
         if: steps.plan.outputs.carpeta != ''
         run: |

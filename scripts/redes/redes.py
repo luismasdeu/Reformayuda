@@ -266,6 +266,7 @@ REQUISITOS = (
     (r"menos de ([\d.]+) habitantes", "Menos de **{}** habitantes", "casa-pueblo"),
     (r"propietari|usufructu", "Ser **propietario**", "llaves"),
     (r"empadron", "Estar **empadronado**", "dni"),
+    (r"(empezad|iniciad).{0,30}antes del? \d", "La **fecha** de la obra", "calendario-obra"),
     (r"antes de (empezar|iniciar)|no (haber )?(empezad|iniciad)", "Antes de **empezar**", "stop"),
     (r"ingresos|iprem|renta", "Tus **ingresos**", "calculadora"),
     (r"antig|construid[ao] antes", "La **antigüedad**", "lupa-casa"),

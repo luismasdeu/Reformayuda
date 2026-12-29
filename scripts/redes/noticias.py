@@ -16,6 +16,7 @@ import datetime as dt
 import html
 import json
 import os
+import re
 import sys
 import urllib.error
 import urllib.parse
@@ -55,17 +56,23 @@ def guion(a, d):
     c = redes.cifra(a)
     escenas = [{"tipo": "golpe", "meme": "telediario", "texto": "Ha salido una **ayuda nueva**", "abajo": redes.corta(a.get("muni") or a.get("prov") or ("Para toda España" if a["ccaa"] == "all" else a["ccaa"]), 34),
                 "voz": f"Última hora: ha salido una nueva ayuda para {que}{en}."}]
-    if c:
-        escenas.append({"tipo": "cifra", "texto": a["title"], "cifra": c, "voz": f"{a['title']}. {c}."})
+    # La misma portada que los demás reels de ayudas; con cifra, no se repite en una segunda escena
+    cub = redes.portada_de_ayuda(a)
+    escenas[0]["cubierta"] = cub
+    if cub["cifra"]:
+        escenas[0]["voz"] = f"Última hora: hasta {cub['cifra']} {cub['para']}{en}."
     else:
         escenas.append({"tipo": "punto", "texto": a["title"], "voz": a["title"] + "."})
     reqs = [r for r in a.get("req", []) if not redes.GENERICO.match(r) and not r.startswith("Ser persona física")]
     reqs.sort(key=lambda r: "vacía" not in r)  # lo que más descarta, primero
     for r in reqs[:2]:
-        escenas.append({"tipo": "punto", "marca": "bien", "texto": redes.corta(r, 95), "voz": redes.corta(r, 160) + "."})
+        rotulo_r, dibujo = redes.titular_requisito(r)
+        corto = re.sub(r"\s*\([^)]*\)", "", r).rstrip(". ")
+        escenas.append({"tipo": "punto", "marca": "bien", "titular": rotulo_r, "dibujo": dibujo,
+                        "texto": redes.corta(corto, 95), "voz": redes.corta(corto, 160) + "."})
     if a.get("cierra"):
-        escenas.append({"tipo": "punto", "texto": f"**{redes.plazo_texto(a, d)}**", "voz": redes.plazo_texto(a, d) + ". No lo dejes para el final."})
-    escenas.append({"tipo": "golpe", "meme": "congelado", "texto": "Cuando te enteras de esta ayuda…", "abajo": "y ya ha cerrado",
+        escenas.append({"tipo": "punto", "titular": "El **plazo**", "dibujo": "reloj-arena", "texto": f"**{redes.plazo_texto(a, d)}**", "voz": redes.plazo_texto(a, d) + ". No lo dejes para el final."})
+    escenas.append({"tipo": "golpe", "meme": "congelado", "titular": "No te **confíes**", "dibujo": "despertador", "texto": "Cuando te enteras de esta ayuda…", "abajo": "y ya ha cerrado",
                     "voz": "Estas ayudas vuelan: muchas cierran en semanas o cuando se acaba el dinero. Que no te pase."})
     escenas.append(dict(redes.CTA_GUIA))
     rotulo = " · ".join(x for x in ["NUEVA AYUDA", a["title"].upper(), zona.upper(), (c or "").upper(), "OBRAYUDA.ES"] if x)
