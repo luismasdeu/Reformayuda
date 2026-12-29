@@ -343,7 +343,7 @@ def reel_de_ayuda(a, d):
                         "texto": corta(corto, 95), "voz": corta(corto, 160) + "."})
     papeles = bool(a.get("docs")) and h % 3 == 0
     if papeles:  # a veces, los papeles con Obri sepultado
-        escenas.append({"tipo": "golpe", "meme": "papeleo", "variante": h % 50 + 1, "texto": f"Los papeles: **{len(a['docs'])} documentos**",
+        escenas.append({"tipo": "golpe", "meme": "papeleo", "variante": h % 50 + 1, "dibujo": "montana-papeles", "texto": f"Los papeles: **{len(a['docs'])} documentos**",
                         "abajo": "prepáralos antes de empezar", "voz": f"Te pedirán {len(a['docs'])} documentos: prepáralos antes de empezar la obra."})
     if a.get("cierra"):
         pt = plazo_texto(a, d)
