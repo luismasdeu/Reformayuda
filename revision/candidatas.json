@@ -1,6 +1,6 @@
 {
  "_leeme": "Ayudas detectadas automáticamente en los boletines. Revísalas: pon \"estado\": \"aprobada\" o \"descartada\". Mira README.md.",
- "ultima_busqueda": "2026-12-28T14:22",
+ "ultima_busqueda": "2026-12-29T05:27",
  "candidatas": [
   {
    "id": "bdns-938584",
@@ -1082,6 +1082,91 @@
    "prov": "Cantabria",
    "muni": "Torrelavega",
    "sedeTipo": "ninguna"
+  },
+  {
+   "id": "bdns-952167",
+   "estado": "pendiente",
+   "title": "Convocatoria tramitación anticipada 2027 para subvenciones para el mantenimiento de la vivienda habitual concurrencia competitiva L1, L2 y L3 (gastos 2026)",
+   "org": "MASNOU, EL · AYUNTAMIENTO DE MASNOU, EL",
+   "scope": "municipal",
+   "ccaa": "Cataluña",
+   "tipo": [
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-12-28",
+   "cierra": null,
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 952167",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952167",
+   "resumen": "Convocatoria tramitación anticipada 2027 para subvenciones para el mantenimiento de la vivienda habitual concurrencia competitiva L1, L2 y L3 (gastos 2026)",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 180000,
+    "bases_reguladoras": "http://bop.diba.cat/anuncio/3604820/aprovacio-definitiva-de-les-bases-reguladores-especifiques-per-a-la-concessio-de-subvencions-per-a-manteniment-de-l-habitatge-habitual-ajuntament-del-masnou",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar."
+   },
+   "prov": "Barcelona",
+   "muni": "Masnou, El"
+  },
+  {
+   "id": "bdns-952004",
+   "estado": "pendiente",
+   "title": "Decreto de 23 de diciembre, normas especiales reguladoras de la concesión directa de una subvención al Ayuntamiento de Cartagena para el incremento del parque p",
+   "org": "REGIÓN DE MURCIA · CONSEJERÍA DE INFRAESTRUCTURAS Y DESARROLLO TERRITORIAL",
+   "scope": "autonomica",
+   "ccaa": "Región de Murcia",
+   "tipo": [
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2026-12-28",
+   "cierra": null,
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 952004",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952004",
+   "resumen": "Decreto de 23 de diciembre, normas especiales reguladoras de la concesión directa de una subvención al Ayuntamiento de Cartagena para el incremento del parque público de vivienda asequible en régimen de arrendamiento.",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 1000000,
+    "bases_reguladoras": "hhttps://www.borm.es/#/home",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "bases_no_corresponden": true
+   }
   }
  ],
  "boe": []
