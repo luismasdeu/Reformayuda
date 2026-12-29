@@ -1,0 +1,57 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "escenas": [
+  {
+   "tipo": "golpe",
+   "meme": "brindis",
+   "texto": "Yo, que pedí la ayuda **antes** de la obra",
+   "abajo": "para reformar tu casa",
+   "voz": "¿Vas a reformar tu casa? Hasta 13.000 € para hacer la obra.",
+   "variante": 3,
+   "cubierta": {
+    "cifra": "13.000 €",
+    "para": "para reformar tu casa",
+    "quien": "En España",
+    "plazo": ""
+   }
+  },
+  {
+   "tipo": "cifra",
+   "texto": "Plan Estatal de Vivienda 2026-2030: rehabilitación de edificios",
+   "cifra": "Hasta 13.000 €",
+   "voz": "Plan Estatal de Vivienda 2026-2030: rehabilitación de edificios. Hasta 13.000 €."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "✅",
+   "texto": "Edificio de viviendas o vivienda unifamiliar terminado antes de 2006 (tu comunidad puede…",
+   "voz": "Edificio de viviendas o vivienda unifamiliar terminado antes de 2006 (tu comunidad puede admitir algunos posteriores)."
+  },
+  {
+   "tipo": "punto",
+   "emoji": "📌",
+   "texto": "Proyecto o memoria técnica firmada, que incluya el Libro del Edificio Existente y acredite su…",
+   "voz": "Proyecto o memoria técnica firmada, que incluya el Libro del Edificio Existente y acredite su archivo en formato electrónico en el Registro de la Propiedad…."
+  },
+  {
+   "tipo": "golpe",
+   "meme": "papeleo",
+   "variante": 11,
+   "texto": "Los papeles: **6 documentos**",
+   "abajo": "prepáralos antes de empezar",
+   "voz": "Te pedirán 6 documentos: prepáralos antes de empezar la obra."
+  },
+  {
+   "tipo": "cta",
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda."
+  }
+ ],
+ "texto": "🏠 Plan Estatal de Vivienda 2026-2030: rehabilitación de edificios\n\n📍 Toda España\n💶 Por vivienda: hasta 8.000 € en seguridad, 13.000 € en accesibilidad y 13.000 € en habitabilidad y sostenibilidad, ampliables y acumulables\n📅 Plazo abierto\n\nAyuda del Plan Estatal de Vivienda para la rehabilitación integral de edificios de viviendas y viviendas unifamiliares. Cubre tres actuaciones: seguridad (hasta 8.000 € por vivienda), accesibilidad (hasta 13.000 €, con topes ampliados de hasta 22.000 € según quién resida en el edificio o si se busca la plena accesibilidad universal) y habitabilidad y sostenibilidad (13.000 € o 20.500 € según el ahorro energético o la combinación de actuaciones, o 7.500 € en intervenciones parciales en la envolvente). Cada actuación tiene su propio tope por vivienda y su porcentaje máximo del coste, y las tres….\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Más ayudas de tu zona: obrayuda.es (enlace en el perfil)\n\nFuente: BOE · RD 326/2026. Obrayuda no es un organismo público.\n\n#ayudasvivienda #subvenciones #rehabilitacion #reformas",
+ "formato": "reel",
+ "tipo": "ayuda",
+ "nombre": "pev-rehab",
+ "ayuda": "pev-rehab",
+ "fecha": "2026-12-29"
+}
