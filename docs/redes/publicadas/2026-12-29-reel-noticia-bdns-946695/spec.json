@@ -1,0 +1,56 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "noticia": true,
+ "rotulo": "NUEVA AYUDA · REFORMA DE VIVIENDAS EN EL CENTRO HISTÓRICO DE MANRESA · MANRESA (BARCELONA) · HASTA 17.500 € · OBRAYUDA.ES",
+ "escenas": [
+  {
+   "tipo": "golpe",
+   "meme": "telediario",
+   "texto": "Ha salido una **ayuda nueva**",
+   "abajo": "Manresa",
+   "voz": "Última hora: ha salido una nueva ayuda para rehabilitar tu casa o tu edificio en Manresa."
+  },
+  {
+   "tipo": "cifra",
+   "texto": "Reforma de viviendas en el centro histórico de Manresa",
+   "cifra": "Hasta 17.500 €",
+   "voz": "Reforma de viviendas en el centro histórico de Manresa. Hasta 17.500 €."
+  },
+  {
+   "tipo": "punto",
+   "marca": "bien",
+   "texto": "Ser propietario de una vivienda o local en el área de atención especial del centro histórico",
+   "voz": "Ser propietario de una vivienda o local en el área de atención especial del centro histórico."
+  },
+  {
+   "tipo": "punto",
+   "marca": "bien",
+   "texto": "No haber empezado las obras antes del 2 de marzo de 2026",
+   "voz": "No haber empezado las obras antes del 2 de marzo de 2026."
+  },
+  {
+   "tipo": "punto",
+   "texto": "**Plazo hasta el 31 de diciembre**",
+   "voz": "Plazo hasta el 31 de diciembre. No lo dejes para el final."
+  },
+  {
+   "tipo": "golpe",
+   "meme": "congelado",
+   "texto": "Cuando te enteras de esta ayuda…",
+   "abajo": "y ya ha cerrado",
+   "voz": "Estas ayudas vuelan: muchas cierran en semanas o cuando se acaba el dinero. Que no te pase."
+  },
+  {
+   "tipo": "cta",
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda."
+  }
+ ],
+ "texto": "🚨 ÚLTIMA HORA: ha salido una ayuda nueva\n\n🏠 Reforma de viviendas en el centro histórico de Manresa\n\n📍 Manresa (Barcelona)\n💶 Para particulares, del 45 al 55 % de la obra (hasta el 85 % según ingresos y situación). Máximo 17.500 € en habitabilidad y 8.800 € en accesibilidad o eficiencia energética\n📅 Plazo hasta el 31 de diciembre\n\nEl Ayuntamiento de Manresa paga una parte de las obras en viviendas del área de atención especial del centro histórico: habitabilidad (cocinas, baños, instalaciones), accesibilidad, eficiencia energética y adecuación de locales vacíos.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Más ayudas de tu zona: obrayuda.es (enlace en el perfil)\n\nFuente: BDNS nº 946695. Obrayuda no es un organismo público.\n\n#ayudasvivienda #subvenciones #eficienciaenergetica #manresa #reformas",
+ "formato": "reel",
+ "tipo": "noticia",
+ "nombre": "noticia-bdns-946695",
+ "ayuda": "bdns-946695",
+ "fecha": "2026-12-29"
+}
