@@ -89,7 +89,8 @@ function planear(escenas, vistos) {
       const libres = nuevos(encajan);
       // si lo que encaja ya ha salido hace poco, vale cualquiera de los comodines que no haya salido
       const comodines = Object.keys(D).filter((n) => ["duda", "apreton", "herramientas", "bombilla", "semaforo", "lupa-casa"].includes(concepto(n)));
-      p.dibujo = elegir(libres.length ? libres : nuevos(comodines).length ? nuevos(comodines) : Object.keys(D), "d:", i);
+      // Un dibujo pedido por el guion (p. ej. el de cada requisito) manda sobre la elección automática
+      if (s.dibujo && D[s.dibujo]) { p.dibujo = s.dibujo; usados.add("d:" + s.dibujo); } else p.dibujo = elegir(libres.length ? libres : nuevos(comodines).length ? nuevos(comodines) : Object.keys(D), "d:", i);
     }
     p.fondo = s.tipo === "cta" ? "escenario" : elegir(FONDOS, "f:", i);
     p.ropa = p.frio && !usados.has("r:bufanda") ? (usados.add("r:bufanda"), "bufanda") : elegir(Object.keys(ropas(R)).filter((n) => n !== "bufanda"), "r:", i);

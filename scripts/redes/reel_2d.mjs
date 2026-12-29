@@ -55,8 +55,8 @@ const cubiertaHTML = (c) => {
   if (!c) return "";
   const e = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
   const rayos = Array.from({ length: 18 }, (_, k) => `<path d="M0 0 L-130 -1900 L130 -1900 Z" fill="#108A71" transform="rotate(${k * 20})"/>`).join("");
-  return `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}"><rect width="${W}" height="${H}" fill="#0D7A63"/><g transform="translate(540 1230)">${rayos}</g>
-    <ellipse cx="540" cy="1498" rx="230" ry="30" fill="#11302A" opacity=".3"/><g transform="translate(${540 - 150 * 1.6} ${1500 - 350 * 1.6}) scale(1.6)">${obriPosado("fiesta")}</g></svg>
+  return `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}"><rect width="${W}" height="${H}" fill="#0D7A63"/><g transform="translate(540 1230)"><g id="cr">${rayos}</g></g>
+    <ellipse cx="540" cy="1498" rx="230" ry="30" fill="#11302A" opacity=".3"/><g transform="translate(${540 - 150 * 1.6} ${1500 - 350 * 1.6}) scale(1.6)"><g id="co">${obriPosado("fiesta")}</g></g><g id="cm" opacity="0">${Array.from({ length: 6 }, () => `<g><circle r="30" fill="#FFC23D" stroke="#11302A" stroke-width="7"/><text y="14" font-size="40" text-anchor="middle" fill="#11302A">€</text></g>`).join("")}</g></svg>
   <div class="ct"><div class="h">${c.cifra ? "Hasta" : "Nueva"}</div><div class="n${c.cifra ? "" : " s"}">${c.cifra ? e(c.cifra) : "ayuda"}</div>
     <div class="p">${e(c.para)}</div><div class="q">${e(c.quien)}</div>${c.plazo ? `<div class="f">${e(c.plazo)}</div>` : ""}</div>`;
 };
@@ -99,7 +99,7 @@ const publicadas = path.join(RAIZ, "docs/redes/publicadas");
 const evitar = fs.existsSync(publicadas) ? fs.readdirSync(publicadas).filter((d) => d.includes("reel") && path.resolve(publicadas, d) !== path.resolve(salida)).sort().slice(-90)
   .flatMap((d) => { try { return JSON.parse(fs.readFileSync(path.join(publicadas, d, "visuales.json"), "utf8")); } catch { return []; } }).filter(Boolean) : [];
 const elegidos = await pag.evaluate(([x, g, extra]) => window.preparar(x, g, extra), [escenas.map((e) => [e.a, e.d]),
-  escenas.map(({ tipo, texto, voz, palabra, visual, pal, cifra, pie, veredicto, comentario, banner, abajo, marca, escena }) => ({ tipo, texto, voz, palabra, visual, pal, cifra, pie, veredicto, comentario, banner, abajo, marca, escena })),
+  escenas.map(({ tipo, texto, voz, palabra, visual, pal, cifra, pie, veredicto, comentario, banner, abajo, marca, escena, dibujo }) => ({ tipo, texto, voz, palabra, visual, pal, cifra, pie, veredicto, comentario, banner, abajo, marca, escena, dibujo })),
   { evitar, noticia: guion.noticia ? guion.rotulo || "NUEVA AYUDA PARA OBRAS · OBRAYUDA.ES" : "" }]);
 console.log("Dibujos:", elegidos.filter((v) => v.startsWith("d:")).map((v) => v.slice(2)).join(", "));
 fs.writeFileSync(path.join(salida, "visuales.json"), JSON.stringify(elegidos) + "\n");
@@ -122,7 +122,17 @@ const fotograma = (t) => pag.evaluate(({ t, esc, total, portada, fija }) => {
   tit.style.top = cubierta ? "300px" : "215px";  // el perfil de Instagram recorta 240 px por arriba
   const cub = document.getElementById("cub"), conCub = !i && cub.childElementCount > 0;
   cub.style.display = conCub ? "block" : "none";
-  if (conCub) tit.style.visibility = "hidden";
+  if (conCub) {
+    tit.style.visibility = "hidden";
+    // El primer fotograma (la foto del perfil) está completo y quieto; enseguida todo se mueve desde ahí, sin saltos
+    const u = Math.max(0, t - 0.3), salto = Math.abs(Math.sin(u * 4.5));
+    document.getElementById("cr").setAttribute("transform", `rotate(${u * 9})`);
+    document.getElementById("co").setAttribute("transform", `translate(0 ${-salto * 40}) rotate(${Math.sin(u * 4.5) * 5} 150 350)`);
+    const n = cub.querySelector(".n"); n.style.transform = `scale(${1 + 0.07 * Math.abs(Math.sin(u * 3.2))})`;
+    cub.querySelectorAll(".q,.f").forEach((x, k) => { x.style.transform = `translateX(${Math.sin(u * 3 + k * 2) * Math.min(1, u) * 16}px)`; });
+    const m = document.getElementById("cm"); m.setAttribute("opacity", Math.min(1, u * 3));
+    [...m.children].forEach((x, k) => x.setAttribute("transform", `translate(${k % 2 ? 1000 - k * 18 : 80 + k * 18} ${560 + ((u * 420 + k * 210) % 1000)}) rotate(${u * 120 + k * 60})`));
+  }
 }, { t, esc: escenas.map((e) => ({ a: e.a, pal: e.pal, titulo: marca(titular(e)) })), total, portada: PORTADA, fija: guion.motor ? 0 : Math.min(1.2, escenas[0].d * 0.6) });
 
 // «miniatura»: la foto del perfil va aparte (portada.jpg) y el vídeo empieza directamente en la primera escena
@@ -162,5 +172,6 @@ if (conVozF.length) filtros.push(`${conVozF.map((_, k) => `[v${k}]`).join("")}am
 else filtros.push(`[1:a][2:a]amix=inputs=2:normalize=0,apad,atrim=0:${total.toFixed(2)}[a]`);
 execFileSync("ffmpeg", ["-y", "-loglevel", "error", ...entradas, "-filter_complex", filtros.join(";"),
   "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", path.join(salida, "reel.mp4")]);
+fs.copyFileSync(fx, path.join(salida, "fx.wav"));  // efectos sin música ni voz, para validar_reel.py (que lo borra)
 fs.rmSync(tmp, { recursive: true, force: true });
 console.log(`Reel listo: ${total.toFixed(1)} s · voz ${conVoz ? "sí" : "no"}`);

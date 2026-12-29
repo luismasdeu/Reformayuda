@@ -261,6 +261,29 @@ def portada_de_ayuda(a):
     return {"cifra": c.replace("Hasta ", "") if c else "", "para": f"para {para}", "quien": quien, "plazo": plazo}
 
 
+# Cada requisito con su rótulo y su dibujo (antes salía «Requisito» dos veces y un dibujo al azar)
+REQUISITOS = (
+    (r"menos de ([\d.]+) habitantes", "Menos de **{}** habitantes", "casa-pueblo"),
+    (r"propietari|usufructu", "Ser **propietario**", "llaves"),
+    (r"empadron", "Estar **empadronado**", "dni"),
+    (r"antes de (empezar|iniciar)|no (haber )?(empezad|iniciad)", "Antes de **empezar**", "stop"),
+    (r"ingresos|iprem|renta", "Tus **ingresos**", "calculadora"),
+    (r"antig|construid[ao] antes", "La **antigüedad**", "lupa-casa"),
+    (r"años de edad|menor|joven", "La **edad**", "dni"),
+    (r"habitual|residencia", "Tu casa **habitual**", "llaves"),
+    (r"deuda|al corriente", "Estar **al día**", "sello"),
+    (r"licencia", "La **licencia**", "plano"),
+)
+
+
+def titular_requisito(r):
+    for patron, rotulo, dibujo in REQUISITOS:
+        m = re.search(patron, r.lower())
+        if m:
+            return rotulo.format(*m.groups()[:1]), dibujo
+    return "Otro **requisito**", "lista-bases"
+
+
 def reel_de_ayuda(a, d):
     """Reel corto hecho solo con los datos de una ayuda."""
     zona = a.get("muni") or a.get("prov") or ("España" if a["ccaa"] == "all" else a["ccaa"])
@@ -302,21 +325,22 @@ def reel_de_ayuda(a, d):
     orden = sorted(range(len(memes)), key=lambda k: (memes[k]["meme"] in recientes[-4:], (k - sum(map(ord, a["id"]))) % len(memes)))
     gancho = dict(memes[orden[0]])
     gancho["variante"] = recientes.count(gancho["meme"]) + 1
+    if cub["cifra"]:  # con cifra, el principio es corto y directo: no se repite en una segunda escena
+        quien = cub["quien"].split(" · ")[0]
+        gancho["voz"] = f"Hasta {cub['cifra']} {cub['para']}{' ' + quien[0].lower() + quien[1:] if quien.startswith('En ') else ''}."
     escenas = [{"tipo": "golpe", **gancho, "cubierta": cub}]
     # A partir de aquí también cambia de un reel a otro: iconos, cómo se cuenta el plazo, si hay meme
     # en medio y con qué se cierra (todo según la ayuda, para que dos reels no salgan iguales)
     h = sum((k + 1) * ord(ch) for k, ch in enumerate(a["id"]))
     tipos = a.get("tipo", [])
-    c = c0
-    if c:
-        escenas.append({"tipo": "cifra", "texto": a["title"], "cifra": c,
-                        "voz": f"{a['title']}. {c.replace('Hasta', 'Hasta')}."})
-    else:
+    if not c0:
         escenas.append({"tipo": "punto", "emoji": ["💶", "💰", "🏦"][h % 3], "texto": a["title"], "voz": a["title"] + "."})
     iconos = ["✅", "📌", "👉", "☑️", "🏠", "🔎"]
     reqs = [r for r in a.get("req", []) if not GENERICO.match(r)][:2 if h % 4 else 1]
     for k, r in enumerate(reqs):
-        escenas.append({"tipo": "punto", "emoji": iconos[(h + k) % len(iconos)], "texto": corta(r, 95), "voz": corta(r, 160) + "."})
+        corto = re.sub(r"\s*\([^)]*\)", "", r).rstrip(". ")
+        escenas.append({"tipo": "punto", "emoji": iconos[(h + k) % len(iconos)], "titular": titular_requisito(r)[0], "dibujo": titular_requisito(r)[1],
+                        "texto": corta(corto, 95), "voz": corta(corto, 160) + "."})
     papeles = bool(a.get("docs")) and h % 3 == 0
     if papeles:  # a veces, los papeles con Obri sepultado
         escenas.append({"tipo": "golpe", "meme": "papeleo", "variante": h % 50 + 1, "texto": f"Los papeles: **{len(a['docs'])} documentos**",
