@@ -1,5 +1,6 @@
 // Reel en dibujo 2D con la voz Puck, música y efectos. Uso: node scripts/redes/reel_2d.mjs <guion.json> <carpeta>
 // FOTOS="0:0.8,1:0.5" (escena:fracción) saca solo esos fotogramas, para revisar.
+import { obriPosado } from "./memes_obri.mjs";
 import { createRequire } from "node:module";
 import { execFileSync, spawn } from "node:child_process";
 import fs from "node:fs";
@@ -48,6 +49,17 @@ const titular = (s) => {
     : s.tipo === "pregunta" ? "¿Vas a **reformar**?" : "**Requisito**";
 };
 
+// Portada de los reels de ayudas (escena con «cubierta»): cuánto, para qué y para quién. Se queda toda la primera
+// escena, para que la imagen del perfil sea la del propio vídeo y no haya salto.
+const cubiertaHTML = (c) => {
+  if (!c) return "";
+  const e = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
+  const rayos = Array.from({ length: 18 }, (_, k) => `<path d="M0 0 L-130 -1900 L130 -1900 Z" fill="#108A71" transform="rotate(${k * 20})"/>`).join("");
+  return `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}"><rect width="${W}" height="${H}" fill="#0D7A63"/><g transform="translate(540 1230)">${rayos}</g>
+    <ellipse cx="540" cy="1498" rx="230" ry="30" fill="#11302A" opacity=".3"/><g transform="translate(${540 - 150 * 1.6} ${1500 - 350 * 1.6}) scale(1.6)">${obriPosado("fiesta")}</g></svg>
+  <div class="ct"><div class="h">${c.cifra ? "Hasta" : "Hay una"}</div><div class="n${c.cifra ? "" : " s"}">${c.cifra ? e(c.cifra) : "ayuda abierta"}</div>
+    <div class="p">${e(c.para)}</div><div class="q">${e(c.quien)}</div>${c.plazo ? `<div class="f">${e(c.plazo)}</div>` : ""}</div>`;
+};
 const fuente = (f) => fs.readFileSync(path.join(RAIZ, "web", "fonts", f)).toString("base64");
 const html = `<html><head><meta charset="utf-8"><style>
 @font-face{font-family:Bricolage;font-weight:800;src:url(data:font/woff2;base64,${fuente("bricolage-grotesque.woff2")})}
@@ -57,11 +69,17 @@ body{margin:0;width:${W}px;height:${H}px;overflow:hidden;font-family:Bric;font-w
 #c{position:absolute;inset:0}
 #tit{position:absolute;left:50px;right:50px;top:215px;font-size:92px;line-height:1.02;letter-spacing:-2px;text-align:center;text-transform:uppercase;text-shadow:0 8px 30px rgba(0,0,0,.6);-webkit-text-stroke:14px #11302A;paint-order:stroke fill}
 #tit em{font-style:normal;color:#FFC23D}
+#cub{position:absolute;inset:0;display:none;text-transform:uppercase;text-align:center}#cub svg{position:absolute;inset:0}
+.ct{position:absolute;left:50px;right:50px;top:285px;line-height:1.02;text-shadow:0 6px 24px rgba(0,0,0,.45)}
+.ct .h{font-size:80px}.ct .n{font-size:230px;letter-spacing:-8px;color:#FFC23D;white-space:nowrap}.ct .n.s{font-size:130px;letter-spacing:-3px;white-space:normal}
+.ct .p{font-size:88px;letter-spacing:-2px;margin-top:6px}
+.ct .q,.ct .f{display:table;margin:34px auto 0;padding:14px 36px;border-radius:60px;font-size:54px;text-shadow:none}
+.ct .q{background:#FFC23D;color:#11302A}.ct .f{background:#FF6B4A;margin-top:20px}
 #sub{position:absolute;left:60px;right:120px;top:1550px;text-align:center;font-size:76px;line-height:1.15;text-transform:uppercase}
 #sub span{display:inline-block;margin:0 .1em;padding:0 .12em;border-radius:16px;-webkit-text-stroke:12px #000;paint-order:stroke fill}
 #sub span.on{background:#FFC23D;color:#11302A;-webkit-text-stroke:0}
 #barra{position:absolute;left:0;top:0;height:12px;background:#FFC23D} #flash{position:absolute;inset:0;background:#fff;opacity:0}
-</style></head><body><div id="c"></div><div id="barra"></div><div id="tit"></div><div id="sub"></div><div id="flash"></div>
+</style></head><body><div id="c"></div><div id="cub">${cubiertaHTML(escenas[0].cubierta)}</div><div id="barra"></div><div id="tit"></div><div id="sub"></div><div id="flash"></div>
 <script type="module" src="/escena.js"></script></body></html>`;
 
 const nav = await chromium.launch();
@@ -102,6 +120,9 @@ const fotograma = (t) => pag.evaluate(({ t, esc, total, portada, fija }) => {
   document.getElementById("flash").style.opacity = i ? Math.max(0, 0.45 - lt * 3) : 0;
   for (const x of ["tit", "sub", "barra"]) document.getElementById(x).style.visibility = cubierta && !(fija && x === "tit") ? "hidden" : "visible";
   tit.style.top = cubierta ? "300px" : "215px";  // el perfil de Instagram recorta 240 px por arriba
+  const cub = document.getElementById("cub"), conCub = !i && cub.childElementCount > 0;
+  cub.style.display = conCub ? "block" : "none";
+  if (conCub) tit.style.visibility = "hidden";
 }, { t, esc: escenas.map((e) => ({ a: e.a, pal: e.pal, titulo: marca(titular(e)) })), total, portada: PORTADA, fija: guion.motor ? 0 : Math.min(1.2, escenas[0].d * 0.6) });
 
 // «miniatura»: la foto del perfil va aparte (portada.jpg) y el vídeo empieza directamente en la primera escena

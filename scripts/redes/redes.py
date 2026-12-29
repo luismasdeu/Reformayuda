@@ -235,6 +235,32 @@ def memes_de_inicio():
     return out
 
 
+def portada_de_ayuda(a):
+    """Portada del reel: cuánto, para qué y para quién (y hasta cuándo), que se entienda de un vistazo."""
+    importe = f"{a['importe']:,}".replace(",", ".") if a.get("importe") else ""
+    c = f"Hasta {importe} €" if importe and importe in a.get("imp", "") else cifra(a)
+    tipos = a.get("tipo", [])
+    uno = {"ventanas": "cambiar las ventanas", "solar": "poner placas solares", "aerotermia": "cambiar la calefacción",
+           "accesibilidad": "hacer accesible tu casa", "eficiencia": "gastar menos energía", "construccion": "construir tu casa"}
+    para = uno.get(tipos[0], "reformar tu casa") if len(tipos) == 1 else "reformar tu casa"
+    zona = a.get("muni") or a.get("prov") or ("España" if a["ccaa"] == "all" else a["ccaa"])
+    quien = f"Comunidades de vecinos de {zona}" if a.get("dest") == ["edificio"] else f"En {zona}"
+    # El requisito que más gente descarta se dice en la portada
+    if "rural" in a.get("title", "").lower():
+        quien = f"En el rural de {zona}"
+    elif "vacías" in a.get("title", "").lower():
+        quien = f"Viviendas vacías · {zona}"
+    edad = a.get("edad") or {}
+    if edad.get("max"):
+        quien += f" · hasta {edad['max']} años"
+    plazo = ""
+    if a.get("abre") and a["abre"] > hoy().isoformat():
+        plazo = f"Se abre el {fecha(a['abre'])}"
+    elif a.get("cierra"):
+        plazo = f"Hasta el {fecha(a['cierra'])}"
+    return {"cifra": c.replace("Hasta ", "") if c else "", "para": f"para {para}", "quien": quien, "plazo": plazo}
+
+
 def reel_de_ayuda(a, d):
     """Reel corto hecho solo con los datos de una ayuda."""
     zona = a.get("muni") or a.get("prov") or ("España" if a["ccaa"] == "all" else a["ccaa"])
@@ -272,7 +298,7 @@ def reel_de_ayuda(a, d):
     orden = sorted(range(len(memes)), key=lambda k: (memes[k]["meme"] in recientes[-4:], (k - sum(map(ord, a["id"]))) % len(memes)))
     gancho = dict(memes[orden[0]])
     gancho["variante"] = recientes.count(gancho["meme"]) + 1
-    escenas = [{"tipo": "golpe", **gancho}]
+    escenas = [{"tipo": "golpe", **gancho, "cubierta": portada_de_ayuda(a)}]
     # A partir de aquí también cambia de un reel a otro: iconos, cómo se cuenta el plazo, si hay meme
     # en medio y con qué se cierra (todo según la ayuda, para que dos reels no salgan iguales)
     h = sum((k + 1) * ord(ch) for k, ch in enumerate(a["id"]))
