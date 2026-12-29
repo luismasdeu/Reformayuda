@@ -71,7 +71,7 @@ for i, e in enumerate(d["escenas"]):
     if "subida" in amb: pon(subida(1.3), a - 1.3, .5)
     if "caida" in amb: pon(golpe(), a + .55, .6); pon(brillo(), a + dur * .65, .18)
     if "monedas" in amb:
-        for k in range(int(dur / .32)): pon(moneda(), a + .4 + k * .32 + rng.uniform(0, .1), .12)
+        for k in range(min(3, int(dur / .32))): pon(moneda(), a + .4 + k * .32 + rng.uniform(0, .1), .12)
     if "fiesta" in amb: pon(golpe(), a + .05, .5); pon(brillo(), a + .15, .35)
 for k, x in enumerate(d.get("pops", [])): pon(pop(420 + 90 * (k % 4)), x, .5)
 
