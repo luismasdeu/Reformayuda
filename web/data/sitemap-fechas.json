@@ -23,8 +23,8 @@
 "id": "bdns-934927"
 },
 "/ayudas/adaptacion-de-banos-en-viviendas-en-manresa/": {
-"f": "2026-12-25",
-"h": "a3fc21c742f19f20",
+"f": "2026-12-29",
+"h": "7fe24eb495840915",
 "id": "bdns-937551"
 },
 "/ayudas/ascensores-y-eliminacion-de-barreras-en-viviendas-de-xirivella/": {
@@ -53,13 +53,13 @@
 "id": "bdns-933993"
 },
 "/ayudas/deduccion-irpf-por-obras-de-eficiencia-energetica-20-40-y-60/": {
-"f": "2026-12-24",
-"h": "f09f166324c2e755",
+"f": "2026-12-29",
+"h": "0569632d2f1a801f",
 "id": "irpf-ee"
 },
 "/ayudas/fachadas-de-piedra-natural-en-vilalba-dels-arcs/": {
-"f": "2026-12-25",
-"h": "2cf81a3b4cd06f73",
+"f": "2026-12-29",
+"h": "0e79a0bbc887efe2",
 "id": "bdns-939227"
 },
 "/ayudas/obras-de-accesibilidad-y-conservacion-en-comunidades-de-villa-del-prad/": {
@@ -82,9 +82,14 @@
 "h": "b9d312bc4aba34bb",
 "id": "bdns-937771"
 },
+"/ayudas/reforma-de-viviendas-en-el-centro-historico-de-manresa/": {
+"f": "2026-12-29",
+"h": "9c96806a4c33d213",
+"id": "bdns-946695"
+},
 "/ayudas/rehabilitacion-de-fachadas-en-navata/": {
-"f": "2026-12-25",
-"h": "229c73f44688d0e4",
+"f": "2026-12-29",
+"h": "b56a3f177614b3ff",
 "id": "bdns-937189"
 },
 "/ayudas/rehabilitacion-de-inmuebles-en-el-almendro-huelva/": {
@@ -128,8 +133,8 @@
 "id": "bdns-935296"
 },
 "/ayudas/rehabilitacion-de-viviendas-y-edificios-en-palafrugell/": {
-"f": "2026-12-25",
-"h": "2d27f3bc5efee52b",
+"f": "2026-12-29",
+"h": "ad6601026725b544",
 "id": "bdns-950249"
 },
 "/ayudas/rehabilitacion-y-eficiencia-energetica-de-viviendas-y-edificios/": {
@@ -197,16 +202,16 @@
 "h": "6f94e0ead6615b96"
 },
 "/que-es-obrayuda/": {
-"f": "2026-12-24",
-"h": "3857c5ad05415917"
+"f": "2026-12-29",
+"h": "5c2ec94eeedc6937"
 },
 "/subvenciones/": {
-"f": "2026-12-25",
-"h": "9d6f190efc097844"
+"f": "2026-12-29",
+"h": "1b85f5005fd1319f"
 },
 "/subvenciones/accesibilidad/": {
-"f": "2026-12-25",
-"h": "d1d8c62615e1f67f"
+"f": "2026-12-29",
+"h": "e94bc444bda4c7eb"
 },
 "/subvenciones/aerotermia/": {
 "f": "2026-12-13",
@@ -269,16 +274,20 @@
 "h": "f899e80db0c15424"
 },
 "/subvenciones/cataluna/": {
-"f": "2026-12-25",
-"h": "730f507147af43d1"
+"f": "2026-12-29",
+"h": "e70561ae366f3405"
 },
 "/subvenciones/cataluna/accesibilidad/": {
-"f": "2026-12-25",
-"h": "de695416d50845b9"
+"f": "2026-12-29",
+"h": "bc43609deaeba340"
+},
+"/subvenciones/cataluna/eficiencia-energetica/": {
+"f": "2026-12-29",
+"h": "38171d746a364688"
 },
 "/subvenciones/cataluna/rehabilitacion-y-reforma/": {
-"f": "2026-12-25",
-"h": "0e26fb13d0097910"
+"f": "2026-12-29",
+"h": "9a78be24e8801006"
 },
 "/subvenciones/comunidad-de-madrid/": {
 "f": "2026-12-15",
@@ -313,8 +322,8 @@
 "h": "0aa7ad0c2c5ce395"
 },
 "/subvenciones/eficiencia-energetica/": {
-"f": "2026-12-24",
-"h": "53662a62f87ab737"
+"f": "2026-12-29",
+"h": "9c1cc27d8d29a7de"
 },
 "/subvenciones/galicia/": {
 "f": "2026-12-24",
@@ -361,8 +370,8 @@
 "h": "f08ad4580132e82b"
 },
 "/subvenciones/rehabilitacion-y-reforma/": {
-"f": "2026-12-25",
-"h": "59a8bb9e8a417e61"
+"f": "2026-12-29",
+"h": "9bdfb4c856a806a3"
 },
 "/subvenciones/ventanas/": {
 "f": "2026-12-12",
