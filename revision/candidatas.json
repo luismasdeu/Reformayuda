@@ -1,6 +1,6 @@
 {
  "_leeme": "Ayudas detectadas automáticamente en los boletines. Revísalas: pon \"estado\": \"aprobada\" o \"descartada\". Mira README.md.",
- "ultima_busqueda": "2026-12-29T13:34",
+ "ultima_busqueda": "2026-12-30T05:32",
  "candidatas": [
   {
    "id": "bdns-939709",
@@ -939,6 +939,48 @@
    "prov": "Cantabria",
    "muni": "Torrelavega",
    "sedeTipo": "ninguna"
+  },
+  {
+   "id": "bdns-952610",
+   "estado": "pendiente",
+   "title": "CONVOCATORIA PLURIANUAL DE AYUDAS PARA LA REHABILITACIÓN DE EDIFICIOS DE TIPOLOGÍA RESIDENCIAL EN LA CIUDAD DE BARCELONA, CON CARGO A LOS PRESUPUESTOS DE LOS AÑ",
+   "org": "CATALUÑA · CONSORCIO DE LA VIVIENDA DE BARCELONA",
+   "scope": "autonomica",
+   "ccaa": "Cataluña",
+   "tipo": [
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda",
+    "edificio"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2027-01-11",
+   "cierra": "2027-12-10",
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 952610",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952610",
+   "resumen": "CONVOCATORIA PLURIANUAL DE AYUDAS PARA LA REHABILITACIÓN DE EDIFICIOS DE TIPOLOGÍA RESIDENCIAL EN LA CIUDAD DE BARCELONA, CON CARGO A LOS PRESUPUESTOS DE LOS AÑOS 2027, 2028, 2029 y 2030",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 38200000,
+    "bases_reguladoras": "https://dogc.gencat.cat/es/document-del-dogc/index.html?documentId=900131",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar."
+   }
   }
  ],
  "boe": [
