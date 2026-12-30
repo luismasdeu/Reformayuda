@@ -1,0 +1,60 @@
+# Qué suena en cada dibujo de los reels. Una línea por concepto y sus 8 variantes separadas por «|».
+# En cada variante, un sonido por pieza, en el orden en que aparece (h.p(0…), h.p(1…)…).
+# Nombres: archivos .ogg de esta carpeta. «.» = pop suave · «-» = nada · «@viento», «@fuego», «@vapor», «@agua» = ambiente de fondo.
+tecnico: . madera papel ding | . lapiz | madera foto | papel ding | . aviso ding | madera papel . | flecha . . | madera papel aviso . .
+antes-despues: madera - flecha madera ding | ladrillo encaja | mal flecha ding - . | papel ding madera flecha | mal flecha ding | madera madera flecha | ladrillo - encaja ding | monedas moneda flecha .
+lupa-casa: madera flecha | hoja . . . flecha . | madera . hoja | papel flecha | - madera flecha | madera madera flecha . | papel - flecha | . flecha madera ding
+monedas: monedas monedas monedas moneda | piel moneda moneda moneda moneda | . . . . . ding | moneda | . moneda | moneda - moneda . | papel moneda moneda moneda | monedas madera
+cartera: piel papel papel | piel moneda | monedas | papel tijera | piel mal . | . papel piel moneda | papel - moneda | piel papel papel .
+calculadora: teclas moneda moneda | lapiz moneda | teclas . . | teclas . . . . | lapiz . . . ding | madera - moneda . | monedas - | papel papel
+casa-monedas: monedas | monedas . | . - madera madera | madera moneda | madera papel moneda | madera piel - ding | madera sello moneda moneda | . madera moneda moneda
+balanza: - moneda moneda grua | madera . . . | papel papel moneda | . . - ding ding | moneda papel | madera grua monedas madera | moneda moneda . | . . . .
+renta-pc: teclas ding | papel moneda ding | aviso moneda . ding | . teclas - | papel mal flecha | hoja flecha hoja | teclas ding | . papel ding .
+organismo: puerta ding | puerta | teclas interruptor | sello - ding | madera . | puerta . papel | sello - . | . . . . .
+ayuntamiento: puerta tela | puerta | papel . sello | madera madera madera madera . - | puerta . | madera papel ding | madera - papel papel . | . . papel
+ventanilla: madera . - papel | aviso . . | hoja . | . madera . papel . | teclas . | . - . | puerta . . | papel sello .
+reloj-arena: tictac | tictac | tictac tictac tictac . | . tictac . | - tictac | fosforo . . | . tictac . | hoja .
+despertador: despertador | timbre | hoja tictac | mal tictac tictac | mal tictac . | aviso . | hoja tictac | fosforo - .
+meta: - . . . ding | . . | madera ding | lapiz . | - . ding | aviso - - . | - ding | . . mal ding .
+carpeta: - papel papel papel madera | libro | madera | papel papel papel papel madera | madera papel papel . | papel papel interruptor . | piel . . ding | libro . .
+dni: papel papel | papel . . | papel ding | . . papel ding ding | aviso ding | papel papel | interruptor ding | . . . -
+sello: papel - sello | papel sello | sello | . lapiz . | sello - | ding . | sello - ding | sello papel
+montana-papeles: papel papel papel papel papel . | papel | papel papel papel . | grua . | papel . . | hoja | madera papel . | . papel .
+desglose: papel . . . flecha | . . . . | papel papel | . . . . | . . . . | . . | papel tijera - | papel hoja flecha ding
+tarjeta: teclas . ding | . ding | aviso ding | . . . . | ding . | . . . | aviso ding | . . madera .
+no-efectivo: papel - - mal | . papel mal | mal | monedas papel mal ding | madera - mal | - papel flecha ding | - mal . | . . papel mal
+transferencia: aviso madera | . puerta . | teclas moneda | papel . moneda | . . moneda flecha | papel - ding | puerta - papel | aviso . .
+ventana-fria: madera @viento | madera . @viento | cristal . @viento | madera tela tela @viento | madera gota . | madera - - @viento | madera tela . . | . madera . @viento
+ventana-nueva: encaja ding . | cristal flecha encaja ding | encaja . . | encaja encaja encaja . | encaja madera ding | encaja . | encaja ding mal ding | encaja . .
+capas-pared: ladrillo tela yeso | ladrillo tela tela | yeso tela tela tela . | madera tela . | ladrillo tela . madera . | ladrillo tela . | madera madera @viento | ladrillo tela
+tejado-corte: madera - @vapor | madera tela tela tela tela tela . | madera - . . | - madera tela madera . | madera tela . | madera flecha . . @vapor | ladrillo . . | madera madera flecha .
+termostato: interruptor moneda | papel . . | interruptor | . moneda moneda . | - - tictac . | . . . . | aviso moneda | . . interruptor
+sofa-manta: tela . . | . tela . . . | madera . @viento | - . . @fuego | . tela - . | tela . . @viento | - . . . @fuego | madera . . @viento
+placas: . madera encaja encaja encaja | . encaja encaja encaja . | madera encaja encaja encaja . moneda | encaja madera . | encaja . | . - encaja . | madera encaja encaja papel | . taladro ding
+bombilla: interruptor - . | . | madera interruptor . | . . - | interruptor . | papel papel flecha | interruptor - . | . interruptor .
+aerotermia: encaja . @vapor | encaja madera . . | mal flecha encaja | madera encaja . . . | encaja - madera . | encaja - . @vapor | - mal encaja ding | madera . . .
+radiador: metal @fuego | interruptor @fuego | metal . . | tela - @fuego | metal mal . | metal moneda . | interruptor . @fuego | madera - madera . @fuego
+ducha: - encaja @agua | encaja - @agua | encaja . ding @agua | interruptor . @agua | hoja . . . ding | mal - flecha encaja | gota - ding | . encaja .
+rampa: puerta madera . | madera . puerta | . madera . | ding | ladrillo mal madera . | - puerta . ding | . madera . | madera . .
+ascensor: ascensor - . | ascensor | madera . | ascensor . ding | interruptor ascensor | ascensor . . | madera mal . | . ascensor .
+casa-pueblo: - madera . . | - madera madera madera . | grua . . | puerta llave . | - madera . . | ladrillo - . | madera flecha madera ding | - madera . .
+llaves: madera llave | . . llave . | madera . llave | papel llave ding | llave . | puerta - llave | . llave ding | madera madera . .
+plano: hoja lapiz | hoja . ding | hoja lapiz | . . madera | hoja - - | lapiz papel | ladrillo . | . hoja ding
+cartel-obra: martillo . ding | . . . . . | papel - sello | - madera martillo | papel - - ding | mal - . . | . . ding . | madera . . papel
+herramientas: . martillo ladrillo ladrillo ladrillo - - | llave_inglesa . . | metal martillo - | . papel . | metal . ladrillo | madera . martillo | . lapiz - . | . . palmada .
+vecinos: . . . . madera . | . | madera . . . . . | papel . . | madera . . . | . . . palmada | . . | lapiz . .
+bloque: puerta madera | madera madera madera | madera . | madera . . . | madera . | madera flecha madera | puerta - timbre . . | madera .
+portatil-sede: teclas candado | teclas ding | teclas . | teclas papel | teclas ding | teclas aviso . | teclas papel | . . teclas .
+telegram: aviso . . . . | flecha aviso | . . aviso | aviso . . | aviso - . | aviso . | . . . . | aviso .
+boletines: hoja hoja hoja hoja flecha | hoja | libro flecha | teclas flecha | papel - flecha | libro libro libro . | aviso . | . papel ding
+lista-bases: papel lapiz - - - | hoja flecha | . papel . . . | . . . . | papel lapiz | ding mal | - hoja - . | papel
+camara: foto . | foto . | foto foto foto | madera foto . | - madera foto | - papel - papel | foto - . | . foto
+humedad: gota brocha | . . . | gota . | ladrillo gota gota gota gota . | . . flecha | gota . . | madera . gota . | vapor . ding
+techo-gotera: madera gota . | madera flecha @lluvia | gota martillo | cristal gota . | ladrillo gota . | ladrillo gota . . | . gota . . | madera - . . @lluvia
+stop: mal . | mal | . mal | papel sello | mal - | . mal | madera - - . | . mal .
+candado: candado mal | puerta . | piel cadena mal | papel mal . | piel candado mal . | cadena candado . | piel cadena . | papel sello .
+duda: . . . . | ding | . . . . | madera . . . | . . . . | . . . . | hoja | . . .
+semaforo: interruptor | . | madera tela | . . | - interruptor interruptor interruptor . | . . . | . - flecha | . . . ding
+calendario-obra: hoja lapiz | hoja hoja flecha | . tela | hoja . | hoja | hoja - . madera | tictac . . . | papel lapiz - .
+porcentaje: sello . . | ding | tijera moneda . | papel ding . | . . | - ding . moneda | madera sello . | . .
+apreton: . . palmada . | ding | . aviso ding | . papel . . | - palmada . | . . . madera | madera . | . . papel .
