@@ -1,0 +1,41 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "titular": "Antes del **presupuesto**",
+   "dibujo": "stop",
+   "texto": "En España, antes de reformar para gastar menos energía, pide esto primero.",
+   "voz": "En España, antes de reformar para gastar menos energía, pide esto primero."
+  },
+  {
+   "tipo": "punto",
+   "titular": "El **certificado** energético",
+   "dibujo": "carpeta",
+   "texto": "El certificado energético de tu casa, tal como está ahora.",
+   "voz": "El certificado energético de tu casa, tal como está ahora."
+  },
+  {
+   "tipo": "punto",
+   "titular": "El de **antes**",
+   "dibujo": "antes-despues",
+   "texto": "Sin el de antes, puede que no puedas demostrar la mejora.",
+   "voz": "Sin el de antes, puede que no puedas demostrar la mejora."
+  },
+  {
+   "tipo": "punto",
+   "titular": "Sin prueba, **sin ayuda**",
+   "dibujo": "semaforo",
+   "texto": "Y sin demostrarla, muchas ayudas no te lo pagan.",
+   "voz": "Y sin demostrarla, muchas ayudas no te lo pagan."
+  },
+  {
+   "tipo": "cta",
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "titular": ""
+  }
+ ],
+ "texto": "Antes de reformar para ahorrar energía, pide el certificado energético 📄\n\n• El de tu casa tal como está ahora\n• Sin él puede que no puedas demostrar la mejora\n• Guárdalo para después de la obra\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n\n#certificadoenergetico #ayudasvivienda #eficienciaenergetica #reformas"
+}

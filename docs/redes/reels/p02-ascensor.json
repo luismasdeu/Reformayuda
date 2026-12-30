@@ -1,0 +1,48 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "titular": "¿Sin **ascensor**?",
+   "dibujo": "ascensor",
+   "texto": "¿Tu comunidad de vecinos, en España, quiere poner un ascensor?",
+   "voz": "¿Tu comunidad de vecinos, en España, quiere poner un ascensor?"
+  },
+  {
+   "tipo": "punto",
+   "titular": "No solo **presupuestos**",
+   "dibujo": "desglose",
+   "texto": "No empecéis solo comparando presupuestos.",
+   "voz": "No empecéis solo comparando presupuestos."
+  },
+  {
+   "tipo": "punto",
+   "titular": "¿Hay **ayuda**?",
+   "dibujo": "boletines",
+   "texto": "Primero mirad si hay una ayuda abierta y qué plazo tiene.",
+   "voz": "Primero mirad si hay una ayuda abierta y qué plazo tiene."
+  },
+  {
+   "tipo": "punto",
+   "titular": "Antes de la **obra**",
+   "dibujo": "cartel-obra",
+   "texto": "Y si podéis empezar antes de pedirla.",
+   "voz": "Y si podéis empezar antes de pedirla."
+  },
+  {
+   "tipo": "punto",
+   "titular": "**Compártelo**",
+   "dibujo": "vecinos",
+   "texto": "Compártelo con tu comunidad antes de la próxima reunión.",
+   "voz": "Compártelo con tu comunidad antes de la próxima reunión."
+  },
+  {
+   "tipo": "cta",
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "titular": ""
+  }
+ ],
+ "texto": "¿Tu comunidad quiere poner un ascensor? 🏢\n\n• No empecéis solo comparando presupuestos\n• Mirad si hay una ayuda abierta y su plazo\n• Comprobad si la obra puede empezar antes de pedirla\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n\n#comunidaddevecinos #ascensor #accesibilidad #ayudasvivienda"
+}

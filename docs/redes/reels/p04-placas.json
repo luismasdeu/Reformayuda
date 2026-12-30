@@ -1,0 +1,41 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "titular": "¿**Placas** solares?",
+   "dibujo": "placas",
+   "texto": "¿Vas a poner placas solares en España? Haz dos preguntas en tu ayuntamiento.",
+   "voz": "¿Vas a poner placas solares en España? Haz dos preguntas en tu ayuntamiento."
+  },
+  {
+   "tipo": "punto",
+   "titular": "¿Rebajáis el **IBI**?",
+   "dibujo": "casa-monedas",
+   "texto": "La primera: ¿rebajáis el IBI por poner placas?",
+   "voz": "La primera: ¿rebajáis el IBI por poner placas?"
+  },
+  {
+   "tipo": "punto",
+   "titular": "¿Y el **ICIO**?",
+   "dibujo": "porcentaje",
+   "texto": "La segunda: ¿y el ICIO, el impuesto de la licencia de obras?",
+   "voz": "La segunda: ¿y el ICIO, el impuesto de la licencia de obras?"
+  },
+  {
+   "tipo": "punto",
+   "titular": "No es igual en **todos**",
+   "dibujo": "duda",
+   "texto": "No todos los municipios lo tienen, y a veces hay que pedirlo en un momento concreto.",
+   "voz": "No todos los municipios lo tienen, y a veces hay que pedirlo en un momento concreto."
+  },
+  {
+   "tipo": "cta",
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "titular": ""
+  }
+ ],
+ "texto": "Dos preguntas para tu ayuntamiento antes de poner placas ☀️\n\n• ¿Rebajáis el IBI?\n• ¿Y el ICIO de la licencia?\n• No todos los municipios lo tienen: míralo antes de la obra\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n\n#placassolares #ibi #icio #autoconsumo #ayudasvivienda"
+}

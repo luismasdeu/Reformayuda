@@ -5,6 +5,7 @@
 
 Cada guion es UNA petición (el cupo gratuito es pequeño) y se guarda en docs/redes/voz-cache/.
 """
+import datetime as dt
 import base64, difflib, hashlib, io, json, os, re, subprocess, sys, time, unicodedata, urllib.error, urllib.request, wave
 from pathlib import Path
 
@@ -79,7 +80,11 @@ def pendientes():
     """Guiones de la cola que aún no se han publicado, en orden."""
     registro = RAIZ / "revision" / "redes.json"
     ya = {p["nombre"] for p in json.loads(registro.read_text(encoding="utf-8"))["publicadas"] if p.get("formato") == "reel"} if registro.exists() else set()
-    return [f for f in sorted((RAIZ / "docs/redes/reels").glob("*.json")) if f.stem not in ya and not f.stem.startswith("muestra")]
+    prog = RAIZ / "docs/redes/programados.json"
+    prog = json.loads(prog.read_text(encoding="utf-8")) if prog.exists() else {}
+    cola = [f for f in sorted((RAIZ / "docs/redes/reels").glob("*.json")) if f.stem not in ya and not f.stem.startswith("muestra")]
+    pronto = (dt.date.today() + dt.timedelta(days=30)).isoformat()  # los que tienen fecha cercana, se graban primero
+    return sorted(cola, key=lambda f: prog[f.stem] if prog.get(f.stem, "9") < pronto else "9")
 
 
 def preparar(buffer=6, maximo=2):

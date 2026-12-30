@@ -1,0 +1,41 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "titular": "**No firmes** todavía",
+   "dibujo": "stop",
+   "texto": "¿Vas a cambiar las ventanas en España? No firmes todavía.",
+   "voz": "¿Vas a cambiar las ventanas en España? No firmes todavía."
+  },
+  {
+   "tipo": "punto",
+   "titular": "¿Hay una **ayuda**?",
+   "dibujo": "lupa-casa",
+   "texto": "Primero mira si hay una ayuda abierta en tu municipio o tu comunidad.",
+   "voz": "Primero mira si hay una ayuda abierta en tu municipio o tu comunidad."
+  },
+  {
+   "tipo": "punto",
+   "titular": "Pregunta por el **ICIO**",
+   "dibujo": "ayuntamiento",
+   "texto": "Y pregunta en tu ayuntamiento si rebaja el impuesto de obras, el ICIO.",
+   "voz": "Y pregunta en tu ayuntamiento si rebaja el impuesto de obras, el ICIO."
+  },
+  {
+   "tipo": "punto",
+   "titular": "Antes de **empezar**",
+   "dibujo": "calendario-obra",
+   "texto": "En muchas ayudas, empezar antes de pedirla te deja fuera.",
+   "voz": "En muchas ayudas, empezar antes de pedirla te deja fuera."
+  },
+  {
+   "tipo": "cta",
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda.",
+   "titular": ""
+  }
+ ],
+ "texto": "¿Vas a cambiar las ventanas? No firmes todavía 🪟\n\n• Mira si hay una ayuda abierta en tu zona\n• Pregunta en tu ayuntamiento por el ICIO\n• En muchas ayudas, empezar antes te deja fuera\n\nCada ayuda tiene sus bases: revisa siempre la convocatoria oficial.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n\n#ventanas #ayudasvivienda #subvenciones #reformas"
+}
