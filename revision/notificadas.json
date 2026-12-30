@@ -27,14 +27,13 @@
   "bdns-950249",
   "bdns-950420",
   "bdns-951548",
+  "bdns-952610",
   "irpf-ee",
   "mun-ibi",
   "mun-icio",
   "pev-rehab"
  ],
- "revision_avisadas": [
-  "bdns-952610"
- ],
+ "revision_avisadas": [],
  "auto_avisadas": [
   "bdns-940941",
   "bdns-941790",
