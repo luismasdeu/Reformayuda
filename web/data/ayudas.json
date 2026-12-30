@@ -1,6 +1,6 @@
 {
  "_leeme": "Ayudas publicadas en la app. Edita con cuidado: el formato se comprueba antes de publicar (scripts/validar.py).",
- "actualizado": "2026-12-29",
+ "actualizado": "2026-12-30",
  "ayudas": [
   {
    "id": "pev-rehab",
@@ -1474,6 +1474,57 @@
    "sede": "https://www.manresa.cat",
    "sedeTipo": "portada",
    "revisada": "2026-12-29"
+  },
+  {
+   "id": "bdns-952610",
+   "title": "Rehabilitación de edificios en Barcelona",
+   "org": "CATALUÑA · CONSORCIO DE LA VIVIENDA DE BARCELONA",
+   "scope": "municipal",
+   "ccaa": "Cataluña",
+   "tipo": [
+    "rehabilitacion",
+    "accesibilidad",
+    "eficiencia"
+   ],
+   "dest": [
+    "edificio",
+    "vivienda"
+   ],
+   "importe": 20500,
+   "imp": "Hasta 20.500 € por vivienda en aislamiento (del 40 % al 80 %, según el ahorro de energía). Además: seguridad, el 60 % hasta 15.000 €, y accesibilidad y ascensor, el 70 % hasta 13.000 €. Se pueden sumar.",
+   "abre": "2027-01-11",
+   "cierra": "2027-12-10",
+   "plazo": "Del 11/01/2027 al 10/12/2027, o hasta que se acabe el dinero",
+   "irpf": false,
+   "fuente": "BDNS nº 952610",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952610",
+   "resumen": "El Consorcio de la Vivienda de Barcelona ayuda a arreglar las zonas comunes de edificios de viviendas y casas unifamiliares de la ciudad: estructura, fachada, tejado, ascensor, accesibilidad y aislamiento. No es para reformas dentro del piso. Se conceden por orden de llegada hasta agotar 38,2 millones. La obra debe costar al menos 5.000 € con IVA. Hay ayudas extra para hogares con pocos ingresos y para algunos barrios.",
+   "req": [
+    "Ser propietario de una casa unifamiliar o de un edificio entero, o ser una comunidad de propietarios, en Barcelona.",
+    "El edificio debe estar terminado antes de 2006.",
+    "Tener antes de pedirla el informe favorable de idoneidad técnica (IITA).",
+    "Tener la licencia o comunicación de obras, el Libro del edificio, la inspección técnica (ITE) y el certificado energético.",
+    "Al menos el 70 % de la superficie debe ser vivienda habitual; si no, la ayuda se reduce."
+   ],
+   "docs": [
+    "Informe de evaluación e idoneidad técnica (IITA) e informe técnico inicial.",
+    "Licencia de obras o comunicación previa.",
+    "Libro del edificio e informe de la inspección técnica (ITE).",
+    "Certificado de eficiencia energética registrado.",
+    "El resto de documentos que detalla la convocatoria."
+   ],
+   "pasos": [
+    "Encarga la documentación técnica y consigue la licencia o comunicación de obras.",
+    "Llévala a una Oficina Técnica de Rehabilitación o a una entidad de control (ECCE) para obtener el informe de idoneidad.",
+    "Desde el 11 de enero, presenta la solicitud en la sede del Ayuntamiento; cuanto antes, mejor.",
+    "Si la obra no ha empezado, iníciala en los 6 meses siguientes a la concesión.",
+    "Termina la obra y justifica el gasto para cobrar."
+   ],
+   "prov": "Barcelona",
+   "muni": "Barcelona",
+   "sede": "https://seuelectronica.ajuntament.barcelona.cat/oficinavirtual/ca",
+   "sedeTipo": "sede",
+   "revisada": "2026-12-30"
   }
  ]
 }
