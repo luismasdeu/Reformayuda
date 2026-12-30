@@ -243,6 +243,8 @@ def portada_de_ayuda(a):
     uno = {"ventanas": "cambiar las ventanas", "solar": "poner placas solares", "aerotermia": "cambiar la calefacción",
            "accesibilidad": "hacer accesible tu casa", "eficiencia": "gastar menos energía", "construccion": "construir tu casa"}
     para = uno.get(tipos[0], "reformar tu casa") if len(tipos) == 1 else "reformar tu casa"
+    if a.get("dest", [])[:1] == ["edificio"] and "rehabilitacion" in tipos and "por vivienda" in a.get("imp", ""):
+        para = "rehabilitar tu edificio"
     zona = a.get("muni") or a.get("prov") or ("España" if a["ccaa"] == "all" else a["ccaa"])
     quien = f"Comunidades de vecinos de {zona}" if a.get("dest") == ["edificio"] else f"En {zona}"
     # El requisito que más gente descarta se dice en la portada
@@ -258,12 +260,13 @@ def portada_de_ayuda(a):
         plazo = f"Se abre el {fecha(a['abre'])}"
     elif a.get("cierra"):
         plazo = f"Hasta el {fecha(a['cierra'])}"
-    return {"cifra": c.replace("Hasta ", "") if c else "", "para": f"para {para}", "quien": quien, "plazo": plazo}
+    return {"cifra": c.replace("Hasta ", "") if c else "", "para": f"por vivienda para {para}" if para == "rehabilitar tu edificio" else f"para {para}", "quien": quien, "plazo": plazo}
 
 
 # Cada requisito con su rótulo y su dibujo (antes salía «Requisito» dos veces y un dibujo al azar)
 REQUISITOS = (
     (r"menos de ([\d.]+) habitantes", "Menos de **{}** habitantes", "casa-pueblo"),
+    (r"terminad[oa]s? antes de (\d{4})", "Edificio de **antes de {}**", "plano"),
     (r"propietari|usufructu", "Ser **propietario**", "llaves"),
     (r"empadron", "Estar **empadronado**", "dni"),
     (r"(empezad|iniciad).{0,30}antes del? \d", "La **fecha** de la obra", "calendario-obra"),
