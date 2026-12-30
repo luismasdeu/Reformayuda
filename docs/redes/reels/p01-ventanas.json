@@ -3,7 +3,7 @@
  "escenas": [
   {
    "tipo": "pregunta",
-   "titular": "**No firmes** todavía",
+   "titular": "¿**Ventanas**? No firmes",
    "dibujo": "stop",
    "texto": "¿Vas a cambiar las ventanas en España? No firmes todavía.",
    "voz": "¿Vas a cambiar las ventanas en España? No firmes todavía."
