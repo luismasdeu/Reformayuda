@@ -26,6 +26,8 @@ REPO = os.environ.get("GITHUB_REPOSITORY", "luismasdeu/Reformayuda")
 MADRID = ZoneInfo("Europe/Madrid")
 DURACION = dt.timedelta(hours=5, minutes=40)
 CADA = 15 * 60
+PLAN_DESDE = dt.date(2027, 1, 4)
+REELS_POR_SEMANA = 4
 CADA_PRIVADOS = 2 * 60  # quien pide la guía no puede esperar un cuarto de hora
 ARCHIVOS_REDES = ["revision/redes-interacciones.json", "revision/redes-respuestas.json", "revision/gasto-ia.json"]
 
@@ -34,8 +36,7 @@ TAREAS = [
     ("buscar", "actualizar.yml", "06:17", range(7), {}),
     ("voces", "redes-voces.yml", "09:19", range(7), {}),  # graba voces de la cola (el cupo gratuito se renueva a las 9:00)
     ("generar", "redes-generar.yml", "07:23", [0], {}),
-    ("carrusel", "redes.yml", "12:17", (1, 4), {"formato": "carrusel"}),  # martes y viernes: que no tapen los vídeos
-    ("reel-prueba", "redes.yml", "14:37", range(7), {"formato": "reel", "modo": "prueba"}),  # solo para quien no sigue la cuenta
+    ("carrusel", "redes.yml", "12:17", (2,), {"formato": "carrusel"}),  # miércoles: uno por semana
     ("reel", "redes.yml", "19:43", range(7), {"formato": "reel", "modo": "normal"}),
     ("calentar", "calentar.yml", "09:53", range(7), {}),  # qué comentar hoy en Reddit, Instagram y Facebook
     ("radar", "escucha.yml", "10:41", range(7), {}),  # gente que pregunta por ayudas en Reddit, foros y YouTube
@@ -81,10 +82,27 @@ def ya_publicado(nombre, hoy):
     reg = RAIZ / "revision" / "redes.json"
     if not reg.exists():
         return False
-    formato, prueba = ("reel", True) if nombre == "reel-prueba" else (nombre, False)
-    return any(p.get("fecha") == hoy and p.get("formato", "carrusel") == formato and p.get("instagram")
-               and (formato != "reel" or bool(p.get("prueba")) == prueba)
+    return any(p.get("fecha") == hoy and p.get("formato", "carrusel") == nombre and p.get("instagram")
+               and not p.get("prueba")
                for p in json.loads(reg.read_text(encoding="utf-8"))["publicadas"])
+
+
+def reels_de_la_semana(dia):
+    reg = RAIZ / "revision" / "redes.json"
+    if not reg.exists():
+        return 0
+    lunes = (dia - dt.timedelta(days=dia.weekday())).isoformat()
+    return len({p.get("nombre") for p in json.loads(reg.read_text(encoding="utf-8"))["publicadas"]
+                if p.get("fecha", "") >= lunes and p.get("formato") == "reel" and p.get("instagram")})
+
+
+def toca(nombre, dia):
+    """Desde el 4/1/2027: 4 reels por semana (lunes, martes, jueves y viernes; las noticias cuentan) y 1 carrusel."""
+    if dia < PLAN_DESDE:
+        return True
+    if nombre == "reel" and dia.weekday() not in (0, 1, 3, 4):
+        return False
+    return nombre not in ("reel", "noticia") or reels_de_la_semana(dia) < REELS_POR_SEMANA
 
 
 def tareas_del_dia(estado):
@@ -94,7 +112,9 @@ def tareas_del_dia(estado):
     for nombre, workflow, hora, dias, entradas in TAREAS:
         if nombre in hechas or ahora.weekday() not in dias or ahora.strftime("%H:%M") < hora:
             continue
-        if nombre in ("carrusel", "reel", "reel-prueba") and ya_publicado(nombre, hoy):
+        if not toca(nombre, ahora.date()):
+            continue
+        if nombre in ("carrusel", "reel") and ya_publicado(nombre, hoy):
             hechas[nombre] = "ya publicado"
             continue
         try:
