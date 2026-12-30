@@ -1,0 +1,64 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "noticia": true,
+ "rotulo": "NUEVA AYUDA · REHABILITACIÓN DE EDIFICIOS EN BARCELONA · BARCELONA · HASTA 20.500 € · OBRAYUDA.ES",
+ "escenas": [
+  {
+   "tipo": "golpe",
+   "meme": "telediario",
+   "texto": "Ha salido una **ayuda nueva**",
+   "abajo": "Barcelona",
+   "voz": "Última hora: hasta 20.500 € por vivienda para rehabilitar tu edificio en Barcelona.",
+   "cubierta": {
+    "cifra": "20.500 €",
+    "para": "por vivienda para rehabilitar tu edificio",
+    "quien": "En Barcelona",
+    "plazo": "Se abre el 11 de enero"
+   }
+  },
+  {
+   "tipo": "punto",
+   "marca": "bien",
+   "titular": "Ser **propietario**",
+   "dibujo": "llaves",
+   "texto": "Ser propietario de una casa unifamiliar o de un edificio entero, o ser una comunidad de…",
+   "voz": "Ser propietario de una casa unifamiliar o de un edificio entero, o ser una comunidad de propietarios, en Barcelona."
+  },
+  {
+   "tipo": "punto",
+   "marca": "bien",
+   "titular": "Edificio de **antes de 2006**",
+   "dibujo": "plano",
+   "texto": "El edificio debe estar terminado antes de 2006",
+   "voz": "El edificio debe estar terminado antes de 2006."
+  },
+  {
+   "tipo": "punto",
+   "titular": "El **plazo**",
+   "dibujo": "reloj-arena",
+   "texto": "**Plazo hasta el 10 de diciembre**",
+   "voz": "Plazo hasta el 10 de diciembre. No lo dejes para el final."
+  },
+  {
+   "tipo": "golpe",
+   "meme": "congelado",
+   "titular": "No te **confíes**",
+   "dibujo": "despertador",
+   "texto": "Cuando te enteras de esta ayuda…",
+   "abajo": "y ya ha cerrado",
+   "voz": "Estas ayudas vuelan: muchas cierran en semanas o cuando se acaba el dinero. Que no te pase."
+  },
+  {
+   "tipo": "cta",
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda."
+  }
+ ],
+ "texto": "🚨 ÚLTIMA HORA: ha salido una ayuda nueva\n\n🏠 Rehabilitación de edificios en Barcelona\n\n📍 Barcelona\n💶 Hasta 20.500 € por vivienda en aislamiento (del 40 % al 80 %, según el ahorro de energía). Además: seguridad, el 60 % hasta 15.000 €, y accesibilidad y ascensor, el 70 % hasta 13.000 €. Se pueden sumar.\n📅 Plazo hasta el 10 de diciembre\n\nEl Consorcio de la Vivienda de Barcelona ayuda a arreglar las zonas comunes de edificios de viviendas y casas unifamiliares de la ciudad: estructura, fachada, tejado, ascensor, accesibilidad y aislamiento. No es para reformas dentro del piso. Se conceden por orden de llegada hasta agotar 38,2 millones. La obra debe costar al menos 5.000 € con IVA. Hay ayudas extra para hogares con pocos ingresos y para algunos barrios.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Más ayudas de tu zona: obrayuda.es (enlace en el perfil)\n\nFuente: BDNS nº 952610. Obrayuda no es un organismo público.\n\n#ayudasvivienda #subvenciones #rehabilitacion #barcelona #reformas",
+ "formato": "reel",
+ "tipo": "noticia",
+ "nombre": "noticia-bdns-952610",
+ "ayuda": "bdns-952610",
+ "fecha": "2026-12-30"
+}
