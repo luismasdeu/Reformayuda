@@ -621,6 +621,25 @@ def ya_en_instagram(token, ig, texto):
     return None
 
 
+def texto_para(red, texto):
+    """Una sola petición por publicación: en Instagram, «mándame GUÍA»; en Facebook, el enlace directo."""
+    web = "https://obrayuda.es"
+    if "GUÍA" not in texto:
+        return texto if red == "instagram" else re.sub(r"(obrayuda\.es)? ?\(?enlace (en el|del) perfil\)?", web, texto, flags=re.I)
+    lineas = []
+    for l in texto.split("\n"):
+        if l.startswith(("💬", "🔎", "🔔")) or (red == "facebook" and "GUÍA" in l):
+            continue
+        lineas.append(l)
+    t = "\n".join(lineas)
+    if red == "facebook":
+        partes = t.rstrip().split("\n\n")
+        i = len(partes) - 1 if partes[-1].startswith("#") else len(partes)
+        partes.insert(i, f"🔎 Busca las ayudas de tu zona, gratis: {web}")
+        t = "\n\n".join(partes)
+    return re.sub(r"\n{3,}", "\n\n", t).strip()
+
+
 def publicar(carpeta):
     token = os.environ.get("META_PAGE_TOKEN", "").strip()
     carpeta = RAIZ / carpeta
@@ -645,10 +664,11 @@ def publicar(carpeta):
     if spec.get("ayuda"):
         entrada["ayuda"] = spec["ayuda"]
     errores = []
+    texto_ig, texto_fb = texto_para("instagram", spec["texto"]), texto_para("facebook", spec["texto"])
     # Si es un reintento (la vez anterior falló una de las redes), no se vuelve a publicar donde ya salió
     previas = [p for p in leer_registro()["publicadas"]
                if p.get("nombre") == spec["nombre"] and p.get("formato", "carrusel") == entrada["formato"]]
-    ya_ig = next((p["instagram"] for p in previas if p.get("instagram")), None) or (ig and ya_en_instagram(token, ig, spec["texto"]))
+    ya_ig = next((p["instagram"] for p in previas if p.get("instagram")), None) or (ig and ya_en_instagram(token, ig, texto_ig))
     ya_fb = next((p["facebook"] for p in previas if p.get("facebook")), None)
     if ya_ig:
         entrada["instagram"] = ya_ig
@@ -661,16 +681,16 @@ def publicar(carpeta):
                 modo = os.environ.get("MODO_REEL", "alternos")
                 prueba = modo == "prueba" or (modo == "alternos" and n % 2 == 1)
                 try:
-                    entrada["instagram"] = publicar_reel_instagram(token, ig, video, spec["texto"], prueba)
+                    entrada["instagram"] = publicar_reel_instagram(token, ig, video, texto_ig, prueba)
                 except RuntimeError as ex:
                     if not spec.get("video") or "ProcessingFailed" not in str(ex):
                         raise
                     print("Subida directa fallida, pruebo con la dirección del vídeo")
-                    entrada["instagram"] = publicar_reel_por_url(token, ig, spec["video"], spec["texto"])
+                    entrada["instagram"] = publicar_reel_por_url(token, ig, spec["video"], texto_ig)
                     prueba = False
                 entrada["prueba"] = prueba
             else:
-                entrada["instagram"] = publicar_instagram(token, ig, urls, spec["texto"], textos_alternativos(spec))
+                entrada["instagram"] = publicar_instagram(token, ig, urls, texto_ig, textos_alternativos(spec))
             print("Publicado en Instagram:", entrada["instagram"])
         except RuntimeError as ex:
             errores.append(f"Instagram: {ex}")
@@ -684,8 +704,8 @@ def publicar(carpeta):
             # El reel de prueba de Instagram solo lo ve quien no te sigue; en Facebook saldría a los seguidores
             # como un segundo reel del día, así que allí no se publica
             raise LookupError
-        entrada["facebook"] = (publicar_video_facebook(token, pagina, video, spec["texto"]) if es_reel
-                               else publicar_facebook(token, pagina, urls, spec["texto"], textos_alternativos(spec)))
+        entrada["facebook"] = (publicar_video_facebook(token, pagina, video, texto_fb) if es_reel
+                               else publicar_facebook(token, pagina, urls, texto_fb, textos_alternativos(spec)))
         print("Publicado en Facebook:", entrada["facebook"])
     except FileExistsError:
         print("Ya estaba en Facebook:", ya_fb)
