@@ -1,6 +1,6 @@
 {
  "_leeme": "Ayudas detectadas automáticamente en los boletines. Revísalas: pon \"estado\": \"aprobada\" o \"descartada\". Mira README.md.",
- "ultima_busqueda": "2026-12-30T12:53",
+ "ultima_busqueda": "2026-12-31T05:21",
  "candidatas": [
   {
    "id": "bdns-939709",
@@ -939,6 +939,48 @@
    "prov": "Cantabria",
    "muni": "Torrelavega",
    "sedeTipo": "ninguna"
+  },
+  {
+   "id": "bdns-953171",
+   "estado": "pendiente",
+   "title": "Ayudas 2027 para accesibilidad en viviendas para personas con discapacidad o en situación de dependencia, según convocatoria en Decreto 209/2026 de 21 de diciem",
+   "org": "EXTREMADURA · SECRETARÍA GENERAL DE VIVIENDA, ARQUITECTURA, ACCESIBILIDAD Y REGENERACIÓN URBANA",
+   "scope": "autonomica",
+   "ccaa": "Extremadura",
+   "tipo": [
+    "accesibilidad"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 0,
+   "imp": "Consulta la convocatoria",
+   "abre": "2027-02-01",
+   "cierra": "2028-01-31",
+   "plazo": "Consulta el plazo en la convocatoria",
+   "irpf": false,
+   "fuente": "BDNS nº 953171",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/953171",
+   "resumen": "Ayudas 2027 para accesibilidad en viviendas para personas con discapacidad o en situación de dependencia, según convocatoria en Decreto 209/2026 de 21 de diciembre",
+   "req": [
+    "Consulta los requisitos en la convocatoria oficial"
+   ],
+   "docs": [
+    "Consulta la documentación en la convocatoria oficial"
+   ],
+   "pasos": [
+    "Lee la convocatoria oficial",
+    "Prepara la documentación",
+    "Presenta la solicitud en la sede del organismo"
+   ],
+   "_revisar": {
+    "presupuesto_total": 3065976,
+    "bases_reguladoras": "https://doe.juntaex.es",
+    "abierta_segun_bdns": false,
+    "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
+    "bases_no_corresponden": true
+   }
   }
  ],
  "boe": [
