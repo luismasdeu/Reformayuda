@@ -103,7 +103,9 @@ def cifra(a):
 
 def plazo_texto(a, d):
     if a.get("cierra"):
-        return f"Plazo hasta el {fecha(a['cierra'])}"
+        fin = dt.date.fromisoformat(a["cierra"])
+        ano = f" de {fin.year}" if (fin - d).days > 330 else ""  # sin el año, «31 de enero» parecería el que viene
+        return f"Plazo hasta el {fecha(a['cierra'])}{ano}"
     return "Plazo abierto"
 
 
@@ -250,6 +252,8 @@ def portada_de_ayuda(a):
     # El requisito que más gente descarta se dice en la portada
     if "rural" in a.get("title", "").lower():
         quien = f"En el rural de {zona}"
+    elif "discapacidad" in a.get("title", "").lower():
+        quien = f"Con discapacidad o dependencia · {zona}"
     elif "vacías" in a.get("title", "").lower():
         quien = f"Viviendas vacías · {zona}"
     edad = a.get("edad") or {}
@@ -268,6 +272,7 @@ REQUISITOS = (
     (r"menos de ([\d.]+) habitantes", "Menos de **{}** habitantes", "casa-pueblo"),
     (r"terminad[oa]s? antes de (\d{4})", "Edificio de **antes de {}**", "plano"),
     (r"propietari|usufructu", "Ser **propietario**", "llaves"),
+    (r"discapacidad|dependencia", "**Discapacidad** o dependencia", "rampa"),
     (r"empadron", "Estar **empadronado**", "dni"),
     (r"(empezad|iniciad).{0,30}antes del? \d", "La **fecha** de la obra", "calendario-obra"),
     (r"antes de (empezar|iniciar)|no (haber )?(empezad|iniciad)", "Antes de **empezar**", "stop"),

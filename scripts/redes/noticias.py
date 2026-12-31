@@ -94,9 +94,11 @@ def detectar():
     vistas = set(r["vistas"])
     nuevas = [a for a in ayudas if a["id"] not in vistas]
     elegibles = [a for a in nuevas if grande(a) and publicable(a, d)]
-    # Las pequeñas o ya cerradas se apuntan como vistas: no son noticia
+    # Las pequeñas o ya cerradas se apuntan como vistas: no son noticia. Las grandes que abren dentro
+    # de más de un mes se quedan sin apuntar y se anuncian cuando falten 30 días.
     for a in nuevas:
-        if a not in elegibles:
+        lejos = grande(a) and a.get("abre", "") > (d + dt.timedelta(days=30)).isoformat()
+        if a not in elegibles and not lejos:
             vistas.add(a["id"])
     if not elegibles:
         r["vistas"] = sorted(vistas)
