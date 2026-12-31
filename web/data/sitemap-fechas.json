@@ -7,6 +7,11 @@
 "f": "2026-12-03",
 "h": "e6bebe46c51f4b0a"
 },
+"/ayudas/accesibilidad-en-casa-por-discapacidad-o-dependencia-en-extremadura/": {
+"f": "2026-12-31",
+"h": "92cc522595027f5f",
+"id": "bdns-953171"
+},
 "/ayudas/accesibilidad-en-el-interior-de-viviendas-en-logrono/": {
 "f": "2026-12-13",
 "h": "acfe43f9496a9c21",
@@ -207,16 +212,16 @@
 "h": "6f94e0ead6615b96"
 },
 "/que-es-obrayuda/": {
-"f": "2026-12-30",
-"h": "b3624279ef018fb5"
+"f": "2026-12-31",
+"h": "024745c1b362a609"
 },
 "/subvenciones/": {
 "f": "2026-12-31",
-"h": "8448a732b4e4e3ea"
+"h": "fb45a29b123a7c8b"
 },
 "/subvenciones/accesibilidad/": {
-"f": "2026-12-30",
-"h": "0093b2ae8761c24b"
+"f": "2026-12-31",
+"h": "670b40071015140b"
 },
 "/subvenciones/aerotermia/": {
 "f": "2026-12-13",
@@ -329,6 +334,14 @@
 "/subvenciones/eficiencia-energetica/": {
 "f": "2026-12-30",
 "h": "3f307e8a1a69b6f6"
+},
+"/subvenciones/extremadura/": {
+"f": "2026-12-31",
+"h": "9ddf9c2958c3d207"
+},
+"/subvenciones/extremadura/accesibilidad/": {
+"f": "2026-12-31",
+"h": "af2278df52f52a9d"
 },
 "/subvenciones/galicia/": {
 "f": "2026-12-24",

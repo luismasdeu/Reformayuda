@@ -939,50 +939,6 @@
    "prov": "Cantabria",
    "muni": "Torrelavega",
    "sedeTipo": "ninguna"
-  },
-  {
-   "id": "bdns-953171",
-   "estado": "aprobada",
-   "title": "Accesibilidad en casa por discapacidad o dependencia en Extremadura",
-   "org": "EXTREMADURA · SECRETARÍA GENERAL DE VIVIENDA, ARQUITECTURA, ACCESIBILIDAD Y REGENERACIÓN URBANA",
-   "scope": "autonomica",
-   "ccaa": "Extremadura",
-   "tipo": [
-    "accesibilidad"
-   ],
-   "dest": [
-    "vivienda"
-   ],
-   "importe": 18000,
-   "imp": "Hasta 18.000 € (máximo el 80 % del presupuesto, sin contar impuestos). 3.000 € más si la vivienda es un bien protegido.",
-   "abre": "2027-02-01",
-   "cierra": "2028-01-31",
-   "plazo": "Del 01/02/2027 al 31/01/2028, o hasta que se acabe el dinero",
-   "irpf": false,
-   "fuente": "BDNS nº 953171",
-   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/953171",
-   "resumen": "La Junta de Extremadura ayuda a adaptar la casa donde vive una persona con dependencia reconocida o con un 65 % o más de discapacidad: ascensor, salvaescaleras, rampas, grúas, adaptar el baño o la cocina y ensanchar pasos. Se concede por orden de solicitud hasta agotar 3.065.976 €. Valen las obras empezadas desde el 1 de enero de 2026.",
-   "req": [
-    "Vivir en la casa una persona con dependencia reconocida o con un 65 % o más de discapacidad.",
-    "Ser propietario del 100 % de la casa o tener el usufructo de por vida.",
-    "Ser mayor de edad y tener nacionalidad de la UE, del EEE o suiza, o residencia legal.",
-    "Estar al corriente con Hacienda, la Junta y la Seguridad Social.",
-    "Las obras deben haber empezado a partir del 1 de enero de 2026."
-   ],
-   "docs": [
-    "Proyecto o memoria técnico-económica firmada por un técnico.",
-    "Informe técnico y fotos de la casa antes de la obra (o el Libro del Edificio).",
-    "Certificado de empadronamiento de la persona con discapacidad o dependencia.",
-    "Documento de residencia legal, si hace falta."
-   ],
-   "pasos": [
-    "Encarga la memoria y el informe técnico, con fotos de antes de la obra.",
-    "Pide el certificado de empadronamiento.",
-    "Desde el 1 de febrero, presenta la solicitud por internet en la sede de la Junta.",
-    "Haz la obra y, en el mes siguiente a terminarla (o a la concesión), presenta certificados y facturas."
-   ],
-   "sede": "https://www.juntaex.es/w/0732025",
-   "sedeTipo": "sede"
   }
  ],
  "boe": [
