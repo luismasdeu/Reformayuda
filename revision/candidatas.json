@@ -87,7 +87,7 @@
   },
   {
    "id": "bdns-939915",
-   "estado": "espera",
+   "estado": "aprobada",
    "title": "Rehabilitación de edificios de viviendas en Barakaldo",
    "org": "BARAKALDO · AYUNTAMIENTO DE BARAKALDO",
    "scope": "municipal",
@@ -101,10 +101,10 @@
     "edificio"
    ],
    "importe": 0,
-   "imp": "Del 10 % al 50 % de la obra según tus ingresos, más un 10 % si vives con hijos menores. El máximo en euros por vivienda no consta.",
-   "abre": "2026-11-04",
-   "cierra": null,
-   "plazo": "3 meses desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de Bizkaia (BOB). La fecha exacta depende de esa publicación.",
+   "imp": "Del 10 % al 50 % de la obra según tus ingresos, y un 10 % más con hijos menores.",
+   "abre": "2026-11-14",
+   "cierra": "2027-02-15",
+   "plazo": "Hasta el 15/02/2027, con la obra ya terminada.",
    "irpf": false,
    "fuente": "BDNS nº 939915",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/939915",
@@ -153,21 +153,16 @@
      "El texto de las bases (BOB nº 57, 21/03/2018) no se pudo consultar; comprobar requisitos de los artículos 5, 6 y 7 y obras subvencionables.",
      "Falta la página concreta del trámite en la sede electrónica de Barakaldo."
     ],
-    "espera": {
-     "desde": "2026-12-29",
-     "intentos": 1,
-     "proxima": "2027-01-04"
-    },
     "referencia_bases": "Bases reguladoras publicadas en el BOB de 21/03/2018 (anuncio II-1292); convocatoria 2026 en el BOB, fecha pendiente de confirmar."
    },
    "prov": "Bizkaia",
    "muni": "Barakaldo",
-   "sede": "https://www.barakaldo.eus",
-   "sedeTipo": "portada"
+   "sede": "https://eretza.com",
+   "sedeTipo": "web"
   },
   {
    "id": "bdns-942250",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "title": "Rehabilitación y accesibilidad de edificios en Elche",
    "org": "ELCHE/ELX · AYUNTAMIENTO DE ELCHE/ELX",
    "scope": "municipal",
@@ -180,10 +175,10 @@
     "edificio"
    ],
    "importe": 2000,
-   "imp": "15 % del coste de la obra, con máximo de 1.000 € por vivienda o local (conservación y ornato), 1.500 € (accesibilidad) o 2.000 € (obras conjuntas). En edificios con protección integral: 1.500 €, 2.000 € o 2.500 €.",
+   "imp": "Hasta 2.000 € por vivienda (el 15 % de la obra): 1.000 € en conservación, 1.500 € en accesibilidad y 2.000 € si se juntan. En edificios protegidos, hasta 2.500 €.",
    "abre": "2026-11-19",
    "cierra": "2027-02-19",
-   "plazo": "Tres meses desde el día siguiente a la publicación del extracto en el BOP de Alicante (publicado el 18/11/2026). Las ayudas se dan por puntuación hasta agotar los 700.000 €.",
+   "plazo": "Del 19/11/2026 al 19/02/2027. Se reparte por puntos hasta agotar 700.000 €.",
    "irpf": false,
    "fuente": "BDNS nº 942250",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/942250",
@@ -195,7 +190,8 @@
     "Al menos el 70 % de la superficie sobre rasante (sin planta baja) debe ser vivienda.",
     "Al menos el 50 % de las viviendas deben ser residencia habitual de sus ocupantes.",
     "Tener el Informe de Evaluación del Edificio (IEE.CV) registrado y el acuerdo de la comunidad aprobando las obras.",
-    "Tener proyecto o licencia de obras, o una memoria técnica con presupuesto detallado."
+    "Tener proyecto o licencia de obras, o una memoria técnica con presupuesto detallado.",
+    "Valen obras ya empezadas, o terminadas dentro de 2026."
    ],
    "docs": [
     "CIF de la comunidad de propietarios.",
@@ -237,11 +233,11 @@
    "prov": "Alicante",
    "muni": "Elche/Elx",
    "sede": "https://sede.elche.es",
-   "sedeTipo": "portada"
+   "sedeTipo": "sede"
   },
   {
    "id": "bdns-943447",
-   "estado": "espera",
+   "estado": "descartada",
    "title": "Cambio de bañera por plato de ducha en Peligros",
    "org": "PELIGROS · AYUNTAMIENTO DE PELIGROS",
    "scope": "municipal",
@@ -310,7 +306,8 @@
      "desde": "2026-12-29",
      "intentos": 1,
      "proxima": "2027-01-04"
-    }
+    },
+    "motivo_descarte": "Plazo terminado: 10 días hábiles desde el extracto (registrada el 19/11/2026)."
    },
    "muni": "Peligros",
    "edad": {
@@ -321,7 +318,7 @@
   },
   {
    "id": "bdns-943945",
-   "estado": "espera",
+   "estado": "aprobada",
    "title": "Ventanas y aislamiento en viviendas de Getafe (2ª convocatoria)",
    "org": "GETAFE · AYUNTAMIENTO DE GETAFE",
    "scope": "municipal",
@@ -334,10 +331,10 @@
     "vivienda"
    ],
    "importe": 2500,
-   "imp": "Entre el 75 % y el 100 % del coste, con máximo de 2.000 € a 2.500 € por actuación según la zona y la situación del hogar",
-   "abre": "2026-11-23",
-   "cierra": null,
-   "plazo": "20 días hábiles desde el día siguiente a la publicación del extracto en el Boletín Oficial de la Comunidad de Madrid. La fecha exacta de apertura y cierre depende de esa publicación.",
+   "imp": "Hasta 2.500 € por actuación (del 75 % al 100 % del coste; máximo entre 2.000 € y 2.500 € según el porcentaje).",
+   "abre": "2026-12-02",
+   "cierra": "2027-01-04",
+   "plazo": "Del 02/12/2026 al 04/01/2027. La obra tiene que estar terminada y pagada al pedirla.",
    "irpf": false,
    "fuente": "BDNS nº 943945",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/943945",
@@ -385,20 +382,15 @@
      "No se ha localizado la página concreta del trámite en la sede electrónica; solo consta la portada https://sede.getafe.es.",
      "El importe máximo depende del porcentaje (75-100 %) según zona y hogar; se ha indicado el tope de 2.500 €.",
      "La BDNS cita como bases reguladoras la Ordenanza General; las bases propias constan en el documento adjunto."
-    ],
-    "espera": {
-     "desde": "2026-12-29",
-     "intentos": 1,
-     "proxima": "2027-01-04"
-    }
+    ]
    },
    "muni": "Getafe",
    "sede": "https://sede.getafe.es",
-   "sedeTipo": "portada"
+   "sedeTipo": "sede"
   },
   {
    "id": "bdns-944688",
-   "estado": "espera",
+   "estado": "descartada",
    "title": "Rehabilitación de viviendas privadas en Valsequillo de Gran Canaria",
    "org": "VALSEQUILLO DE GRAN CANARIA · AYUNTAMIENTO DE VALSEQUILLO DE GRAN CANARIA",
    "scope": "municipal",
@@ -467,7 +459,8 @@
      "intentos": 1,
      "proxima": "2027-01-04"
     },
-    "referencia_bases": "Bases en la sede electrónica de Valsequillo de Gran Canaria (apartado de transparencia); extracto previsto en el BOP de Las Palmas."
+    "referencia_bases": "Bases en la sede electrónica de Valsequillo de Gran Canaria (apartado de transparencia); extracto previsto en el BOP de Las Palmas.",
+    "motivo_descarte": "Plazo terminado: 20 días hábiles (registrada el 25/11/2026; la prensa y agregadores dan el 29/12)."
    },
    "prov": "Las Palmas",
    "muni": "Valsequillo De Gran Canaria",
@@ -614,7 +607,7 @@
   },
   {
    "id": "bdns-946826",
-   "estado": "espera",
+   "estado": "descartada",
    "title": "Rehabilitación de viviendas en La Aldea de San Nicolás",
    "org": "ALDEA DE SAN NICOLÁS, LA · AYUNTAMIENTO DE ALDEA DE SAN NICOLÁS, LA",
    "scope": "municipal",
@@ -690,7 +683,8 @@
      "desde": "2026-12-29",
      "intentos": 1,
      "proxima": "2027-01-04"
-    }
+    },
+    "motivo_descarte": "Plazo terminado: 15 días hábiles (registrada el 03/12/2026; fin estimado 30/12)."
    },
    "prov": "Las Palmas",
    "muni": "Aldea De San Nicolás, La",
@@ -699,7 +693,7 @@
   },
   {
    "id": "bdns-948063",
-   "estado": "espera",
+   "estado": "aprobada",
    "title": "Rehabilitación de viviendas en Ulldecona y barrios",
    "org": "ULLDECONA · AYUNTAMIENTO DE ULLDECONA",
    "scope": "municipal",
@@ -714,21 +708,20 @@
     "edificio"
    ],
    "importe": 10000,
-   "imp": "20 % de los gastos justificados, hasta 10.000 € por beneficiario (40 % en la zona prioritaria)",
-   "abre": "2026-12-11",
+   "imp": "Hasta 10.000 € (el 20 % de la obra, o el 40 % dentro de las Murades).",
+   "abre": null,
    "cierra": "2027-01-31",
-   "plazo": "Empieza al día siguiente de publicarse la convocatoria en el Boletín Oficial de la Provincia de Tarragona y termina el 31 de enero de 2027.",
+   "plazo": "Hasta el 31/01/2027. Hay 25.000 € en total: si no llega para todos, se reparte.",
    "irpf": false,
    "fuente": "BDNS nº 948063",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/948063",
-   "resumen": "El Ayuntamiento de Ulldecona paga el 20 % de las obras de rehabilitación de viviendas en el casco urbano y los barrios, con un máximo de 10.000 €. Si la vivienda está dentro de la zona prioritaria (las Murades), paga el 40 %. Vale para fachadas, cubiertas, problemas estructurales, accesibilidad y aislamiento térmico o acústico. Las obras necesitan licencia y no pueden empezar antes de tenerla.",
+   "resumen": "El Ayuntamiento de Ulldecona paga el 20 % de las obras de rehabilitación de viviendas en el casco urbano y los barrios, con un máximo de 10.000 €; el 40 % dentro de las Murades. Vale para fachadas, cubiertas, estructura, accesibilidad y aislamiento. La bolsa es pequeña (25.000 €): si hay muchas solicitudes, cada ayuda baja.",
    "req": [
-    "Ser propietario, arrendatario, usufructuario o tener otro título legal sobre la vivienda.",
-    "Pueden pedirla personas físicas y comunidades de propietarios; quedan excluidos promotores y quienes se dedican profesionalmente al alquiler.",
-    "La vivienda debe estar en el casco urbano de Ulldecona o en sus barrios.",
-    "Tener más de 50 años y no haber tenido una gran rehabilitación en los últimos 10 años.",
-    "No empezar las obras antes de tener la licencia; no valen licencias concedidas antes del 1 de diciembre de 2025.",
-    "No recibir otra ayuda para lo mismo: es incompatible con otras subvenciones."
+    "Ser propietario, inquilino o usufructuario de la vivienda (también comunidades de propietarios; no promotores ni quien alquila como negocio).",
+    "Antigüedad: el edificio tiene más de 50 años y no se ha rehabilitado a fondo en los últimos 10.",
+    "La vivienda está en el casco urbano de Ulldecona o en sus barrios.",
+    "No empezar las obras antes de tener la licencia; no valen licencias anteriores al 1 de diciembre de 2025.",
+    "No haber recibido esta ayuda para lo mismo en el mismo inmueble en los últimos 10 años."
    ],
    "docs": [
     "Solicitud en el modelo normalizado del Ayuntamiento.",
@@ -763,20 +756,16 @@
      "No consta la dirección de la sede electrónica para presentar la solicitud ni el modelo normalizado.",
      "La fecha de publicación en el BOPT no consta, por lo que no se sabe el día de apertura; la BDNS indica 2026-12-11 como fecha de recepción y cierre 2027-02-01, mientras el decreto fija el cierre el 31-01-2027.",
      "Comprobar el plazo de ejecución y justificación según la licencia de obras."
-    ],
-    "espera": {
-     "desde": "2026-12-29",
-     "intentos": 1,
-     "proxima": "2027-01-04"
-    }
+    ]
    },
    "prov": "Tarragona",
    "muni": "Ulldecona",
-   "sedeTipo": "ninguna"
+   "sedeTipo": "ninguna",
+   "sede": "https://www.ulldecona.cat"
   },
   {
    "id": "bdns-948704",
-   "estado": "pendiente",
+   "estado": "descartada",
    "title": "Rehabilitación de edificios y viviendas en Galicia (IGVS 2027)",
    "org": "GALICIA · INSTITUTO GALLEGO DE LA VIVIENDA Y SUELO (IGVS)",
    "scope": "autonomica",
@@ -844,7 +833,8 @@
      "El importe máximo indicado es orientativo (suma por tipo de actuación); conviene comprobar el límite total por vivienda.",
      "La BDNS indica 19.705.000 € de presupuesto y las bases 23.000.000 €.",
      "La URL de bases de la BDNS apunta a un índice del DOG, no al texto de la resolución."
-    ]
+    ],
+    "motivo_descarte": "Duplicada: es la misma convocatoria que bdns-948702 (mismo texto del DOG)."
    },
    "sedeTipo": "portada",
    "sede": "https://sede.xunta.gal",
@@ -852,7 +842,7 @@
   },
   {
    "id": "bdns-948702",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "title": "Rehabilitación de edificios y viviendas en Galicia 2027",
    "org": "GALICIA · INSTITUTO GALLEGO DE LA VIVIENDA Y SUELO (IGVS)",
    "scope": "autonomica",
@@ -867,18 +857,18 @@
     "edificio"
    ],
    "importe": 20500,
-   "imp": "Línea A: hasta 8.000 € por vivienda en seguridad, hasta 13.000 € en accesibilidad (18.000 € o 20.500 € si hay discapacidad o mayores de 65) y hasta 20.500 € en eficiencia. Línea B: hasta el 80 % con máximo de 15.000 € o 18.000 € en accesibilidad, y hasta el 40 % con máximo de 7.500 € en envolvente. Ayuda adicional por vulnerabilidad: hasta el 100 % del coste, con límites por vivienda.",
+   "imp": "Hasta 20.500 € por vivienda para rehabilitar el edificio o la casa entera (ahorro de energía, o accesibilidad si vive alguien con un 65 % de discapacidad), más 8.000 € en seguridad. Obras dentro de un piso: hasta 18.000 € en accesibilidad con discapacidad y 7.500 € en ventanas o aislamiento. Con pocos ingresos, más.",
    "abre": "2027-01-11",
    "cierra": "2027-03-11",
-   "plazo": "Del 11 de enero de 2027 (9:00 h) al 11 de marzo de 2027 (14:00 h). Se cierra antes si se agota el crédito. Puede ampliarse por resolución publicada en el DOG.",
+   "plazo": "Del 11/01/2027 (9:00) al 11/03/2027 (14:00), o hasta que se acabe el dinero (23 millones). Por orden de llegada.",
    "irpf": false,
    "fuente": "BDNS nº 948702",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/948702",
    "resumen": "El Instituto Gallego de la Vivienda y Suelo (IGVS) paga obras de rehabilitación en edificios de viviendas, viviendas unifamiliares y viviendas dentro de edificios colectivos. La línea A es para la rehabilitación integral de edificios y unifamiliares. La línea B es para obras dentro de una vivienda. Las obras pueden ser de seguridad, accesibilidad, eficiencia energética, retirada de amianto o eliminación de radón. El edificio debe estar terminado antes de 2006. Las ayudas se dan por orden de llegada, hasta agotar el crédito (23 millones de euros). Hay una ayuda adicional de hasta el 100 % para hogares con ingresos bajos.",
    "req": [
     "Ser propietario o usufructuario (o arrendatario con permiso expreso en el contrato) de la vivienda o del edificio, o ser comunidad de propietarios.",
-    "En la línea B, la vivienda debe ser tu domicilio habitual y estar empadronado en ella.",
     "El edificio o la vivienda debe estar terminado antes de 2006.",
+    "En la línea B, la vivienda debe ser tu domicilio habitual y estar empadronado en ella.",
     "Las obras no pueden haberse iniciado antes del 1 de enero de 2026 ni estar terminadas cuando se publique la convocatoria.",
     "Las obras deben cumplir la normativa técnica y urbanística. Si afectan a elementos comunes, necesitan el acuerdo de la comunidad.",
     "No se paga obra nueva, ampliaciones, cambios de uso ni calderas de combustible fósil."
@@ -921,13 +911,13 @@
      "El importe de 20.500 € es el máximo por vivienda en eficiencia; hay otros máximos según actuación y ayuda adicional."
     ]
    },
-   "sedeTipo": "portada",
+   "sedeTipo": "sede",
    "programa": "plan-estatal-vivienda-2026-2030",
    "sede": "https://sede.xunta.gal"
   },
   {
    "id": "bdns-950579",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "title": "Obras en fachadas de edificios residenciales en Torrelavega",
    "org": "TORRELAVEGA · AYUNTAMIENTO DE TORRELAVEGA",
    "scope": "municipal",
@@ -939,11 +929,11 @@
     "vivienda",
     "edificio"
    ],
-   "importe": 12000,
-   "imp": "Entre el 20 % y el 66 % de la obra, con un máximo de 2.500 € a 12.000 € según el tipo de edificio (fachadas: hasta 4.000 €; edificios catalogados: hasta 12.000 €)",
+   "importe": 4000,
+   "imp": "Hasta 4.000 € por edificio en fachadas (20 % o 30 % de la obra). Edificios catalogados: hasta 12.000 € (hasta el 66 %).",
    "abre": "2026-12-31",
    "cierra": "2027-02-01",
-   "plazo": "Un mes desde el día siguiente a la publicación del extracto en el BOC. La BDNS indica del 31/12/2026 al 01/02/2027. No empieces las obras antes de que te concedan la ayuda.",
+   "plazo": "Del 31/12/2026 al 01/02/2027. Hay 50.000 € en total.",
    "irpf": false,
    "fuente": "BDNS nº 950579",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950579",
@@ -995,7 +985,7 @@
    },
    "prov": "Cantabria",
    "muni": "Torrelavega",
-   "sedeTipo": "portada",
+   "sedeTipo": "sede",
    "sede": "https://sede.torrelavega.es"
   }
  ],

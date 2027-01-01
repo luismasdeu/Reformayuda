@@ -50,6 +50,8 @@ def main():
         if estado.startswith("aprob") or estado == "publicar":
             limpia = {k: v for k, v in c.items() if k not in ("estado", "_revisar")}
             limpia["revisada"] = hoy.isoformat()
+            if not limpia.get("abre"):  # sin fecha de apertura fallan la web, las páginas y los avisos
+                limpia["abre"] = hoy.isoformat()
             if neutralizar(limpia):  # sin frases en primera persona de la IA
                 print(f"Texto neutralizado: {limpia['id']}")
             if (c.get("_revisar") or {}).get("ia", {}).get("recomendacion", "").startswith("publicada sola"):
