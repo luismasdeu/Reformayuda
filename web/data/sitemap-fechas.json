@@ -18,8 +18,8 @@
 "id": "bdns-935742"
 },
 "/ayudas/accesibilidad-y-fachadas-de-edificios-residenciales-en-torrent/": {
-"f": "2026-12-23",
-"h": "e200fa84a61cc841",
+"f": "2027-01-01",
+"h": "37485e1a075e5c32",
 "id": "bdns-940941"
 },
 "/ayudas/adaptacion-a-inundaciones-de-viviendas-en-esquiroz-y-salinas/": {
@@ -29,12 +29,12 @@
 },
 "/ayudas/adaptacion-de-banos-en-viviendas-en-manresa/": {
 "f": "2027-01-01",
-"h": "74e1f61e050af345",
+"h": "e1fca6a2bd3504e2",
 "id": "bdns-937551"
 },
 "/ayudas/ascensores-y-eliminacion-de-barreras-en-viviendas-de-xirivella/": {
-"f": "2026-12-23",
-"h": "8f16a028d4590c8a",
+"f": "2027-01-01",
+"h": "50866e396ea4370d",
 "id": "bdns-942425"
 },
 "/ayudas/bonificacion-del-ibi-por-instalar-placas-solares/": {
@@ -64,7 +64,7 @@
 },
 "/ayudas/fachadas-de-piedra-natural-en-vilalba-dels-arcs/": {
 "f": "2027-01-01",
-"h": "fa385fed41bc810f",
+"h": "74540fa8d0e131dc",
 "id": "bdns-939227"
 },
 "/ayudas/obras-de-accesibilidad-y-conservacion-en-comunidades-de-villa-del-prad/": {
@@ -76,6 +76,11 @@
 "f": "2027-01-01",
 "h": "2bba52102e7712de",
 "id": "bdns-951548"
+},
+"/ayudas/obras-en-fachadas-de-edificios-residenciales-en-torrelavega/": {
+"f": "2027-01-01",
+"h": "02279c091c9fc0b7",
+"id": "bdns-950579"
 },
 "/ayudas/plan-estatal-de-vivienda-2026-2030-rehabilitacion-de-edificios/": {
 "f": "2027-01-01",
@@ -92,14 +97,24 @@
 "h": "fa4f57f99d4d0405",
 "id": "bdns-946695"
 },
+"/ayudas/rehabilitacion-de-edificios-de-viviendas-en-barakaldo/": {
+"f": "2027-01-01",
+"h": "00224478b2ea5b48",
+"id": "bdns-939915"
+},
 "/ayudas/rehabilitacion-de-edificios-en-barcelona/": {
 "f": "2027-01-01",
-"h": "87f29f1c715c27f2",
+"h": "ca8b480635cec875",
 "id": "bdns-952610"
+},
+"/ayudas/rehabilitacion-de-edificios-y-viviendas-en-galicia-2027/": {
+"f": "2027-01-01",
+"h": "f1e0d228b2998542",
+"id": "bdns-948702"
 },
 "/ayudas/rehabilitacion-de-fachadas-en-navata/": {
 "f": "2027-01-01",
-"h": "7d7254c10310787c",
+"h": "d4d7ecee5ed4bc9f",
 "id": "bdns-937189"
 },
 "/ayudas/rehabilitacion-de-inmuebles-en-el-almendro-huelva/": {
@@ -108,19 +123,24 @@
 "id": "bdns-933040"
 },
 "/ayudas/rehabilitacion-de-inmuebles-en-el-casco-urbano-de-agullent/": {
-"f": "2026-12-23",
-"h": "136351e03d7be7e6",
+"f": "2027-01-01",
+"h": "375b4f7a25d833d0",
 "id": "bdns-941340"
 },
 "/ayudas/rehabilitacion-de-viviendas-en-el-rural-de-galicia-2027/": {
-"f": "2026-12-24",
-"h": "b7a39e8f8b1fdfa9",
+"f": "2027-01-01",
+"h": "76a475fd6e0d7bfa",
 "id": "bdns-950420"
 },
 "/ayudas/rehabilitacion-de-viviendas-en-tacoronte/": {
 "f": "2027-01-01",
 "h": "7077d46e2aa4ff0b",
 "id": "bdns-942439"
+},
+"/ayudas/rehabilitacion-de-viviendas-en-ulldecona-y-barrios/": {
+"f": "2027-01-01",
+"h": "9fd151af1a966f04",
+"id": "bdns-948063"
 },
 "/ayudas/rehabilitacion-de-viviendas-habituales-en-arrecife/": {
 "f": "2027-01-01",
@@ -138,14 +158,19 @@
 "id": "bdns-946358"
 },
 "/ayudas/rehabilitacion-de-viviendas-vacias-en-durango-bizigune/": {
-"f": "2026-12-12",
-"h": "d43b2334c1d93473",
+"f": "2027-01-01",
+"h": "4ed3249ef8019149",
 "id": "bdns-935296"
 },
 "/ayudas/rehabilitacion-de-viviendas-y-edificios-en-palafrugell/": {
 "f": "2027-01-01",
-"h": "3242d0575a47eb47",
+"h": "efe1c32a9966e75f",
 "id": "bdns-950249"
+},
+"/ayudas/rehabilitacion-y-accesibilidad-de-edificios-en-elche/": {
+"f": "2027-01-01",
+"h": "11cd30901b9aaa1e",
+"id": "bdns-942250"
 },
 "/ayudas/rehabilitacion-y-eficiencia-energetica-de-viviendas-y-edificios/": {
 "f": "2026-12-13",
@@ -153,19 +178,24 @@
 "id": "bdns-933977"
 },
 "/ayudas/reparacion-de-fachadas-danadas-por-la-dana-en-la-c-valenciana/": {
-"f": "2026-12-23",
-"h": "4331a331df65d5a9",
+"f": "2027-01-01",
+"h": "c824e46c688aecd9",
 "id": "bdns-935567"
 },
 "/ayudas/reparacion-o-sustitucion-de-ascensores-danados-por-la-dana-c-valencian/": {
-"f": "2026-12-23",
-"h": "d70f25a98ea3dae7",
+"f": "2027-01-01",
+"h": "bf01a4ebc6a09f81",
 "id": "bdns-935530"
 },
 "/ayudas/reparar-viviendas-danadas-por-incendios-en-la-sierra-oeste-de-madrid/": {
 "f": "2026-12-15",
 "h": "9beaf90f6404450d",
 "id": "bdns-940275"
+},
+"/ayudas/ventanas-y-aislamiento-en-viviendas-de-getafe-2-convocatoria/": {
+"f": "2027-01-01",
+"h": "31d850ca5b419661",
+"id": "bdns-943945"
 },
 "/cookies/": {
 "f": "2026-12-03",
@@ -180,8 +210,8 @@
 "h": "5d6200766d6a2d4b"
 },
 "/programas/": {
-"f": "2026-12-03",
-"h": "5ee5ef3066b03802"
+"f": "2027-01-01",
+"h": "9f637622dcb838ea"
 },
 "/programas/ayudas-next-generation-rehabilitacion/": {
 "f": "2026-12-12",
@@ -192,8 +222,8 @@
 "h": "b18e924a7ce4a89e"
 },
 "/programas/plan-estatal-vivienda-2026-2030/": {
-"f": "2026-12-12",
-"h": "3d9b269ed0c5c8d3"
+"f": "2027-01-01",
+"h": "7b6c36d1ab427879"
 },
 "/programas/plan-rehabilita-madrid/": {
 "f": "2026-12-03",
@@ -212,16 +242,16 @@
 "h": "6f94e0ead6615b96"
 },
 "/que-es-obrayuda/": {
-"f": "2026-12-31",
-"h": "024745c1b362a609"
+"f": "2027-01-01",
+"h": "24f9192ebe99a6b2"
 },
 "/subvenciones/": {
 "f": "2027-01-01",
-"h": "9b5df26d455c7211"
+"h": "600402d36eb7a576"
 },
 "/subvenciones/accesibilidad/": {
 "f": "2027-01-01",
-"h": "05f25597e17b5a42"
+"h": "b7708bcecaed8a28"
 },
 "/subvenciones/aerotermia/": {
 "f": "2027-01-01",
@@ -257,11 +287,15 @@
 },
 "/subvenciones/cantabria/": {
 "f": "2027-01-01",
-"h": "b708c5ea88ad2513"
+"h": "b5033dac44fb1b0e"
 },
 "/subvenciones/cantabria/accesibilidad/": {
 "f": "2027-01-01",
 "h": "70f9ee6cd986553f"
+},
+"/subvenciones/cantabria/rehabilitacion-y-reforma/": {
+"f": "2027-01-01",
+"h": "2db632c1e3c84445"
 },
 "/subvenciones/castilla-la-mancha/": {
 "f": "2027-01-01",
@@ -285,39 +319,47 @@
 },
 "/subvenciones/cataluna/": {
 "f": "2027-01-01",
-"h": "31590cfa422db9f5"
+"h": "a18db0e825dd6d9a"
 },
 "/subvenciones/cataluna/accesibilidad/": {
 "f": "2027-01-01",
-"h": "524881f66c250c33"
+"h": "7d87e37cfa530a0b"
 },
 "/subvenciones/cataluna/eficiencia-energetica/": {
 "f": "2027-01-01",
-"h": "8fcb710f149dbb28"
+"h": "b0517a3dee568f57"
 },
 "/subvenciones/cataluna/rehabilitacion-y-reforma/": {
 "f": "2027-01-01",
-"h": "23b9c7581091c95a"
+"h": "17d6fb5bbe4032e1"
 },
 "/subvenciones/comunidad-de-madrid/": {
 "f": "2027-01-01",
-"h": "130e492e04b37d6a"
+"h": "913e8474c8fb6578"
 },
 "/subvenciones/comunidad-de-madrid/accesibilidad/": {
 "f": "2027-01-01",
 "h": "3c3fa1516c2139e9"
 },
+"/subvenciones/comunidad-de-madrid/eficiencia-energetica/": {
+"f": "2027-01-01",
+"h": "9637fd269d39d2b3"
+},
 "/subvenciones/comunidad-de-madrid/rehabilitacion-y-reforma/": {
 "f": "2027-01-01",
 "h": "0f2174cd7f4c37bd"
 },
+"/subvenciones/comunidad-de-madrid/ventanas/": {
+"f": "2027-01-01",
+"h": "5b9361de9e407752"
+},
 "/subvenciones/comunitat-valenciana/": {
 "f": "2027-01-01",
-"h": "2609ec9dcda32e7d"
+"h": "3935159055aafd50"
 },
 "/subvenciones/comunitat-valenciana/accesibilidad/": {
 "f": "2027-01-01",
-"h": "4648ea065ce3b5c5"
+"h": "e6df9ac68230c40d"
 },
 "/subvenciones/comunitat-valenciana/construir-vivienda/": {
 "f": "2027-01-01",
@@ -325,7 +367,7 @@
 },
 "/subvenciones/comunitat-valenciana/rehabilitacion-y-reforma/": {
 "f": "2027-01-01",
-"h": "48d46cc15fbe43d2"
+"h": "c575a0fc21d6c61a"
 },
 "/subvenciones/construir-vivienda/": {
 "f": "2027-01-01",
@@ -333,7 +375,7 @@
 },
 "/subvenciones/eficiencia-energetica/": {
 "f": "2027-01-01",
-"h": "89cb380e08cc2538"
+"h": "ec31d73fd3f646c0"
 },
 "/subvenciones/extremadura/": {
 "f": "2027-01-01",
@@ -345,19 +387,19 @@
 },
 "/subvenciones/galicia/": {
 "f": "2027-01-01",
-"h": "eacc23050d1ca05c"
+"h": "e5d7742146f26104"
 },
 "/subvenciones/galicia/accesibilidad/": {
 "f": "2027-01-01",
-"h": "855235718d3e98ed"
+"h": "f072005c8fd881ef"
 },
 "/subvenciones/galicia/eficiencia-energetica/": {
 "f": "2027-01-01",
-"h": "a68ea40a0104d378"
+"h": "24ef8232ddc64d17"
 },
 "/subvenciones/galicia/rehabilitacion-y-reforma/": {
 "f": "2027-01-01",
-"h": "ac741ae1ac263f0f"
+"h": "4a3ebf809f09fa03"
 },
 "/subvenciones/la-rioja/": {
 "f": "2027-01-01",
@@ -377,11 +419,19 @@
 },
 "/subvenciones/pais-vasco/": {
 "f": "2027-01-01",
-"h": "1648a2809219bb6b"
+"h": "315afccb46673bd9"
+},
+"/subvenciones/pais-vasco/accesibilidad/": {
+"f": "2027-01-01",
+"h": "74f4261d2d5f81b4"
+},
+"/subvenciones/pais-vasco/eficiencia-energetica/": {
+"f": "2027-01-01",
+"h": "3f609665bd5fbcaa"
 },
 "/subvenciones/pais-vasco/rehabilitacion-y-reforma/": {
 "f": "2027-01-01",
-"h": "8bb4658462b6dcff"
+"h": "4ab4752c162ff99b"
 },
 "/subvenciones/placas-solares/": {
 "f": "2027-01-01",
@@ -389,10 +439,10 @@
 },
 "/subvenciones/rehabilitacion-y-reforma/": {
 "f": "2027-01-01",
-"h": "951f22b104d83dc7"
+"h": "579770e970197300"
 },
 "/subvenciones/ventanas/": {
 "f": "2027-01-01",
-"h": "e575e8b91919f06d"
+"h": "e837a63a03d97dc4"
 }
 }

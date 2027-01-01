@@ -1,6 +1,6 @@
 {
  "_leeme": "Ayudas publicadas en la app. Edita con cuidado: el formato se comprueba antes de publicar (scripts/validar.py).",
- "actualizado": "2026-12-31",
+ "actualizado": "2027-01-01",
  "ayudas": [
   {
    "id": "pev-rehab",
@@ -1570,6 +1570,329 @@
    "sede": "https://www.juntaex.es/w/0732025",
    "sedeTipo": "sede",
    "revisada": "2026-12-31"
+  },
+  {
+   "id": "bdns-939915",
+   "title": "Rehabilitación de edificios de viviendas en Barakaldo",
+   "org": "BARAKALDO · AYUNTAMIENTO DE BARAKALDO",
+   "scope": "municipal",
+   "ccaa": "País Vasco",
+   "tipo": [
+    "eficiencia",
+    "accesibilidad",
+    "rehabilitacion"
+   ],
+   "dest": [
+    "edificio"
+   ],
+   "importe": 0,
+   "imp": "Del 10 % al 50 % de la obra según tus ingresos, y un 10 % más con hijos menores.",
+   "abre": "2026-11-14",
+   "cierra": "2027-02-15",
+   "plazo": "Hasta el 15/02/2027, con la obra ya terminada.",
+   "irpf": false,
+   "fuente": "BDNS nº 939915",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/939915",
+   "resumen": "El Ayuntamiento de Barakaldo paga una parte de las obras en elementos comunes de edificios de viviendas. Valen obras de seguridad, accesibilidad, habitabilidad y eficiencia energética. Las ayudas son para particulares con ingresos limitados. Las obras deben estar terminadas desde el 10 de diciembre de 2025. El porcentaje de ayuda depende de tus ingresos.",
+   "req": [
+    "Ser persona física y haber promovido la obra en elementos comunes del edificio.",
+    "Haber terminado la obra entre el 10 de diciembre de 2025 y el último día del plazo de solicitud.",
+    "Tener ingresos anuales computables de 58.016 € o menos (referidos a 2025).",
+    "No tener dinero y valores por 66.304 € o más.",
+    "Cumplir los requisitos de los artículos 5, 6 y 7 de las bases reguladoras.",
+    "La obra debe ser de seguridad, accesibilidad, habitabilidad o eficiencia energética."
+   ],
+   "docs": [
+    "Informe de Inspección Técnica del Edificio (salvo que ya lo hayas entregado al Ayuntamiento).",
+    "Certificado de fin de obra.",
+    "Liquidación de la obra firmada por la dirección de obra y facturas finales (o relación de facturas si no hay dirección de obra).",
+    "Solicitud firmada y DNI de todas las personas solicitantes.",
+    "Certificado de la comunidad de propietarios con tu porcentaje de participación y el estado de deudas.",
+    "Declaraciones responsables sobre prohibiciones para recibir subvenciones y sobre otras ayudas.",
+    "Datos bancarios (documento de datos de terceros)."
+   ],
+   "pasos": [
+    "Comprueba que tus ingresos de 2025 no superan 58.016 € y que la obra está terminada.",
+    "Espera a que se publique el extracto en el BOB: desde el día siguiente tienes 3 meses.",
+    "Reúne los certificados, facturas, informe de inspección y declaraciones.",
+    "Pide a la comunidad de propietarios el certificado de participación y de deudas.",
+    "Presenta la solicitud en el Registro General Electrónico del Ayuntamiento de Barakaldo.",
+    "Espera la resolución, que debe llegar en menos de 3 meses desde el cierre del plazo."
+   ],
+   "prov": "Bizkaia",
+   "muni": "Barakaldo",
+   "sede": "https://eretza.com",
+   "sedeTipo": "web",
+   "revisada": "2027-01-01"
+  },
+  {
+   "id": "bdns-942250",
+   "title": "Rehabilitación y accesibilidad de edificios en Elche",
+   "org": "ELCHE/ELX · AYUNTAMIENTO DE ELCHE/ELX",
+   "scope": "municipal",
+   "ccaa": "Comunitat Valenciana",
+   "tipo": [
+    "accesibilidad",
+    "rehabilitacion"
+   ],
+   "dest": [
+    "edificio"
+   ],
+   "importe": 2000,
+   "imp": "Hasta 2.000 € por vivienda (el 15 % de la obra): 1.000 € en conservación, 1.500 € en accesibilidad y 2.000 € si se juntan. En edificios protegidos, hasta 2.500 €.",
+   "abre": "2026-11-19",
+   "cierra": "2027-02-19",
+   "plazo": "Del 19/11/2026 al 19/02/2027. Se reparte por puntos hasta agotar 700.000 €.",
+   "irpf": false,
+   "fuente": "BDNS nº 942250",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/942250",
+   "resumen": "El Ayuntamiento de Elche da ayudas a comunidades de propietarios para obras de conservación (estructura, fachadas, cubiertas), ornato de fachadas y mejora de la accesibilidad (ascensores, rampas, salvaescaleras) en edificios de viviendas. La ayuda es del 15 % del coste, con un máximo por vivienda y local. Se conceden por puntuación hasta agotar los 700.000 € disponibles.",
+   "req": [
+    "Ser comunidad de propietarios, agrupación, cooperativa o propietario único de un edificio de viviendas colectivo en Elche.",
+    "No valen las viviendas unifamiliares, las residencias de estudiantes ni los edificios de alquiler turístico.",
+    "El edificio debe estar terminado antes de 2001 (salvo accesibilidad con una persona con discapacidad superior al 33 %).",
+    "Al menos el 70 % de la superficie sobre rasante (sin planta baja) debe ser vivienda.",
+    "Al menos el 50 % de las viviendas deben ser residencia habitual de sus ocupantes.",
+    "Tener el Informe de Evaluación del Edificio (IEE.CV) registrado y el acuerdo de la comunidad aprobando las obras.",
+    "Tener proyecto o licencia de obras, o una memoria técnica con presupuesto detallado.",
+    "Valen obras ya empezadas, o terminadas dentro de 2026."
+   ],
+   "docs": [
+    "CIF de la comunidad de propietarios.",
+    "DNI del representante y documento que acredite la representación.",
+    "Proyecto o memoria técnica de las obras con presupuesto desglosado.",
+    "Informe de Evaluación del Edificio inscrito en el registro autonómico.",
+    "Certificado del acuerdo de la comunidad aprobando la obra (Anexo II).",
+    "Certificados de estar al corriente con Hacienda y la Seguridad Social (si no autorizas su consulta).",
+    "Certificado de discapacidad, solo en obras de accesibilidad si procede."
+   ],
+   "pasos": [
+    "Consigue el Informe de Evaluación del Edificio y regístralo.",
+    "Aprueba las obras en junta de propietarios y pide el certificado del acuerdo.",
+    "Prepara el proyecto o la memoria técnica con presupuesto desglosado.",
+    "Presenta la solicitud (Anexo I) en la sede electrónica del Ayuntamiento con toda la documentación.",
+    "Tras la concesión, comunica el inicio de obras (Anexo III) en 4 meses y termina en 16 meses como máximo.",
+    "Pide el pago (Anexo IV) en un mes desde el fin de obra, con facturas, justificantes de pago y fotos del cartel."
+   ],
+   "prov": "Alicante",
+   "muni": "Elche/Elx",
+   "sede": "https://sede.elche.es",
+   "sedeTipo": "sede",
+   "revisada": "2027-01-01"
+  },
+  {
+   "id": "bdns-943945",
+   "title": "Ventanas y aislamiento en viviendas de Getafe (2ª convocatoria)",
+   "org": "GETAFE · AYUNTAMIENTO DE GETAFE",
+   "scope": "municipal",
+   "ccaa": "Comunidad de Madrid",
+   "tipo": [
+    "eficiencia",
+    "ventanas"
+   ],
+   "dest": [
+    "vivienda"
+   ],
+   "importe": 2500,
+   "imp": "Hasta 2.500 € por actuación (del 75 % al 100 % del coste; máximo entre 2.000 € y 2.500 € según el porcentaje).",
+   "abre": "2026-12-02",
+   "cierra": "2027-01-04",
+   "plazo": "Del 02/12/2026 al 04/01/2027. La obra tiene que estar terminada y pagada al pedirla.",
+   "irpf": false,
+   "fuente": "BDNS nº 943945",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/943945",
+   "resumen": "El Ayuntamiento de Getafe ayuda a pagar el cambio de ventanas (Línea 1) o el aislamiento por el interior (Línea 2) en viviendas de edificios construidos en 1996 o antes. Hay dos vías: solicitud nueva (obra ya hecha y pagada, para quien no fue beneficiario en 2026 en esa línea) y solicitud complementaria (para quien cobró una ayuda reducida en la primera convocatoria 2026). Hay que estar empadronado en la vivienda. La ayuda depende de la zona de Getafe y de la situación del hogar.",
+   "req": [
+    "Estar empadronado/a en la vivienda donde se hace la obra en Getafe.",
+    "Ser propietario/a, inquilino/a o tener otro derecho autorizado por la propiedad.",
+    "Vivir en un edificio construido en 1996 o antes, según el Catastro.",
+    "Haber hecho la obra (ventanas o aislamiento interior) entre el 16 de julio de 2025 y el último día del plazo, y haberla pagado.",
+    "Tener residencia legal en España y estar al corriente con Hacienda, Seguridad Social y el Ayuntamiento.",
+    "Solicitud nueva: no haber sido beneficiario/a en 2026 en la misma línea. Complementaria: haber cobrado una ayuda reducida por prorrateo en 2026."
+   ],
+   "docs": [
+    "Anexo I (solicitud nueva) o Anexo II (solicitud complementaria), firmado.",
+    "Título sobre la vivienda: nota simple de menos de 3 meses, contrato de alquiler o autorización de la propiedad con nota simple.",
+    "Anexo III (cuenta justificativa) con facturas y justificantes de pago.",
+    "Para ventanas: licencia o declaración responsable de obra (si no la aportas, se incorpora de oficio).",
+    "Certificado de discapacidad o libro de familia, si alegas esas circunstancias.",
+    "Certificado de titularidad de la cuenta bancaria."
+   ],
+   "pasos": [
+    "Comprueba si te corresponde solicitud nueva (Anexo I) o complementaria (Anexo II).",
+    "Reúne facturas y justificantes de pago de la obra, pagados desde una cuenta tuya.",
+    "Rellena el anexo que te corresponda y, si es solicitud nueva, el Anexo III.",
+    "Presenta la solicitud en el registro electrónico o en las oficinas del Ayuntamiento de Getafe, dentro del plazo.",
+    "Presenta una solicitud por cada línea (y, en las complementarias, por cada expediente de 2026).",
+    "Responde a cualquier requerimiento de corrección en 10 días hábiles.",
+    "Espera la resolución (máximo 6 meses); si no hay respuesta, se entiende denegada."
+   ],
+   "muni": "Getafe",
+   "sede": "https://sede.getafe.es",
+   "sedeTipo": "sede",
+   "revisada": "2027-01-01"
+  },
+  {
+   "id": "bdns-948063",
+   "title": "Rehabilitación de viviendas en Ulldecona y barrios",
+   "org": "ULLDECONA · AYUNTAMIENTO DE ULLDECONA",
+   "scope": "municipal",
+   "ccaa": "Cataluña",
+   "tipo": [
+    "eficiencia",
+    "accesibilidad",
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda",
+    "edificio"
+   ],
+   "importe": 10000,
+   "imp": "Hasta 10.000 € (el 20 % de la obra, o el 40 % dentro de las Murades).",
+   "abre": "2027-01-01",
+   "cierra": "2027-01-31",
+   "plazo": "Hasta el 31/01/2027. Hay 25.000 € en total: si no llega para todos, se reparte.",
+   "irpf": false,
+   "fuente": "BDNS nº 948063",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/948063",
+   "resumen": "El Ayuntamiento de Ulldecona paga el 20 % de las obras de rehabilitación de viviendas en el casco urbano y los barrios, con un máximo de 10.000 €; el 40 % dentro de las Murades. Vale para fachadas, cubiertas, estructura, accesibilidad y aislamiento. La bolsa es pequeña (25.000 €): si hay muchas solicitudes, cada ayuda baja.",
+   "req": [
+    "Ser propietario, inquilino o usufructuario de la vivienda (también comunidades de propietarios; no promotores ni quien alquila como negocio).",
+    "Antigüedad: el edificio tiene más de 50 años y no se ha rehabilitado a fondo en los últimos 10.",
+    "La vivienda está en el casco urbano de Ulldecona o en sus barrios.",
+    "No empezar las obras antes de tener la licencia; no valen licencias anteriores al 1 de diciembre de 2025.",
+    "No haber recibido esta ayuda para lo mismo en el mismo inmueble en los últimos 10 años."
+   ],
+   "docs": [
+    "Solicitud en el modelo normalizado del Ayuntamiento.",
+    "Declaración responsable de cumplir los requisitos.",
+    "Título sobre el inmueble (escritura o contrato) y autorización del propietario si no lo eres.",
+    "DNI o, si es comunidad de propietarios, CIF y acreditación de la representación.",
+    "Fotografías de la zona de las obras.",
+    "Presupuesto y, en obras mayores, proyecto o memoria valorada.",
+    "Declaración económica y, si pides más de 3.000 €, autorización para comprobar que estás al corriente con Hacienda y Seguridad Social."
+   ],
+   "pasos": [
+    "Comprueba que tu vivienda y tu obra cumplen los requisitos.",
+    "Pide o prepara la licencia de obras y no empieces la obra antes de tenerla.",
+    "Reúne la documentación y presenta la solicitud en el plazo.",
+    "Espera la resolución del Ayuntamiento (hasta 3 meses tras el cierre del plazo).",
+    "Haz las obras dentro del plazo de la licencia.",
+    "Justifica la obra con facturas, pagos y fotos finales antes de que termine la licencia; después se paga la ayuda."
+   ],
+   "prov": "Tarragona",
+   "muni": "Ulldecona",
+   "sedeTipo": "ninguna",
+   "sede": "https://www.ulldecona.cat",
+   "revisada": "2027-01-01"
+  },
+  {
+   "id": "bdns-948702",
+   "title": "Rehabilitación de edificios y viviendas en Galicia 2027",
+   "org": "GALICIA · INSTITUTO GALLEGO DE LA VIVIENDA Y SUELO (IGVS)",
+   "scope": "autonomica",
+   "ccaa": "Galicia",
+   "tipo": [
+    "eficiencia",
+    "accesibilidad",
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda",
+    "edificio"
+   ],
+   "importe": 20500,
+   "imp": "Hasta 20.500 € por vivienda para rehabilitar el edificio o la casa entera (ahorro de energía, o accesibilidad si vive alguien con un 65 % de discapacidad), más 8.000 € en seguridad. Obras dentro de un piso: hasta 18.000 € en accesibilidad con discapacidad y 7.500 € en ventanas o aislamiento. Con pocos ingresos, más.",
+   "abre": "2027-01-11",
+   "cierra": "2027-03-11",
+   "plazo": "Del 11/01/2027 (9:00) al 11/03/2027 (14:00), o hasta que se acabe el dinero (23 millones). Por orden de llegada.",
+   "irpf": false,
+   "fuente": "BDNS nº 948702",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/948702",
+   "resumen": "El Instituto Gallego de la Vivienda y Suelo (IGVS) paga obras de rehabilitación en edificios de viviendas, viviendas unifamiliares y viviendas dentro de edificios colectivos. La línea A es para la rehabilitación integral de edificios y unifamiliares. La línea B es para obras dentro de una vivienda. Las obras pueden ser de seguridad, accesibilidad, eficiencia energética, retirada de amianto o eliminación de radón. El edificio debe estar terminado antes de 2006. Las ayudas se dan por orden de llegada, hasta agotar el crédito (23 millones de euros). Hay una ayuda adicional de hasta el 100 % para hogares con ingresos bajos.",
+   "req": [
+    "Ser propietario o usufructuario (o arrendatario con permiso expreso en el contrato) de la vivienda o del edificio, o ser comunidad de propietarios.",
+    "El edificio o la vivienda debe estar terminado antes de 2006.",
+    "En la línea B, la vivienda debe ser tu domicilio habitual y estar empadronado en ella.",
+    "Las obras no pueden haberse iniciado antes del 1 de enero de 2026 ni estar terminadas cuando se publique la convocatoria.",
+    "Las obras deben cumplir la normativa técnica y urbanística. Si afectan a elementos comunes, necesitan el acuerdo de la comunidad.",
+    "No se paga obra nueva, ampliaciones, cambios de uso ni calderas de combustible fósil."
+   ],
+   "docs": [
+    "Escritura, nota simple o documento que acredite que eres propietario o usufructuario, si no consta en el Catastro.",
+    "Consulta catastral o escritura que acredite el uso y que el edificio es anterior a 2006.",
+    "Proyecto técnico firmado y visado, o memoria técnica si no hace falta proyecto.",
+    "Presupuesto o contrato firmado con la empresa, con las partidas desglosadas y el IVA.",
+    "Certificados de eficiencia energética actual y previsto, si pides ayuda de eficiencia (en la línea B, si supera 5.000 €).",
+    "Libro del Edificio Existente y acta del acuerdo de la comunidad (Anexo V), en la línea A.",
+    "Anexo IV de declaración responsable y fotos de las zonas afectadas."
+   ],
+   "pasos": [
+    "Prepara el proyecto o memoria técnica y el presupuesto con un técnico competente.",
+    "Si eres comunidad, aprueba las obras y la solicitud en junta y levanta acta.",
+    "Entra en la sede electrónica de la Xunta (sede.xunta.gal) con certificado o Chave365.",
+    "Presenta el Anexo I (línea A, VI406L) o el Anexo II (línea B, VI406M), con toda la documentación completa.",
+    "Si quieres la ayuda por vulnerabilidad económica, presenta también el Anexo III.",
+    "Acepta la ayuda en 10 días hábiles desde la notificación de la concesión.",
+    "Ejecuta la obra y justifica los gastos con facturas y justificantes de pago por transferencia (Anexo VI)."
+   ],
+   "sedeTipo": "sede",
+   "programa": "plan-estatal-vivienda-2026-2030",
+   "sede": "https://sede.xunta.gal",
+   "revisada": "2027-01-01"
+  },
+  {
+   "id": "bdns-950579",
+   "title": "Obras en fachadas de edificios residenciales en Torrelavega",
+   "org": "TORRELAVEGA · AYUNTAMIENTO DE TORRELAVEGA",
+   "scope": "municipal",
+   "ccaa": "Cantabria",
+   "tipo": [
+    "rehabilitacion"
+   ],
+   "dest": [
+    "vivienda",
+    "edificio"
+   ],
+   "importe": 4000,
+   "imp": "Hasta 4.000 € por edificio en fachadas (20 % o 30 % de la obra). Edificios catalogados: hasta 12.000 € (hasta el 66 %).",
+   "abre": "2026-12-31",
+   "cierra": "2027-02-01",
+   "plazo": "Del 31/12/2026 al 01/02/2027. Hay 50.000 € en total.",
+   "irpf": false,
+   "fuente": "BDNS nº 950579",
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950579",
+   "resumen": "El Ayuntamiento de Torrelavega da ayudas para reparar, conservar o restaurar fachadas de edificios de viviendas. También sirve para edificios incluidos en el Plan Especial de Protección del Patrimonio Arquitectónico. La ayuda es un porcentaje de la obra con un máximo que depende del tipo de edificio. Hay 50.000 € para toda la convocatoria, así que el porcentaje puede bajar si hay muchas solicitudes. El plazo es de un mes desde la publicación del extracto en el Boletín Oficial de Cantabria.",
+   "req": [
+    "Ser promotor de obras en fachadas de un edificio de Torrelavega, o de un edificio incluido en el Plan Especial de Protección y Catalogación.",
+    "Que al menos la mitad de las viviendas del edificio pertenezcan a propietarios distintos (salvo viviendas unifamiliares).",
+    "No empezar las obras antes de que se conceda la ayuda.",
+    "Que el edificio no esté desocupado en todas sus plantas de piso ni fuera de ordenación.",
+    "Haber presentado el Informe de Evaluación del Edificio si es obligatorio.",
+    "No hacer la obra con ánimo de lucro ni sustituir elementos que están en buen estado."
+   ],
+   "docs": [
+    "Fotocopia del NIF/CIF y documento de representación, si procede.",
+    "Plano de situación a escala 1:2000.",
+    "Fotografías actuales de la fachada a reparar.",
+    "Acta de la comunidad de vecinos que acuerde las obras y nombre representante.",
+    "Presupuesto detallado de las obras, sin IVA.",
+    "Ficha de alta de terceros y autorización para consultar Hacienda y Seguridad Social.",
+    "Proyecto arquitectónico si el edificio está catalogado."
+   ],
+   "pasos": [
+    "Reúne a la comunidad de vecinos y acordad las obras en un acta.",
+    "Pide el presupuesto detallado de la obra sin IVA.",
+    "Rellena la instancia oficial, la ficha de terceros y la autorización de Hacienda y Seguridad Social.",
+    "Presenta la solicitud con la documentación dentro del plazo de un mes.",
+    "Espera la concesión antes de empezar las obras.",
+    "Al acabar, justifica la obra (con el certificado final de la dirección técnica si la hubo) para cobrar."
+   ],
+   "prov": "Cantabria",
+   "muni": "Torrelavega",
+   "sedeTipo": "sede",
+   "sede": "https://sede.torrelavega.es",
+   "revisada": "2027-01-01"
   }
  ]
 }
