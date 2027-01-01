@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "yt:UgyPAWp6d0jGqMzOkwN4AaABAg",
+   "fuente": "YouTube",
+   "sitio": "Aerotermia en 2027: cuánto cuesta de verdad con la ayuda nueva (abre el 15 de enero)",
+   "url": "https://www.youtube.com/watch?v=-qO4m9T1_lA&lc=UgyPAWp6d0jGqMzOkwN4AaABAg",
+   "titulo": "",
+   "texto": "Una duda, yo tengo caldera de gasoleo y queria climatizar toda la casa con bombas de calor de alto rendimento tipo aire acondicionado quitando la caldera de gasoil. Para ACS voy a poner un aerotermo. En el video comentas que sólo se puede obtener la ayuda con aerotermia de agua, realmente es así? Te refieres a que no se puede obtener los CAEs o la deduccion del 60%? Si realmente no puedo con la deducción no me sale a cuenta... Aver si alguien me puede resolver estas dudas. Muchas gracias y feliz año nuevo.",
+   "autor": "@guillemmaza2538",
+   "fecha": "2026-12-31T15:45:59Z",
+   "borrador": "Buenas, por lo que sé, las ayudas para aerotermia suelen distinguir entre sistemas de agua y sistemas de aire, y no todas las convocatorias cubren los dos, así que conviene leer las bases exactas de la tuya antes de decidir. Lo de la deducción del 60% del IRPF es una cosa distinta, va por la parte fiscal y depende de la normativa vigente en el momento de la obra, así que tampoco lo daría por seguro sin comprobarlo. Lo más importante es pedir las ayudas antes de empezar la instalación y mirar lo que ofrece tu comunidad autónoma. Yo hice obrayuda.es, gratis y sin registro, donde las tengo reunidas por comunidad, por si te sirve.",
+   "motivo": "Persona particular con duda concreta sobre ayudas para aerotermia en su vivienda en España; Obrayuda le sería útil para localizar ayudas por comunidad.",
+   "estado": "pendiente",
+   "encontrado": "2027-01-01T09:45+00:00"
+  },
+  {
    "id": "yt:UgypCQNJYOXb26awCn94AaABAg",
    "fuente": "YouTube",
    "sitio": "🟢 DEDUCCION EN VIVIENDA SI MEJORAS EFICIENCIA ENERGETICA #finanzas #noticias .",
@@ -148,6 +162,7 @@
   "yt:UgyH6dSQT5pVxkvOt5p4AaABAg",
   "yt:UgyHTaMexIiRLwrdWNJ4AaABAg",
   "yt:UgyImcpgilE-1K32OP94AaABAg",
+  "yt:UgyPAWp6d0jGqMzOkwN4AaABAg",
   "yt:UgyQcr2VxFBaMgIkt6R4AaABAg",
   "yt:UgyXAj_LQD1s6YhUvt54AaABAg",
   "yt:UgyY0GR7sRWEH7p1pD54AaABAg",
@@ -167,10 +182,10 @@
   "yt:UgzmnvTnuWgixJ1Kl_p4AaABAg",
   "yt:Ugznuh6z2mFE2zED4C54AaABAg"
  ],
- "ultima": "2026-12-31T09:56+00:00",
+ "ultima": "2027-01-01T09:45+00:00",
  "fuentes": {
-  "reddit": "283 encontrados · errores: r/reformas: HTTP Error 404: Not Found … r/Spanish_Expats: 'subreddit'",
-  "rss": "5 feeds · 0 encontrados",
-  "youtube": "126 vídeos · 373 comentarios"
+  "reddit": "279 encontrados · errores: r/reformas: HTTP Error 404: Not Found … r/Spanish_Expats: 'subreddit'",
+  "rss": "5 feeds · 0 encontrados · 1 con error",
+  "youtube": "125 vídeos · 362 comentarios"
  }
 }
