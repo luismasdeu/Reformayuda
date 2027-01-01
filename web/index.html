@@ -470,6 +470,7 @@ button.loc{font:inherit;font-weight:700;color:var(--ink);cursor:pointer;padding:
 <section class="view" id="v-irpf" hidden>
   <div class="row-head"><h1 style="font-size:1.9rem">Deducción en el IRPF por tu reforma</h1></div>
   <p class="muted" style="max-width:70ch">Deducciones estatales por obras de mejora de la eficiencia energética (disposición adicional 50.ª de la Ley del IRPF). Necesitas certificado energético antes y después de la obra y pagar por tarjeta o transferencia, nunca en efectivo.</p>
+  <div class="alert info" style="margin-bottom:10px"><span><b>Para obras nuevas solo queda el 60 %</b> (todo el edificio, hasta el 31/12/2027). El 20 % y el 40 % terminaron el 31/12/2026: úsalos solo para declarar obras de 2026 con certificado final de 2026.</span></div>
   <div class="mods" id="mods"></div>
   <div class="two">
     <div class="box">
@@ -642,7 +643,7 @@ const S = {
   favs: new Set(store.get("favs",[])),
   q:"", tipos:new Set(), estado:"activas", dest:"todas", sort:"plazo",
   wiz: store.get("wiz",{}), wAid:"mad-rehab", wStep:0,
-  mod: store.get("mod",40),
+  mod: store.get("mod",60),
   obra: store.get("obra",{coste:11200,subv:0,pago:"banco",cash:0,ej:true}),
   alerts: (a=>({nuevas:a.nuevas!==false,plazos:a.plazos!==undefined?a.plazos:(a.cierre!==false||a.abre!==false)}))(store.get("alerts",{})),
   perfil: store.get("perfil",null)
@@ -1129,8 +1130,8 @@ $("#w-aid").onchange=e=>{S.wAid=e.target.value;S.wStep=0;renderWizard()};
 
 /* ---------- IRPF ---------- */
 const MODS={
-  20:{t:"Reducir demanda",d:"Calefacción y refrigeración bajan un 7 % o más",lim:5000,acc:null,ej:"Ventanas, toldos, aislamiento en tu vivienda"},
-  40:{t:"Reducir consumo",d:"Energía no renovable baja un 30 % o más, o llegas a A o B",lim:7500,acc:null,ej:"Aerotermia, aislamiento integral"},
+  20:{t:"Reducir demanda",d:"Solo obras de 2026. Calefacción y refrigeración bajan un 7 % o más",lim:5000,acc:null,ej:"Ventanas, toldos, aislamiento en tu vivienda"},
+  40:{t:"Reducir consumo",d:"Solo obras de 2026. Energía no renovable baja un 30 % o más, o llegas a A o B",lim:7500,acc:null,ej:"Aerotermia, aislamiento integral"},
   60:{t:"Obra del edificio",d:"Rehabilitación energética de todo el edificio residencial",lim:5000,acc:15000,ej:"Fachada o cubierta de la comunidad"}
 };
 function renderIrpf(){
@@ -1167,7 +1168,7 @@ function calcIrpf(){
    <label class="check"><input type="checkbox" id="cert-a" ${hasCert.a?"checked":""}><span>Tengo el certificado energético de <b>antes</b> de la obra</span></label>
    <label class="check"><input type="checkbox" id="cert-b" ${hasCert.b?"checked":""}><span>Tengo el certificado energético de <b>después</b>, registrado en mi comunidad</span></label>
    <label class="check"><input type="checkbox" id="cert-c" ${hasCert.c?"checked":""}><span>Las facturas están a mi nombre y guardo los justificantes de pago</span></label>
-   <div class="alert info">${icon("clock","ico","width:18px;height:18px")}<span>La deducción se aplica en la Renta del año en que se expide el certificado final. Obras hasta el 31/12/2026; comprueba si hay prórroga.</span></div>`;
+   <div class="alert info">${icon("clock","ico","width:18px;height:18px")}<span>${S.mod==60?"Obras hasta el 31/12/2027. Se aplica cada año por lo pagado, con el certificado final ya expedido.":"Este porcentaje ya terminó: solo vale para obras de 2026 con certificado final anterior al 1/1/2027. Se declara en la Renta de 2026."}</span></div>`;
   ["a","b","c"].forEach(k=>$("#cert-"+k).onchange=e=>{hasCert[k]=e.target.checked;store.set("cert",hasCert)});
 }
 

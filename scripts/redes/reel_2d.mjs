@@ -100,7 +100,7 @@ const publicadas = path.join(RAIZ, "docs/redes/publicadas");
 const evitar = fs.existsSync(publicadas) ? fs.readdirSync(publicadas).filter((d) => d.includes("reel") && path.resolve(publicadas, d) !== path.resolve(salida)).sort().slice(-90)
   .flatMap((d) => { try { return JSON.parse(fs.readFileSync(path.join(publicadas, d, "visuales.json"), "utf8")); } catch { return []; } }).filter(Boolean) : [];
 const elegidos = await pag.evaluate(([x, g, extra]) => window.preparar(x, g, extra), [escenas.map((e) => [e.a, e.d]),
-  escenas.map(({ tipo, texto, voz, palabra, visual, pal, cifra, pie, veredicto, comentario, banner, abajo, marca, escena, dibujo }) => ({ tipo, texto, voz, palabra, visual, pal, cifra, pie, veredicto, comentario, banner, abajo, marca, escena, dibujo })),
+  escenas.map(({ tipo, texto, voz, palabra, visual, pal, cifra, pie, veredicto, comentario, banner, abajo, marca, escena, dibujo, dinero }) => ({ tipo, texto, voz, palabra, visual, pal, cifra, pie, veredicto, comentario, banner, abajo, marca, escena, dibujo, dinero })),
   { evitar, noticia: guion.noticia ? guion.rotulo || "NUEVA AYUDA PARA OBRAS · OBRAYUDA.ES" : "" }]);
 console.log("Dibujos:", elegidos.filter((v) => v.startsWith("d:")).map((v) => v.slice(2)).join(", "));
 fs.writeFileSync(path.join(salida, "visuales.json"), JSON.stringify(elegidos) + "\n");

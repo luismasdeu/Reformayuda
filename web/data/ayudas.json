@@ -65,7 +65,7 @@
   },
   {
    "id": "irpf-ee",
-   "title": "Deducción IRPF por obras de eficiencia energética (20 %, 40 % y 60 %)",
+   "title": "Deducción IRPF por obras de eficiencia energética",
    "org": "Agencia Tributaria",
    "scope": "estatal",
    "ccaa": "all",
@@ -80,19 +80,19 @@
     "edificio"
    ],
    "importe": 9000,
-   "imp": "Hasta 1.000 €, 3.000 € o 9.000 € de deducción, según la modalidad",
+   "imp": "Obras nuevas: hasta 9.000 € de deducción (60 %, obras de todo el edificio)",
    "abre": "2021-10-06",
    "cierra": null,
-   "plazo": "20 % y 40 %: obras hasta el 31/12/2026 · 60 % (edificios): hasta el 31/12/2027",
+   "plazo": "60 % (edificios): obras hasta el 31/12/2027 · El 20 % y el 40 % terminaron: solo obras de 2026 ya certificadas",
    "irpf": true,
    "fuente": "BOE · DA 50.ª LIRPF y RDL 7/2026",
    "url": "https://sede.agenciatributaria.gob.es/Sede/vivienda-otros-inmuebles/deducciones-obras-mejora-eficiencia-energetica-viviendas.html",
    "urlTipo": "informacion",
-   "resumen": "Tres deducciones en la declaración de la renta, con requisitos, límites y plazos distintos. 20 %: por reducir al menos un 7 % la demanda de calefacción y refrigeración de tu vivienda; base máxima de 5.000 € al año, es decir, hasta 1.000 € de deducción. 40 %: por reducir al menos un 30 % el consumo de energía primaria no renovable o pasar a clase energética A o B; base máxima de 7.500 € al año, hasta 3.000 € de deducción. 60 %: solo para obras de rehabilitación energética en edificios de uso predominantemente residencial. Los 5.000 € anuales y los 15.000 € acumulados son bases máximas, no lo que te deduces: el 60 % de una base acumulada de 15.000 € da como máximo 9.000 € de deducción en total. Lo pagado que supere la base de un año puede deducirse, con el mismo límite, en los cuatro ejercicios siguientes. Calcúlala en la pestaña IRPF.",
+   "resumen": "En 2027 solo queda para obras nuevas la deducción del 60 %, la de rehabilitación energética de edificios de uso predominantemente residencial. El 20 % y el 40 % (obras en tu vivienda) terminaron el 31/12/2026: solo los puedes aplicar en la Renta si hiciste la obra en 2026 y el certificado energético final es anterior al 1/1/2027. 60 %: 5.000 € de base al año y 15.000 € acumulados, es decir, como máximo 9.000 € de deducción en total. 40 % (obras de 2026): hasta 3.000 €. 20 % (obras de 2026): hasta 1.000 €. Calcúlala en la pestaña IRPF.",
    "req": [
-    "20 % y 40 %: vivienda habitual o vivienda alquilada (o en expectativa de alquiler, si se alquila antes del 31/12/2027)",
     "60 %: ser propietario de una vivienda en un edificio de uso predominantemente residencial donde se hagan obras de rehabilitación energética",
-    "Certificado de eficiencia energética antes y después de la obra, expedido y registrado; el posterior, antes del 1/1/2027 (20 % y 40 %) o del 1/1/2028 (60 %)",
+    "20 % y 40 %: solo obras hechas en 2026 en vivienda habitual o alquilada, con el certificado final expedido antes del 1/1/2027",
+    "Certificado de eficiencia energética antes y después de la obra, expedido y registrado; en el 60 %, el posterior antes del 1/1/2028",
     "Pago con tarjeta, transferencia, cheque nominativo o ingreso en cuenta, nunca en efectivo",
     "Facturas a nombre del contribuyente"
    ],
@@ -108,7 +108,7 @@
     "Registra el certificado final en tu comunidad",
     "Aplica la deducción en Renta Web: en el 20 % y el 40 %, el año en que se expide el certificado final; en el 60 %, cada año por lo pagado, si el certificado ya está expedido"
    ],
-   "revisada": "2026-12-12"
+   "revisada": "2027-01-01"
   },
   {
    "id": "mun-ibi",

@@ -81,7 +81,7 @@ function planear(escenas, vistos) {
   return escenas.map((s, i) => {
     const x = temas(s), p = { tipo: s.tipo, palabra: s.palabra };
     p.frio = /fr[ií]o|fr[ií]a|calefac|invierno/.test(x);
-    p.dinero = /€|euros|dinero|deducci|desgrav|renta|irpf|ahorr|cobr|pagan/.test(x);
+    p.dinero = s.dinero ?? /€|euros|dinero|deducci|desgrav|renta|irpf|ahorr|cobr|pagan/.test(x);  // «dinero»: false en malas noticias
     p.papeles = /certificad|papel|factura|document|bases|convocatoria|solicit|licencia|bolet[ií]n/.test(x);
     if (s.tipo !== "cta" && s.tipo !== "cifra" && !s.veredicto) {
       const encajan = Object.keys(D).filter((n) => D[n][0].test(x));
