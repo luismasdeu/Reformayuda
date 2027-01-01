@@ -151,7 +151,7 @@ if (process.env.FOTOS) {
 
 // vídeo sin sonido, fotograma a fotograma
 const mudo = path.join(tmp, "mudo.mp4");
-const sonidos = await pag.evaluate(() => window.sonidos || []);
+const [sonidos, visuales] = await pag.evaluate(() => [window.sonidos || [], window.visualesSonido || []]);
 const ff = spawn("ffmpeg", ["-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", String(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", mudo], { stdio: ["pipe", "inherit", "inherit"] });
 const nf = Math.round(total * FPS), t0 = Date.now();
 for (let n = 0; n < nf; n++) {
@@ -163,9 +163,9 @@ for (let n = 0; n < nf; n++) {
 ff.stdin.end(); await new Promise((ok) => ff.on("close", ok));
 await nav.close();
 
-// sonido: voz + ambiente sintetizado (sonido.py); la música se agacha cuando habla la voz
+// sonido: voz + música y efectos (sonido.py); la música se agacha cuando habla la voz
 const datos = path.join(tmp, "amb.json"), fx = path.join(tmp, "fx.wav");
-fs.writeFileSync(datos, JSON.stringify({ total, pops: sonidos, escenas: escenas.map((e) => ({ a: e.a, d: e.d, amb: e.amb || [] })) }));
+fs.writeFileSync(datos, JSON.stringify({ total, pops: sonidos, escenas: escenas.map((e, i) => ({ a: e.a, d: e.d, amb: e.amb || [], visual: e.cubierta ? { tipo: "cubierta", dinero: !!e.cubierta.cifra } : visuales[i] })) }));
 execFileSync("python3", [path.join(AQUI, "sonido.py"), datos, fx], { stdio: "inherit" });
 const conVozF = escenas.filter((e) => e.mp3);
 const entradas = ["-i", mudo, "-i", fx, "-i", path.join(tmp, "fx-musica.wav")];

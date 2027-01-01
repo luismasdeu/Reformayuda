@@ -1,4 +1,4 @@
-# Ambiente del reel, todo sintetizado aquí (sin licencias de nadie): música con ritmo, viento, chimenea y efectos.
+# Sonido del reel: música con ritmo sintetizada aquí y efectos con grabaciones reales CC0 (efectos.py).
 # Uso: python sonido.py <escenas.json> <salida.wav>   escenas: {"total", "escenas": [{"a","d","amb":[...]}], "pops": [...]}
 import json, sys, wave
 import numpy as np
@@ -62,18 +62,27 @@ for b in range(int(total / paso) + 1):
 mix = guardado
 musica *= np.minimum(1, t_(total)[:N] * 1.2) * np.minimum(1, (total - t_(total)[:N]) * 1.0)
 
-for i, e in enumerate(d["escenas"]):
-    a, dur, amb = e["a"], e["d"], e.get("amb", [])
-    if i: pon(whoosh(), a - .28, .45)
-    if "golpe" in amb: pon(golpe(), a, .8)
-    if "viento" in amb: pon(viento(dur), a, .9)
-    if "calor" in amb: pon(fuego(dur), a, .25)
-    if "subida" in amb: pon(subida(1.3), a - 1.3, .5)
-    if "caida" in amb: pon(golpe(), a + .55, .6); pon(brillo(), a + dur * .65, .18)
-    if "monedas" in amb:
-        for k in range(min(3, int(dur / .32))): pon(moneda(), a + .4 + k * .32 + rng.uniform(0, .1), .12)
-    if "fiesta" in amb: pon(golpe(), a + .05, .5); pon(brillo(), a + .15, .35)
-for k, x in enumerate(d.get("pops", [])): pon(pop(420 + 90 * (k % 4)), x, .5)
+def sinteticos():
+    """Efectos fabricados de antes: quedan de reserva por si fallan las grabaciones."""
+    for i, e in enumerate(d["escenas"]):
+        a, dur, amb = e["a"], e["d"], e.get("amb", [])
+        if i: pon(whoosh(), a - .28, .45)
+        if "golpe" in amb: pon(golpe(), a, .8)
+        if "viento" in amb: pon(viento(dur), a, .9)
+        if "calor" in amb: pon(fuego(dur), a, .25)
+        if "subida" in amb: pon(subida(1.3), a - 1.3, .5)
+        if "caida" in amb: pon(golpe(), a + .55, .6); pon(brillo(), a + dur * .65, .18)
+        if "monedas" in amb:
+            for k in range(min(3, int(dur / .32))): pon(moneda(), a + .4 + k * .32 + rng.uniform(0, .1), .12)
+        if "fiesta" in amb: pon(golpe(), a + .05, .5); pon(brillo(), a + .15, .35)
+    for k, x in enumerate(d.get("pops", [])): pon(pop(420 + 90 * (k % 4)), x, .5)
+
+try:
+    from efectos import efectos
+    mix += efectos(d)
+except Exception as ex:  # noqa: BLE001 — el reel diario no se queda sin publicar por un sonido
+    print("::warning::Efectos reales no disponibles, se usan los sintéticos:", repr(ex)[:200], file=sys.stderr)
+    sinteticos()
 
 def graba(ruta, x):
     x = np.tanh(x * .9)

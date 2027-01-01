@@ -133,6 +133,13 @@ window.sonidos = [];
 window.preparar = async (tiempos, escenas, extra = {}) => {
   T = tiempos; G = escenas; noticia = extra.noticia || ""; plan = planear(escenas, extra.evitar || []); await document.fonts.ready;
   window.sonidos = plan.flatMap((p, i) => { const [a, d] = T[i]; return p.tipo === "cta" ? [a + 0.08, a + d * 0.05 + 0.05] : [a + 0.08, a + d * 0.11 + 0.1, a + d * 0.33 + 0.1]; });
+  // para efectos.py: qué dibujo sale en cada escena y qué piezas lleva, que es cuando suena cada cosa
+  window.visualesSonido = plan.map((p, i) => {
+    const s = G[i], piezas = new Set(), h = { p: (n) => (piezas.add(n), ""), t: 0, C, S, txt, azar };
+    if (p.dibujo) catalogo(h)[p.dibujo][1]();
+    return { tipo: p.tipo, dibujo: p.dibujo, piezas: [...piezas].sort((a, b) => a - b), dinero: /€|euros/.test(`${s.cifra || ""} ${s.pie || ""}`),
+      veredicto: s.veredicto && (/mito|falso/i.test(s.veredicto) ? "mal" : "ding"), marca: s.marca && (s.marca === "mal" ? "mal" : "ding") };
+  });
   return plan.flatMap((p) => [p.dibujo && "d:" + p.dibujo, p.fondo && "f:" + p.fondo, p.ropa && "r:" + p.ropa].filter(Boolean));
 };
 window.pintar = (tt) => {
