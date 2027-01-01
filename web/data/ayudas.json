@@ -1365,11 +1365,12 @@
    "muni": "Arucas",
    "sedeTipo": "ninguna",
    "pendiente_bases": {
-    "intentos": 1,
-    "proxima": "2026-12-28"
+    "intentos": 2,
+    "proxima": "2027-01-08"
    },
    "revisada": "2026-12-24",
-   "auto": "2026-12-24"
+   "auto": "2026-12-24",
+   "ia": "2027-01-01"
   },
   {
    "id": "bdns-950420",

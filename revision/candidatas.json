@@ -1,50 +1,54 @@
 {
  "_leeme": "Ayudas detectadas automáticamente en los boletines. Revísalas: pon \"estado\": \"aprobada\" o \"descartada\". Mira README.md.",
- "ultima_busqueda": "2026-12-31T13:10",
+ "ultima_busqueda": "2027-01-01T05:26",
  "candidatas": [
   {
    "id": "bdns-939709",
    "estado": "espera",
-   "title": "Rehabilitación de viviendas privadas en San Bartolomé (Lanzarote)",
+   "title": "Rehabilitación de viviendas en San Bartolomé (Lanzarote)",
    "org": "SAN BARTOLOMÉ · AYUNTAMIENTO DE SAN BARTOLOMÉ",
    "scope": "municipal",
    "ccaa": "Canarias",
    "tipo": [
     "eficiencia",
+    "accesibilidad",
     "rehabilitacion"
    ],
    "dest": [
     "vivienda"
    ],
-   "importe": 0,
-   "imp": "Importe por vivienda pendiente de confirmar en las bases",
+   "importe": 5000,
+   "imp": "Hasta 5.000 € por vivienda (el 50 % de la obra, o el 100 % si hay colectivo vulnerable)",
    "abre": "2026-11-05",
    "cierra": null,
-   "plazo": "Dos meses desde el día siguiente a la publicación de la convocatoria en el BOP de Las Palmas. La fecha exacta de apertura y cierre está pendiente de confirmar con la publicación oficial.",
+   "plazo": "2 meses a partir del día siguiente a la publicación del extracto en el BOP de Las Palmas y en la web del Ayuntamiento. La fecha exacta de publicación en el BOP no consta en el documento.",
    "irpf": false,
    "fuente": "BDNS nº 939709",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/939709",
-   "resumen": "El Ayuntamiento de San Bartolomé convoca para 2026 ayudas para rehabilitar o adecuar viviendas privadas del municipio. Cubren obras de habitabilidad, ahorro energético y elementos estructurales. Pueden pedirlas personas físicas sin actividad económica. El presupuesto total es de 323.793,18 €. El importe por vivienda está pendiente de confirmar en las bases.",
+   "resumen": "El Ayuntamiento de San Bartolomé paga la mitad de las obras de rehabilitación de tu vivienda habitual, con un máximo de 5.000 €. También cubre obras contra la pobreza energética y de accesibilidad. Si en tu hogar hay un colectivo vulnerable, la ayuda puede llegar al 100 % de la obra, con el mismo máximo. Se concede por concurrencia competitiva, hasta agotar el crédito de 323.793,18 €.",
    "req": [
-    "Ser persona física sin actividad económica.",
-    "Tener una vivienda privada en el municipio de San Bartolomé.",
-    "Hacer obras de rehabilitación o adecuación de la vivienda.",
-    "Cumplir los requisitos de ingresos y otras condiciones de las bases (pendientes de confirmar).",
-    "Presentar declaración responsable."
+    "Ser persona física mayor de edad.",
+    "Ser propietario, copropietario, usufructuario o heredero de la vivienda.",
+    "La vivienda debe ser tu domicilio habitual y permanente en San Bartolomé.",
+    "Cumplir los requisitos de la Base 5 de las bases reguladoras.",
+    "Solo se admite una solicitud por vivienda.",
+    "Estar al corriente con Hacienda, la Seguridad Social y el Ayuntamiento para cobrar la ayuda."
    ],
    "docs": [
-    "Solicitud (Anexo I).",
+    "Solicitud (Anexo I) firmada.",
     "Declaración responsable (Anexo 2).",
     "Memoria explicativa de la intervención en la vivienda (Anexo 3).",
     "Alta o modificación de datos de terceros (Anexo 4).",
-    "Autorización para consultar ingresos (Anexo 5)."
+    "Autorización de consulta de ingresos (Anexo 5).",
+    "Resto de documentos generales de la Base 11 de las bases reguladoras."
    ],
    "pasos": [
-    "Consulta la convocatoria en el BOP de Las Palmas y en la sede electrónica del Ayuntamiento.",
-    "Rellena la solicitud y los anexos.",
-    "Presenta la solicitud en la sede electrónica del Ayuntamiento dentro del plazo.",
-    "Si te la conceden, firma la aceptación de la subvención (Anexo 6).",
-    "Haz las obras y justifica el gasto con la cuenta justificativa (Anexo 7)."
+    "Comprueba que cumples los requisitos y que tu obra es subvencionable.",
+    "Descarga los impresos en la web municipal o recógelos en las oficinas.",
+    "Reúne la documentación de la Base 11.",
+    "Presenta la solicitud en el Registro del Ayuntamiento, por ORVE o en la sede electrónica antes de que acabe el plazo.",
+    "Espera la resolución (máximo 6 meses) y firma la aceptación de la subvención (Anexo 6).",
+    "Haz la obra en 2 meses desde la concesión y justifícala en otros 2 meses con la cuenta justificativa (Anexo 7)."
    ],
    "_revisar": {
     "presupuesto_total": 323793.18,
@@ -55,28 +59,31 @@
     "bases_no_corresponden": true,
     "referencia_bases": "Bases reguladoras 2024-25 publicadas en el BOP de Las Palmas (fecha y número por confirmar).",
     "ia": {
-     "fecha": "2026-12-14",
-     "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada) (extracto; bases en Bases reguladoras 2024-25 publicadas en el BOP de Las Palmas (fecha y número por confirmar).)",
+     "fecha": "2027-01-01",
+     "documento": "1 documentos de la BDNS; enlace de bases: el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada)",
      "recomendacion": "publicar",
-     "motivo": "Subvención municipal para rehabilitar o adecuar viviendas privadas (habitabilidad, ahorro energético, estructura) de personas físicas en San Bartolomé."
+     "motivo": "Subvenciona obras de rehabilitación, eficiencia energética y accesibilidad en viviendas habituales de particulares en San Bartolomé."
     },
     "confirmar": [
-     "No constan las bases ni el anuncio: importe por vivienda, porcentaje, requisitos de ingresos y obras subvencionables sin confirmar.",
-     "Fecha de publicación en el BOP sin confirmar; la apertura 2026-11-05 es una estimación (día siguiente a la fecha de recepción en la BDNS).",
-     "Las bases reguladoras figuran como 2024-25 en la BDNS, pero la sede municipal muestra unas de 2026-27: revisar cuáles se aplican.",
-     "Comprobar que el enlace del trámite corresponde a esta convocatoria."
+     "Falta la fecha de publicación del extracto en el BOP de Las Palmas: la BDNS indica apertura el día siguiente a esa publicación y la ficha previa da 2026-11-05.",
+     "Comprobar en las bases (Base 5 y Base 11) los requisitos detallados, como límites de ingresos, y la lista completa de documentos.",
+     "Las bases se citan como publicadas en el BOP Las Palmas nº 121 de 9 de octubre de 2026, pero son de 2024-25: confirmar la fecha.",
+     "No se ha localizado la página concreta del trámite en la sede electrónica."
     ],
     "espera": {
      "desde": "2026-12-29",
-     "intentos": 0,
-     "proxima": "2026-12-29"
+     "intentos": 1,
+     "proxima": "2027-01-04"
     },
     "datos_no_oficiales": true
    },
    "prov": "Las Palmas",
    "muni": "San Bartolomé",
-   "sede": "https://eadmin.sanbartolome.es/publico/procedimiento/0023",
-   "sedeTipo": "tramite"
+   "sede": "https://eadmin.sanbartolome.es/home",
+   "sedeTipo": "portada",
+   "edad": {
+    "min": 18
+   }
   },
   {
    "id": "bdns-939915",
@@ -94,29 +101,38 @@
     "edificio"
    ],
    "importe": 0,
-   "imp": "Importe por vivienda o edificio pendiente de confirmar en las bases",
+   "imp": "Del 10 % al 50 % de la obra según tus ingresos, más un 10 % si vives con hijos menores. El máximo en euros por vivienda no consta.",
    "abre": "2026-11-04",
    "cierra": null,
-   "plazo": "Tres meses desde la publicación de la convocatoria en el Boletín Oficial de Bizkaia (BOB). La fecha exacta de apertura y cierre está pendiente de confirmar.",
+   "plazo": "3 meses desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de Bizkaia (BOB). La fecha exacta depende de esa publicación.",
    "irpf": false,
    "fuente": "BDNS nº 939915",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/939915",
-   "resumen": "El Ayuntamiento de Barakaldo convoca para 2026 subvenciones para obras de rehabilitación en edificios de viviendas. Están dirigidas a personas físicas, normalmente a través de su comunidad de propietarios. El presupuesto total de la convocatoria es de 227.652 €. El importe por edificio o vivienda está pendiente de confirmar en las bases.",
+   "resumen": "El Ayuntamiento de Barakaldo paga una parte de las obras en elementos comunes de edificios de viviendas. Valen obras de seguridad, accesibilidad, habitabilidad y eficiencia energética. Las ayudas son para particulares con ingresos limitados. Las obras deben estar terminadas desde el 10 de diciembre de 2025. El porcentaje de ayuda depende de tus ingresos.",
    "req": [
-    "Ser propietario de una vivienda en un edificio de Barakaldo (persona física sin actividad económica en ese uso).",
-    "Las obras deben hacerse en elementos comunes del edificio.",
-    "Las obras deben mejorar la seguridad, la accesibilidad, la habitabilidad o la eficiencia energética.",
-    "Los demás requisitos (antigüedad del edificio, acuerdo de la comunidad, etc.) están pendientes de confirmar en las bases."
+    "Ser persona física y haber promovido la obra en elementos comunes del edificio.",
+    "Haber terminado la obra entre el 10 de diciembre de 2025 y el último día del plazo de solicitud.",
+    "Tener ingresos anuales computables de 58.016 € o menos (referidos a 2025).",
+    "No tener dinero y valores por 66.304 € o más.",
+    "Cumplir los requisitos de los artículos 5, 6 y 7 de las bases reguladoras.",
+    "La obra debe ser de seguridad, accesibilidad, habitabilidad o eficiencia energética."
    ],
    "docs": [
-    "Solicitud por la sede electrónica del Ayuntamiento de Barakaldo.",
-    "Los documentos exactos están pendientes de confirmar en las bases de la convocatoria."
+    "Informe de Inspección Técnica del Edificio (salvo que ya lo hayas entregado al Ayuntamiento).",
+    "Certificado de fin de obra.",
+    "Liquidación de la obra firmada por la dirección de obra y facturas finales (o relación de facturas si no hay dirección de obra).",
+    "Solicitud firmada y DNI de todas las personas solicitantes.",
+    "Certificado de la comunidad de propietarios con tu porcentaje de participación y el estado de deudas.",
+    "Declaraciones responsables sobre prohibiciones para recibir subvenciones y sobre otras ayudas.",
+    "Datos bancarios (documento de datos de terceros)."
    ],
    "pasos": [
-    "Consulta las bases y la convocatoria en el Boletín Oficial de Bizkaia.",
-    "Reúne la documentación que pidan las bases.",
-    "Presenta la solicitud en la sede electrónica del Ayuntamiento de Barakaldo dentro del plazo.",
-    "Justifica la obra realizada cuando lo pidan las bases."
+    "Comprueba que tus ingresos de 2025 no superan 58.016 € y que la obra está terminada.",
+    "Espera a que se publique el extracto en el BOB: desde el día siguiente tienes 3 meses.",
+    "Reúne los certificados, facturas, informe de inspección y declaraciones.",
+    "Pide a la comunidad de propietarios el certificado de participación y de deudas.",
+    "Presenta la solicitud en el Registro General Electrónico del Ayuntamiento de Barakaldo.",
+    "Espera la resolución, que debe llegar en menos de 3 meses desde el cierre del plazo."
    ],
    "_revisar": {
     "presupuesto_total": 227652,
@@ -126,32 +142,33 @@
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "bases_no_corresponden": true,
     "ia": {
-     "fecha": "2026-12-15",
-     "documento": "no se pudo descargar (<urlopen error timed out>) (extracto; bases en Bases reguladoras publicadas en el BOB de 21/03/2018 (anuncio II-1292); convocatoria 2026 en el BOB, fecha pendiente de confirmar.)",
+     "fecha": "2027-01-01",
+     "documento": "1 documentos de la BDNS; enlace de bases: página web",
      "recomendacion": "publicar",
-     "motivo": "Son subvenciones del Ayuntamiento de Barakaldo para obras en elementos comunes de edificios de viviendas (seguridad, accesibilidad, habitabilidad o eficiencia)."
+     "motivo": "Subvenciona obras en elementos comunes de edificios de viviendas (seguridad, accesibilidad, habitabilidad y eficiencia energética) a personas particulares."
     },
     "confirmar": [
-     "No se pudo leer la convocatoria ni las bases (el PDF del BOB está bloqueado). Hay que comprobar importe, porcentaje y máximo, requisitos, documentación y fechas.",
-     "La BDNS indica plazo de tres meses desde la publicación en el BOB; no consta la fecha de publicación.",
-     "La URL es el listado de trámites de la sede, donde aparece «Subvenciones a la rehabilitación de edificios 2026»; falta el enlace directo."
+     "Fecha de publicación del extracto en el BOB: sin ella no se conoce la apertura (la BDNS indica 2026-11-04 solo como recepción) ni el cierre.",
+     "No consta un máximo en euros por vivienda o solicitud; el importe total de la convocatoria es 227.652 €.",
+     "El texto de las bases (BOB nº 57, 21/03/2018) no se pudo consultar; comprobar requisitos de los artículos 5, 6 y 7 y obras subvencionables.",
+     "Falta la página concreta del trámite en la sede electrónica de Barakaldo."
     ],
     "espera": {
      "desde": "2026-12-29",
-     "intentos": 0,
-     "proxima": "2026-12-29"
+     "intentos": 1,
+     "proxima": "2027-01-04"
     },
     "referencia_bases": "Bases reguladoras publicadas en el BOB de 21/03/2018 (anuncio II-1292); convocatoria 2026 en el BOB, fecha pendiente de confirmar."
    },
    "prov": "Bizkaia",
    "muni": "Barakaldo",
-   "sede": "https://www.barakaldo.eus/OficinaVirtualBarakaldo/tramites/tramitesDisponibles.do",
-   "sedeTipo": "catalogo"
+   "sede": "https://www.barakaldo.eus",
+   "sedeTipo": "portada"
   },
   {
    "id": "bdns-942250",
-   "estado": "espera",
-   "title": "Rehabilitación de edificios de viviendas en Elche",
+   "estado": "pendiente",
+   "title": "Rehabilitación y accesibilidad de edificios en Elche",
    "org": "ELCHE/ELX · AYUNTAMIENTO DE ELCHE/ELX",
    "scope": "municipal",
    "ccaa": "Comunitat Valenciana",
@@ -162,34 +179,40 @@
    "dest": [
     "edificio"
    ],
-   "importe": 0,
-   "imp": "El 15 % del coste subvencionable de la obra (máximo por edificio pendiente de confirmar)",
+   "importe": 2000,
+   "imp": "15 % del coste de la obra, con máximo de 1.000 € por vivienda o local (conservación y ornato), 1.500 € (accesibilidad) o 2.000 € (obras conjuntas). En edificios con protección integral: 1.500 €, 2.000 € o 2.500 €.",
    "abre": "2026-11-19",
    "cierra": "2027-02-19",
-   "plazo": "Tres meses desde el día siguiente a la publicación del extracto en el BOP de Alicante. Las fechas son las que figuran en la BDNS y hay que confirmarlas con la publicación del extracto.",
+   "plazo": "Tres meses desde el día siguiente a la publicación del extracto en el BOP de Alicante (publicado el 18/11/2026). Las ayudas se dan por puntuación hasta agotar los 700.000 €.",
    "irpf": false,
    "fuente": "BDNS nº 942250",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/942250",
-   "resumen": "El Ayuntamiento de Elche da ayudas a comunidades de propietarios para obras de conservación, seguridad y accesibilidad en edificios de viviendas. También cubre obras puntuales de ornato del edificio. La ayuda es del 15 % del coste subvencionable. El presupuesto total de la convocatoria es de 700.000 €. El máximo por edificio o vivienda está pendiente de confirmar en las bases.",
+   "resumen": "El Ayuntamiento de Elche da ayudas a comunidades de propietarios para obras de conservación (estructura, fachadas, cubiertas), ornato de fachadas y mejora de la accesibilidad (ascensores, rampas, salvaescaleras) en edificios de viviendas. La ayuda es del 15 % del coste, con un máximo por vivienda y local. Se conceden por puntuación hasta agotar los 700.000 € disponibles.",
    "req": [
-    "Ser comunidad de propietarios, agrupación de comunidades, cooperativa de edificio residencial colectivo o propietario único de un edificio de viviendas.",
-    "El edificio debe estar en el término municipal de Elche.",
-    "Las obras de conservación deben constar en el Informe de Evaluación del Edificio (IEE).",
-    "No valen viviendas unifamiliares, residencias de estudiantes ni edificios de alquiler turístico.",
-    "Cumplir el resto de requisitos de la convocatoria."
+    "Ser comunidad de propietarios, agrupación, cooperativa o propietario único de un edificio de viviendas colectivo en Elche.",
+    "No valen las viviendas unifamiliares, las residencias de estudiantes ni los edificios de alquiler turístico.",
+    "El edificio debe estar terminado antes de 2001 (salvo accesibilidad con una persona con discapacidad superior al 33 %).",
+    "Al menos el 70 % de la superficie sobre rasante (sin planta baja) debe ser vivienda.",
+    "Al menos el 50 % de las viviendas deben ser residencia habitual de sus ocupantes.",
+    "Tener el Informe de Evaluación del Edificio (IEE.CV) registrado y el acuerdo de la comunidad aprobando las obras.",
+    "Tener proyecto o licencia de obras, o una memoria técnica con presupuesto detallado."
    ],
    "docs": [
-    "Solicitud de la comunidad de propietarios o del beneficiario.",
-    "Informe de Evaluación del Edificio (IEE).",
-    "Acuerdo de la comunidad para hacer las obras.",
-    "Presupuesto o proyecto de las obras."
+    "CIF de la comunidad de propietarios.",
+    "DNI del representante y documento que acredite la representación.",
+    "Proyecto o memoria técnica de las obras con presupuesto desglosado.",
+    "Informe de Evaluación del Edificio inscrito en el registro autonómico.",
+    "Certificado del acuerdo de la comunidad aprobando la obra (Anexo II).",
+    "Certificados de estar al corriente con Hacienda y la Seguridad Social (si no autorizas su consulta).",
+    "Certificado de discapacidad, solo en obras de accesibilidad si procede."
    ],
    "pasos": [
-    "Comprueba que tu edificio cumple los requisitos y tiene IEE.",
-    "Aprueba las obras en junta de propietarios.",
-    "Prepara la documentación que pidan las bases.",
-    "Presenta la solicitud en la sede electrónica del Ayuntamiento de Elche dentro del plazo.",
-    "Haz las obras y justifica el gasto cuando te lo pidan."
+    "Consigue el Informe de Evaluación del Edificio y regístralo.",
+    "Aprueba las obras en junta de propietarios y pide el certificado del acuerdo.",
+    "Prepara el proyecto o la memoria técnica con presupuesto desglosado.",
+    "Presenta la solicitud (Anexo I) en la sede electrónica del Ayuntamiento con toda la documentación.",
+    "Tras la concesión, comunica el inicio de obras (Anexo III) en 4 meses y termina en 16 meses como máximo.",
+    "Pide el pago (Anexo IV) en un mes desde el fin de obra, con facturas, justificantes de pago y fotos del cartel."
    ],
    "_revisar": {
     "presupuesto_total": 700000,
@@ -199,22 +222,17 @@
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "bases_no_corresponden": true,
     "ia": {
-     "fecha": "2026-12-26",
-     "documento": "PDF de 33 páginas (texto) (no eran las bases de esta ayuda: buscada en internet)",
+     "fecha": "2027-01-01",
+     "documento": "1 documentos de la BDNS; enlace de bases: PDF de 33 páginas (texto)",
      "recomendacion": "publicar",
-     "motivo": "Subvenciona obras de conservación, seguridad de utilización y accesibilidad en edificios de viviendas, para comunidades de propietarios."
+     "motivo": "Paga obras de conservación, ornato y accesibilidad (ascensores, rampas) en edificios de viviendas de comunidades de propietarios en Elche."
     },
     "confirmar": [
-     "No se han podido consultar las bases (Base 28 de ejecución del Presupuesto, BOP Alicante nº 17 de 27/01/2026); faltan importe máximo, requisitos detallados y documentación.",
-     "Hay que confirmar la fecha de publicación del extracto en el BOP, de la que depende el plazo.",
-     "Falta la URL del trámite en sede.elche.es."
-    ],
-    "datos_no_oficiales": true,
-    "espera": {
-     "desde": "2026-12-29",
-     "intentos": 0,
-     "proxima": "2026-12-29"
-    }
+     "No se ha localizado la página concreta del trámite; solo consta la portada de sede.elche.es.",
+     "El BOP con el extracto (18/11/2026) figura en la BDNS; comprobar que el plazo empieza el 19/11/2026 y acaba el 19/02/2027.",
+     "El documento cita a veces 2025 (presupuesto, datos) y el 15 % se aplica con máximos; confirmar que son erratas.",
+     "El importe 2.000 € es el máximo general; en edificios con protección integral llega a 2.500 €."
+    ]
    },
    "prov": "Alicante",
    "muni": "Elche/Elx",
@@ -234,33 +252,39 @@
    "dest": [
     "vivienda"
    ],
-   "importe": 0,
-   "imp": "Importe por vivienda pendiente de confirmar en las bases (presupuesto total de 12.000 €)",
+   "importe": 700,
+   "imp": "700 € fijos por vivienda (sin superar el coste real de la obra)",
    "abre": "2026-11-19",
    "cierra": null,
-   "plazo": "El plazo empieza el día siguiente a la publicación del extracto en el BOP y dura 10 días hábiles. La fecha exacta depende de esa publicación.",
+   "plazo": "10 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el BOP de Granada. La fecha del extracto aún no consta.",
    "irpf": false,
    "fuente": "BDNS nº 943447",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/943447",
-   "resumen": "El Ayuntamiento de Peligros convoca ayudas para sustituir la bañera por un plato de ducha en viviendas del municipio. Van dirigidas a personas mayores y a personas con discapacidad. El presupuesto total es de 12.000 €. El importe por vivienda y los requisitos concretos están pendientes de confirmar en las bases.",
+   "resumen": "El Ayuntamiento de Peligros da 700 € por vivienda para cambiar la bañera por un plato de ducha. Es para personas de 70 años o más y para personas con discapacidad (33 % o más), o que vivan con alguien que la tenga. La vivienda tiene que ser tu residencia habitual en Peligros. El plazo son 10 días hábiles desde la publicación del extracto en el BOP de Granada. El dinero total es limitado (12.000 €).",
    "req": [
-    "Vivir en una vivienda situada en Peligros.",
-    "Ser persona mayor o persona con discapacidad.",
-    "Ser persona física que no desarrolla actividad económica.",
-    "Cumplir el resto de condiciones que fijen las bases del Ayuntamiento."
+    "Estar empadronado en Peligros y que la vivienda sea tu residencia habitual, con empadronamiento en ella al menos los 2 últimos años.",
+    "Tener 70 años o más (o cumplirlos en 2026), o tener tú o alguien que viva contigo una discapacidad reconocida del 33 % o más.",
+    "Ser propietario, usufructuario o inquilino con permiso escrito del propietario para la obra.",
+    "Estar al corriente de pagos con el Ayuntamiento, Hacienda y la Seguridad Social.",
+    "No haber recibido esta ayuda en 2024 o 2025 (ni tú ni la vivienda).",
+    "Una sola solicitud por vivienda; la ayuda es incompatible con otras para lo mismo.",
+    "La obra debe hacerse y facturarse entre el 1 de septiembre de 2026 y el 28 de febrero de 2027."
    ],
    "docs": [
-    "Solicitud en el modelo del Ayuntamiento.",
-    "DNI de la persona solicitante.",
-    "Documentos que acrediten la edad o la discapacidad.",
-    "Presupuesto o factura de la obra."
+    "DNI o NIE (y documento de representación, si actúa otra persona).",
+    "Documento que acredite el título sobre la vivienda y, si eres inquilino, permiso escrito del propietario.",
+    "Resolución de discapacidad (y Anexo II si es de una persona que vive contigo).",
+    "Resolución o solicitud de dependencia, si quieres que puntúe.",
+    "Presupuesto de la obra o, si ya está hecha, la factura.",
+    "Certificado de titularidad de la cuenta bancaria o Anexo III de transferencia."
    ],
    "pasos": [
-    "Espera a que se publique el extracto de la convocatoria en el BOP.",
-    "Lee las bases en la sede electrónica del Ayuntamiento de Peligros.",
-    "Prepara los documentos que piden las bases.",
-    "Presenta la solicitud en la sede electrónica dentro de los 10 días hábiles.",
-    "Haz la obra y justifica el gasto como indiquen las bases."
+    "Espera a que se publique el extracto de la convocatoria en el BOP de Granada.",
+    "Reúne la documentación y rellena la solicitud (Anexo I).",
+    "Preséntala en la sede electrónica del Ayuntamiento o en la Oficina de Asistencia en Materia de Registro (Plaza de la Constitución, 1).",
+    "Corrige lo que te pidan en 10 días hábiles si falta algo.",
+    "Haz la obra entre el 1 de septiembre de 2026 y el 28 de febrero de 2027, con declaración responsable o licencia.",
+    "Justifica la obra hasta el 31 de mayo de 2027 con facturas, justificantes de pago y fotos (Anexo IV)."
    ],
    "_revisar": {
     "presupuesto_total": 12000,
@@ -271,27 +295,28 @@
     "bases_no_corresponden": true,
     "referencia_bases": "Bases y extracto en la sede electrónica del Ayuntamiento de Peligros y en el BOP de Granada (número y fecha por confirmar).",
     "ia": {
-     "fecha": "2026-12-18",
-     "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada)",
+     "fecha": "2027-01-01",
+     "documento": "1 documentos de la BDNS; enlace de bases: el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada)",
      "recomendacion": "publicar",
-     "motivo": "Subvenciona la obra de sustituir la bañera por un plato de ducha (accesibilidad) en viviendas de Peligros para personas mayores o con discapacidad."
+     "motivo": "Paga la obra de cambiar la bañera por un plato de ducha en la vivienda habitual, una mejora de accesibilidad."
     },
     "confirmar": [
-     "No se han podido consultar las bases: faltan importe por vivienda, edad mínima, grado de discapacidad, requisitos y documentos (las listas de requisitos y documentos son provisionales).",
-     "Comprobar la fecha de publicación del extracto en el BOP de Granada, que determina apertura y cierre.",
-     "La URL es la portada de la sede electrónica; falta localizar el trámite concreto."
+     "Comprobar la fecha de publicación del extracto en el BOP de Granada para saber cuándo abre y cierra el plazo.",
+     "La edad de 70 años solo es obligatoria en el supuesto de persona mayor; con discapacidad no hay edad mínima.",
+     "No se ha localizado la página concreta del trámite; se enlaza la portada de la sede electrónica.",
+     "El pago se anticipa pero queda retenido hasta justificar la obra; conviene revisarlo."
     ],
     "espera": {
      "desde": "2026-12-29",
-     "intentos": 0,
-     "proxima": "2026-12-29"
+     "intentos": 1,
+     "proxima": "2027-01-04"
     }
    },
    "muni": "Peligros",
    "edad": {
     "min": 65
    },
-   "sede": "https://peligros.sedelectronica.es/info.0",
+   "sede": "https://peligros.sedelectronica.es",
    "sedeTipo": "portada"
   },
   {
@@ -308,36 +333,39 @@
    "dest": [
     "vivienda"
    ],
-   "importe": 0,
-   "imp": "Importe por vivienda pendiente de confirmar en las bases",
+   "importe": 2500,
+   "imp": "Entre el 75 % y el 100 % del coste, con máximo de 2.000 € a 2.500 € por actuación según la zona y la situación del hogar",
    "abre": "2026-11-23",
    "cierra": null,
-   "plazo": "20 días hábiles a partir del día siguiente a la publicación del extracto en el Boletín Oficial de la Comunidad de Madrid (BOCM). La fecha exacta está pendiente de confirmar.",
+   "plazo": "20 días hábiles desde el día siguiente a la publicación del extracto en el Boletín Oficial de la Comunidad de Madrid. La fecha exacta de apertura y cierre depende de esa publicación.",
    "irpf": false,
    "fuente": "BDNS nº 943945",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/943945",
-   "resumen": "El Ayuntamiento de Getafe abre una segunda convocatoria de «Getafe Rehabilita» 2026 para cambiar ventanas y mejorar el aislamiento interior (trasdosados) de tu vivienda. Hay 650.000 € de presupuesto. Es para vecinos que no pidieron la ayuda en la primera convocatoria. También es para quienes la recibieron pero con la cuantía reducida por falta de crédito.",
+   "resumen": "El Ayuntamiento de Getafe ayuda a pagar el cambio de ventanas (Línea 1) o el aislamiento por el interior (Línea 2) en viviendas de edificios construidos en 1996 o antes. Hay dos vías: solicitud nueva (obra ya hecha y pagada, para quien no fue beneficiario en 2026 en esa línea) y solicitud complementaria (para quien cobró una ayuda reducida en la primera convocatoria 2026). Hay que estar empadronado en la vivienda. La ayuda depende de la zona de Getafe y de la situación del hogar.",
    "req": [
-    "Ser persona física sin actividad económica.",
-    "Tener una vivienda en el término municipal de Getafe.",
-    "Haber hecho las obras (ventanas o trasdosados) antes de que acabe el plazo de solicitud, si eres solicitante nuevo.",
-    "Si ya recibiste ayuda en la primera convocatoria con cuantía reducida, presenta la solicitud complementaria.",
-    "Cumplir el resto de condiciones de las bases de la convocatoria."
+    "Estar empadronado/a en la vivienda donde se hace la obra en Getafe.",
+    "Ser propietario/a, inquilino/a o tener otro derecho autorizado por la propiedad.",
+    "Vivir en un edificio construido en 1996 o antes, según el Catastro.",
+    "Haber hecho la obra (ventanas o aislamiento interior) entre el 16 de julio de 2025 y el último día del plazo, y haberla pagado.",
+    "Tener residencia legal en España y estar al corriente con Hacienda, Seguridad Social y el Ayuntamiento.",
+    "Solicitud nueva: no haber sido beneficiario/a en 2026 en la misma línea. Complementaria: haber cobrado una ayuda reducida por prorrateo en 2026."
    ],
    "docs": [
-    "Solicitud con los anexos de la convocatoria.",
-    "Documentación que acredite la identidad de la persona solicitante.",
-    "Documentación que acredite la propiedad o el derecho sobre la vivienda.",
-    "Facturas y justificantes de pago de las obras.",
-    "Resto de documentación que indiquen las bases."
+    "Anexo I (solicitud nueva) o Anexo II (solicitud complementaria), firmado.",
+    "Título sobre la vivienda: nota simple de menos de 3 meses, contrato de alquiler o autorización de la propiedad con nota simple.",
+    "Anexo III (cuenta justificativa) con facturas y justificantes de pago.",
+    "Para ventanas: licencia o declaración responsable de obra (si no la aportas, se incorpora de oficio).",
+    "Certificado de discapacidad o libro de familia, si alegas esas circunstancias.",
+    "Certificado de titularidad de la cuenta bancaria."
    ],
    "pasos": [
-    "Consulta las bases y los anexos de la segunda convocatoria.",
-    "Comprueba que tus obras (ventanas o trasdosados) cumplen lo que piden las bases.",
-    "Reúne la documentación y los anexos.",
-    "Presenta la solicitud en la sede electrónica del Ayuntamiento de Getafe dentro del plazo.",
-    "Si ya tuviste ayuda en la primera convocatoria, presenta la solicitud complementaria.",
-    "Justifica las obras realizadas según las bases."
+    "Comprueba si te corresponde solicitud nueva (Anexo I) o complementaria (Anexo II).",
+    "Reúne facturas y justificantes de pago de la obra, pagados desde una cuenta tuya.",
+    "Rellena el anexo que te corresponda y, si es solicitud nueva, el Anexo III.",
+    "Presenta la solicitud en el registro electrónico o en las oficinas del Ayuntamiento de Getafe, dentro del plazo.",
+    "Presenta una solicitud por cada línea (y, en las complementarias, por cada expediente de 2026).",
+    "Responde a cualquier requerimiento de corrección en 10 días hábiles.",
+    "Espera la resolución (máximo 6 meses); si no hay respuesta, se entiende denegada."
    ],
    "_revisar": {
     "presupuesto_total": 650000,
@@ -347,26 +375,26 @@
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "referencia_bases": "Bases y anexos de la 2ª convocatoria adjuntos a la ficha BDNS 943945. Extracto en el BOCM, con fecha de publicación pendiente de confirmar.",
     "ia": {
-     "fecha": "2026-12-21",
-     "documento": "no se pudo descargar (HTTP Error 404: Not Found) (extracto; bases en Bases y anexos de la 2ª convocatoria adjuntos a la ficha BDNS 943945. Extracto en el BOCM, con fecha de publicación pendiente de confirmar.)",
+     "fecha": "2027-01-01",
+     "documento": "2 documentos de la BDNS; enlace de bases: no se pudo descargar (HTTP Error 404: Not Found)",
      "recomendacion": "publicar",
-     "motivo": "Subvención municipal que paga la sustitución de ventanas y el aislamiento interior (trasdosados) para mejorar la eficiencia energética de viviendas de Getafe."
+     "motivo": "Subvenciona obras de eficiencia energética (cambio de ventanas y aislamiento interior) en viviendas de Getafe, abiertas a particulares."
     },
     "confirmar": [
-     "No se han podido consultar las bases ni el extracto del BOCM. La web oficial de Getafe solo da una noticia con el presupuesto (650.000 €), sin importe por vivienda ni requisitos detallados.",
-     "Comprobar el importe máximo por vivienda y el porcentaje subvencionado en las bases.",
-     "Comprobar la fecha de publicación en el BOCM, y por tanto las fechas de apertura y cierre. La BDNS solo indica 20 días hábiles desde esa publicación.",
-     "Comprobar los requisitos, la documentación y el enlace directo al trámite de esta convocatoria en la sede electrónica."
+     "Falta el extracto publicado en el BOCM con la fecha exacta de apertura y cierre; la fecha de la BDNS (2026-11-23) es la de recepción, no la de inicio del plazo.",
+     "No se ha localizado la página concreta del trámite en la sede electrónica; solo consta la portada https://sede.getafe.es.",
+     "El importe máximo depende del porcentaje (75-100 %) según zona y hogar; se ha indicado el tope de 2.500 €.",
+     "La BDNS cita como bases reguladoras la Ordenanza General; las bases propias constan en el documento adjunto."
     ],
     "espera": {
      "desde": "2026-12-29",
-     "intentos": 0,
-     "proxima": "2026-12-29"
+     "intentos": 1,
+     "proxima": "2027-01-04"
     }
    },
    "muni": "Getafe",
-   "sede": "https://sede.getafe.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=CATALOGO",
-   "sedeTipo": "catalogo"
+   "sede": "https://sede.getafe.es",
+   "sedeTipo": "portada"
   },
   {
    "id": "bdns-944688",
@@ -376,38 +404,45 @@
    "scope": "municipal",
    "ccaa": "Canarias",
    "tipo": [
+    "accesibilidad",
     "rehabilitacion"
    ],
    "dest": [
     "vivienda"
    ],
-   "importe": 0,
-   "imp": "Importe por vivienda pendiente de confirmar en las bases (presupuesto total: 154.421,02 €)",
+   "importe": 8000,
+   "imp": "Hasta el 100 % del coste de cada actuación, con un máximo de 8.000 € por vivienda",
    "abre": "2026-11-25",
    "cierra": null,
-   "plazo": "20 días hábiles desde el día siguiente a la publicación del extracto en el Boletín Oficial de la Provincia de Las Palmas. La fecha exacta de apertura está pendiente de confirmar.",
+   "plazo": "20 días hábiles desde el día siguiente a la publicación del extracto en el Boletín Oficial de la Provincia de Las Palmas. Después se podrán abrir nuevos plazos hasta agotar el crédito.",
    "irpf": false,
    "fuente": "BDNS nº 944688",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/944688",
-   "resumen": "El Ayuntamiento de Valsequillo de Gran Canaria convoca ayudas para rehabilitar viviendas privadas del municipio. Van dirigidas a personas físicas y se enmarcan en el Programa para Combatir la Despoblación en el Medio Rural del Plan de Vivienda de Canarias 2020-2025. El presupuesto total es de 154.421,02 €. El importe por vivienda y los requisitos están pendientes de confirmar en las bases.",
+   "resumen": "El Ayuntamiento de Valsequillo de Gran Canaria da ayudas para reformar tu vivienda si vives en el municipio y tu hogar es vulnerable. Cubre obras de accesibilidad, baños y cocina, instalaciones, cubiertas y fachadas. Paga hasta el 100 % de cada actuación, con un máximo de 8.000 € por vivienda. Se reparte por puntos entre las solicitudes presentadas. La vivienda debe ser tu domicilio habitual y tener normalmente al menos 20 años.",
    "req": [
-    "Ser persona física que no desarrolla actividad económica.",
-    "Tener una vivienda de titularidad privada en Valsequillo de Gran Canaria.",
-    "Cumplir los requisitos de las bases del programa, pendientes de confirmar.",
-    "Que la vivienda necesite obras de rehabilitación para su habitabilidad."
+    "Ser propietaria o copropietaria de la vivienda y que sea tu domicilio habitual y permanente (o comprometerte a destinarla a ello en 2 meses tras las obras).",
+    "Estar empadronada en Valsequillo o comprometerte a empadronarte en 2 meses tras terminar las obras.",
+    "Que tu hogar sea vulnerable: ingresos de hasta 1,5 veces el IPREM más 0,5 por cada miembro adicional, o hasta 4 o 5 veces el IPREM en los casos que fijan las bases.",
+    "No tener, ni tú ni tu unidad familiar, otra vivienda (con pocas excepciones).",
+    "La vivienda debe tener al menos 20 años, salvo obras de accesibilidad para mayores de 65 años o personas con discapacidad, o de salubridad grave.",
+    "No empezar las obras antes de solicitar la ayuda; cada actuación debe costar al menos 1.500 €.",
+    "Si las obras son de accesibilidad, que alguien del hogar tenga discapacidad o sea mayor de 65 años."
    ],
    "docs": [
-    "Solicitud en el modelo oficial del Ayuntamiento.",
-    "Documento de identidad de la persona solicitante.",
-    "Documento que acredite la propiedad de la vivienda.",
-    "Otra documentación según las bases, pendiente de confirmar."
+    "Solicitud normalizada (Anexo I) firmada.",
+    "DNI o NIE de todos los miembros de la unidad familiar y volante de empadronamiento colectivo.",
+    "Documentos que acrediten la titularidad de la vivienda.",
+    "Justificantes de ingresos de todos los miembros (vida laboral, nóminas o pensión, declaración de la renta y movimientos bancarios de 3 meses).",
+    "Declaraciones responsables de no tener otra vivienda (Anexo II) y de estar al corriente de obligaciones (Anexo III), y consentimiento informado (Anexo IV).",
+    "Presupuestos de las obras y, si procede, certificado de discapacidad o dependencia."
    ],
    "pasos": [
-    "Consulta las bases en la sede electrónica del Ayuntamiento.",
-    "Espera a que se publique el extracto en el BOP de Las Palmas.",
-    "Prepara la documentación que piden las bases.",
-    "Presenta la solicitud en la sede electrónica del Ayuntamiento dentro de los 20 días hábiles.",
-    "Realiza las obras y justifícalas según indiquen las bases."
+    "Espera a que se publique el extracto en el Boletín Oficial de la Provincia de Las Palmas, porque desde el día siguiente corre el plazo.",
+    "Reúne la documentación y los presupuestos de las obras sin empezarlas.",
+    "Presenta una solicitud por cada actuación en la sede electrónica o en el Registro General del Ayuntamiento.",
+    "Responde en 10 días hábiles si te piden corregir o completar documentos.",
+    "Acepta la ayuda concedida y haz las obras en el plazo que indique la resolución.",
+    "Comunica el fin de las obras y justifica el gasto con facturas y pagos en 2 meses desde la fecha límite."
    ],
    "_revisar": {
     "presupuesto_total": 154421.02,
@@ -416,27 +451,28 @@
     "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "ia": {
-     "fecha": "2026-12-21",
-     "documento": "no se pudo descargar (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>) (extracto; bases en Bases en la sede electrónica de Valsequillo de Gran Canaria (apartado de transparencia); extracto previsto en el BOP de Las Palmas.)",
+     "fecha": "2027-01-01",
+     "documento": "1 documentos de la BDNS; enlace de bases: no se pudo descargar (<urlopen error timed out>)",
      "recomendacion": "publicar",
-     "motivo": "Ayuda a rehabilitar viviendas de titularidad privada en Valsequillo de Gran Canaria, dentro del Programa para Combatir la Despoblación en el Medio Rural."
+     "motivo": "Paga obras de rehabilitación, accesibilidad y mejora de habitabilidad en viviendas privadas de Valsequillo de Gran Canaria."
     },
     "confirmar": [
-     "No se han podido consultar las bases ni el decreto; solo hay datos de la BDNS y una nota de prensa, que no se ha usado como fuente.",
-     "Faltan importe por vivienda, porcentaje, requisitos, documentación y fechas exactas.",
-     "Confirmar la fecha de publicación en el BOP de Las Palmas y el inicio del plazo.",
-     "Falta la URL del trámite en la sede electrónica."
+     "La fecha de publicación del extracto en el BOP no consta, así que no se conoce la fecha de apertura ni de cierre; la BDNS no da fechas y la recepción es del 25/11/2026.",
+     "El decreto habla de convocatoria 2024 y de presupuesto de 154.421,02 €; conviene comprobar que está vigente.",
+     "No se ha localizado el trámite concreto en la sede; se indica solo la portada.",
+     "Las bases mencionan un plazo de 2 meses para justificar y ayudas de años anteriores; comprobar el plazo final de ejecución en la resolución."
     ],
     "espera": {
      "desde": "2026-12-29",
-     "intentos": 0,
-     "proxima": "2026-12-29"
+     "intentos": 1,
+     "proxima": "2027-01-04"
     },
     "referencia_bases": "Bases en la sede electrónica de Valsequillo de Gran Canaria (apartado de transparencia); extracto previsto en el BOP de Las Palmas."
    },
    "prov": "Las Palmas",
    "muni": "Valsequillo De Gran Canaria",
-   "sede": "https://valsequillodegrancanaria.sedelectronica.es"
+   "sede": "https://valsequillodegrancanaria.sedelectronica.es/",
+   "sedeTipo": "portada"
   },
   {
    "id": "bdns-945088",
@@ -453,30 +489,31 @@
     "edificio"
    ],
    "importe": 0,
-   "imp": "Importe por edificio o vivienda pendiente de confirmar en las bases (presupuesto total de la convocatoria: 25.000 €)",
+   "imp": "Importe por edificio o vivienda pendiente de confirmar en las bases (presupuesto total de 25.000 €)",
    "abre": "2026-11-26",
    "cierra": null,
-   "plazo": "Empieza al día siguiente de publicarse la convocatoria en el BOB y dura 15 días hábiles desde ese día siguiente. La fecha exacta está pendiente de confirmar.",
+   "plazo": "15 días hábiles desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de Bizkaia (BOB). La fecha exacta de inicio y fin depende de esa publicación.",
    "irpf": false,
    "fuente": "BDNS nº 945088",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/945088",
-   "resumen": "El Ayuntamiento de Iurreta convoca ayudas para rehabilitar fachadas y cubiertas y para quitar barreras arquitectónicas en edificios de viviendas del municipio. El presupuesto total es de 25.000 €. El importe por edificio o vivienda está pendiente de confirmar en las bases. El plazo empieza al día siguiente de publicarse la convocatoria en el BOB y dura 15 días hábiles.",
+   "resumen": "El Ayuntamiento de Iurreta concede ayudas a comunidades de edificios de uso residencial colectivo para rehabilitar fachadas y cubiertas y para quitar barreras arquitectónicas. El presupuesto total de la convocatoria es de 25.000 €. Las condiciones, el importe por edificio y los requisitos concretos están pendientes de confirmar en las bases. El plazo es de 15 días hábiles desde el día siguiente a la publicación en el BOB.",
    "req": [
-    "El edificio debe ser de uso residencial colectivo y estar en el municipio de Iurreta.",
-    "Quien pide es una persona física o una comunidad de propietarios, según las bases.",
-    "Las obras deben ser de fachadas, cubiertas o supresión de barreras arquitectónicas.",
-    "Consulta en las bases los demás requisitos, como la antigüedad del edificio."
+    "Ser persona física o comunidad de propietarios de un edificio de uso residencial colectivo en Iurreta.",
+    "Las obras deben ser de rehabilitación de fachadas, cubiertas o supresión de barreras arquitectónicas.",
+    "El edificio debe estar dentro del municipio de Iurreta.",
+    "Los demás requisitos están pendientes de confirmar en las bases."
    ],
    "docs": [
-    "Solicitud en el modelo oficial (Anexo II).",
-    "Documentación que piden las bases, aún por confirmar."
+    "Solicitud según el modelo del Anexo II.",
+    "Documentación del edificio y de la obra (pendiente de confirmar en las bases).",
+    "Presupuesto de las obras (pendiente de confirmar en las bases)."
    ],
    "pasos": [
-    "Consulta las bases y la convocatoria en la web del Ayuntamiento de Iurreta.",
-    "Comprueba la fecha de publicación en el BOB para saber cuándo empieza el plazo.",
-    "Rellena el Anexo II de solicitud.",
-    "Presenta la solicitud con la documentación en la sede electrónica del Ayuntamiento.",
-    "Haz las obras y justifica el gasto como indiquen las bases."
+    "Comprueba que tu edificio y tu obra cumplen los requisitos de las bases.",
+    "Espera a que se publique la convocatoria en el BOB para conocer el plazo exacto.",
+    "Rellena la solicitud (Anexo II) y reúne la documentación.",
+    "Presenta la solicitud en la sede electrónica del Ayuntamiento de Iurreta dentro del plazo.",
+    "Justifica la obra realizada cuando lo pidan las bases."
    ],
    "_revisar": {
     "presupuesto_total": 25000,
@@ -486,21 +523,21 @@
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "referencia_bases": "Decreto de Alcaldía 1045-26, de 9 de noviembre, y corrección de errores Decreto 1090-26, de 19 de noviembre; publicación en el BOB pendiente de confirmar.",
     "ia": {
-     "fecha": "2026-12-23",
-     "documento": "no se pudo descargar (<urlopen error timed out>) (extracto; bases en Decreto de Alcaldía 1045-26, de 9 de noviembre, y corrección de errores Decreto 1090-26, de 19 de noviembre; publicación en el BOB pendiente de confirmar.)",
+     "fecha": "2027-01-01",
+     "documento": "1 documentos de la BDNS; enlace de bases: no se pudo descargar (<urlopen error timed out>)",
      "recomendacion": "publicar",
-     "motivo": "Subvenciona obras de fachadas, cubiertas y eliminación de barreras arquitectónicas en edificios de viviendas (uso residencial colectivo) de Iurreta."
+     "motivo": "Subvenciona obras de rehabilitación de fachadas y cubiertas y de eliminación de barreras arquitectónicas en edificios de viviendas de Iurreta."
     },
     "confirmar": [
-     "No se han podido consultar las bases oficiales; solo hay datos de la BDNS.",
-     "Faltan importe por vivienda o edificio, porcentaje, requisitos, documentación y fecha de publicación en el BOB.",
-     "Confirmar quién puede pedirla: la BDNS indica personas físicas, pero el destino son edificios colectivos.",
-     "Falta la dirección directa del trámite en la sede electrónica."
+     "El texto del decreto adjunto no se ha podido extraer: solo aparecen las firmas. Hay que comprobar importe por edificio, porcentaje, requisitos y documentación en las bases.",
+     "La BDNS indica que el plazo empieza al día siguiente de la publicación en el BOB y dura 15 días hábiles. No consta la fecha de publicación en el BOB; la fecha de apertura 2026-11-26 es la de recepción en la BDNS.",
+     "Comprobar si los beneficiarios son comunidades de propietarios o personas físicas y qué gastos son subvencionables.",
+     "No se ha encontrado el trámite concreto de solicitud; se indica la portada de la sede electrónica."
     ],
     "espera": {
      "desde": "2026-12-29",
-     "intentos": 0,
-     "proxima": "2026-12-29"
+     "intentos": 1,
+     "proxima": "2027-01-04"
     }
    },
    "prov": "Bizkaia",
@@ -521,18 +558,18 @@
     "vivienda"
    ],
    "importe": 0,
-   "imp": "Importe por vivienda pendiente de confirmar en las bases (presupuesto total de la convocatoria: 6.000 €)",
+   "imp": "El importe por vivienda está pendiente de confirmar en las bases",
    "abre": "2026-11-27",
    "cierra": null,
-   "plazo": "Empieza al día siguiente de publicarse el extracto en el BOB y dura 15 días hábiles desde ese día. La fecha exacta de publicación en el BOB está pendiente de confirmar.",
+   "plazo": "15 días hábiles desde el día siguiente a la publicación de la convocatoria en el BOB (Boletín Oficial de Bizkaia). La fecha exacta de apertura está pendiente de confirmar.",
    "irpf": false,
    "fuente": "BDNS nº 945337",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/945337",
-   "resumen": "El Ayuntamiento de Iurreta convoca para 2026 subvenciones para instalar o reformar pozos sépticos en viviendas del municipio. Pueden pedirlas personas físicas que no desarrollen actividad económica. El presupuesto total es de 6.000 €. El importe por vivienda y los requisitos están pendientes de confirmar en las bases.",
+   "resumen": "El Ayuntamiento de Iurreta convoca para 2026 subvenciones para instalar y reformar pozos sépticos en viviendas del municipio. Está dirigida a personas físicas sin actividad económica. El presupuesto total es de 6.000 €. El importe por vivienda, los requisitos y los documentos están pendientes de confirmar en las bases.",
    "req": [
     "Ser persona física sin actividad económica.",
-    "Tener una vivienda en el término municipal de Iurreta.",
-    "Instalar o reformar un pozo séptico en esa vivienda.",
+    "Tener la vivienda en el término municipal de Iurreta.",
+    "Hacer obras de instalación o reforma de un pozo séptico.",
     "Otros requisitos pendientes de confirmar en las bases."
    ],
    "docs": [
@@ -540,10 +577,11 @@
     "Otros documentos pendientes de confirmar en las bases."
    ],
    "pasos": [
-    "Espera a que se publique el anuncio en el BOB.",
-    "Descarga y rellena el Anexo II de solicitud.",
-    "Presenta la solicitud en los 15 días hábiles siguientes a la publicación.",
-    "Realiza la obra y justifícala según indiquen las bases."
+    "Consulta las bases en la web del Ayuntamiento de Iurreta.",
+    "Comprueba la fecha de publicación en el BOB para saber cuándo empieza el plazo.",
+    "Rellena el modelo de solicitud (Anexo II).",
+    "Presenta la solicitud en la sede electrónica del Ayuntamiento dentro del plazo.",
+    "Justifica la obra cuando te lo pidan."
    ],
    "_revisar": {
     "presupuesto_total": 6000,
@@ -551,22 +589,23 @@
     "abierta_segun_bdns": false,
     "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
-    "referencia_bases": "Decreto 1044-26, de 9 de noviembre, y Decreto 1087-26, de 19 de noviembre (corrección de errores), del Ayuntamiento de Iurreta; anuncio en el BOB pendiente de confirmar.",
+    "referencia_bases": "Bases reguladoras en https://www.iurreta.eus/es-ES/Ayuntamiento/Subvenciones/Paginas/Urbanismo.aspx; convocatoria a publicar en el BOB",
     "ia": {
-     "fecha": "2026-12-23",
-     "documento": "no se pudo descargar (<urlopen error timed out>) (extracto; bases en Decreto 1044-26, de 9 de noviembre, y Decreto 1087-26, de 19 de noviembre (corrección de errores), del Ayuntamiento de Iurreta; anuncio en el BOB pendiente de confirmar.)",
+     "fecha": "2027-01-01",
+     "documento": "1 documentos de la BDNS; enlace de bases: no se pudo descargar (<urlopen error timed out>) (extracto; bases en Bases reguladoras en https://www.iurreta.eus/es-ES/Ayuntamiento/Subvenciones/Paginas/Urbanismo.aspx; convocatoria a publicar en el BOB)",
      "recomendacion": "publicar",
-     "motivo": "Subvenciona la instalación y reforma de pozos sépticos en viviendas de Iurreta, que son obras en la vivienda."
+     "motivo": "Subvenciona instalar y reformar pozos sépticos (saneamiento) en viviendas de Iurreta, es decir, obras en la vivienda. Las bases no se han podido consultar para confirmarlo."
     },
     "confirmar": [
-     "No se han podido leer los decretos 1044-26 y 1087-26; faltan importe por vivienda, porcentaje, requisitos y documentación.",
-     "No consta la fecha de publicación en el BOB, por lo que no se sabe el día de apertura.",
-     "La sede electrónica indicada en la BDNS es egoitza.iurreta.eus; no se ha confirmado el trámite concreto."
+     "El PDF del decreto no tenía texto legible y las bases no se pudieron abrir. Hay que comprobar importe por vivienda, porcentaje y máximo, requisitos y documentos.",
+     "Falta la fecha de publicación en el BOB. El plazo es de 15 días hábiles desde el día siguiente a esa publicación, y la BDNS no da fechas.",
+     "No se ha confirmado la URL del trámite en la sede electrónica (www.egoitza.iurreta.eus).",
+     "Hay que comprobar si las obras cubiertas encajan como obras en vivienda."
     ],
     "espera": {
      "desde": "2026-12-29",
-     "intentos": 0,
-     "proxima": "2026-12-29"
+     "intentos": 1,
+     "proxima": "2027-01-04"
     }
    },
    "prov": "Bizkaia",
@@ -581,37 +620,51 @@
    "scope": "municipal",
    "ccaa": "Canarias",
    "tipo": [
+    "eficiencia",
+    "accesibilidad",
     "rehabilitacion"
    ],
    "dest": [
-    "vivienda"
+    "vivienda",
+    "edificio"
    ],
-   "importe": 0,
-   "imp": "Importe por vivienda pendiente de confirmar en las bases",
+   "importe": 10000,
+   "imp": "Hasta el 50 % del coste de la obra, con un máximo de 10.000 € por vivienda unifamiliar (100 % si la unidad de convivencia es un colectivo vulnerable). En edificios colectivos, hasta 8.000 € por vivienda.",
    "abre": "2026-12-03",
    "cierra": null,
-   "plazo": "15 días hábiles a contar desde el día siguiente a la publicación del extracto en el Boletín Oficial de la Provincia de Las Palmas. La fecha exacta está pendiente de confirmar.",
+   "plazo": "15 días hábiles desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de la Provincia (BOP). La fecha exacta depende de esa publicación.",
    "irpf": false,
    "fuente": "BDNS nº 946826",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/946826",
-   "resumen": "El Ayuntamiento de La Aldea de San Nicolás convoca ayudas para rehabilitar viviendas de titularidad privada en el municipio. Se enmarcan en el Programa para combatir la despoblación en el medio rural del Plan de Vivienda de Canarias (anualidad 2024). El presupuesto total es de 163.175,81 €. El importe por vivienda, los requisitos y las fechas exactas están pendientes de confirmar en las bases.",
+   "resumen": "El Ayuntamiento de La Aldea de San Nicolás da ayudas para reformar viviendas de más de 20 años que sean tu residencia habitual. Se pagan obras de accesibilidad, baños y cocinas, instalaciones, cubiertas y fachadas, estructura y eficiencia energética. También sirven para viviendas fuera de ordenación y zonas comunes de edificios. Se conceden por concurrencia competitiva, con puntos según el estado de la vivienda y la situación familiar y económica.",
    "req": [
-    "Ser persona física sin actividad económica en esta vivienda.",
-    "Tener la vivienda en La Aldea de San Nicolás.",
-    "La vivienda debe ser de titularidad privada.",
-    "Los requisitos concretos están pendientes de confirmar en las bases."
+    "Ser propietario, copropietario o usufructuario de la vivienda, o representante de la comunidad de propietarios.",
+    "Estar empadronado y vivir en el municipio, o comprometerte a empadronarte.",
+    "La vivienda debe ser tu domicilio habitual y permanente (o comprometerte a que lo sea en 2 meses tras la obra).",
+    "La vivienda debe tener al menos 20 años (28 años en edificios colectivos), salvo excepciones.",
+    "No haber empezado las obras antes de pedir la ayuda.",
+    "Presupuesto mínimo de 1.500 € por actuación.",
+    "No destinar la vivienda a alquiler turístico y mantener su uso como vivienda habitual 10 años.",
+    "No haber sido beneficiario de las ayudas del Plan de Vivienda de Canarias de 2023."
    ],
    "docs": [
-    "Solicitud (Anexo I).",
-    "Resto de anexos de la convocatoria (II a VIII).",
-    "La documentación exacta está pendiente de confirmar en las bases."
+    "Solicitud firmada (Anexo I).",
+    "DNI o NIE de todos los miembros de la unidad familiar.",
+    "Documento que acredite que eres titular de la vivienda.",
+    "Justificantes de ingresos de todos los miembros de la unidad de convivencia y declaración de la renta.",
+    "Presupuesto de las obras con memoria (Anexo III).",
+    "Declaración responsable (Anexo II) y consentimiento informado (Anexo IV).",
+    "Fotografías del inmueble y de la zona de la obra.",
+    "Si aplica: certificado de discapacidad o dependencia, y actas de la comunidad de propietarios."
    ],
    "pasos": [
-    "Consulta las bases y la convocatoria en la sede electrónica del Ayuntamiento.",
-    "Espera a que se publique el extracto en el Boletín Oficial de la Provincia.",
-    "Rellena la solicitud (Anexo I) y los demás anexos que correspondan.",
-    "Presenta la solicitud en el plazo de 15 días hábiles por la sede electrónica.",
-    "Justifica la obra cuando la termines, según indiquen las bases."
+    "Espera a que se publique la convocatoria en el BOP y comprueba el plazo.",
+    "Consigue el presupuesto de las obras y, si hace falta, la memoria técnica.",
+    "Reúne la documentación y rellena los anexos.",
+    "Presenta la solicitud en el Registro del Ayuntamiento, en su sede electrónica o en otros registros oficiales.",
+    "Responde en 10 días hábiles si te piden corregir documentos.",
+    "Acepta la ayuda concedida (Anexo VI) y haz las obras en el plazo fijado.",
+    "Comunica el fin de las obras (Anexo VII) y justifica el gasto con facturas y pagos."
    ],
    "_revisar": {
     "presupuesto_total": 163175.81,
@@ -622,26 +675,26 @@
     "bases_no_corresponden": true,
     "referencia_bases": "Bases y convocatoria en la sede electrónica del Ayuntamiento (laaldeadesannicolas.sedelectronica.es) y en el BOP de Las Palmas; no se ha visto el número ni la fecha.",
     "ia": {
-     "fecha": "2026-12-19",
-     "documento": "el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada)",
+     "fecha": "2027-01-01",
+     "documento": "1 documentos de la BDNS; enlace de bases: el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada)",
      "recomendacion": "publicar",
-     "motivo": "Subvención municipal para rehabilitar viviendas privadas en La Aldea de San Nicolás, dentro del programa contra la despoblación del Plan de Vivienda de Canarias."
+     "motivo": "Subvenciona obras de rehabilitación, accesibilidad y eficiencia energética en viviendas privadas y en edificios de viviendas del municipio."
     },
     "confirmar": [
-     "No se han podido leer las bases; solo hay una noticia de prensa (no oficial) que confirma el presupuesto y el programa, y no se usan otros datos de ella.",
-     "Falta el importe máximo por vivienda, requisitos, obras subvencionables y documentación.",
-     "Falta la fecha de publicación en el BOP para fijar apertura y cierre del plazo.",
-     "Comprobar el trámite concreto de solicitud en la sede electrónica."
+     "Las bases dicen que el plazo son 15 días hábiles desde la publicación en el BOP; no consta la fecha de publicación, así que no se sabe el día de apertura ni de cierre.",
+     "El documento habla de aprobación el 3 de diciembre de 2026 y cita la anualidad 2024; comprobar las fechas.",
+     "No se ha localizado la página concreta del trámite; se usa la portada de la sede indicada en las bases.",
+     "Comprobar si en la base tercera la antigüedad exigida para edificios colectivos es 28 años (Anexo II) o anteriores a 1996."
     ],
     "espera": {
      "desde": "2026-12-29",
-     "intentos": 0,
-     "proxima": "2026-12-29"
+     "intentos": 1,
+     "proxima": "2027-01-04"
     }
    },
    "prov": "Las Palmas",
    "muni": "Aldea De San Nicolás, La",
-   "sede": "https://laaldeadesannicolas.sedelectronica.es/",
+   "sede": "https://laaldeadesannicolas.sedelectronica.es/info.0",
    "sedeTipo": "portada"
   },
   {
@@ -661,39 +714,38 @@
     "edificio"
    ],
    "importe": 10000,
-   "imp": "El 20 % de los gastos justificados, hasta 10.000 € (hasta el 40 % en zonas prioritarias de la convocatoria)",
+   "imp": "20 % de los gastos justificados, hasta 10.000 € por beneficiario (40 % en la zona prioritaria)",
    "abre": "2026-12-11",
-   "cierra": "2027-02-01",
-   "plazo": "Según la BDNS, el plazo empieza al publicarse la convocatoria y termina el 1 de febrero de 2027. La fecha exacta de apertura debe confirmarse en la convocatoria.",
+   "cierra": "2027-01-31",
+   "plazo": "Empieza al día siguiente de publicarse la convocatoria en el Boletín Oficial de la Provincia de Tarragona y termina el 31 de enero de 2027.",
    "irpf": false,
    "fuente": "BDNS nº 948063",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/948063",
-   "resumen": "El Ayuntamiento de Ulldecona paga el 20 % de las obras de rehabilitación de viviendas antiguas del casco urbano y de los barrios. Sube al 40 % en las zonas prioritarias que fije cada convocatoria. Cubre fachadas, cubiertas, problemas estructurales, accesibilidad y aislamiento térmico o acústico. La vivienda debe tener más de 50 años. Si el dinero no llega para todas las solicitudes, las ayudas se reparten a prorrata.",
+   "resumen": "El Ayuntamiento de Ulldecona paga el 20 % de las obras de rehabilitación de viviendas en el casco urbano y los barrios, con un máximo de 10.000 €. Si la vivienda está dentro de la zona prioritaria (las Murades), paga el 40 %. Vale para fachadas, cubiertas, problemas estructurales, accesibilidad y aislamiento térmico o acústico. Las obras necesitan licencia y no pueden empezar antes de tenerla.",
    "req": [
-    "Ser propietario, inquilino, usufructuario o tener otro título válido sobre la vivienda.",
-    "Pueden pedirla personas físicas y comunidades de propietarios. Se excluyen promotores y quienes alquilan viviendas como negocio.",
-    "La vivienda debe estar en el núcleo urbano de Ulldecona o en sus barrios.",
-    "El edificio debe tener más de 50 años y no haber tenido una gran rehabilitación en los últimos 10.",
-    "Obtener la licencia de obras antes de empezar. Si empiezas antes, pierdes la ayuda.",
-    "No cobrar otra ayuda para lo mismo: es incompatible con cualquier otra subvención.",
-    "No haber pedido ayuda por lo mismo para el mismo inmueble en los últimos 10 años."
+    "Ser propietario, arrendatario, usufructuario o tener otro título legal sobre la vivienda.",
+    "Pueden pedirla personas físicas y comunidades de propietarios; quedan excluidos promotores y quienes se dedican profesionalmente al alquiler.",
+    "La vivienda debe estar en el casco urbano de Ulldecona o en sus barrios.",
+    "Tener más de 50 años y no haber tenido una gran rehabilitación en los últimos 10 años.",
+    "No empezar las obras antes de tener la licencia; no valen licencias concedidas antes del 1 de diciembre de 2025.",
+    "No recibir otra ayuda para lo mismo: es incompatible con otras subvenciones."
    ],
    "docs": [
-    "Solicitud en el modelo oficial del Ayuntamiento.",
-    "Declaración responsable de cumplir los requisitos de la Ley General de Subvenciones.",
-    "Declaración económica con las previsiones de otros ingresos y gastos.",
-    "Título sobre la vivienda (escritura o contrato de alquiler) y permiso escrito del propietario si no lo eres.",
-    "DNI o, si es comunidad, CIF y acreditación del representante.",
-    "Fotos de la zona donde harás las obras.",
-    "Presupuesto y, en obras mayores, proyecto o memoria valorada."
+    "Solicitud en el modelo normalizado del Ayuntamiento.",
+    "Declaración responsable de cumplir los requisitos.",
+    "Título sobre el inmueble (escritura o contrato) y autorización del propietario si no lo eres.",
+    "DNI o, si es comunidad de propietarios, CIF y acreditación de la representación.",
+    "Fotografías de la zona de las obras.",
+    "Presupuesto y, en obras mayores, proyecto o memoria valorada.",
+    "Declaración económica y, si pides más de 3.000 €, autorización para comprobar que estás al corriente con Hacienda y Seguridad Social."
    ],
    "pasos": [
-    "Comprueba que tu vivienda está en el núcleo urbano o los barrios y tiene más de 50 años.",
-    "Pide la licencia municipal de obras.",
-    "Presenta la solicitud con la documentación dentro del plazo.",
-    "Espera la resolución, que se publica en el tablón del Ayuntamiento.",
+    "Comprueba que tu vivienda y tu obra cumplen los requisitos.",
+    "Pide o prepara la licencia de obras y no empieces la obra antes de tenerla.",
+    "Reúne la documentación y presenta la solicitud en el plazo.",
+    "Espera la resolución del Ayuntamiento (hasta 3 meses tras el cierre del plazo).",
     "Haz las obras dentro del plazo de la licencia.",
-    "Justifica la obra con fotos, facturas y comprobantes de pago antes de que acabe la licencia."
+    "Justifica la obra con facturas, pagos y fotos finales antes de que termine la licencia; después se paga la ayuda."
    ],
    "_revisar": {
     "presupuesto_total": 25000,
@@ -702,20 +754,20 @@
     "beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "ia": {
-     "fecha": "2026-12-26",
-     "documento": "PDF de 6 páginas (texto)",
+     "fecha": "2027-01-01",
+     "documento": "1 documentos de la BDNS; enlace de bases: PDF de 6 páginas (texto)",
      "recomendacion": "publicar",
-     "motivo": "Subvenciona obras de rehabilitación de fachadas, cubiertas, estructura, accesibilidad y aislamiento en viviendas de Ulldecona."
+     "motivo": "Paga obras de rehabilitación de viviendas (fachadas, cubierta, estructura, accesibilidad y aislamiento) en Ulldecona."
     },
     "confirmar": [
-     "Solo constan las bases generales de 2022; falta el texto de la convocatoria 2026 (zonas prioritarias, plazo exacto de apertura y de ejecución).",
-     "No consta la dirección de la sede electrónica para solicitarla.",
-     "Comprobar si las bases siguen vigentes sin modificaciones y el presupuesto de 25.000 €."
+     "No consta la dirección de la sede electrónica para presentar la solicitud ni el modelo normalizado.",
+     "La fecha de publicación en el BOPT no consta, por lo que no se sabe el día de apertura; la BDNS indica 2026-12-11 como fecha de recepción y cierre 2027-02-01, mientras el decreto fija el cierre el 31-01-2027.",
+     "Comprobar el plazo de ejecución y justificación según la licencia de obras."
     ],
     "espera": {
      "desde": "2026-12-29",
-     "intentos": 0,
-     "proxima": "2026-12-29"
+     "intentos": 1,
+     "proxima": "2027-01-04"
     }
    },
    "prov": "Tarragona",
@@ -724,7 +776,7 @@
   },
   {
    "id": "bdns-948704",
-   "estado": "espera",
+   "estado": "pendiente",
    "title": "Rehabilitación de edificios y viviendas en Galicia (IGVS 2027)",
    "org": "GALICIA · INSTITUTO GALLEGO DE LA VIVIENDA Y SUELO (IGVS)",
    "scope": "autonomica",
@@ -738,37 +790,41 @@
     "vivienda",
     "edificio"
    ],
-   "importe": 0,
-   "imp": "Línea B: hasta el 80 % de la obra de accesibilidad (15.000 € por vivienda, o 18.000 € si hay una discapacidad del 65 % o más) y hasta el 40 % de la obra en la envolvente del edificio (7.500 € por vivienda). Hasta el 100 % en casos de vulnerabilidad. El importe de la línea A está pendiente de confirmar en las bases.",
+   "importe": 20500,
+   "imp": "Línea A: hasta 8.000 € por vivienda en seguridad, hasta 13.000 € en accesibilidad (hasta 20.500 € si vive una persona con discapacidad grave) y hasta 20.500 € en eficiencia energética. Línea B: hasta 15.000 € o 18.000 € en accesibilidad y hasta 7.500 € en envolvente. Hay ayuda extra de hasta el 100 % de la obra si los ingresos son bajos.",
    "abre": "2027-01-11",
    "cierra": "2027-03-11",
-   "plazo": "Desde las 9:00 h del 11 de enero de 2027 hasta las 14:00 h del 11 de marzo de 2027. Puede cerrar antes si se agota el crédito, y el plazo puede ampliarse. Las solicitudes fuera de plazo y de horario no se admiten.",
+   "plazo": "Desde las 9:00 h del 11 de enero de 2027 hasta las 14:00 h del 11 de marzo de 2027, o hasta que se agote el crédito si ocurre antes. El plazo se puede ampliar mediante resolución publicada en el DOG.",
    "irpf": false,
    "fuente": "BDNS nº 948704",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/948704",
-   "resumen": "El Instituto Gallego de la Vivienda y Suelo (IGVS) ayuda a pagar obras de rehabilitación. Hay dos líneas. La línea A es para la rehabilitación integral de edificios de viviendas, incluidas las unifamiliares. La línea B es para obras dentro de viviendas de edificios colectivos, en accesibilidad, habitabilidad y sostenibilidad. Las solicitudes se presentan del 11 de enero al 11 de marzo de 2027, o hasta que se agote el crédito.",
+   "resumen": "El Instituto Galego da Vivenda e Solo (IGVS) da ayudas para rehabilitar edificios de viviendas, viviendas unifamiliares y viviendas dentro de un edificio colectivo. Hay dos líneas: la A, para la rehabilitación integral de edificios y unifamiliares, y la B, para obras dentro de una vivienda. Se pagan obras de seguridad, accesibilidad, habitabilidad y ahorro de energía. Las ayudas se dan por orden de llegada de solicitudes completas hasta agotar el presupuesto (23 millones de euros). Las viviendas deben estar terminadas antes de 2006. Solo se puede pedir por internet.",
    "req": [
-    "Línea A: ser propietario o usufructuario de una vivienda unifamiliar o de un edificio residencial. También pueden pedirla comunidades de propietarios, agrupaciones de comunidades y cooperativas.",
-    "Línea B: ser persona física propietaria, usufructuaria, arrendataria o cesionaria de una vivienda en un edificio de vivienda colectiva.",
-    "Línea B: que la vivienda sea tu domicilio habitual al pedir la ayuda. Se acredita con un certificado o volante de empadronamiento.",
-    "Que el edificio o la vivienda ya existan y estén en Galicia.",
-    "Para la ayuda del 100 % hay que acreditar una situación de vulnerabilidad. Las condiciones están en las bases.",
-    "Presentar la solicitud por vía electrónica."
+    "Ser propietario, usufructuario o comunidad de propietarios (línea A).",
+    "Para la línea B, ser propietario, usufructuario, arrendatario o cesionario y vivir empadronado en la vivienda.",
+    "La vivienda o el edificio debe estar terminado antes de 2006.",
+    "Las obras no pueden haber empezado antes del 1 de enero de 2026 ni estar terminadas al publicarse la convocatoria.",
+    "No se paga obra nueva, ampliaciones, cambios de uso ni calderas de combustible fósil.",
+    "El coste de la obra no puede superar los precios medios de mercado.",
+    "Tener las obras conformes a la normativa técnica y urbanística, con acuerdo de la comunidad si hace falta."
    ],
    "docs": [
-    "Certificado o volante de empadronamiento (línea B).",
-    "Documento que acredite que eres propietario, usufructuario, arrendatario o cesionario.",
-    "Certificado de discapacidad, si pides la ayuda de accesibilidad por esa causa.",
-    "Proyecto o memoria técnica y presupuesto de las obras.",
-    "Acuerdo de la comunidad de propietarios, si es una obra de edificio."
+    "Escritura, nota simple o consulta catastral que acredite la propiedad y que el edificio es anterior a 2006.",
+    "Proyecto o memoria técnica firmada por técnico competente, con presupuesto desglosado.",
+    "Certificado de eficiencia energética actual y el previsto tras las obras, si hay obras de ahorro de energía.",
+    "Libro del Edificio Existente (línea A).",
+    "Acuerdo de la comunidad de propietarios y anexos de la solicitud (según el caso).",
+    "Licencia o comunicación previa de obra, o compromiso de pedirla en 3 meses.",
+    "Contrato u oferta firmada con presupuesto desglosado y fotos de las zonas a reformar."
    ],
    "pasos": [
-    "Consulta las bases y comprueba qué línea te corresponde (A o B).",
-    "Reúne los documentos y el presupuesto de la obra.",
-    "Presenta la solicitud por vía electrónica en la sede de la Xunta, del 11/01/2027 al 11/03/2027.",
-    "Espera la resolución de concesión antes de empezar la obra.",
-    "Ejecuta la obra en el plazo que fije la resolución. En la línea B son 12 meses como máximo desde la concesión.",
-    "Justifica la obra con facturas y documentos de pago para cobrar la ayuda."
+    "Reúne el proyecto o memoria técnica, los certificados y el presupuesto de las obras.",
+    "Si es un edificio, consigue el acuerdo de la comunidad de propietarios.",
+    "Entra en la sede electrónica de la Xunta (sede.xunta.gal) con tu identificación digital.",
+    "Rellena el formulario: anexo I (procedimiento VI406L) o anexo II (VI406M) y sube la documentación completa.",
+    "Si quieres la ayuda extra por ingresos bajos, presenta también el anexo III.",
+    "Responde por internet a cualquier requerimiento de corrección en 10 días hábiles.",
+    "Al acabar cada año de obra, justifica los gastos con facturas y pagos por banco."
    ],
    "_revisar": {
     "presupuesto_total": 19705000,
@@ -778,66 +834,72 @@
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "bases_no_corresponden": true,
     "ia": {
-     "fecha": "2026-12-24",
-     "documento": "página web (no eran las bases de esta ayuda: buscada en internet)",
+     "fecha": "2027-01-01",
+     "documento": "1 documentos de la BDNS; enlace de bases: página web",
      "recomendacion": "publicar",
-     "motivo": "Paga obras de rehabilitación, accesibilidad y mejora de la sostenibilidad en viviendas y en edificios de viviendas de Galicia."
+     "motivo": "Paga obras de rehabilitación integral, accesibilidad y eficiencia energética en edificios de viviendas, viviendas unifamiliares y viviendas dentro de edificios colectivos."
     },
     "confirmar": [
-     "No se ha podido abrir el texto íntegro de las bases en el DOG. Los datos de la línea B vienen de la ficha del IGVS, que es orientativa.",
-     "Faltan las cuantías por vivienda y los porcentajes de la línea A (VI406L), y su trámite propio en la sede (solo se ha localizado el de la línea B).",
-     "Comprobar los documentos exigidos, los requisitos de vulnerabilidad y las actuaciones concretas subvencionables.",
-     "La página del IGVS indica por error 2027 como año de publicación en el DOG. El extracto se publicó el 17/12/2026."
-    ],
-    "espera": {
-     "desde": "2026-12-29",
-     "intentos": 0,
-     "proxima": "2026-12-29"
-    }
+     "No se ha localizado la página concreta de los trámites VI406L y VI406M en la sede; se ha puesto la portada de la sede electrónica.",
+     "El importe máximo indicado es orientativo (suma por tipo de actuación); conviene comprobar el límite total por vivienda.",
+     "La BDNS indica 19.705.000 € de presupuesto y las bases 23.000.000 €.",
+     "La URL de bases de la BDNS apunta a un índice del DOG, no al texto de la resolución."
+    ]
    },
-   "sedeTipo": "tramite",
-   "sede": "https://sede.xunta.gal/detalle-procedemento?codtram=VI406M&ano=2026&numpub=1&lang=gl"
+   "sedeTipo": "portada",
+   "sede": "https://sede.xunta.gal",
+   "programa": "plan-estatal-vivienda-2026-2030"
   },
   {
    "id": "bdns-948702",
-   "estado": "espera",
-   "title": "Rehabilitación integral de edificios y viviendas en Galicia",
+   "estado": "pendiente",
+   "title": "Rehabilitación de edificios y viviendas en Galicia 2027",
    "org": "GALICIA · INSTITUTO GALLEGO DE LA VIVIENDA Y SUELO (IGVS)",
    "scope": "autonomica",
    "ccaa": "Galicia",
    "tipo": [
     "eficiencia",
+    "accesibilidad",
     "rehabilitacion"
    ],
    "dest": [
     "vivienda",
     "edificio"
    ],
-   "importe": 0,
-   "imp": "Importe por vivienda pendiente de confirmar en las bases",
+   "importe": 20500,
+   "imp": "Línea A: hasta 8.000 € por vivienda en seguridad, hasta 13.000 € en accesibilidad (18.000 € o 20.500 € si hay discapacidad o mayores de 65) y hasta 20.500 € en eficiencia. Línea B: hasta el 80 % con máximo de 15.000 € o 18.000 € en accesibilidad, y hasta el 40 % con máximo de 7.500 € en envolvente. Ayuda adicional por vulnerabilidad: hasta el 100 % del coste, con límites por vivienda.",
    "abre": "2027-01-11",
    "cierra": "2027-03-11",
-   "plazo": "Del 11 de enero al 11 de marzo de 2027, según la ficha de la BDNS. Falta confirmarlo en el texto oficial de la convocatoria.",
+   "plazo": "Del 11 de enero de 2027 (9:00 h) al 11 de marzo de 2027 (14:00 h). Se cierra antes si se agota el crédito. Puede ampliarse por resolución publicada en el DOG.",
    "irpf": false,
    "fuente": "BDNS nº 948702",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/948702",
-   "resumen": "El Instituto Gallego de la Vivienda y Suelo (IGVS) convoca para 2027 ayudas para la rehabilitación integral de edificios de viviendas y de viviendas en Galicia. El importe por vivienda, los requisitos y los documentos están pendientes de confirmar en las bases. El plazo de solicitud previsto va del 11 de enero al 11 de marzo de 2027.",
+   "resumen": "El Instituto Gallego de la Vivienda y Suelo (IGVS) paga obras de rehabilitación en edificios de viviendas, viviendas unifamiliares y viviendas dentro de edificios colectivos. La línea A es para la rehabilitación integral de edificios y unifamiliares. La línea B es para obras dentro de una vivienda. Las obras pueden ser de seguridad, accesibilidad, eficiencia energética, retirada de amianto o eliminación de radón. El edificio debe estar terminado antes de 2006. Las ayudas se dan por orden de llegada, hasta agotar el crédito (23 millones de euros). Hay una ayuda adicional de hasta el 100 % para hogares con ingresos bajos.",
    "req": [
-    "Requisitos pendientes de confirmar en las bases oficiales.",
-    "Se dirige a personas físicas que no desarrollan actividad económica.",
-    "La vivienda o el edificio deben estar en Galicia."
+    "Ser propietario o usufructuario (o arrendatario con permiso expreso en el contrato) de la vivienda o del edificio, o ser comunidad de propietarios.",
+    "En la línea B, la vivienda debe ser tu domicilio habitual y estar empadronado en ella.",
+    "El edificio o la vivienda debe estar terminado antes de 2006.",
+    "Las obras no pueden haberse iniciado antes del 1 de enero de 2026 ni estar terminadas cuando se publique la convocatoria.",
+    "Las obras deben cumplir la normativa técnica y urbanística. Si afectan a elementos comunes, necesitan el acuerdo de la comunidad.",
+    "No se paga obra nueva, ampliaciones, cambios de uso ni calderas de combustible fósil."
    ],
    "docs": [
-    "Documentación pendiente de confirmar en las bases oficiales.",
-    "Consulta la lista de documentos en la convocatoria del DOG.",
-    "Prepara los datos de la vivienda y de las obras previstas."
+    "Escritura, nota simple o documento que acredite que eres propietario o usufructuario, si no consta en el Catastro.",
+    "Consulta catastral o escritura que acredite el uso y que el edificio es anterior a 2006.",
+    "Proyecto técnico firmado y visado, o memoria técnica si no hace falta proyecto.",
+    "Presupuesto o contrato firmado con la empresa, con las partidas desglosadas y el IVA.",
+    "Certificados de eficiencia energética actual y previsto, si pides ayuda de eficiencia (en la línea B, si supera 5.000 €).",
+    "Libro del Edificio Existente y acta del acuerdo de la comunidad (Anexo V), en la línea A.",
+    "Anexo IV de declaración responsable y fotos de las zonas afectadas."
    ],
    "pasos": [
-    "Consulta las bases publicadas en el Diario Oficial de Galicia (DOG).",
-    "Comprueba que tu vivienda o tu edificio cumplen los requisitos.",
-    "Reúne la documentación que pidan las bases.",
-    "Presenta la solicitud entre el 11 de enero y el 11 de marzo de 2027.",
-    "Haz la obra y justifícala en el plazo que fijen las bases."
+    "Prepara el proyecto o memoria técnica y el presupuesto con un técnico competente.",
+    "Si eres comunidad, aprueba las obras y la solicitud en junta y levanta acta.",
+    "Entra en la sede electrónica de la Xunta (sede.xunta.gal) con certificado o Chave365.",
+    "Presenta el Anexo I (línea A, VI406L) o el Anexo II (línea B, VI406M), con toda la documentación completa.",
+    "Si quieres la ayuda por vulnerabilidad económica, presenta también el Anexo III.",
+    "Acepta la ayuda en 10 días hábiles desde la notificación de la concesión.",
+    "Ejecuta la obra y justifica los gastos con facturas y justificantes de pago por transferencia (Anexo VI)."
    ],
    "_revisar": {
     "presupuesto_total": 3000000,
@@ -847,30 +909,25 @@
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "bases_no_corresponden": true,
     "ia": {
-     "fecha": "2026-12-26",
-     "documento": "página web (no eran las bases de esta ayuda: buscada en internet)",
+     "fecha": "2027-01-01",
+     "documento": "1 documentos de la BDNS; enlace de bases: página web",
      "recomendacion": "publicar",
-     "motivo": "Son ayudas del IGVS para rehabilitar edificios de viviendas y viviendas, es decir, para pagar obras de rehabilitación."
+     "motivo": "Paga obras de rehabilitación integral, accesibilidad y eficiencia energética en edificios de viviendas, viviendas unifamiliares y viviendas dentro de edificios."
     },
     "confirmar": [
-     "No se han podido consultar las bases ni la convocatoria, solo la ficha de la BDNS.",
-     "Faltan el importe por vivienda o el porcentaje y su máximo, los requisitos, los documentos y cómo se solicita.",
-     "Falta la url del trámite en la sede electrónica de la Xunta (el trámite suele estar en el código de procedimiento del IGVS).",
-     "Confirma las fechas de apertura y cierre y la publicación en el DOG."
-    ],
-    "espera": {
-     "desde": "2026-12-29",
-     "intentos": 0,
-     "proxima": "2026-12-29"
-    }
+     "La BDNS indica un presupuesto de 3.000.000 € pero la resolución habla de 23.000.000 €. Comprobar la cifra oficial.",
+     "Falta el enlace directo al trámite VI406L/VI406M en la sede; se pone la portada de la sede.",
+     "La URL de bases de la BDNS apunta al índice del DOG del 24/11/2026 y no a la resolución. Comprobar el número y la fecha de publicación en el DOG.",
+     "El importe de 20.500 € es el máximo por vivienda en eficiencia; hay otros máximos según actuación y ayuda adicional."
+    ]
    },
-   "sedeTipo": "tramite",
+   "sedeTipo": "portada",
    "programa": "plan-estatal-vivienda-2026-2030",
-   "sede": "https://igvs.xunta.gal/es/ayudas/programa-de-rehabilitacion-integral-de-edificios-de-viviendas-y-viviendas-unifamiliares-2027-vi406l"
+   "sede": "https://sede.xunta.gal"
   },
   {
    "id": "bdns-950579",
-   "estado": "espera",
+   "estado": "pendiente",
    "title": "Obras en fachadas de edificios residenciales en Torrelavega",
    "org": "TORRELAVEGA · AYUNTAMIENTO DE TORRELAVEGA",
    "scope": "municipal",
@@ -882,35 +939,39 @@
     "vivienda",
     "edificio"
    ],
-   "importe": 0,
-   "imp": "Cuantía por edificio pendiente de confirmar en la ordenanza y la convocatoria (presupuesto total: 50.000 €)",
-   "abre": "2026-12-22",
-   "cierra": null,
-   "plazo": "1 mes a partir de la publicación del extracto de la convocatoria en el BOC. La fecha exacta de apertura y cierre está pendiente de confirmar.",
+   "importe": 12000,
+   "imp": "Entre el 20 % y el 66 % de la obra, con un máximo de 2.500 € a 12.000 € según el tipo de edificio (fachadas: hasta 4.000 €; edificios catalogados: hasta 12.000 €)",
+   "abre": "2026-12-31",
+   "cierra": "2027-02-01",
+   "plazo": "Un mes desde el día siguiente a la publicación del extracto en el BOC. La BDNS indica del 31/12/2026 al 01/02/2027. No empieces las obras antes de que te concedan la ayuda.",
    "irpf": false,
    "fuente": "BDNS nº 950579",
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950579",
-   "resumen": "El Ayuntamiento de Torrelavega convoca subvenciones para obras en fachadas de edificios residenciales y de edificios del Plan Especial de Protección del Patrimonio Arquitectónico. El presupuesto total es de 50.000 €. El plazo de solicitud es de 1 mes desde la publicación del extracto en el BOC. La cuantía por edificio y el porcentaje subvencionado están pendientes de confirmar en la ordenanza vigente.",
+   "resumen": "El Ayuntamiento de Torrelavega da ayudas para reparar, conservar o restaurar fachadas de edificios de viviendas. También sirve para edificios incluidos en el Plan Especial de Protección del Patrimonio Arquitectónico. La ayuda es un porcentaje de la obra con un máximo que depende del tipo de edificio. Hay 50.000 € para toda la convocatoria, así que el porcentaje puede bajar si hay muchas solicitudes. El plazo es de un mes desde la publicación del extracto en el Boletín Oficial de Cantabria.",
    "req": [
-    "Ser persona física o jurídica sin actividad económica (por ejemplo, una comunidad de propietarios).",
-    "Ser titular de un edificio residencial o catalogado en Torrelavega.",
-    "Hacer obras en la fachada del edificio.",
-    "Cumplir los requisitos de la ordenanza reguladora de subvenciones de fachadas.",
-    "Tener la licencia o autorización municipal de obras que se exija."
+    "Ser promotor de obras en fachadas de un edificio de Torrelavega, o de un edificio incluido en el Plan Especial de Protección y Catalogación.",
+    "Que al menos la mitad de las viviendas del edificio pertenezcan a propietarios distintos (salvo viviendas unifamiliares).",
+    "No empezar las obras antes de que se conceda la ayuda.",
+    "Que el edificio no esté desocupado en todas sus plantas de piso ni fuera de ordenación.",
+    "Haber presentado el Informe de Evaluación del Edificio si es obligatorio.",
+    "No hacer la obra con ánimo de lucro ni sustituir elementos que están en buen estado."
    ],
    "docs": [
-    "Solicitud en el modelo oficial del Ayuntamiento.",
-    "Documento que acredite quién es el solicitante o la comunidad de propietarios.",
-    "Presupuesto o memoria de las obras.",
-    "Licencia o comunicación de obras.",
-    "Documentos exigidos en la ordenanza y en la convocatoria (por confirmar)."
+    "Fotocopia del NIF/CIF y documento de representación, si procede.",
+    "Plano de situación a escala 1:2000.",
+    "Fotografías actuales de la fachada a reparar.",
+    "Acta de la comunidad de vecinos que acuerde las obras y nombre representante.",
+    "Presupuesto detallado de las obras, sin IVA.",
+    "Ficha de alta de terceros y autorización para consultar Hacienda y Seguridad Social.",
+    "Proyecto arquitectónico si el edificio está catalogado."
    ],
    "pasos": [
-    "Espera a que se publique el extracto en el BOC y comprueba la fecha de apertura.",
-    "Reúne la documentación que pide la convocatoria.",
-    "Presenta la solicitud en el plazo de 1 mes en el Ayuntamiento de Torrelavega.",
-    "Espera la resolución del Ayuntamiento.",
-    "Haz las obras y justifica el gasto para cobrar la ayuda."
+    "Reúne a la comunidad de vecinos y acordad las obras en un acta.",
+    "Pide el presupuesto detallado de la obra sin IVA.",
+    "Rellena la instancia oficial, la ficha de terceros y la autorización de Hacienda y Seguridad Social.",
+    "Presenta la solicitud con la documentación dentro del plazo de un mes.",
+    "Espera la concesión antes de empezar las obras.",
+    "Al acabar, justifica la obra (con el certificado final de la dirección técnica si la hubo) para cobrar."
    ],
    "_revisar": {
     "presupuesto_total": 50000,
@@ -920,25 +981,22 @@
     "nota": "Revisa importe por vivienda, requisitos, documentos y pasos antes de aprobar.",
     "referencia_bases": "Ordenanza reguladora de la subvención de obras en fachadas, publicada en el BOC (modificación en BOC de 22/06/2018); extracto de la convocatoria publicado en el BOC.",
     "ia": {
-     "fecha": "2026-12-26",
-     "documento": "no se pudo descargar (<urlopen error timed out>) (extracto; bases en Ordenanza reguladora de la subvención de obras en fachadas, publicada en el BOC (modificación en BOC de 22/06/2018); extracto de la convocatoria publicado en el BOC.)",
+     "fecha": "2027-01-01",
+     "documento": "3 documentos de la BDNS; enlace de bases: no se pudo descargar (<urlopen error timed out>)",
      "recomendacion": "publicar",
-     "motivo": "Paga obras en fachadas de edificios residenciales (comunidades de propietarios y viviendas) en Torrelavega, abiertas a personas físicas y jurídicas sin actividad económica."
+     "motivo": "Paga obras de restauración, conservación y reparación de fachadas de edificios residenciales (y edificios catalogados) en Torrelavega."
     },
     "confirmar": [
-     "No se han podido consultar el extracto ni la ordenanza en el BOC; faltan cuantía por edificio, porcentaje, requisitos y documentos.",
-     "Hay que confirmar la fecha de publicación del extracto en el BOC y, con ella, apertura y cierre del plazo.",
-     "Hay que localizar el trámite de solicitud en la sede electrónica del Ayuntamiento de Torrelavega."
-    ],
-    "espera": {
-     "desde": "2026-12-29",
-     "intentos": 0,
-     "proxima": "2026-12-29"
-    }
+     "Comprobar la fecha de publicación del extracto en el BOC: la BDNS indica 30/12/2026 (CVE-2026-10317), y el plazo de un mes acaba el 01/02/2027.",
+     "No consta el trámite concreto de solicitud en la sede; se da solo la portada. La instancia oficial figura en la BDNS.",
+     "Los importes salen de la ordenanza modificada en 2018; confirmar que no hay cambios posteriores.",
+     "El porcentaje puede reducirse en proporción al crédito disponible de 50.000 €."
+    ]
    },
    "prov": "Cantabria",
    "muni": "Torrelavega",
-   "sedeTipo": "ninguna"
+   "sedeTipo": "portada",
+   "sede": "https://sede.torrelavega.es"
   }
  ],
  "boe": [

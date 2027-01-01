@@ -1,25 +1,95 @@
 {
- "fecha": "2026-12-31T13:10",
+ "fecha": "2027-01-01T05:26",
  "modelo": "claude-sonnet-5-5",
- "procesadas": [],
- "errores": [
-  "bdns-951548: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2027-01-01 at 00:00 UTC.'}, 'requ",
-  "bdns-939709: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2027-01-01 at 00:00 UTC.'}, 'requ",
-  "bdns-939915: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2027-01-01 at 00:00 UTC.'}, 'requ",
-  "bdns-942250: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2027-01-01 at 00:00 UTC.'}, 'requ",
-  "bdns-943447: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2027-01-01 at 00:00 UTC.'}, 'requ",
-  "bdns-943945: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2027-01-01 at 00:00 UTC.'}, 'requ",
-  "bdns-944688: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2027-01-01 at 00:00 UTC.'}, 'requ",
-  "bdns-945088: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2027-01-01 at 00:00 UTC.'}, 'requ",
-  "bdns-945337: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2027-01-01 at 00:00 UTC.'}, 'requ",
-  "bdns-946826: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2027-01-01 at 00:00 UTC.'}, 'requ",
-  "bdns-948063: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2027-01-01 at 00:00 UTC.'}, 'requ",
-  "bdns-948704: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2027-01-01 at 00:00 UTC.'}, 'requ",
-  "bdns-948702: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2027-01-01 at 00:00 UTC.'}, 'requ",
-  "bdns-950579: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2027-01-01 at 00:00 UTC.'}, 'requ"
+ "procesadas": [
+  {
+   "id": "bdns-951548",
+   "documento": "1 documentos de la BDNS; enlace de bases: sin enlace a las bases",
+   "coste_usd": 0.0347,
+   "recomendacion": "corregida"
+  },
+  {
+   "id": "bdns-939709",
+   "documento": "1 documentos de la BDNS; enlace de bases: el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada)",
+   "coste_usd": 0.0379,
+   "recomendacion": "publicar"
+  },
+  {
+   "id": "bdns-939915",
+   "documento": "1 documentos de la BDNS; enlace de bases: página web",
+   "coste_usd": 0.0594,
+   "recomendacion": "publicar"
+  },
+  {
+   "id": "bdns-942250",
+   "documento": "1 documentos de la BDNS; enlace de bases: PDF de 33 páginas (texto)",
+   "coste_usd": 0.1447,
+   "recomendacion": "publicar"
+  },
+  {
+   "id": "bdns-943447",
+   "documento": "1 documentos de la BDNS; enlace de bases: el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada)",
+   "coste_usd": 0.0526,
+   "recomendacion": "publicar"
+  },
+  {
+   "id": "bdns-943945",
+   "documento": "2 documentos de la BDNS; enlace de bases: no se pudo descargar (HTTP Error 404: Not Found)",
+   "coste_usd": 0.0873,
+   "recomendacion": "publicar"
+  },
+  {
+   "id": "bdns-944688",
+   "documento": "1 documentos de la BDNS; enlace de bases: no se pudo descargar (<urlopen error timed out>)",
+   "coste_usd": 0.1001,
+   "recomendacion": "publicar"
+  },
+  {
+   "id": "bdns-945088",
+   "documento": "1 documentos de la BDNS; enlace de bases: no se pudo descargar (<urlopen error timed out>)",
+   "coste_usd": 0.0404,
+   "recomendacion": "publicar"
+  },
+  {
+   "id": "bdns-945337",
+   "documento": "1 documentos de la BDNS; enlace de bases: no se pudo descargar (<urlopen error timed out>) (extracto; bases en Bases reguladoras en https://www.iurreta.eus/es-ES/Ayuntamiento/Subvenciones/Paginas/Urbanismo.aspx; convocatoria a publicar en el BOB)",
+   "coste_usd": 0.2307,
+   "recomendacion": "publicar"
+  },
+  {
+   "id": "bdns-946826",
+   "documento": "1 documentos de la BDNS; enlace de bases: el enlace de bases de la BDNS es genérico (ley, ordenanza general o portada)",
+   "coste_usd": 0.0921,
+   "recomendacion": "publicar"
+  },
+  {
+   "id": "bdns-948063",
+   "documento": "1 documentos de la BDNS; enlace de bases: PDF de 6 páginas (texto)",
+   "coste_usd": 0.0505,
+   "recomendacion": "publicar"
+  },
+  {
+   "id": "bdns-948704",
+   "documento": "1 documentos de la BDNS; enlace de bases: página web",
+   "coste_usd": 0.1258,
+   "recomendacion": "publicar"
+  },
+  {
+   "id": "bdns-948702",
+   "documento": "1 documentos de la BDNS; enlace de bases: página web",
+   "coste_usd": 0.1211,
+   "recomendacion": "publicar"
+  },
+  {
+   "id": "bdns-950579",
+   "documento": "3 documentos de la BDNS; enlace de bases: no se pudo descargar (<urlopen error timed out>)",
+   "coste_usd": 0.0477,
+   "recomendacion": "publicar"
+  }
  ],
- "coste_usd": 0.0,
+ "errores": [],
+ "coste_usd": 1.225,
  "pendientes_por_tope": 0,
- "gasto_mes_usd": 18.116,
+ "gasto_mes_usd": 1.225,
  "limite_mes_usd": 20.0
 }
