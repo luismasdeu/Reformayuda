@@ -1,38 +1,38 @@
 {
  "_leeme": "Contadores anónimos por día (solo de quien acepta la medición anónima).",
- "actualizado": "2027-01-01T12:18",
+ "actualizado": "2027-01-01T13:43",
  "dias": {
   "2026-11-07": {
-   "visitas": 2,
-   "nuevos": 1
+   "nuevos": 1,
+   "visitas": 2
   },
   "2026-11-10": {
-   "visitas": 1,
-   "nuevos": 1
+   "nuevos": 1,
+   "visitas": 1
   },
   "2026-11-11": {
-   "visitas": 7,
    "fichas": 1,
-   "nuevos": 5
+   "nuevos": 5,
+   "visitas": 7
   },
   "2026-11-12": {
-   "visitas": 2,
-   "nuevos": 3
+   "nuevos": 3,
+   "visitas": 2
   },
   "2026-11-17": {
-   "visitas": 1,
-   "nuevos": 1
+   "nuevos": 1,
+   "visitas": 1
   },
   "2026-11-19": {
    "chat": 1,
-   "visitas": 1,
-   "app": 1,
+   "nuevos": 1,
    "fichas": 2,
-   "nuevos": 1
+   "visitas": 1,
+   "app": 1
   },
   "2026-11-23": {
-   "visitas": 1,
-   "nuevos": 1
+   "nuevos": 1,
+   "visitas": 1
   },
   "2026-11-25": {
    "visitas": 1,
@@ -43,8 +43,8 @@
    "app": 1
   },
   "2026-12-01": {
-   "visitas": 1,
    "busquedas": 1,
+   "visitas": 1,
    "app": 1
   },
   "2026-12-02": {
@@ -56,16 +56,16 @@
    "app": 1
   },
   "2026-12-07": {
+   "fichas": 2,
+   "busquedas": 1,
    "sede": 1,
    "visitas": 1,
-   "busquedas": 1,
-   "app": 1,
-   "fichas": 2
+   "app": 1
   },
   "2026-12-11": {
    "chat": 4,
-   "visitas": 2,
    "sede": 1,
+   "visitas": 2,
    "app": 2
   },
   "2026-12-12": {
@@ -73,9 +73,9 @@
    "app": 1
   },
   "2026-12-13": {
-   "visitas": 3,
-   "busquedas": 1,
    "fichas": 1,
+   "busquedas": 1,
+   "visitas": 3,
    "app": 3
   },
   "2026-12-15": {
@@ -87,26 +87,26 @@
    "app": 1
   },
   "2026-12-21": {
-   "visitas": 1,
-   "nuevos": 1
+   "nuevos": 1,
+   "visitas": 1
   },
   "2026-12-24": {
    "visitas": 1,
    "app": 1
   },
   "2026-12-29": {
-   "visitas": 1,
+   "nuevos": 1,
    "fichas": 1,
-   "nuevos": 1
+   "visitas": 1
   },
   "2026-12-30": {
-   "visitas": 1,
+   "nuevos": 1,
    "fichas": 1,
-   "nuevos": 1
+   "visitas": 1
   },
   "2027-01-01": {
-   "visitas": 1,
-   "nuevos": 1
+   "nuevos": 1,
+   "visitas": 1
   }
  }
 }
