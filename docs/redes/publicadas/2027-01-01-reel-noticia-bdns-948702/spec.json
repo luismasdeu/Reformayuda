@@ -1,0 +1,64 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "noticia": true,
+ "rotulo": "NUEVA AYUDA · REHABILITACIÓN DE EDIFICIOS Y VIVIENDAS EN GALICIA 2027 · GALICIA · HASTA 20.500 € · OBRAYUDA.ES",
+ "escenas": [
+  {
+   "tipo": "golpe",
+   "meme": "telediario",
+   "texto": "Ha salido una **ayuda nueva**",
+   "abajo": "Galicia",
+   "voz": "Última hora: hasta 20.500 € para reformar tu casa en Galicia.",
+   "cubierta": {
+    "cifra": "20.500 €",
+    "para": "para reformar tu casa",
+    "quien": "En Galicia",
+    "plazo": "Se abre el 11 de enero"
+   }
+  },
+  {
+   "tipo": "punto",
+   "marca": "bien",
+   "titular": "Ser **propietario**",
+   "dibujo": "llaves",
+   "texto": "Ser propietario o usufructuario de la vivienda o del edificio, o ser comunidad de propietarios",
+   "voz": "Ser propietario o usufructuario de la vivienda o del edificio, o ser comunidad de propietarios."
+  },
+  {
+   "tipo": "punto",
+   "marca": "bien",
+   "titular": "Edificio de **antes de 2006**",
+   "dibujo": "plano",
+   "texto": "El edificio o la vivienda debe estar terminado antes de 2006",
+   "voz": "El edificio o la vivienda debe estar terminado antes de 2006."
+  },
+  {
+   "tipo": "punto",
+   "titular": "El **plazo**",
+   "dibujo": "reloj-arena",
+   "texto": "**Plazo hasta el 11 de marzo**",
+   "voz": "Plazo hasta el 11 de marzo. No lo dejes para el final."
+  },
+  {
+   "tipo": "golpe",
+   "meme": "congelado",
+   "titular": "No te **confíes**",
+   "dibujo": "despertador",
+   "texto": "Cuando te enteras de esta ayuda…",
+   "abajo": "y ya ha cerrado",
+   "voz": "Estas ayudas vuelan: muchas cierran en semanas o cuando se acaba el dinero. Que no te pase."
+  },
+  {
+   "tipo": "cta",
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda."
+  }
+ ],
+ "texto": "🚨 ÚLTIMA HORA: ha salido una ayuda nueva\n\n🏠 Rehabilitación de edificios y viviendas en Galicia 2027\n\n📍 Galicia\n💶 Hasta 20.500 € por vivienda para rehabilitar el edificio o la casa entera (ahorro de energía, o accesibilidad si vive alguien con un 65 % de discapacidad), más 8.000 € en seguridad. Obras dentro de un piso: hasta 18.000 € en accesibilidad con discapacidad y 7.500 € en ventanas o aislamiento. Con pocos ingresos, más.\n📅 Plazo hasta el 11 de marzo\n\nEl Instituto Gallego de la Vivienda y Suelo (IGVS) paga obras de rehabilitación en edificios de viviendas, viviendas unifamiliares y viviendas dentro de edificios colectivos. La línea A es para la rehabilitación integral de edificios y unifamiliares. La línea B es para obras dentro de una vivienda. Las obras pueden ser de seguridad, accesibilidad, eficiencia energética, retirada de amianto o eliminación de radón. El edificio debe estar terminado antes de 2006. Las ayudas se dan por orden de llegada, hasta agotar el crédito (23 millones de euros). Hay una ayuda adicional de hasta el 100 % para….\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Más ayudas de tu zona: obrayuda.es (enlace en el perfil)\n\nFuente: BDNS nº 948702. Obrayuda no es un organismo público.\n\n#ayudasvivienda #subvenciones #eficienciaenergetica #galicia #reformas",
+ "formato": "reel",
+ "tipo": "noticia",
+ "nombre": "noticia-bdns-948702",
+ "ayuda": "bdns-948702",
+ "fecha": "2027-01-01"
+}
