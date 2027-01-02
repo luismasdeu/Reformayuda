@@ -1,0 +1,64 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "noticia": true,
+ "rotulo": "NUEVA AYUDA · ACCESIBILIDAD EN CASA POR DISCAPACIDAD O DEPENDENCIA EN EXTREMADURA · EXTREMADURA · HASTA 18.000 € · OBRAYUDA.ES",
+ "escenas": [
+  {
+   "tipo": "golpe",
+   "meme": "telediario",
+   "texto": "Ha salido una **ayuda nueva**",
+   "abajo": "Extremadura",
+   "voz": "Última hora: hasta 18.000 € para hacer accesible tu casa en Extremadura.",
+   "cubierta": {
+    "cifra": "18.000 €",
+    "para": "para hacer accesible tu casa",
+    "quien": "Con discapacidad o dependencia · Extremadura",
+    "plazo": "Se abre el 1 de febrero"
+   }
+  },
+  {
+   "tipo": "punto",
+   "marca": "bien",
+   "titular": "**Discapacidad** o dependencia",
+   "dibujo": "rampa",
+   "texto": "Vivir en la casa una persona con dependencia reconocida o con un 65 % o más de discapacidad",
+   "voz": "Vivir en la casa una persona con dependencia reconocida o con un 65 % o más de discapacidad."
+  },
+  {
+   "tipo": "punto",
+   "marca": "bien",
+   "titular": "Ser **propietario**",
+   "dibujo": "llaves",
+   "texto": "Ser propietario del 100 % de la casa o tener el usufructo de por vida",
+   "voz": "Ser propietario del 100 % de la casa o tener el usufructo de por vida."
+  },
+  {
+   "tipo": "punto",
+   "titular": "El **plazo**",
+   "dibujo": "reloj-arena",
+   "texto": "**Plazo hasta el 31 de enero de 2028**",
+   "voz": "Plazo hasta el 31 de enero de 2028. No lo dejes para el final."
+  },
+  {
+   "tipo": "golpe",
+   "meme": "congelado",
+   "titular": "No te **confíes**",
+   "dibujo": "despertador",
+   "texto": "Cuando te enteras de esta ayuda…",
+   "abajo": "y ya ha cerrado",
+   "voz": "Estas ayudas vuelan: muchas cierran en semanas o cuando se acaba el dinero. Que no te pase."
+  },
+  {
+   "tipo": "cta",
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda."
+  }
+ ],
+ "texto": "🚨 ÚLTIMA HORA: ha salido una ayuda nueva\n\n🏠 Accesibilidad en casa por discapacidad o dependencia en Extremadura\n\n📍 Extremadura\n💶 Hasta 18.000 € (máximo el 80 % del presupuesto, sin contar impuestos). 3.000 € más si la vivienda es un bien protegido.\n📅 Plazo hasta el 31 de enero de 2028\n\nLa Junta de Extremadura ayuda a adaptar la casa donde vive una persona con dependencia reconocida o con un 65 % o más de discapacidad: ascensor, salvaescaleras, rampas, grúas, adaptar el baño o la cocina y ensanchar pasos. Se concede por orden de solicitud hasta agotar 3.065.976 €. Valen las obras empezadas desde el 1 de enero de 2026.\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n💬 ¿Qué obra quieres hacer? Cuéntamelo aquí.\n🔎 Más ayudas de tu zona: obrayuda.es (enlace en el perfil)\n\nFuente: BDNS nº 953171. Obrayuda no es un organismo público.\n\n#ayudasvivienda #subvenciones #accesibilidad #extremadura #reformas",
+ "formato": "reel",
+ "tipo": "noticia",
+ "nombre": "noticia-bdns-953171",
+ "ayuda": "bdns-953171",
+ "fecha": "2027-01-02"
+}
