@@ -1,0 +1,55 @@
+{
+ "voz": "es-ES-XimenaNeural",
+ "estilo": "subtitulos",
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "texto": "Hasta 20.500 € por vivienda para aislar",
+   "voz": "Hasta 20.500 € por vivienda para aislar tu edificio.",
+   "titular": "¿**Aislar** el edificio?",
+   "cubierta": {
+    "cifra": "20.500 €",
+    "para": "para aislar tu edificio",
+    "quien": "Por vivienda · toda España",
+    "plazo": "Según tu comunidad"
+   }
+  },
+  {
+   "tipo": "punto",
+   "titular": "Toda **España**",
+   "voz": "Sale del Plan de Vivienda. Cada comunidad abre su propia convocatoria, así que las fechas cambian.",
+   "texto": "Sale del Plan de Vivienda. Cada comunidad abre su propia convocatoria, así que las fechas cambian.",
+   "dibujo": "calendario-obra"
+  },
+  {
+   "tipo": "punto",
+   "titular": "Fachada o **cubierta**",
+   "voz": "El máximo es si la obra del edificio ahorra al menos un sesenta por ciento de energía, y cubre hasta el ochenta por ciento.",
+   "texto": "El máximo es si la obra del edificio ahorra al menos un sesenta por ciento de energía, y cubre hasta el ochenta por ciento."
+  },
+  {
+   "tipo": "punto",
+   "titular": "¿Solo **ventanas**?",
+   "voz": "Si solo cambias elementos de tu vivienda, como las ventanas, hasta el cuarenta por ciento, con un máximo de siete mil quinientos euros.",
+   "texto": "Si solo cambias elementos de tu vivienda, como las ventanas, hasta el cuarenta por ciento, con un máximo de siete mil quinientos euros.",
+   "dinero": true,
+   "dibujo": "ventana-nueva"
+  },
+  {
+   "tipo": "punto",
+   "titular": "Antes de **firmar**",
+   "voz": "Antes de firmar, mira las bases de tu comunidad y pide el certificado energético.",
+   "texto": "Antes de firmar, mira las bases de tu comunidad y pide el certificado energético.",
+   "dibujo": "stop",
+   "dinero": false
+  },
+  {
+   "tipo": "cta",
+   "palabra": "GUÍA",
+   "texto": "Mándame **GUÍA** por mensaje",
+   "voz": "Mándame guía por mensaje y te enseño a encontrar tu ayuda."
+  }
+ ],
+ "titulo": "Aislar o cambiar ventanas: la ayuda del Plan de Vivienda",
+ "texto": "Aislamiento y ventanas: lo que marca el Plan Estatal de Vivienda 2026-2030 🏠\n\n• Edificio: hasta 13.000 € por vivienda si ahorra un 45 % de energía, y hasta 20.500 € (80 % de la obra) si ahorra un 60 %\n• Solo elementos de tu vivienda, como ventanas: hasta el 40 %, máximo 7.500 €, si cumplen lo que exige la norma\n• Se pide en tu comunidad autónoma, cuando abre su convocatoria: las fechas y requisitos cambian\n\nFuente: Real Decreto 326/2026 (BOE).\n\n📘 Mándame GUÍA por mensaje y te enseño a encontrar tu ayuda.\n\n#aislamiento #ventanas #ayudasvivienda #rehabilitacion #eficienciaenergetica"
+}

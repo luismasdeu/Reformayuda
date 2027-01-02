@@ -1,0 +1,57 @@
+{
+ "motor": "escena_historia.js",
+ "portada": 0.9,
+ "escenas": [
+  {
+   "escena": "agotado",
+   "titular": "**Sin dinero**",
+   "voz": "Cuando me enteré de que había una ayuda para mi obra, el dinero ya se había acabado.",
+   "texto": ""
+  },
+  {
+   "escena": "casa",
+   "titular": "Mi **casa**",
+   "voz": "Tengo una casa antigua en un pueblecito, y hay que reformarla entera.",
+   "texto": ""
+  },
+  {
+   "escena": "laberinto",
+   "titular": "Un **laberinto**",
+   "voz": "Buscar las ayudas es un laberinto: páginas, enlaces y documentos.",
+   "texto": ""
+  },
+  {
+   "escena": "buscador",
+   "titular": "Hice una **web**",
+   "voz": "Así que hice mi propia web.",
+   "texto": ""
+  },
+  {
+   "escena": "nombre",
+   "titular": "**Obra** + **ayuda**",
+   "voz": "La llamé Obrayuda. Obra más ayuda.",
+   "texto": ""
+  },
+  {
+   "escena": "solucion",
+   "titular": "obrayuda**.es**",
+   "voz": "Pones dónde vives y qué obra quieres, y te salen las ayudas, con su plazo y el enlace oficial. Gratis y sin registro.",
+   "texto": ""
+  },
+  {
+   "escena": "p_megafono",
+   "titular": "Te **aviso**",
+   "voz": "Y si sale una nueva, te puedo avisar, para que no te pase como a mí.",
+   "texto": ""
+  },
+  {
+   "escena": "cta",
+   "titular": "¿Quieres la **guía**?",
+   "voz": "Mándame guía por mensaje y te la paso.",
+   "texto": "",
+   "tipo": "cta"
+  }
+ ],
+ "titulo": "Me enteré cuando ya no quedaba dinero",
+ "texto": "Me enteré de la ayuda cuando ya no quedaba dinero. Por eso hice Obrayuda: gratis y sin registro.\n\n📘 Mándame GUÍA por mensaje y te explico cómo usarla.\n\n#ayudasvivienda #subvenciones #reformas #reformacasa #obrayuda"
+}
